@@ -1,20 +1,21 @@
 # Research Roadmap & Module 1 Plan
 
-**Date:** 2026-12-30  
-**Scope:** Near-to-medium term (next 20–30 years) baseline with clear hooks to long-term (50–100+ years) physical ceilings. Aligned/controllable ASI baseline (`D-001`, `D-002`).
+- **Date:** 2026-12-30
+- **Scope:** Near-to-medium term (next 20–30 years) baseline with clear hooks to long-term (50–100+ years) physical ceilings. Aligned/controllable ASI baseline (`D-001`, `D-002`).
 
 ---
 
 ## Overall 4-Module Architecture
 
-1. **Module 1 — Physical Cost Floors ("Speed of Light" Ceilings)** *(Current)*
+1. **Module 1 — Physical Cost Floors ("Speed of Light" Ceilings)** *(Complete v1.1)*
    - Bottom-up physics and engineering unit economics for:
-     - Energy (Solar+BESS, Fission, Fusion) & planetary waste heat
-     - Compute & cognitive labor (Landauer vs. practical CMOS/photonic floors, \$/hr equivalent)
-     - Robotics & physical labor (BOM, amortized \$/hr, fleet buildout lag & mineral bottlenecks)
-     - Food & land (open-field photosynthesis limit vs. solar-to-fermentation paradigm shift)
-     - Shelter (reproducible structure vs. irreducible positional land)
-   - Output: Clean cost-floor distributions, physical bottleneck scorecard, and scenario parameters that feed directly into Module 2.
+     - Energy (co-located & 24/7 firm Solar+BESS, Fission, Fusion), TW_e waste-heat ceiling, and desert PV albedo warming
+     - Compute & cognitive labor (Landauer vs. practical CMOS/photonic floors, USD/hr equivalent across baseline & heavy agentic loops)
+     - Robotics & physical labor (BOM, amortized USD/hr, continuous cohort buildout lag, virgin vs. recycled mineral budgets, cross-pillar Copper)
+     - Food & land (open-field growing-season photosynthesis limit vs. solar/fusion + DAC electro-fermentation paradigm shift)
+     - Freshwater & desalination (SWRO thermodynamic floor vs. inland gravity/pipeline ceiling)
+     - Shelter (depreciating structure + utilities vs. non-depreciating positional land)
+   - Output: Cost-floor distributions with Low/Baseline/Conservative sensitivity bands, physical bottleneck scorecard, and scenario parameters feeding directly into Module 2.
 
 2. **Module 2 — Macroeconomic Production, Prices & Capital Concentration** *(Next)*
    - Nested CES production model separating human cognitive labor, human physical labor, AI compute, robotic capital, energy/materials, and fixed positional land.
@@ -33,15 +34,19 @@
 ## Module 1 Implementation Plan
 
 ### Package Structure (`src/ourfuture/module1/`)
-- `energy.py`: LCOE model (`CRF(r, N) * CapEx / (CF * 8760) + O&M + Fuel + Firming/Grid`), sensitivity sweeps across CapEx and WACC, plus planetary waste-heat warming curve.
-- `compute.py`: Inference cost per 1M tokens and per human-equivalent cognitive work-hour as a function of energy price, J/token efficiency, chip CapEx/W, utilization, and PUE; comparison against Landauer bound and human knowledge-worker wages.
-- `robotics.py`: Bottom-up BOM cost model for a ~60 kg general-purpose humanoid/industrial robot, amortized hourly cost across manufacturing scales (early prototype → mass automotive scale → robotic self-manufacturing), plus a logistic/exponential fleet buildout & critical-mineral demand model (copper, lithium, NdFeB rare earths).
-- `food.py`: Open-field solar-to-calorie model (insolation × PAR × photosynthetic efficiency × harvest index) vs. PV + electro-fermentation / synthetic calorie production; calculates maximum people fed per hectare, land footprint for 8B–10B humans, and \$/person/day floor.
-- `shelter.py`: Decomposes housing cost into reproducible structure (materials + automated construction labor) vs. non-reproducible land/location premium across urban/suburban/rural archetypes.
-- `scenarios.py`: Integrates all five pillars across four coherent regimes (`2026 Baseline`, `Abundant Solar / No Fusion`, `Mature Fusion / Post-Scarcity`, `Resource/Permitting Constrained`).
-- `plots.py`: Generates clean static charts (`docs/figures/`) and an interactive Plotly HTML explorer (`results/module1/module1_explorer.html`).
+
+- `energy.py`: LCOE model (`CRF(r, N) * CapEx / (CF * 8760) + O&M + Fuel + Firming/Grid`), bottom-up 24/7 BESS firming, TW_th vs. TW_e planetary waste-heat curves, and desert PV albedo warming.
+- `compute.py`: Inference cost per 1M tokens and per human-equivalent cognitive work-hour (baseline 50k & 10× agentic 500k tokens/hr) as a function of energy price, hardware/algorithmic J/token efficiency, cluster CapEx/W, utilization, and PUE; comparison against 300 K Landauer bound.
+- `robotics.py`: Bottom-up BOM cost model for a ≈60 kg general-purpose humanoid/industrial robot, amortized hourly cost across manufacturing scales, continuous logistic ODE + exact 5-yr cohort fleet buildout, virgin vs. closed-loop recycled minerals, and cross-pillar Copper budget.
+- `food.py`: Open-field temperate growing-season photosynthesis ceiling (insolation × active canopy fraction × photosynthetic efficiency × harvest index) vs. PV/fusion + DAC electro-fermentation; computes people/ha, land & power for 10B humans, and USD/person/day floor.
+- `water.py`: SWRO coastal desalination floor vs. inland gravitational lift & pipeline conveyance ceiling (USD/m³, kWh/m³, and monthly municipal per-person cost).
+- `shelter.py`: Decomposes housing cost into depreciating structure + site utilities vs. non-depreciating positional land carry across urban/suburban/rural archetypes.
+- `scenarios.py`: Integrates all six pillars across four coherent regimes (`Baseline_2026`, `Constrained_Transition`, `Abundant_Solar_No_Fusion`, `Fusion_Post_Scarcity`) plus Optimistic / Baseline / Conservative sensitivity bands.
+- `plots.py`: Generates five static charts (`docs/figures/`) and an interactive Plotly HTML explorer (`results/module1/module1_explorer.html`).
 
 ### Verification & Outputs
-- `tests/test_module1.py`: Unit tests validating physical constants, monotonic sensitivity (e.g., lower electricity cost lowers compute/food/robot costs), Landauer lower bound compliance, energy conservation, and scenario ordering.
+
+- `tests/test_module1.py`: Unit tests validating validation guards, exact additive/conservation identities, logistic ODE stability for fast doubling, cohort retirement, non-depreciating land carry, SWRO thermodynamic bounds, sensitivity ordering, and plot generation.
 - `scripts/run_module1.py`: End-to-end deterministic runner generating `results/module1/summary.json`, `results/module1/scenario_table.csv`, interactive HTML, and PNG figures.
-- `docs/module1-physical-floors.md`: Evergreen narrative report explaining the equations, results, physical "speed of light" takeaways, and open questions feeding into Module 2.
+- `scripts/check_markdown.py`: Static + live GitHub GFM renderer checker verifying links, math blocks, and zero accidental strikethrough.
+- `docs/module1-physical-floors.md`: Evergreen narrative report explaining equations, results, physical "speed of light" takeaways, and open questions feeding into Module 2.

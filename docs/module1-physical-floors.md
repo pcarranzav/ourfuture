@@ -1,27 +1,32 @@
-# Module 1: Physical Cost Floors ("Speed of Light" Ceilings)
+# Module 1: Physical Cost Floors ("Speed of Light" Ceilings) — v1.1
 
 > **Purpose:** Before modeling wages, inequality, UBI, or geopolitics (Modules 2–4), we establish from first principles what *physics and engineering* allow to become abundant—and what stays stubbornly scarce even with aligned superintelligence.
 >
-> All parameters and assumptions are logged in [decisions-and-assumptions.md](decisions-and-assumptions.md) (`A-001`–`A-012`), and all numbers are reproduced deterministically via `uv run python scripts/run_module1.py`.
+> All parameters and assumptions are logged in [decisions-and-assumptions.md](decisions-and-assumptions.md) (`A-001`–`A-015`), and all figures/tables are reproduced deterministically via `uv run python scripts/run_module1.py`.
 
 ---
 
 ## Executive Summary
 
-| Physical Pillar | 2026 Baseline | Abundant Solar (No Fusion) | Fusion / Post-Scarcity | What Remains Scarce? |
-|---|---:|---:|---:|---|
-| **Firm Electricity** | \$0.078/kWh (55 W/m²) | \$0.023/kWh (19 W/m²) | \$0.014/kWh (1,800 W/m²) | CapEx, cooling, grid, Earth waste-heat budget |
-| **Cognitive Labor** (1 human-hr equiv.) | \$0.11/hr | \$0.00028/hr | \$0.00001/hr | Frontier R&D compute (Jevons absorption), energy |
-| **Physical Labor** (1 human-hr equiv.) | \$19.40/hr | \$0.68/hr | \$0.17/hr | Buildout lag (5–15 yrs), NdPr rare earths & Li (substitutable) |
-| **Food Supply** (3,000 kcal/day) | \$1.80/day (40 ppl/ha) | \$1.08/day (722 ppl/ha) | \$0.57/day (5,775 ppl/ha) | Artisanal/traditional open-field crops & land |
-| **Shelter — Rural / Abundant Land** | \$1,190/mo (12% land) | \$427/mo (33% land) | \$341/mo (36% land) | Raw materials floor (~25–30 MWh embodied) |
-| **Shelter — Prime Urban Core** | \$6,566/mo (78% land) | \$5,284/mo (93% land) | \$5,162/mo (95% land) | **Irreducible positional land** (zero elasticity) |
-| **Basic Material Basket** *(food + rural shelter + 500 kWh/mo)* | **\$1,283/mo** | **\$471/mo** | **\$366/mo** | Location, status, and authentic human attention |
+| Physical Pillar | 2026 Baseline | Constrained Transition | Abundant Solar (24/7 Firm, No Fusion) | Fusion / Post-Scarcity | What Remains Scarce? |
+|---|---:|---:|---:|---:|---|
+| **Firm Electricity** | $0.078/kWh (55 W/m²) | $0.056/kWh (45 W/m²) | $0.040/kWh (13 W/m²)* | $0.016/kWh (1,800 W/m²) | CapEx, 24/7 firming, Earth TW_e thermal ceiling |
+| **Cognitive Labor** (50k tok/hr; 10× agentic) | $0.085/hr ($0.85) | $0.0037/hr ($0.037) | $0.00030/hr ($0.0030) | $0.000016/hr ($0.00016) | Frontier training R&D & Jevons search compute |
+| **Physical Labor** (1 human-equiv-hr) | $19.08/hr | $2.79/hr | $0.68/hr | $0.18/hr | Buildout lag (5–15 yrs), NdPr & cross-pillar Cu |
+| **Food Supply** (3,000 kcal/day) | $1.80/day (40 ppl/ha) | $1.40/day (91 ppl/ha) | $1.47/day (246 ppl/ha)* | $0.76/day (4,484 ppl/ha) | Artisanal/open-field crops, DAC CapEx & land |
+| **Freshwater** (coastal SWRO) | $0.77/m³ | $0.67/m³ | $0.37/m³ | $0.24/m³ | Inland gravity lift (3.6 kWh/m³/km) & pipelines |
+| **Shelter — Rural 100 m²** (non-depr. land) | $1,560/mo (11.4% land) | $890/mo (17.6% land) | $456/mo (29.4% land) | $307/mo (36.8% land) | Embodied energy (≈110 MWh_th), site utilities |
+| **Shelter — Prime Urban 100 m²** | $7,972/mo (77.2% land) | $6,138/mo (85.2% land) | $4,624/mo (92.8% land) | $3,625/mo (94.7% land) | **Irreducible positional land** & zoning caps |
+| **Per-Person Basic Material Basket**† | **$707/mo** | **$419/mo** | **$241/mo** | **$152/mo** | Location, status, and authentic human attention |
+
+*\*Co-located flexible Solar+BESS (≈92% uptime, no long-haul HVDC) reaches $0.022/kWh (19 W/m²), lowering Solar+DAC food to $1.26/day (349 ppl/ha) and coastal water to $0.33/m³.*  
+*†Per-Person Basic Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² abundant-land home (2.5-person household) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (constant 2026 USD).*
 
 **Three headline insights for Module 2 (Macroeconomics):**
-1. **Material subsistence can deflate ~65–75% without fusion**, driven by mature solar+BESS, mass-scale robotics, electro-fermentation, and robotic construction on abundant land.
-2. **Cognitive and physical automation decouple in time by 5–15 years.** Cognitive labor is *already* 100×–500× cheaper than human wages at marginal cost, whereas scaling general-purpose robots to 1 billion units hits physical factory-doubling and mineral-substitution lags.
-3. **Abundance does not eliminate scarcity—it concentrates it.** As reproducible goods (tokens, calories, manufactured structures) deflate toward material/CapEx floors, **positional goods** (prime urban/coastal land, status, exclusive human attention) absorb an overwhelming share of total expenditure.
+
+1. **Per-person material subsistence can deflate ≈66% without fusion** ($707/mo → $241/mo; 2040s sensitivity band **$159–$503/person/mo**), and **≈78% with compact fusion** ($152/mo).
+2. **Cognitive and physical automation decouple in time by 5–15 years.** Marginal cognitive inference is *already* 650× cheaper than US wages at 50k tokens/hr (and ≈65× cheaper even under 10× heavier agentic loops), whereas cohort scaling of physical robots to ≈900M units takes until **2042–2048** under aggressive-to-baseline doubling.
+3. **Abundance does not eliminate scarcity—it concentrates it.** As reproducible goods (tokens, calories, coastal water, manufactured structures) deflate toward physical/CapEx floors, **positional goods** (prime urban/coastal land, status, authentic human attention) absorb an overwhelming share of total expenditure.
 
 ---
 
@@ -29,18 +34,26 @@
 
 ![Energy LCOE and Planetary Waste Heat](figures/fig1_energy_lcoe_and_waste_heat.png)
 
-### Key Mechanics (`energy.py`, `A-001`–`A-003`)
-Electricity cost is modeled bottom-up using the standard Capital Recovery Factor $\text{CRF}(r, N) = \frac{r(1+r)^N}{(1+r)^N - 1}$:
+### Key Mechanics (`energy.py`, `A-001`–`A-003`, `A-013`)
 
-$$\text{LCOE} = \frac{\text{CapEx} \cdot \text{CRF}(r, N) + \text{FOM}}{\text{CF} \cdot 8760} + \text{VOM} + \text{Fuel} + \text{Firming \& Grid}$$
+Electricity cost is modeled bottom-up using the Capital Recovery Factor $\text{CRF}(r, N) = \frac{r(1+r)^N}{(1+r)^N - 1}$:
 
-- **Why fusion is not literally "free energy":** Even when fuel cost drops to ~\$0.0003/kWh, a conventional-CapEx fusion plant (\$2,500/kW, 85% CF) still lands around **\$35/MWh (\$0.035/kWh)**—*more expensive* than sunbelt Solar+BESS (**\$23/MWh**) once robotic installation pushes solar CapEx to \$300/kW. Only an ASI-enabled breakthrough compact fusion plant (\$900/kW) undercuts solar on pure price (**\$14/MWh**).
-- **Fusion's true superpower is energy density, not price:** Compact fusion delivers **~1,800 W/m²** vs. **~19 W/m²** for sunbelt solar PV (~100× less land)—decisive for dense urban heat, shipping, heavy industry, extreme compute clusters, and off-world expansion.
-- **Earth's thermodynamic "speed of light" (waste heat):** Every watt of *non-solar* energy (fossil, fission, fusion) ultimately degrades into heat added directly to Earth's climate system:
-  $$\Delta T_{\text{waste}} \approx \lambda \cdot \frac{P_{\text{thermal}}}{A_{\text{Earth}}}, \qquad \lambda \approx 0.81\ \text{K}/(\text{W/m}^2)$$
-  - Today's ~19.5 TW global primary power adds only ~0.03°C of direct waste heat.
-  - Reaching **+1.0°C of warming from waste heat alone** occurs at **~630 TW** (~32× current civilization power); **+2.0°C** occurs at **~1,259 TW**.
-  - *Crucial distinction:* Solar PV largely intercepts sunlight that would have hit Earth anyway (net warming is limited to albedo change), whereas terrestrial fusion/fission hits the planetary thermal wall cleanly—forcing extreme multi-petawatt compute/industry into space over the 50–100+ year horizon (`A-012`).
+```math
+\text{LCOE} = \frac{\text{CapEx} \cdot \text{CRF}(r, N) + \text{FOM}}{\text{CF} \cdot 8760} + \text{VOM} + \text{Fuel} + \text{Firming + Grid}
+```
+
+- **24/7 firm Solar+BESS vs. flexible solar:** Co-located flexible sunbelt Solar+BESS (≈92% uptime, 6h storage) hits **$22/MWh ($0.022/kWh)**. Delivering true **24/7 firm grid power** (bottom-up 14h BESS at $65/kWh over 15 yrs, 85% roundtrip efficiency, 1.45× PV overbuild, and $8/MWh HVDC transmission) lifts the floor to **$40/MWh ($0.040/kWh)**.
+- **Why fusion is not literally "free energy":** Even with negligible fuel ($0.0003–$0.0005/kWh), conventional-CapEx D-T fusion ($2,800/kW including IDC, periodic first-wall replacement) lands at **$39/MWh**—virtually tied with 24/7 firm Solar+BESS. Only breakthrough compact fusion ($1,000/kW) drops to **$16/MWh**.
+- **Fusion's real superpower is land power density:** Compact fusion delivers **1,800 W_e/m²** vs. **13–19 W_e/m²** for sunbelt solar PV (≈100× less land)—decisive for dense cities, shipping, heavy industry, and off-world expansion.
+- **Earth's waste-heat ceiling is 2.6× tighter in delivered electricity (TW_e) than thermal power (TW_th):** Because a thermal plant at efficiency $\eta_{\text{th}}$ injects $1/\eta_{\text{th}}$ watts of total heat (cooling towers plus end-use dissipation) per delivered electric watt:
+
+  ```math
+  \Delta T_{\text{waste}} \approx \lambda \cdot \frac{P_{\text{thermal}}}{A_{\text{Earth}}}, \qquad P_{\text{thermal}} = \frac{P_{\text{electric}}}{\eta_{\text{th}}}, \qquad \lambda = 0.81\,\text{K}/(\text{W/m}^2)
+  ```
+
+  - Today's ≈19.5 TW_th primary power (≈3.5 TW_e electricity) adds only ≈0.03°C of direct waste heat.
+  - Reaching **+1.0°C of global warming from direct heat alone** occurs at **630 TW_th**—which allows only **≈239 TW_e** of 38%-efficient D-T fusion/fission (or **≈378 TW_e** with 60%-efficient direct conversion). Regional continental warming binds even earlier.
+  - *Albedo subtlety:* Desert Solar PV ($\alpha_{\text{desert}} = 0.35 \to \alpha_{\text{PV}} = 0.10$ at $\eta_{\text{PV}} = 0.25$) is **not** zero-heat: it adds $(\alpha_{\text{desert}} - \alpha_{\text{PV}})/\eta_{\text{PV}} \approx 1.0\text{ W}_{\text{th}}/\text{W}_e$, reaching +1.0°C around **≈630 TW_e** (2.6× higher headroom than D-T fusion, approaching zero only over dark surfaces or with sub-bandgap IR reflectors).
 
 ---
 
@@ -49,34 +62,40 @@ $$\text{LCOE} = \frac{\text{CapEx} \cdot \text{CRF}(r, N) + \text{FOM}}{\text{CF
 ![Cognitive and Physical Labor Cost Floors](figures/fig2_labor_cost_floors.png)
 
 ### Cognitive Labor (`compute.py`, `A-004`–`A-005`)
-Modeling inference cost bottom-up from IT energy per token, PUE, electricity price, and amortized cluster CapEx per IT watt (at 50,000 output+reasoning tokens per human-equivalent cognitive hour):
-- **2026 Frontier Cluster** (2.0 J/token, \$45/W cluster CapEx, 60% util, \$0.078/kWh): **\$2.20 / 1M tokens** marginal cost (**\$0.11/hr** human-equivalent)—already **~500× cheaper** than a \$55/hr US knowledge worker and **~109× cheaper** than a \$12/hr global median cognitive worker. Notice that **~98% of marginal inference cost today is hardware depreciation, not electricity**!
-- **Abundant Solar + Mature Silicon** (0.05 J/token, \$8/W, 80% util, \$0.023/kWh): **\$0.0056 / 1M tokens** (**\$0.00028/hr**)—nearly **200,000× cheaper** than US cognitive labor. Even an agent burning **10 million reasoning tokens/hr** costs only \$0.056/hr.
-- **Thermodynamic headroom:** Even our optimistic near-floor photonic/CMOS regime (0.005 J/token) operates at ~$1.7 \times 10^7\times$ above the 300 K **Landauer limit** ($k_B T \ln 2 \approx 2.87 \times 10^{-21}\text{ J/bit}$), leaving enormous theoretical headroom for long-run reversible/cryogenic computing.
-- **Two-tier implication:** *Commodity human-equivalent cognition* effectively collapses to zero cost, while *frontier superintelligent search* remains compute-bound due to Jevons Paradox—shifting rents to frontier hardware/energy owners.
+
+Modeling marginal inference cost from IT energy/token, PUE, electricity price, cluster CapEx/W (server + datacenter shell/MEP/cooling), and realistic hyperscale non-energy OpEx (4–5% of CapEx/yr):
+
+- **2026 Frontier Cluster** (2.0 J/token, `3e12` bit-ops/token, $45/W, 60% util, $0.078/kWh): **$1.69 / 1M tokens** marginal cost (**$0.085/hr** at 50k tokens/hr, or **$0.85/hr** under 10× heavier 500k tokens/hr agentic verification)—already **649× cheaper** (baseline) to **65× cheaper** (heavy agentic) than a $55/hr US knowledge worker. Hardware CapEx & datacenter OpEx account for **96.9%** of marginal cost today, not electricity.
+- **Abundant Solar + Mature Silicon** (0.05 J/token, `3e11` bit-ops/token, $10/W, 80% util): **$0.0057 / 1M tokens** (**$0.00029/hr** baseline; **$0.0029/hr** heavy agentic)—nearly **200,000× cheaper** than US cognitive labor.
+- **Thermodynamic headroom:** Even our near-floor photonic/CMOS regime (0.005 J/token across `1.2e11` bit-ops/token = $4.2 \times 10^{-14}\text{ J/bit-op}$, requiring both ≈15× hardware and ≈25× algorithmic sparsity gains) sits about $1.5 \times 10^7$ times above the 300 K **Landauer limit** ($k_B T \ln 2 \approx 2.87 \times 10^{-21}\text{ J/bit}$).
+- **Important scope boundary:** These figures measure *marginal inference* cost; upstream frontier training R&D amortization and market markups (Singleton vs. Oligopoly vs. Commodity) are modeled in **Module 2**.
 
 ### Physical Labor (`robotics.py`, `A-006`)
-A ~60 kg general-purpose dexterous robot has a bottom-up **raw material BOM floor of only ~\$1,050** (24 kg structural frame, 6 kg copper, 2 kg NdFeB magnets, 12 kg Li-ion pack, 12 kg gears/bearings, 4 kg sensors/compute).
-- **2026 Early Commercial Humanoid** (\$75k CapEx, 0.6× human speed): **\$19.61/human-equiv-hr** — competitive with US factory wages (\$28/hr), *not* developing-world wages (\$5.50/hr).
-- **2035 Automotive-Scale Robot** (\$18k CapEx, 1.05× human speed): **\$1.32/human-equiv-hr** — undercuts both developed and median global wages.
-- **Robotic Self-Manufacturing Floor** (\$5k CapEx, 1.5× human speed, \$0.014/kWh): **\$0.17/human-equiv-hr** (~165× cheaper than US physical labor; ~32× cheaper than global median physical labor).
+
+A ≈60 kg general-purpose dexterous robot has a bottom-up **raw material BOM floor of ≈$1,050** (24 kg structural frame, 6 kg copper, 2 kg NdFeB magnets containing 0.6 kg NdPr, 12 kg / 2.5 kWh Li-ion pack containing ≈0.25 kg Li metal, 12 kg gears/bearings, 4 kg sensors/compute).
+
+- **2026 Early Commercial Humanoid** ($75k CapEx, 0.6× human speed, $0.038/hr control compute): **$19.08/human-equiv-hr**—competitive with US factory labor ($28/hr), *not* global median physical labor ($5.50/hr).
+- **2035 Automotive-Scale Robot** ($18k CapEx, 1.05× speed): **$1.31/human-equiv-hr**—undercuts both US and global median wages.
+- **Abundant Solar + Mass Robotics** ($12k CapEx, 1.2× speed): **$0.68/human-equiv-hr**.
+- **Robotic Self-Manufacturing Bare Hardware Floor** ($5k CapEx, 1.5× speed, $0.016/kWh): **$0.18/human-equiv-hr** (all-in deployed cost including tooling, integration, and supervision spans **$0.18–$2.38/hr** in our 2040s sensitivity band).
 
 ---
 
-## 3. The Physical Buildout Lag & Mineral Bottlenecks
+## 3. Physical Buildout Lag & Critical Mineral Budgets
 
 ![Robotics Buildout and Mineral Bottlenecks](figures/fig3_robotics_buildout_and_minerals.png)
 
-Even once unit economics drop below \$1/hr, **atoms scale far slower than bits** (`A-007`):
-- **Factory scaling lag:** Starting from ~50,000 commercial general-purpose humanoids/yr in 2026 and capping at 300M units/yr (~3× global automotive output):
-  - At an aggressive **1.0-year doubling time**, the active fleet crosses **1 billion robots** (~65% of global human labor-hours) around **2043**.
-  - At a **1.5-year doubling time** (baseline), it reaches 1 billion around **2050** (~62M fleet in 2040).
-  - At a **2.5-year constrained doubling time**, the fleet is still under **100 million** in 2050.
-  - **Economic consequence:** Society almost certainly experiences a **5–15 year "messy middle"** where white-collar cognitive wages face immediate pressure while physical trades (electricians, construction, maintenance, robotics installation) temporarily boom.
-- **Mineral bottlenecks at 200M robots/yr steady replacement:**
-  - **Aluminum (4.4%)** and **Copper (5.2%)** of current global production are manageable on their own (though grid + datacenter electrification creates joint copper competition).
-  - **Lithium (45.5%)** and especially **NdPr Rare Earths (160% of global supply!)** are genuine hard bottlenecks for current designs.
-  - **Crucial verdict:** Both are **chemically/electromagnetically substitutable** (Na-ion or swappable batteries; ferrite, induction, or switched-reluctance motors). Therefore, scarce minerals create a **design pivot and buildout delay**, *not* a permanently high steady-state robot cost floor.
+Even once unit economics fall below $1/hr, **atoms scale far slower than bits** (`A-007`):
+
+- **Exact cohort factory scaling lag:** Starting from 50,000 commercial humanoids/yr in 2026, using a continuous logistic production ODE capped at 300M units/yr (≈3× global auto output) and exact 5-year cohort retirement:
+  - **Fast scaling (1.0-year doubling):** Fleet crosses **900M active robots** (≈100% of global human *physical* labor-hours across ≈2B physical workers) in **2042** (635M in 2040).
+  - **Baseline scaling (1.5-year doubling):** Crosses 900M in **2048** (73M in 2040; 1.19B in 2050).
+  - **Constrained scaling (2.5-year doubling):** Reaches only **110M** by 2050.
+  - **Economic consequence:** Society faces a **5–15 year "messy middle"** where cognitive wages face immediate displacement while physical trades temporarily boom.
+- **Ramp-up virgin mining vs. closed-loop steady state (at 200M robots/yr):**
+  - **NdPr Rare Earths (160% of current global supply during virgin ramp)** is a hard near-term wall for permanent-magnet designs, dropping to **32%** once 80% closed-loop recycling matures—and is fully bypassable via ferrite, induction, or switched-reluctance motors.
+  - **Lithium (22.7% virgin ramp for one 2.5 kWh pack; 3.4% steady-state recycled)** is manageable and substitutable via Na-ion or tethered/swappable packs.
+  - **Cross-pillar Copper crunch:** Robots alone need only **1.2 Mt/yr** (5.2% of today's 23 Mt/yr supply; 0.8% recycled), *but* concurrent grid/solar expansion (+12 Mt/yr) and AI datacenters (+2.5 Mt/yr) lift combined demand to **≈38.7 Mt/yr (≈1.7× current global supply)**—making copper mining lead times and aluminum substitution a genuine transition-decade bottleneck.
 
 ---
 
@@ -84,32 +103,61 @@ Even once unit economics drop below \$1/hr, **atoms scale far slower than bits**
 
 ![Food and Shelter Physical Ceilings](figures/fig4_food_and_shelter_ceilings.png)
 
-### Food: Scaling Biology vs. Bypassing Photosynthesis (`food.py`, `A-008`–`A-009`)
-Explicitly accounting for **growing-season canopy capture** (~45–50% of annual solar insolation in temperate zones) alongside photosynthetic conversion (Zhu, Long & Ort 2008/2010):
-- **Global average cropland (net delivered after livestock feed & losses):** ~6 people/ha (~4.50 \$/person/day retail average).
-- **Modern high-yield corn (12 t/ha):** ~40 people/ha (~1.80 \$/day staple supply).
-- **Open-field photosynthesis "speed of light":** C3 theoretical limit = **~159 people/ha**; C4 theoretical limit = **~207 people/ha** (~2.5× current world-record yields, ~5× commercial corn). Pushing beyond this in open fields is physically impossible due to sunlight and RuBisCO biochemistry.
-- **The Paradigm Shift (Solar PV + Electro-Fermentation):** Solar panels harvest sunlight **365 days/year** on non-arable desert land (2,100 kWh/m²/yr) at ~25% PV efficiency (× 0.50 ground-coverage ratio) feeding electro-chemical/H₂ + microbial precision fermentation (~35% electric-to-edible efficiency):
-  - Yield jumps to **~722 people/ha** (~3.5× the open-field C4 speed of light, and ~120× global cropland average!).
-  - Feeding **10 billion people** (3,000 kcal/day supply) requires **~4.15 TW** of electricity (~21% of today's primary power) and just **13.9 million ha** (<1% of today's 1.5B ha cropland!).
-  - Electricity cost is just **\$0.23/person/day** at \$0.023/kWh; total cost floor including bioreactors, nutrients, and logistics lands around **\$1.08/person/day** (dropping to **\$0.57/day** under fusion).
-  - *Implication:* Basic nutrition becomes ultra-cheap and land-unconstrained, while traditional open-field agriculture and pasture-raised meat shift into **premium / cultural / positional goods**.
+### Food: Photosynthesis Ceiling vs. Energy + DAC Fermentation (`food.py`, `A-008`–`A-009`)
 
-### Shelter: Reproducible Atoms vs. Irreducible Positional Land (`shelter.py`, `A-010`)
-Decomposing a standardized 100 m² home into reproducible materials, construction labor/soft costs, and positional land:
-- **Rural / New-City Abundant Land:** Robotic construction and cheaper materials slash upfront cost from **\$200k → \$75k** (**\$1,190/mo → \$427/mo**)—a **64% collapse**!
-- **Prime Urban Core** (e.g., coastal/global cities): Even if physical structure cost drops by **75%** (\$280k → \$70k), total cost falls only **16%** (\$1,280k → \$1,070k), and **positional land climbs from 78% to 93% of total value** (holding land fixed in real 2026 terms!).
-- *Preview of Module 2:* Once rising capital wealth bids for fixed prime locations, **prime urban housing prices may actually *rise*** even as rural/abundant shelter becomes dirt cheap!
+Explicitly accounting for temperate **growing-season canopy capture** (45–50% of annual sunlight) and Zhu, Long & Ort (2008/2010) photosynthetic limits:
+
+- **Global average cropland (net delivered after feed & losses):** ≈6 people/ha ($4.50/person/day retail mixed diet benchmark).
+- **Modern high-yield corn (12 t/ha):** ≈40 people/ha ($1.80/person/day wholesale staple supply).
+- **Temperate open-field photosynthesis "speed of light":** C3 limit = **159 people/ha**; C4 limit = **207 people/ha** (≈5× commercial corn, ≈2.5× world-record yields; tropical multi-crop can reach ≈350–400 people/ha).
+- **The Paradigm Shift (Solar PV + Electro-Fermentation + DAC CO₂):** Reconciling PV land power density with `energy.py` (18.57 W_e/m² co-located, or 12.8 W_e/m² 24/7 firm) and adding **700 kWh/person/yr** for Direct Air Capture CO₂ (≈400 kg CO₂/person/yr) plus 2 m²/person bioreactor footprint:
+  - Co-located Solar PV + DAC achieves **349 people/ha** (≈1.7× the temperate C4 ceiling, ≈62× global cropland average; 24/7 firm grid achieves **246 people/ha**).
+  - Feeding **10 billion people** (3,000 kcal/day supply) requires **4.95 TW_e** (including ≈0.80 TW_e for DAC) and **28.7M ha** (<2% of current 1.5B ha cropland, using non-arable sunbelt land) at **$1.26/person/day** co-located (**$1.47/day** on 24/7 firm power).
+  - Compact **Fusion + Precision Fermentation + DAC** decouples food from sunlight entirely: bioreactor floor space dominates land at **4,484 people/ha** (2.2M ha for 10B people, 4.14 TW_e, **$0.76/person/day**).
+
+### Shelter: Depreciating Structure vs. Non-Depreciating Positional Land (`shelter.py`, `A-010`)
+
+Correctly amortizing depreciating structure & site utilities via $\text{CRF}(r, 40\text{ yr}) + 0.012$ (1.2%/yr physical maintenance) while applying pure opportunity-cost carry ($r \cdot V_{\text{land}}$) to non-depreciating land (for a 100 m² home with ≈110 MWh_th embodied energy):
+
+- **Rural / New-City Abundant Land (5% WACC reference):** Robotic construction slashes upfront cost from **$220k → $85k** (monthly cost from **$1,560/mo** at 7% WACC in 2026 → **$456/mo** at 5% WACC, and **$307/mo** under 4% WACC fusion).
+- **Prime Urban Core:** Even when structure + utilities collapse by **74%** ($295k → $78k), upfront cost falls only **17%** ($1,295k → $1,078k) and **positional land climbs from 77.2% to 92.8% of total value** (94.7% under Fusion; rural land share reaches **36.8%** under Fusion). Note that urban land inelasticity combines irreducible geography with institutional zoning/FAR caps.
+- *Preview of Module 2:* Once rising capital wealth bids up fixed prime locations, **prime urban housing prices may rise** even as rural/new-city shelter becomes dirt cheap.
+
+---
+
+## 5. Freshwater Ceilings & 2040s Sensitivity Bands
+
+![Freshwater Ceilings and 2040s Sensitivity Bands](figures/fig5_water_and_sensitivity.png)
+
+### Freshwater & Desalination (`water.py`, `A-014`)
+
+- **Coastal abundance:** Seawater reverse osmosis (SWRO) has a thermodynamic minimum of **1.06 kWh/m³** (50% recovery) and practical energy use of 2.1–3.2 kWh/m³. Under abundant solar, coastal freshwater drops to **$0.33/m³** ($0.24/m³ with fusion)—meaning 100% desalinated municipal supply (200 L/person/day) for **10 billion people** needs only **≈0.22 TW_e** (<1% of global primary power) and costs just **≈$2/person/month**!
+- **Inland gravity ceiling:** Lifting water inland hits an inescapable gravitational floor ($2.724/\eta_{\text{pump}} \approx 3.63\text{ kWh/m}^3$ per 1,000 m elevation) plus pipeline CapEx and friction. Delivering water to an **inland arid city (+500 m, 300 km)** doubles cost to **$0.69/m³** (5.6 kWh/m³), and a **highland interior (+1,500 m, 600 km)** hits **$0.93/m³** (10.5 kWh/m³)—favoring coastal urbanization and closed-loop recycling inland.
+
+### 2040s No-Fusion Sensitivity Bands (`scenarios.py`, `A-015`)
+
+Rather than feeding brittle point estimates into Module 2, we bracket the 2040s no-fusion regime across Optimistic / Baseline / Conservative assumptions (WACC 4–7%, flexible vs. 24/7 high-BESS solar, 50k vs. 500k tokens/hr agentic loops, bare vs. all-in supervised robotics, coastal vs. inland water):
+
+| Metric (2040s No-Fusion Band) | Optimistic | Baseline | Conservative | 2026 Baseline |
+|---|---:|---:|---:|---:|
+| **Solar+BESS Electricity** | $0.022/kWh | $0.040/kWh | $0.082/kWh | $0.078/kWh |
+| **Cognitive Labor (human-equiv-hr)** | $0.000076/hr | $0.00030/hr | $0.0133/hr | $0.085/hr |
+| **Physical Robot Labor (human-equiv-hr)** | $0.18/hr | $0.68/hr | $2.38/hr | $19.08/hr |
+| **Synthetic Food (3,000 kcal/day)** | $0.92/day | $1.47/day | $2.80/day | $1.80/day |
+| **Per-Person Basic Material Basket** | **$159/mo** | **$241/mo** | **$503/mo** | **$707/mo** |
+
+Even under the **Conservative** no-fusion stress test, cognitive labor drops 6×–85×, physical robot labor drops 8× below US wages, and the per-person material basket still falls ≈29% below 2026 levels.
 
 ---
 
 ## Open Questions & Handoff to Module 2
 
-Module 1 establishes the physical boundary conditions. Next, **Module 2 (Macroeconomic Production, Prices & Capital Concentration)** will use these cost floors to answer:
-1. When cognitive labor drops to ~\$0.0003/hr and physical labor to ~\$0.17–\$0.68/hr, what happens to the **labor share vs. capital/land rent share** under different elasticities of substitution?
+Module 1 establishes the physical boundary conditions. Next, **Module 2 (Macroeconomic Production, Prices & Capital Concentration)** will consume these floor intervals to model:
+
+1. When cognitive labor falls to $0.00008–$0.013/hr and physical labor to $0.18–$2.38/hr, how do **labor share vs. capital/land rent share** evolve across elasticities of substitution?
 2. Under **Singleton vs. Oligopoly vs. Commoditized Intelligence**, who captures the surplus—frontier lab owners, energy/compute owners, or positional-land owners?
-3. How large can the **"human-authenticity / chess economy"** grow, and does Baumol's cost disease + positional-good inflation leave non-capital-owners better or worse off *before* redistribution?
+3. How large can the **"human-authenticity / chess economy"** grow, and does positional-good inflation leave non-capital-owners better or worse off *before* redistribution?
 
 ---
 
-*Interactive exploration:* Open [results/module1/module1_explorer.html](../results/module1/module1_explorer.html) locally in a browser, or inspect raw numbers in [results/module1/summary.json](../results/module1/summary.json) and [results/module1/scenario_table.csv](../results/module1/scenario_table.csv).
+*Interactive exploration:* Download or clone the repo and open [results/module1/module1_explorer.html](../results/module1/module1_explorer.html) locally in a browser (GitHub displays raw HTML source for `.html` files), or inspect raw data in [results/module1/summary.json](../results/module1/summary.json) and [results/module1/scenario_table.csv](../results/module1/scenario_table.csv).

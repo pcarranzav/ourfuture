@@ -27,7 +27,9 @@ This repository (`ourfuture`) is a **public, MIT-licensed** personal research pr
 - **First principles + literature:** Ground every model in explicit physical laws, economic theory, or game-theoretic structures. Clearly distinguish physical ceilings ("speed of light") from institutional/market assumptions.
 - **Log every non-trivial assumption and decision:** Whenever an agent introduces a parameter value, simplification, or modeling choice, add or update an entry in `docs/decisions-and-assumptions.md` marked `Owner: Agent` (or `Human` / `Joint`) with rationale and sensitivity rating.
 - **Transparent units & ranges:** Avoid magic numbers. Use explicit SI or standard economic units in variable names/docstrings, and model low/baseline/optimistic regimes rather than fragile point estimates.
-- **Verify visually and numerically:** Run `pytest` and inspect generated plots before claiming results are complete.
+- **Verify visually, numerically, and structurally:** Run `uv run pytest`, inspect generated plots, and run `uv run python scripts/check_markdown.py` (which verifies links, math delimiters, and live GitHub GFM rendering) before claiming results are complete.
+- **Independent subagent review before completing modules or pushing major docs:** Before finalizing a modeling module, major refactor, or evergreen report, invoke an independent reviewer subagent to audit (1) physics/economics/math correctness, code consistency, and assumption alignment, and (2) GitHub Flavored Markdown rendering (no accidental `<del>` strikethrough from `~`, clean ```` ```math ```` / `$` delimiters, accurate cited figures, working links). Address all High/Medium findings before moving to the next module.
+- **Markdown authoring hygiene for GitHub:** Avoid ASCII `~` when writing multiple approximations on one line (use `≈` or `about` to prevent GFM single-tilde strikethrough); use fenced ```` ```math ```` blocks with surrounding blank lines for display equations (avoid `\&` inside math); leave blank lines before lists and tables; keep currency formatting consistent and avoid mixing raw `$` currency with `$...$` inline math on the same line.
 - **Communicate clearly:** Design outputs so they can eventually power blog posts, papers, and interactive web visualizations (clean JSON exports, clear captions, reproducible scripts).
 
 ## 4. Development Commands
@@ -35,9 +37,10 @@ This repository (`ourfuture`) is a **public, MIT-licensed** personal research pr
 This project uses `uv` for Python environment management:
 
 ```bash
-uv sync                          # Create/update .venv from pyproject.toml
-uv run pytest                    # Run test suite
-uv run python scripts/run_module1.py  # Run Module 1 models & regenerate outputs/figures
+uv sync                                 # Create/update .venv from pyproject.toml
+uv run pytest                           # Run test suite
+uv run python scripts/run_module1.py    # Run Module 1 models & regenerate outputs/figures
+uv run python scripts/check_markdown.py # Verify links & live GitHub GFM rendering
 ```
 
 ## 5. Git & GitHub Workflow

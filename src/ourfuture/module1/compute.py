@@ -1,7 +1,8 @@
 """Compute and cognitive-labor cost floors.
 
-Connects physical energy/hardware parameters to $/1M tokens and $/human-equivalent
-cognitive work-hour, anchored against the Landauer thermodynamic limit.
+Separates hardware energy efficiency from algorithmic bit-ops/token scaling, uses
+realistic hyperscale non-energy OpEx (4-6% of cluster CapEx), and anchors physical
+energy/bit-op against the 300 K Landauer thermodynamic bound.
 See docs/decisions-and-assumptions.md entries A-004, A-005.
 """
 
@@ -29,24 +30,32 @@ class ComputeRegimeSpec:
     name: str
     electricity_usd_per_kwh: float
     pue: float  # Datacenter Power Usage Effectiveness (>= 1.0)
-    joules_per_token: float  # IT energy per frontier-equivalent output token (J/token)
+    joules_per_token: float  # IT energy per frontier-2026-equivalent output token (J/token)
     cluster_capex_usd_per_it_w: float  # Total server + DC build CapEx per IT watt ($/W)
     hardware_lifetime_years: float  # Economic depreciation horizon (years)
     wacc: float  # Real cost of capital
     utilization: float  # Average active inference utilization (0..1]
-    non_energy_opex_fraction: float  # Annual non-energy OpEx as fraction of CapEx
-    tokens_per_human_cog_hour: float = 50_000.0  # Output + reasoning tokens per human-hr
-    bit_ops_per_token: float = 1e11  # Approximate bit operations per token (for Landauer ratio)
+    non_energy_opex_fraction: float  # Annual non-energy OpEx as fraction of CapEx (typically 0.04-0.06)
+    tokens_per_human_cog_hour: float = 50_000.0  # Baseline output+reasoning tokens per human-hr
+    bit_ops_per_token: float = 3e12  # ~1e11 active FP8/FP4 MACs * ~30 bit-ops/MAC
 
 
 def compute_inference_economics(spec: ComputeRegimeSpec) -> dict[str, float | str]:
-    """Compute bottom-up marginal cost per 1M tokens and per human-equivalent cognitive hour."""
+    """Compute bottom-up marginal cost per 1M tokens and per human-equivalent cognitive hour.
+
+    Note: Captures marginal inference cost (hardware + DC CapEx + energy + OpEx), excluding
+    upstream frontier training R&D amortization (modeled under market markups in Module 2).
+    """
     if spec.pue < 1.0:
         raise ValueError("pue must be >= 1.0")
     if spec.joules_per_token <= 0:
         raise ValueError("joules_per_token must be positive")
+    if spec.cluster_capex_usd_per_it_w < 0:
+        raise ValueError("cluster_capex_usd_per_it_w must be non-negative")
     if not (0.0 < spec.utilization <= 1.0):
         raise ValueError("utilization must be in (0, 1]")
+    if spec.bit_ops_per_token <= 0:
+        raise ValueError("bit_ops_per_token must be positive")
 
     # 1. Energy cost per 1M tokens
     facility_j_per_token = spec.joules_per_token * spec.pue
@@ -64,8 +73,9 @@ def compute_inference_economics(spec: ComputeRegimeSpec) -> dict[str, float | st
 
     total_usd_per_1m_tokens = energy_usd_per_1m_tokens + hardware_usd_per_1m_tokens
 
-    # 3. Human-equivalent cognitive work-hour cost
+    # 3. Human-equivalent cognitive work-hour cost (baseline 50k tokens/hr; also report 10x agentic loop)
     usd_per_human_cog_hour = total_usd_per_1m_tokens * (spec.tokens_per_human_cog_hour / 1e6)
+    usd_per_heavy_agentic_hour = usd_per_human_cog_hour * 10.0  # 500k tokens/hr with context/verification
     ratio_vs_us_human = HUMAN_COGNITIVE_WAGE_US_USD_HR / usd_per_human_cog_hour
     ratio_vs_global_human = HUMAN_COGNITIVE_WAGE_GLOBAL_MEDIAN_USD_HR / usd_per_human_cog_hour
 
@@ -81,6 +91,7 @@ def compute_inference_economics(spec: ComputeRegimeSpec) -> dict[str, float | st
         "total_usd_per_1m_tokens": total_usd_per_1m_tokens,
         "energy_share_of_cost": energy_usd_per_1m_tokens / total_usd_per_1m_tokens,
         "usd_per_human_cog_hour": usd_per_human_cog_hour,
+        "usd_per_heavy_agentic_hour": usd_per_heavy_agentic_hour,
         "cheaper_than_us_human_x": ratio_vs_us_human,
         "cheaper_than_global_human_x": ratio_vs_global_human,
         "j_per_bit_op": j_per_bit_op,
@@ -89,50 +100,58 @@ def compute_inference_economics(spec: ComputeRegimeSpec) -> dict[str, float | st
 
 
 def default_compute_regimes() -> list[ComputeRegimeSpec]:
-    """Progression from 2026 frontier clusters to mature CMOS/photonic floors."""
+    """Progression from 2026 frontier clusters to mature CMOS/photonic floors.
+
+    Decreasing joules_per_token reflects BOTH hardware efficiency (J/bit-op falling ~15x)
+    and algorithmic sparsity/distillation (bit_ops_per_token falling ~25x for fixed capability).
+    """
     return [
         ComputeRegimeSpec(
             name="2026 Frontier Cluster",
-            electricity_usd_per_kwh=0.078,
+            electricity_usd_per_kwh=0.0784,
             pue=1.20,
             joules_per_token=2.0,
             cluster_capex_usd_per_it_w=45.0,
             hardware_lifetime_years=4.0,
-            wacc=0.08,
+            wacc=0.07,
             utilization=0.60,
-            non_energy_opex_fraction=0.15,
+            non_energy_opex_fraction=0.05,  # ~$2.25/W-yr realistic hyperscale non-energy OpEx
+            bit_ops_per_token=3.0e12,
         ),
         ComputeRegimeSpec(
             name="2035 Specialized Inference ASIC",
-            electricity_usd_per_kwh=0.040,
+            electricity_usd_per_kwh=0.038,
             pue=1.12,
             joules_per_token=0.20,
-            cluster_capex_usd_per_it_w=16.0,
+            cluster_capex_usd_per_it_w=18.0,
             hardware_lifetime_years=4.5,
             wacc=0.06,
             utilization=0.75,
-            non_energy_opex_fraction=0.12,
+            non_energy_opex_fraction=0.05,
+            bit_ops_per_token=8.0e11,
         ),
         ComputeRegimeSpec(
             name="Abundant Solar + Mature Silicon",
-            electricity_usd_per_kwh=0.023,
+            electricity_usd_per_kwh=0.022,  # Co-located solar+BESS datacenter
             pue=1.08,
             joules_per_token=0.05,
-            cluster_capex_usd_per_it_w=8.0,
+            cluster_capex_usd_per_it_w=10.0,  # DC shell+MEP+cooling (~$4/W) + silicon (~$6/W)
             hardware_lifetime_years=5.0,
             wacc=0.05,
             utilization=0.80,
-            non_energy_opex_fraction=0.10,
+            non_energy_opex_fraction=0.04,
+            bit_ops_per_token=3.0e11,
         ),
         ComputeRegimeSpec(
             name="Fusion + Near-Floor Photonic/CMOS",
-            electricity_usd_per_kwh=0.014,
+            electricity_usd_per_kwh=0.016,
             pue=1.05,
             joules_per_token=0.005,
-            cluster_capex_usd_per_it_w=3.5,
+            cluster_capex_usd_per_it_w=6.0,  # Robotic DC shell+cooling (~$3/W) + photonic/CMOS (~$3/W)
             hardware_lifetime_years=5.0,
             wacc=0.04,
             utilization=0.85,
-            non_energy_opex_fraction=0.08,
+            non_energy_opex_fraction=0.04,
+            bit_ops_per_token=1.2e11,  # ~4.2e-14 J/bit-op (~1.5e7x above Landauer; realistic CMOS/photonic)
         ),
     ]

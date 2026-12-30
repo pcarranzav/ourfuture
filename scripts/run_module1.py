@@ -38,7 +38,7 @@ def main() -> None:
     for p in plots:
         print(f"  Plot: {p.relative_to(repo_root)}")
 
-    print("\nIntegrated Scenario Summary:")
+    print("\nIntegrated Scenario Summary (v1.1):")
     for row in scenarios:
         print(
             f"  {row['scenario']:26s} | "
@@ -46,7 +46,8 @@ def main() -> None:
             f"Cog ${row['cognitive_usd_per_human_hr']:.5f}/hr | "
             f"Robot ${row['robot_usd_per_human_hr']:.2f}/hr | "
             f"Food ${row['food_usd_per_person_day']:.2f}/day | "
-            f"Basket ${row['basic_material_basket_usd_month']:.0f}/mo"
+            f"Water ${row['water_usd_per_m3']:.2f}/m3 | "
+            f"Basket ${row['basic_basket_per_person_usd_month']:.0f}/person/mo"
         )
 
 
