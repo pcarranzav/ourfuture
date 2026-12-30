@@ -1,0 +1,894 @@
+{
+  "energy_sources": [
+    {
+      "name": "2026 Firm Industrial Grid",
+      "crf": 0.08058640351111118,
+      "capex_usd_per_kwh": 0.030107000066417627,
+      "fixed_om_usd_per_kwh": 0.0072644250726442506,
+      "variable_om_usd_per_kwh": 0.004,
+      "fuel_usd_per_kwh": 0.022,
+      "firming_grid_usd_per_kwh": 0.015,
+      "total_usd_per_kwh": 0.07837142513906188,
+      "total_usd_per_mwh": 78.37142513906188,
+      "avg_power_density_w_m2": 55.0,
+      "adds_net_waste_heat": true
+    },
+    {
+      "name": "Mature Solar + BESS (Sunbelt)",
+      "crf": 0.06505143508027657,
+      "capex_usd_per_kwh": 0.008568418740816196,
+      "fixed_om_usd_per_kwh": 0.0026343519494204425,
+      "variable_om_usd_per_kwh": 0.001,
+      "fuel_usd_per_kwh": 0.0,
+      "firming_grid_usd_per_kwh": 0.011,
+      "total_usd_per_kwh": 0.02320277069023664,
+      "total_usd_per_mwh": 23.20277069023664,
+      "avg_power_density_w_m2": 18.571428571428573,
+      "adds_net_waste_heat": false
+    },
+    {
+      "name": "NOAK Modular Fission (SMR)",
+      "crf": 0.06344428637386619,
+      "capex_usd_per_kwh": 0.028165271728631616,
+      "fixed_om_usd_per_kwh": 0.008878741755454084,
+      "variable_om_usd_per_kwh": 0.003,
+      "fuel_usd_per_kwh": 0.007,
+      "firming_grid_usd_per_kwh": 0.008,
+      "total_usd_per_kwh": 0.055044013484085705,
+      "total_usd_per_mwh": 55.0440134840857,
+      "avg_power_density_w_m2": 600.0,
+      "adds_net_waste_heat": true
+    },
+    {
+      "name": "Mature Fusion (Conventional CapEx)",
+      "crf": 0.058278161166034986,
+      "capex_usd_per_kwh": 0.019566935658754697,
+      "fixed_om_usd_per_kwh": 0.0060435132957292505,
+      "variable_om_usd_per_kwh": 0.002,
+      "fuel_usd_per_kwh": 0.0005,
+      "firming_grid_usd_per_kwh": 0.007,
+      "total_usd_per_kwh": 0.035110448954483946,
+      "total_usd_per_mwh": 35.11044895448394,
+      "avg_power_density_w_m2": 850.0,
+      "adds_net_waste_heat": true
+    },
+    {
+      "name": "Breakthrough Compact Fusion",
+      "crf": 0.05052348932442221,
+      "capex_usd_per_kwh": 0.0057675216123769645,
+      "fixed_om_usd_per_kwh": 0.00228310502283105,
+      "variable_om_usd_per_kwh": 0.001,
+      "fuel_usd_per_kwh": 0.0003,
+      "firming_grid_usd_per_kwh": 0.005,
+      "total_usd_per_kwh": 0.014350626635208013,
+      "total_usd_per_mwh": 14.350626635208013,
+      "avg_power_density_w_m2": 1800.0,
+      "adds_net_waste_heat": true
+    }
+  ],
+  "waste_heat_ceilings": {
+    "current_primary_power_tw": 19.5,
+    "current_warming_k": 0.030966216534136358,
+    "tw_for_0_1k": 62.97185185185185,
+    "tw_for_1_0k": 629.7185185185185,
+    "tw_for_2_0k": 1259.437037037037
+  },
+  "compute_regimes": [
+    {
+      "name": "2026 Frontier Cluster",
+      "kwh_per_1m_tokens": 0.6666666666666666,
+      "energy_usd_per_1m_tokens": 0.052,
+      "hardware_usd_per_1m_tokens": 2.14954720535597,
+      "total_usd_per_1m_tokens": 2.20154720535597,
+      "energy_share_of_cost": 0.023619752451136778,
+      "usd_per_human_cog_hour": 0.11007736026779852,
+      "cheaper_than_us_human_x": 499.6486095432779,
+      "cheaper_than_global_human_x": 109.01424208216973,
+      "j_per_bit_op": 2e-11,
+      "landauer_multiple_300k": 6966265096.530512
+    },
+    {
+      "name": "2035 Specialized Inference ASIC",
+      "kwh_per_1m_tokens": 0.06222222222222223,
+      "energy_usd_per_1m_tokens": 0.002488888888888889,
+      "hardware_usd_per_1m_tokens": 0.05143023167575107,
+      "total_usd_per_1m_tokens": 0.05391912056463996,
+      "energy_share_of_cost": 0.046159671426857375,
+      "usd_per_human_cog_hour": 0.002695956028231998,
+      "cheaper_than_us_human_x": 20400.92621097714,
+      "cheaper_than_global_human_x": 4451.111173304103,
+      "j_per_bit_op": 2e-12,
+      "landauer_multiple_300k": 696626509.6530513
+    },
+    {
+      "name": "Abundant Solar + Mature Silicon",
+      "kwh_per_1m_tokens": 0.015000000000000001,
+      "energy_usd_per_1m_tokens": 0.00034500000000000004,
+      "hardware_usd_per_1m_tokens": 0.005247571000257926,
+      "total_usd_per_1m_tokens": 0.005592571000257926,
+      "energy_share_of_cost": 0.06168897989566675,
+      "usd_per_human_cog_hour": 0.0002796285500128963,
+      "cheaper_than_us_human_x": 196689.50111661857,
+      "cheaper_than_global_human_x": 42914.0729708986,
+      "j_per_bit_op": 5e-13,
+      "landauer_multiple_300k": 174156627.4132628
+    },
+    {
+      "name": "Fusion + Near-Floor Photonic/CMOS",
+      "kwh_per_1m_tokens": 0.0014583333333333334,
+      "energy_usd_per_1m_tokens": 2.0416666666666667e-05,
+      "hardware_usd_per_1m_tokens": 0.00019887540238338605,
+      "total_usd_per_1m_tokens": 0.0002192920690500527,
+      "energy_share_of_cost": 0.09310262224762278,
+      "usd_per_human_cog_hour": 1.0964603452502636e-05,
+      "cheaper_than_us_human_x": 5016141.280280084,
+      "cheaper_than_global_human_x": 1094430.824788382,
+      "j_per_bit_op": 5e-14,
+      "landauer_multiple_300k": 17415662.741326284
+    }
+  ],
+  "robot_regimes": [
+    {
+      "name": "2026 Early Commercial Humanoid",
+      "lifetime_years": 5.0,
+      "capex_usd_per_hr": 7.826764205213638,
+      "maintenance_usd_per_hr": 3.75,
+      "energy_usd_per_hr": 0.039,
+      "compute_usd_per_hr": 0.15,
+      "total_usd_per_robot_hr": 11.765764205213639,
+      "usd_per_human_equiv_hr": 19.609607008689398,
+      "cheaper_than_us_human_x": 1.4278715523259928,
+      "cheaper_than_global_human_x": 0.28047476920689146,
+      "raw_bom_floor_usd": 1050.0
+    },
+    {
+      "name": "2035 Automotive-Scale Robot",
+      "lifetime_years": 5.0,
+      "capex_usd_per_hr": 1.0116323882010916,
+      "maintenance_usd_per_hr": 0.3409090909090909,
+      "energy_usd_per_hr": 0.014000000000000002,
+      "compute_usd_per_hr": 0.015,
+      "total_usd_per_robot_hr": 1.3815414791101823,
+      "usd_per_human_equiv_hr": 1.315753789628745,
+      "cheaper_than_us_human_x": 21.280577126743843,
+      "cheaper_than_global_human_x": 4.180113364181826,
+      "raw_bom_floor_usd": 1050.0
+    },
+    {
+      "name": "Abundant Solar + Mass Robotics",
+      "lifetime_years": 5.0,
+      "capex_usd_per_hr": 0.6159327950087145,
+      "maintenance_usd_per_hr": 0.1866666666666667,
+      "energy_usd_per_hr": 0.00874,
+      "compute_usd_per_hr": 0.002,
+      "total_usd_per_robot_hr": 0.8133394616753811,
+      "usd_per_human_equiv_hr": 0.6777828847294842,
+      "cheaper_than_us_human_x": 41.311164136543994,
+      "cheaper_than_global_human_x": 8.11469295539257,
+      "raw_bom_floor_usd": 1050.0
+    },
+    {
+      "name": "Robotic Self-Mfg Floor",
+      "lifetime_years": 5.0,
+      "capex_usd_per_hr": 0.20346658830890743,
+      "maintenance_usd_per_hr": 0.04528985507246377,
+      "energy_usd_per_hr": 0.0049,
+      "compute_usd_per_hr": 0.0005,
+      "total_usd_per_robot_hr": 0.2541564433813712,
+      "usd_per_human_equiv_hr": 0.16943762892091416,
+      "cheaper_than_us_human_x": 165.25254855324457,
+      "cheaper_than_global_human_x": 32.46032203724447,
+      "raw_bom_floor_usd": 1050.0
+    }
+  ],
+  "robot_buildout": {
+    "fast_1_0yr": [
+      {
+        "year": 2026,
+        "annual_production": 50000.0,
+        "active_fleet": 90000.0,
+        "global_workforce_hours_share_pct": 0.0057857142857142855
+      },
+      {
+        "year": 2027,
+        "annual_production": 99991.66666666666,
+        "active_fleet": 171991.66666666666,
+        "global_workforce_hours_share_pct": 0.011056607142857142
+      },
+      {
+        "year": 2028,
+        "annual_production": 199950.00555532405,
+        "active_fleet": 337543.3388886574,
+        "global_workforce_hours_share_pct": 0.02169921464284226
+      },
+      {
+        "year": 2029,
+        "annual_production": 399766.74442824285,
+        "active_fleet": 669801.4155391689,
+        "global_workforce_hours_share_pct": 0.043058662427518
+      },
+      {
+        "year": 2030,
+        "annual_production": 799000.7773566499,
+        "active_fleet": 1334841.909787985,
+        "global_workforce_hours_share_pct": 0.08581126562922761
+      },
+      {
+        "year": 2031,
+        "annual_production": 1595873.5472392447,
+        "active_fleet": 2663747.0750696324,
+        "global_workforce_hours_share_pct": 0.17124088339733348
+      },
+      {
+        "year": 2032,
+        "annual_production": 3183257.7198825628,
+        "active_fleet": 5314255.379938269,
+        "global_workforce_hours_share_pct": 0.3416307029960316
+      },
+      {
+        "year": 2033,
+        "annual_production": 6332738.340727819,
+        "active_fleet": 10584142.644678434,
+        "global_workforce_hours_share_pct": 0.6804091700150422
+      },
+      {
+        "year": 2034,
+        "annual_production": 12531798.098481892,
+        "active_fleet": 20999112.21422464,
+        "global_workforce_hours_share_pct": 1.3499429280572983
+      },
+      {
+        "year": 2035,
+        "annual_production": 24540109.651693404,
+        "active_fleet": 41339399.42307311,
+        "global_workforce_hours_share_pct": 2.6575328200547
+      },
+      {
+        "year": 2036,
+        "annual_production": 47072829.36432969,
+        "active_fleet": 80144348.90278819,
+        "global_workforce_hours_share_pct": 5.152136715179241
+      },
+      {
+        "year": 2037,
+        "annual_production": 86759487.84744838,
+        "active_fleet": 150874966.96967894,
+        "global_workforce_hours_share_pct": 9.69910501947936
+      },
+      {
+        "year": 2038,
+        "annual_production": 148428279.92305827,
+        "active_fleet": 269128253.4988014,
+        "global_workforce_hours_share_pct": 17.301102010637234
+      },
+      {
+        "year": 2039,
+        "annual_production": 223420045.57639074,
+        "active_fleet": 438722648.3754319,
+        "global_workforce_hours_share_pct": 28.203598824134907
+      },
+      {
+        "year": 2040,
+        "annual_production": 280451701.93492645,
+        "active_fleet": 631429820.6352719,
+        "global_workforce_hours_share_pct": 40.59191704083891
+      },
+      {
+        "year": 2041,
+        "annual_production": 298726213.47586346,
+        "active_fleet": 803870069.984081,
+        "global_workforce_hours_share_pct": 51.677361641833784
+      },
+      {
+        "year": 2042,
+        "annual_production": 299994591.5596364,
+        "active_fleet": 943090647.5469012,
+        "global_workforce_hours_share_pct": 60.62725591372937
+      },
+      {
+        "year": 2043,
+        "annual_production": 299999999.9024959,
+        "active_fleet": 1054472517.9400169,
+        "global_workforce_hours_share_pct": 67.78751901042966
+      },
+      {
+        "year": 2044,
+        "annual_production": 300000000.0,
+        "active_fleet": 1143578014.3520133,
+        "global_workforce_hours_share_pct": 73.51572949405801
+      },
+      {
+        "year": 2045,
+        "annual_production": 300000000.0,
+        "active_fleet": 1214862411.4816108,
+        "global_workforce_hours_share_pct": 78.09829788096069
+      },
+      {
+        "year": 2046,
+        "annual_production": 300000000.0,
+        "active_fleet": 1271889929.1852887,
+        "global_workforce_hours_share_pct": 81.76435259048283
+      },
+      {
+        "year": 2047,
+        "annual_production": 300000000.0,
+        "active_fleet": 1317511943.3482308,
+        "global_workforce_hours_share_pct": 84.69719635810056
+      },
+      {
+        "year": 2048,
+        "annual_production": 300000000.0,
+        "active_fleet": 1354009554.6785846,
+        "global_workforce_hours_share_pct": 87.04347137219473
+      },
+      {
+        "year": 2049,
+        "annual_production": 300000000.0,
+        "active_fleet": 1383207643.7428677,
+        "global_workforce_hours_share_pct": 88.92049138347005
+      },
+      {
+        "year": 2050,
+        "annual_production": 300000000.0,
+        "active_fleet": 1406566114.9942942,
+        "global_workforce_hours_share_pct": 90.42210739249035
+      }
+    ],
+    "baseline_1_5yr": [
+      {
+        "year": 2026,
+        "annual_production": 50000.0,
+        "active_fleet": 90000.0,
+        "global_workforce_hours_share_pct": 0.0057857142857142855
+      },
+      {
+        "year": 2027,
+        "annual_production": 79365.15758964357,
+        "active_fleet": 151365.15758964355,
+        "global_workforce_hours_share_pct": 0.009730617273619943
+      },
+      {
+        "year": 2028,
+        "annual_production": 125972.00151964248,
+        "active_fleet": 247064.12759135733,
+        "global_workforce_hours_share_pct": 0.015882693916587257
+      },
+      {
+        "year": 2029,
+        "annual_production": 199937.01628053794,
+        "active_fleet": 397588.3183536238,
+        "global_workforce_hours_share_pct": 0.025559249037018675
+      },
+      {
+        "year": 2030,
+        "annual_production": 317301.9591520166,
+        "active_fleet": 635372.6138349157,
+        "global_workforce_hours_share_pct": 0.04084538231795887
+      },
+      {
+        "year": 2031,
+        "annual_production": 503488.33091227384,
+        "active_fleet": 1011786.4219802064,
+        "global_workforce_hours_share_pct": 0.0650434128415847
+      },
+      {
+        "year": 2032,
+        "annual_production": 798741.5512771851,
+        "active_fleet": 1608170.6888613503,
+        "global_workforce_hours_share_pct": 0.10338240142680111
+      },
+      {
+        "year": 2033,
+        "annual_production": 1266673.9958782587,
+        "active_fleet": 2553210.5469673392,
+        "global_workforce_hours_share_pct": 0.1641349637336147
+      },
+      {
+        "year": 2034,
+        "annual_production": 2007578.0893545924,
+        "active_fleet": 4050146.5269284644,
+        "global_workforce_hours_share_pct": 0.26036656244540124
+      },
+      {
+        "year": 2035,
+        "annual_production": 3178940.0927783023,
+        "active_fleet": 6419057.314321074,
+        "global_workforce_hours_share_pct": 0.412653684492069
+      },
+      {
+        "year": 2036,
+        "annual_production": 5026465.929481871,
+        "active_fleet": 10161711.780938732,
+        "global_workforce_hours_share_pct": 0.6532529002032041
+      },
+      {
+        "year": 2037,
+        "annual_production": 7929547.641175926,
+        "active_fleet": 16058917.06592691,
+        "global_workforce_hours_share_pct": 1.0323589542381586
+      },
+      {
+        "year": 2038,
+        "annual_production": 12464257.459646035,
+        "active_fleet": 25311391.112387564,
+        "global_workforce_hours_share_pct": 1.6271608572249148
+      },
+      {
+        "year": 2039,
+        "annual_production": 19481584.454621516,
+        "active_fleet": 39730697.344531566,
+        "global_workforce_hours_share_pct": 2.5541162578627437
+      },
+      {
+        "year": 2040,
+        "annual_production": 30181962.41027619,
+        "active_fleet": 61966520.28590144,
+        "global_workforce_hours_share_pct": 3.983562018379379
+      },
+      {
+        "year": 2041,
+        "annual_production": 46127233.91226927,
+        "active_fleet": 95700450.14099044,
+        "global_workforce_hours_share_pct": 6.152171794777956
+      },
+      {
+        "year": 2042,
+        "annual_production": 69056333.07069246,
+        "active_fleet": 145616693.18348482,
+        "global_workforce_hours_share_pct": 9.361073133224023
+      },
+      {
+        "year": 2043,
+        "annual_production": 100282813.40489757,
+        "active_fleet": 216776167.95168543,
+        "global_workforce_hours_share_pct": 13.935610796894062
+      },
+      {
+        "year": 2044,
+        "annual_production": 139498101.89213932,
+        "active_fleet": 312919036.25348765,
+        "global_workforce_hours_share_pct": 20.116223759152778
+      },
+      {
+        "year": 2045,
+        "annual_production": 183337232.84956282,
+        "active_fleet": 433672461.8523529,
+        "global_workforce_hours_share_pct": 27.878943976222686
+      },
+      {
+        "year": 2046,
+        "annual_production": 225216243.24790645,
+        "active_fleet": 572154212.7297888,
+        "global_workforce_hours_share_pct": 36.78134224691499
+      },
+      {
+        "year": 2047,
+        "annual_production": 258193950.1069865,
+        "active_fleet": 715917320.2908175,
+        "global_workforce_hours_share_pct": 46.02325630440969
+      },
+      {
+        "year": 2048,
+        "annual_production": 279328775.3728083,
+        "active_fleet": 852062631.6054622,
+        "global_workforce_hours_share_pct": 54.77545488892257
+      },
+      {
+        "year": 2049,
+        "annual_production": 290634420.490923,
+        "active_fleet": 972284525.7752929,
+        "global_workforce_hours_share_pct": 62.504005228411685
+      },
+      {
+        "year": 2050,
+        "annual_production": 295964027.2715309,
+        "active_fleet": 1073791647.891765,
+        "global_workforce_hours_share_pct": 69.02946307875634
+      }
+    ],
+    "slow_2_5yr": [
+      {
+        "year": 2026,
+        "annual_production": 50000.0,
+        "active_fleet": 90000.0,
+        "global_workforce_hours_share_pct": 0.0057857142857142855
+      },
+      {
+        "year": 2027,
+        "annual_production": 65972.7329727216,
+        "active_fleet": 137972.7329727216,
+        "global_workforce_hours_share_pct": 0.008869675691103533
+      },
+      {
+        "year": 2028,
+        "annual_production": 87046.90763045126,
+        "active_fleet": 197425.09400862854,
+        "global_workforce_hours_share_pct": 0.01269161318626898
+      },
+      {
+        "year": 2029,
+        "annual_production": 114851.01334709741,
+        "active_fleet": 272791.08855400025,
+        "global_workforce_hours_share_pct": 0.017536569978471448
+      },
+      {
+        "year": 2030,
+        "annual_production": 151532.77216958886,
+        "active_fleet": 369765.643012789,
+        "global_workforce_hours_share_pct": 0.023770648479393582
+      },
+      {
+        "year": 2031,
+        "annual_production": 199924.23629081473,
+        "active_fleet": 495736.75070104597,
+        "global_workforce_hours_share_pct": 0.031868791116495813
+      },
+      {
+        "year": 2032,
+        "annual_production": 263759.0425562155,
+        "active_fleet": 660348.4431170522,
+        "global_workforce_hours_share_pct": 0.042450971343239066
+      },
+      {
+        "year": 2033,
+        "annual_production": 347958.05054968875,
+        "active_fleet": 876236.8050433305,
+        "global_workforce_hours_share_pct": 0.05632950889564268
+      },
+      {
+        "year": 2034,
+        "annual_production": 459004.45245751436,
+        "active_fleet": 1159993.896492179,
+        "global_workforce_hours_share_pct": 0.07457103620306865
+      },
+      {
+        "year": 2035,
+        "annual_production": 605435.6209240095,
+        "active_fleet": 1533430.7381177526,
+        "global_workforce_hours_share_pct": 0.0985776903075698
+      },
+      {
+        "year": 2036,
+        "annual_production": 798486.7034172192,
+        "active_fleet": 2025231.2939114212,
+        "global_workforce_hours_share_pct": 0.13019344032287708
+      },
+      {
+        "year": 2037,
+        "annual_production": 1052930.481211918,
+        "active_fleet": 2673115.516341055,
+        "global_workforce_hours_share_pct": 0.17184314033621065
+      },
+      {
+        "year": 2038,
+        "annual_production": 1388169.3445512902,
+        "active_fleet": 3526661.7576241344,
+        "global_workforce_hours_share_pct": 0.22671397013298006
+      },
+      {
+        "year": 2039,
+        "annual_production": 1829648.1107664001,
+        "active_fleet": 4650977.516865707,
+        "global_workforce_hours_share_pct": 0.29899141179850974
+      },
+      {
+        "year": 2040,
+        "annual_production": 2410669.8608101145,
+        "active_fleet": 6131451.874302681,
+        "global_workforce_hours_share_pct": 0.39416476334802947
+      },
+      {
+        "year": 2041,
+        "annual_production": 3174708.73278601,
+        "active_fleet": 8079870.232228154,
+        "global_workforce_hours_share_pct": 0.5194202292146671
+      },
+      {
+        "year": 2042,
+        "annual_production": 4178319.1255932497,
+        "active_fleet": 10642215.311375774,
+        "global_workforce_hours_share_pct": 0.684142412874157
+      },
+      {
+        "year": 2043,
+        "annual_production": 5494731.536078691,
+        "active_fleet": 14008503.785179311,
+        "global_workforce_hours_share_pct": 0.9005466719043842
+      },
+      {
+        "year": 2044,
+        "annual_production": 7218186.3737809155,
+        "active_fleet": 18424989.401924364,
+        "global_workforce_hours_share_pct": 1.1844636044094234
+      },
+      {
+        "year": 2045,
+        "annual_production": 9468963.789270207,
+        "active_fleet": 24208955.310809698,
+        "global_workforce_hours_share_pct": 1.5562899842663378
+      },
+      {
+        "year": 2046,
+        "annual_production": 12398881.004330892,
+        "active_fleet": 31766045.252978653,
+        "global_workforce_hours_share_pct": 2.042102909120056
+      },
+      {
+        "year": 2047,
+        "annual_production": 16196692.669723392,
+        "active_fleet": 41609528.87210631,
+        "global_workforce_hours_share_pct": 2.674898284635406
+      },
+      {
+        "year": 2048,
+        "annual_production": 21092272.6996277,
+        "active_fleet": 54379895.79731275,
+        "global_workforce_hours_share_pct": 3.4958504441129628
+      },
+      {
+        "year": 2049,
+        "annual_production": 27357607.526552696,
+        "active_fleet": 70861524.16440289,
+        "global_workforce_hours_share_pct": 4.555383696283043
+      },
+      {
+        "year": 2050,
+        "annual_production": 35301472.6109453,
+        "active_fleet": 91990691.94246762,
+        "global_workforce_hours_share_pct": 5.913687339158632
+      }
+    ]
+  },
+  "mineral_bottlenecks_200m_yr": [
+    {
+      "mineral": "Copper",
+      "kg_per_robot": 6.0,
+      "annual_demand_tonnes": 1200000.0,
+      "global_annual_prod_tonnes": 23000000.0,
+      "pct_of_current_global_supply": 5.217391304347826,
+      "substitutable": "Moderate (aluminum windings possible with mass/efficiency penalty)"
+    },
+    {
+      "mineral": "Lithium (metal equiv.)",
+      "kg_per_robot": 0.5,
+      "annual_demand_tonnes": 100000.0,
+      "global_annual_prod_tonnes": 220000.0,
+      "pct_of_current_global_supply": 45.45454545454545,
+      "substitutable": "High (Na-ion batteries or tethered/swappable packs)"
+    },
+    {
+      "mineral": "NdPr Rare Earths",
+      "kg_per_robot": 0.6,
+      "annual_demand_tonnes": 120000.0,
+      "global_annual_prod_tonnes": 75000.0,
+      "pct_of_current_global_supply": 160.0,
+      "substitutable": "High (ferrite, induction, or switched-reluctance motors)"
+    },
+    {
+      "mineral": "Aluminum",
+      "kg_per_robot": 16.0,
+      "annual_demand_tonnes": 3200000.0,
+      "global_annual_prod_tonnes": 72000000.0,
+      "pct_of_current_global_supply": 4.444444444444445,
+      "substitutable": "High (steel / carbon composites)"
+    }
+  ],
+  "food_systems": [
+    {
+      "name": "Global Avg Cropland (net delivered)",
+      "pathway": "photosynthesis",
+      "net_solar_to_edible_pct": 0.0448,
+      "edible_mkcal_per_ha_yr": 6.167490559999999,
+      "people_fed_per_ha": 5.632411470319634,
+      "hectares_for_10b_millions": 1775.4384694185899,
+      "pct_of_current_cropland_for_10b": 118.362564627906,
+      "elec_kwh_per_person_yr": 0.0,
+      "power_tw_for_10b": 0.0,
+      "energy_usd_per_person_day": 0.0,
+      "non_energy_usd_per_person_day": 4.5,
+      "total_usd_per_person_day": 4.5
+    },
+    {
+      "name": "Modern High-Yield Corn (12 t/ha)",
+      "pathway": "photosynthesis",
+      "net_solar_to_edible_pct": 0.315,
+      "edible_mkcal_per_ha_yr": 43.365168,
+      "people_fed_per_ha": 39.602893150684935,
+      "hectares_for_10b_millions": 252.5068045395327,
+      "pct_of_current_cropland_for_10b": 16.83378696930218,
+      "elec_kwh_per_person_yr": 0.0,
+      "power_tw_for_10b": 0.0,
+      "energy_usd_per_person_day": 0.0,
+      "non_energy_usd_per_person_day": 1.8,
+      "total_usd_per_person_day": 1.8
+    },
+    {
+      "name": "C3 Photosynthesis Ceiling (Zhu/Long)",
+      "pathway": "photosynthesis",
+      "net_solar_to_edible_pct": 1.265,
+      "edible_mkcal_per_ha_yr": 174.149008,
+      "people_fed_per_ha": 159.0401899543379,
+      "hectares_for_10b_millions": 62.87718848217613,
+      "pct_of_current_cropland_for_10b": 4.191812565478409,
+      "elec_kwh_per_person_yr": 0.0,
+      "power_tw_for_10b": 0.0,
+      "energy_usd_per_person_day": 0.0,
+      "non_energy_usd_per_person_day": 1.2,
+      "total_usd_per_person_day": 1.2
+    },
+    {
+      "name": "C4 Photosynthesis Ceiling (Speed of Light)",
+      "pathway": "photosynthesis",
+      "net_solar_to_edible_pct": 1.6500000000000001,
+      "edible_mkcal_per_ha_yr": 227.15088,
+      "people_fed_per_ha": 207.44372602739725,
+      "hectares_for_10b_millions": 48.20584450300171,
+      "pct_of_current_cropland_for_10b": 3.2137229668667806,
+      "elec_kwh_per_person_yr": 0.0,
+      "power_tw_for_10b": 0.0,
+      "energy_usd_per_person_day": 0.0,
+      "non_energy_usd_per_person_day": 1.0,
+      "total_usd_per_person_day": 1.0
+    },
+    {
+      "name": "Solar PV + Electro-Fermentation (Mature)",
+      "pathway": "electro_fermentation",
+      "net_solar_to_edible_pct": 4.375,
+      "edible_mkcal_per_ha_yr": 790.5108749999998,
+      "people_fed_per_ha": 721.9277397260273,
+      "hectares_for_10b_millions": 13.851801849025797,
+      "pct_of_current_cropland_for_10b": 0.9234534566017197,
+      "elec_kwh_per_person_yr": 3636.097985369272,
+      "power_tw_for_10b": 4.150796786951224,
+      "energy_usd_per_person_day": 0.22912398263970754,
+      "non_energy_usd_per_person_day": 0.85,
+      "total_usd_per_person_day": 1.0791239826397074
+    },
+    {
+      "name": "Fusion + Precision Fermentation (Post-Scarcity)",
+      "pathway": "electro_fermentation",
+      "net_solar_to_edible_pct": 35.0,
+      "edible_mkcal_per_ha_yr": 6324.086999999999,
+      "people_fed_per_ha": 5775.4219178082185,
+      "hectares_for_10b_millions": 1.7314752311282247,
+      "pct_of_current_cropland_for_10b": 0.11543168207521497,
+      "elec_kwh_per_person_yr": 3030.081654474393,
+      "power_tw_for_10b": 3.4589973224593527,
+      "energy_usd_per_person_day": 0.11622231003463425,
+      "non_energy_usd_per_person_day": 0.45,
+      "total_usd_per_person_day": 0.5662223100346343
+    }
+  ],
+  "shelter_archetypes": [
+    {
+      "name": "Rural / Abundant Land (2026)",
+      "location_tier": "Rural / New City",
+      "regime": "2026 Baseline",
+      "materials_usd": 55000.0,
+      "labor_soft_usd": 120000.0,
+      "structure_usd": 175000.0,
+      "land_positional_usd": 25000.0,
+      "total_upfront_usd": 200000.0,
+      "monthly_amortized_usd": 1190.052686100583,
+      "positional_land_share_pct": 12.5
+    },
+    {
+      "name": "Suburban Metro (2026)",
+      "location_tier": "Suburban Metro",
+      "regime": "2026 Baseline",
+      "materials_usd": 60000.0,
+      "labor_soft_usd": 150000.0,
+      "structure_usd": 210000.0,
+      "land_positional_usd": 250000.0,
+      "total_upfront_usd": 460000.0,
+      "monthly_amortized_usd": 2496.496178031341,
+      "positional_land_share_pct": 54.347826086956516
+    },
+    {
+      "name": "Prime Urban Core (2026)",
+      "location_tier": "Prime Urban Core",
+      "regime": "2026 Baseline",
+      "materials_usd": 70000.0,
+      "labor_soft_usd": 210000.0,
+      "structure_usd": 280000.0,
+      "land_positional_usd": 1000000.0,
+      "total_upfront_usd": 1280000.0,
+      "monthly_amortized_usd": 6566.337191043732,
+      "positional_land_share_pct": 78.125
+    },
+    {
+      "name": "Rural / Abundant Land (Robotic)",
+      "location_tier": "Rural / New City",
+      "regime": "Robotic Abundance",
+      "materials_usd": 30000.0,
+      "labor_soft_usd": 20000.0,
+      "structure_usd": 50000.0,
+      "land_positional_usd": 25000.0,
+      "total_upfront_usd": 75000.0,
+      "monthly_amortized_usd": 426.7385072877187,
+      "positional_land_share_pct": 33.33333333333333
+    },
+    {
+      "name": "Suburban Metro (Robotic)",
+      "location_tier": "Suburban Metro",
+      "regime": "Robotic Abundance",
+      "materials_usd": 32000.0,
+      "labor_soft_usd": 24000.0,
+      "structure_usd": 56000.0,
+      "land_positional_usd": 250000.0,
+      "total_upfront_usd": 306000.0,
+      "monthly_amortized_usd": 1556.0931097338923,
+      "positional_land_share_pct": 81.69934640522875
+    },
+    {
+      "name": "Prime Urban Core (Robotic)",
+      "location_tier": "Prime Urban Core",
+      "regime": "Robotic Abundance",
+      "materials_usd": 38000.0,
+      "labor_soft_usd": 32000.0,
+      "structure_usd": 70000.0,
+      "land_positional_usd": 1000000.0,
+      "total_upfront_usd": 1070000.0,
+      "monthly_amortized_usd": 5283.9693706381195,
+      "positional_land_share_pct": 93.45794392523365
+    }
+  ],
+  "integrated_scenarios": [
+    {
+      "scenario": "Baseline_2026",
+      "energy_usd_per_kwh": 0.0784,
+      "energy_power_density_w_m2": 55.0,
+      "compute_usd_per_1m_tokens": 2.20179,
+      "cognitive_usd_per_human_hr": 0.11009,
+      "robot_usd_per_human_hr": 19.397,
+      "food_usd_per_person_day": 1.8,
+      "food_people_per_ha": 39.6,
+      "shelter_rural_usd_month": 1190.1,
+      "shelter_prime_urban_usd_month": 6566.3,
+      "prime_land_share_pct": 78.1,
+      "basic_material_basket_usd_month": 1283.2
+    },
+    {
+      "scenario": "Constrained_Transition",
+      "energy_usd_per_kwh": 0.0559,
+      "energy_power_density_w_m2": 45.0,
+      "compute_usd_per_1m_tokens": 0.11821,
+      "cognitive_usd_per_human_hr": 0.005911,
+      "robot_usd_per_human_hr": 2.839,
+      "food_usd_per_person_day": 1.4,
+      "food_people_per_ha": 90.5,
+      "shelter_rural_usd_month": 744.3,
+      "shelter_prime_urban_usd_month": 5845.8,
+      "prime_land_share_pct": 86.1,
+      "basic_material_basket_usd_month": 814.2
+    },
+    {
+      "scenario": "Abundant_Solar_No_Fusion",
+      "energy_usd_per_kwh": 0.0232,
+      "energy_power_density_w_m2": 18.6,
+      "compute_usd_per_1m_tokens": 0.0056,
+      "cognitive_usd_per_human_hr": 0.00028,
+      "robot_usd_per_human_hr": 0.676,
+      "food_usd_per_person_day": 1.08,
+      "food_people_per_ha": 721.9,
+      "shelter_rural_usd_month": 426.7,
+      "shelter_prime_urban_usd_month": 5284.0,
+      "prime_land_share_pct": 93.5,
+      "basic_material_basket_usd_month": 470.8
+    },
+    {
+      "scenario": "Fusion_Post_Scarcity",
+      "energy_usd_per_kwh": 0.0144,
+      "energy_power_density_w_m2": 1800.0,
+      "compute_usd_per_1m_tokens": 0.00022,
+      "cognitive_usd_per_human_hr": 1.1e-05,
+      "robot_usd_per_human_hr": 0.169,
+      "food_usd_per_person_day": 0.57,
+      "food_people_per_ha": 5775.4,
+      "shelter_rural_usd_month": 341.2,
+      "shelter_prime_urban_usd_month": 5161.8,
+      "prime_land_share_pct": 95.2,
+      "basic_material_basket_usd_month": 365.5
+    }
+  ]
+}

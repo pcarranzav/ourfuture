@@ -1,0 +1,5 @@
+scenario,energy_usd_per_kwh,energy_power_density_w_m2,compute_usd_per_1m_tokens,cognitive_usd_per_human_hr,robot_usd_per_human_hr,food_usd_per_person_day,food_people_per_ha,shelter_rural_usd_month,shelter_prime_urban_usd_month,prime_land_share_pct,basic_material_basket_usd_month
+Baseline_2026,0.0784,55.0,2.20179,0.11009,19.397,1.8,39.6,1190.1,6566.3,78.1,1283.2
+Constrained_Transition,0.0559,45.0,0.11821,0.005911,2.839,1.4,90.5,744.3,5845.8,86.1,814.2
+Abundant_Solar_No_Fusion,0.0232,18.6,0.0056,0.00028,0.676,1.08,721.9,426.7,5284.0,93.5,470.8
+Fusion_Post_Scarcity,0.0144,1800.0,0.00022,1.1e-05,0.169,0.57,5775.4,341.2,5161.8,95.2,365.5
