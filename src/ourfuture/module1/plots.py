@@ -249,7 +249,9 @@ def plot_food_and_shelter(results: dict, out_path: Path) -> None:
         PALETTE["slate"] if f["pathway"] == "photosynthesis" else PALETTE["emerald"]
         for f in food
     ]
-    f_colors[3] = PALETTE["amber"]  # C4 ceiling
+    # Highlight Automated Open-Field (baseline human diet) in navy and C4 ceiling in amber
+    f_colors[2] = PALETTE["navy"]
+    f_colors[4] = PALETTE["amber"]
 
     y1 = np.arange(len(f_names))
     ax1.barh(y1, f_people, color=f_colors)
@@ -338,7 +340,7 @@ def plot_water_and_sensitivity(results: dict, out_path: Path) -> None:
         "Basic Basket\n($/person/mo)",
         "Solar+BESS Power\n($/MWh)",
         "Robot Labor\n($/100 hrs)",
-        "Synthetic Food\n($/person/mo)",
+        "Food Supply\n($/person/mo)",
     ]
     opt_vals = [
         bands["basic_basket_per_person_usd_month"]["optimistic"],

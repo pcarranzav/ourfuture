@@ -13,18 +13,18 @@
 | **Firm Electricity** | $0.078/kWh (55 W/m²) | $0.056/kWh (45 W/m²) | $0.040/kWh (13 W/m²)* | $0.016/kWh (1,800 W/m²) | CapEx, 24/7 firming, Earth TW_e thermal ceiling |
 | **Cognitive Labor** (50k tok/hr; 10× agentic) | $0.085/hr ($0.85) | $0.0037/hr ($0.037) | $0.00030/hr ($0.0030) | $0.000016/hr ($0.00016) | Frontier training R&D & Jevons search compute |
 | **Physical Labor** (1 human-equiv-hr) | $19.08/hr | $2.79/hr | $0.68/hr | $0.18/hr | Buildout lag (5–15 yrs), NdPr & cross-pillar Cu |
-| **Food Supply** (3,000 kcal/day) | $1.80/day (40 ppl/ha) | $1.40/day (91 ppl/ha) | $1.47/day (246 ppl/ha)* | $0.76/day (4,484 ppl/ha) | Artisanal/open-field crops, DAC CapEx & land |
-| **Freshwater** (coastal SWRO) | $0.77/m³ | $0.67/m³ | $0.37/m³ | $0.24/m³ | Inland gravity lift (3.6 kWh/m³/km) & pipelines |
+| **Food Supply** (3,000 kcal/day) | $1.80/day (40 ppl/ha) | $1.40/day (91 ppl/ha) | $1.05/day (109 ppl/ha)* | $0.76/day (4,484 ppl/ha) | Pasture meat, artisanal/terroir crops & land |
+| **Freshwater** (coastal SWRO) | $0.77/m³ | $0.67/m³ | $0.33/m³* | $0.24/m³ | Inland gravity lift (3.6 kWh/m³/km) & pipelines |
 | **Shelter — Rural 100 m²** (non-depr. land) | $1,560/mo (11.4% land) | $890/mo (17.6% land) | $456/mo (29.4% land) | $307/mo (36.8% land) | Embodied energy (≈110 MWh_th), site utilities |
 | **Shelter — Prime Urban 100 m²** | $7,972/mo (77.2% land) | $6,138/mo (85.2% land) | $4,624/mo (92.8% land) | $3,625/mo (94.7% land) | **Irreducible positional land** & zoning caps |
-| **Per-Person Basic Material Basket**† | **$707/mo** | **$419/mo** | **$241/mo** | **$152/mo** | Location, status, and authentic human attention |
+| **Per-Person Basic Material Basket**† | **$707/mo** | **$419/mo** | **$228/mo** | **$152/mo** | Location, status, and authentic human attention |
 
-*\*Co-located flexible Solar+BESS (≈92% uptime, no long-haul HVDC) reaches $0.022/kWh (19 W/m²), lowering Solar+DAC food to $1.26/day (349 ppl/ha) and coastal water to $0.33/m³.*  
+*\*In `Abundant_Solar_No_Fusion`, general grid loads pay 24/7 firm power ($0.040/kWh, 13 W/m²), while flexible industrial loads (coastal SWRO desalination and optional electro-fermentation) draw from co-located sunbelt solar ($0.022/kWh, 19 W/m²). Staple food stays on automated bio-optimized open-field crops ($1.05/day) rather than pricier solar electro-fermentation ($1.26/day, 349 ppl/ha), which serves as a physical famine backstop and animal-feed/protein disrupter.*  
 *†Per-Person Basic Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² abundant-land home (2.5-person household) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (constant 2026 USD).*
 
 **Three headline insights for Module 2 (Macroeconomics):**
 
-1. **Per-person material subsistence can deflate ≈66% without fusion** ($707/mo → $241/mo; 2040s sensitivity band **$159–$503/person/mo**), and **≈78% with compact fusion** ($152/mo).
+1. **Per-person material subsistence can deflate ≈68% without fusion** ($707/mo → $228/mo; 2040s sensitivity band **$157–$503/person/mo**), and **≈78% with compact fusion** ($152/mo).
 2. **Cognitive and physical automation decouple in time by 5–15 years.** Marginal cognitive inference is *already* 650× cheaper than US wages at 50k tokens/hr (and ≈65× cheaper even under 10× heavier agentic loops), whereas cohort scaling of physical robots to ≈900M units takes until **2042–2048** under aggressive-to-baseline doubling.
 3. **Abundance does not eliminate scarcity—it concentrates it.** As reproducible goods (tokens, calories, coastal water, manufactured structures) deflate toward physical/CapEx floors, **positional goods** (prime urban/coastal land, status, authentic human attention) absorb an overwhelming share of total expenditure.
 
@@ -103,17 +103,18 @@ Even once unit economics fall below $1/hr, **atoms scale far slower than bits** 
 
 ![Food and Shelter Physical Ceilings](figures/fig4_food_and_shelter_ceilings.png)
 
-### Food: Photosynthesis Ceiling vs. Energy + DAC Fermentation (`food.py`, `A-008`–`A-009`)
+### Food: Photosynthesis Ceiling, Real Human Demand, and the Fermentation Backstop (`food.py`, `A-008`–`A-009`)
 
-Explicitly accounting for temperate **growing-season canopy capture** (45–50% of annual sunlight) and Zhu, Long & Ort (2008/2010) photosynthetic limits:
+Explicitly accounting for temperate **growing-season canopy capture** (45–50% of annual sunlight) and Zhu, Long & Ort (2008/2010) photosynthetic limits—while keeping real consumer preferences in view:
 
 - **Global average cropland (net delivered after feed & losses):** ≈6 people/ha ($4.50/person/day retail mixed diet benchmark).
 - **Modern high-yield corn (12 t/ha):** ≈40 people/ha ($1.80/person/day wholesale staple supply).
-- **Temperate open-field photosynthesis "speed of light":** C3 limit = **159 people/ha**; C4 limit = **207 people/ha** (≈5× commercial corn, ≈2.5× world-record yields; tropical multi-crop can reach ≈350–400 people/ha).
-- **The Paradigm Shift (Solar PV + Electro-Fermentation + DAC CO₂):** Reconciling PV land power density with `energy.py` (18.57 W_e/m² co-located, or 12.8 W_e/m² 24/7 firm) and adding **700 kWh/person/yr** for Direct Air Capture CO₂ (≈400 kg CO₂/person/yr) plus 2 m²/person bioreactor footprint:
-  - Co-located Solar PV + DAC achieves **349 people/ha** (≈1.7× the temperate C4 ceiling, ≈62× global cropland average; 24/7 firm grid achieves **246 people/ha**).
-  - Feeding **10 billion people** (3,000 kcal/day supply) requires **4.95 TW_e** (including ≈0.80 TW_e for DAC) and **28.7M ha** (<2% of current 1.5B ha cropland, using non-arable sunbelt land) at **$1.26/person/day** co-located (**$1.47/day** on 24/7 firm power).
-  - Compact **Fusion + Precision Fermentation + DAC** decouples food from sunlight entirely: bioreactor floor space dominates land at **4,484 people/ha** (2.2M ha for 10B people, 4.14 TW_e, **$0.76/person/day**).
+- **Automated Open-Field Crops (Robotic + Bioengineering, 2040s baseline diet):** Pushing biology closer to its photosynthetic limit alongside robotic tractors/harvesters reaches **≈109 people/ha** at **$1.05/person/day** (requiring only ≈6% of current cropland for 10B people's plant staples). Because automated open-field grains, fruit, and vegetables remain *both* cheaper and strongly preferred by consumers over microbial substitutes, traditional agriculture remains the baseline human staple diet.
+- **Temperate open-field photosynthesis "speed of light":** C3 limit = **159 people/ha** ($0.95/day); C4 limit = **207 people/ha** ($0.85/day; ≈5× commercial corn, ≈2.5× world-record yields; tropical multi-crop can reach ≈350–400 people/ha).
+- **The Physical Backstop & Protein/Feed Disrupter (Energy + DAC Fermentation):** Reconciling PV land power density with `energy.py` (18.57 W_e/m² co-located flexible solar at $0.022/kWh) and adding **700 kWh/person/yr** for Direct Air Capture CO₂ (≈400 kg CO₂/person/yr) plus 2 m²/person bioreactor footprint:
+  - **Solar PV + Fermentation + DAC** achieves **349 people/ha** (≈1.7× the temperate C4 ceiling, ≈62× global cropland average) and could feed 10B people on **28.7M ha** (<2% of current cropland) using **4.95 TW_e** at **$1.26/person/day**.
+  - Because $1.26/day is *above* automated open-field crops ($1.05/day), people will not switch from bread/rice/produce to fermented staples—instead, solar electro-fermentation acts as (1) a **hard physical ceiling against famine** and (2) an invisible supply-chain disrupter for **high-land-footprint animal protein & dairy** (livestock/aquaculture feed, whey/casein, fats, where traditional costs are $5–$15/day).
+  - Compact **Fusion + Precision Fermentation + DAC** decouples food from sunlight entirely: bioreactor floor space dominates land at **4,484 people/ha** (2.2M ha for 10B people, 4.14 TW_e, **$0.76/person/day**), finally undercutting traditional costs outright while pasture-raised meat and artisanal/terroir food remain premium positional goods.
 
 ### Shelter: Depreciating Structure vs. Non-Depreciating Positional Land (`shelter.py`, `A-010`)
 
@@ -143,8 +144,8 @@ Rather than feeding brittle point estimates into Module 2, we bracket the 2040s 
 | **Solar+BESS Electricity** | $0.022/kWh | $0.040/kWh | $0.082/kWh | $0.078/kWh |
 | **Cognitive Labor (human-equiv-hr)** | $0.000076/hr | $0.00030/hr | $0.0133/hr | $0.085/hr |
 | **Physical Robot Labor (human-equiv-hr)** | $0.18/hr | $0.68/hr | $2.38/hr | $19.08/hr |
-| **Synthetic Food (3,000 kcal/day)** | $0.92/day | $1.47/day | $2.80/day | $1.80/day |
-| **Per-Person Basic Material Basket** | **$159/mo** | **$241/mo** | **$503/mo** | **$707/mo** |
+| **Food Supply (3,000 kcal/day)** | $0.85/day | $1.05/day | $2.80/day | $1.80/day |
+| **Per-Person Basic Material Basket** | **$157/mo** | **$228/mo** | **$503/mo** | **$707/mo** |
 
 Even under the **Conservative** no-fusion stress test, cognitive labor drops 6×–85×, physical robot labor drops 8× below US wages, and the per-person material basket still falls ≈29% below 2026 levels.
 

@@ -140,6 +140,16 @@ def default_food_systems() -> list[FoodSystemSpec]:
             non_energy_cost_usd_per_person_day=1.80,  # Bulk wholesale staple + processing/logistics
         ),
         FoodSystemSpec(
+            name="Automated Open-Field Crops (Robotic + Bio)",
+            pathway="photosynthesis",
+            solar_insolation_kwh_m2_yr=1600.0,
+            active_solar_fraction=0.48,
+            conversion_to_edible_efficiency=0.0180,  # Improved genetics + precision robotic ag (~109 ppl/ha)
+            electricity_usd_per_kwh=0.022,
+            electric_to_edible_efficiency=None,
+            non_energy_cost_usd_per_person_day=1.05,  # Beats synthetic staples on cost & human preference
+        ),
+        FoodSystemSpec(
             name="C3 Temperate Ceiling (Zhu/Long)",
             pathway="photosynthesis",
             solar_insolation_kwh_m2_yr=1600.0,
@@ -147,7 +157,7 @@ def default_food_systems() -> list[FoodSystemSpec]:
             conversion_to_edible_efficiency=0.0253,  # 4.6% biomass * 0.55 harvest index
             electricity_usd_per_kwh=0.022,
             electric_to_edible_efficiency=None,
-            non_energy_cost_usd_per_person_day=1.20,
+            non_energy_cost_usd_per_person_day=0.95,
         ),
         FoodSystemSpec(
             name="C4 Temperate Ceiling (Speed of Light)",
@@ -157,10 +167,10 @@ def default_food_systems() -> list[FoodSystemSpec]:
             conversion_to_edible_efficiency=0.0330,  # 6.0% biomass * 0.55 harvest index (~207 ppl/ha)
             electricity_usd_per_kwh=0.022,
             electric_to_edible_efficiency=None,
-            non_energy_cost_usd_per_person_day=1.00,
+            non_energy_cost_usd_per_person_day=0.85,
         ),
         FoodSystemSpec(
-            name="Solar PV + Electro-Fermentation (DAC)",
+            name="Solar PV + Fermentation (Backstop / Feed)",
             pathway="solar_electro_fermentation",
             solar_insolation_kwh_m2_yr=2100.0,
             active_solar_fraction=1.0,
@@ -173,7 +183,7 @@ def default_food_systems() -> list[FoodSystemSpec]:
             non_energy_cost_usd_per_person_day=1.00,  # Bioreactor + DAC CapEx + nutrients + distribution
         ),
         FoodSystemSpec(
-            name="Fusion + Precision Fermentation (DAC)",
+            name="Fusion + Fermentation (Backstop / Protein)",
             pathway="nuclear_electro_fermentation",
             solar_insolation_kwh_m2_yr=None,
             active_solar_fraction=None,
@@ -182,7 +192,7 @@ def default_food_systems() -> list[FoodSystemSpec]:
             electric_to_edible_efficiency=0.42,  # ~3,030 kWh/person/yr synthesis
             dac_kwh_per_person_yr=600.0,  # Mature DAC CO2 capture
             energy_land_power_density_w_m2=1800.0,  # Matches energy.py Breakthrough Compact Fusion
-            bioreactor_m2_per_person=2.0,  # Bioreactor hall dominates land (~4,500 ppl/ha)
+            bioreactor_m2_per_person=2.0,  # Bioreactor hall dominates land (~4,484 ppl/ha)
             non_energy_cost_usd_per_person_day=0.60,  # Mature robotic bioreactors + DAC + distribution
         ),
     ]

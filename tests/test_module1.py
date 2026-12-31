@@ -140,20 +140,23 @@ def test_robotics_stability_cohort_and_minerals() -> None:
 def test_food_conservation_pv_reconciliation_and_fusion_land() -> None:
     systems = {f["name"]: f for f in [compute_food_economics(s) for s in default_food_systems()]}
     modern = systems["Modern High-Yield Corn (12 t/ha)"]["people_fed_per_ha"]
+    auto_ag = systems["Automated Open-Field Crops (Robotic + Bio)"]
     c4_ceiling = systems["C4 Temperate Ceiling (Speed of Light)"]["people_fed_per_ha"]
-    solar_ferm = systems["Solar PV + Electro-Fermentation (DAC)"]["people_fed_per_ha"]
-    fusion_ferm = systems["Fusion + Precision Fermentation (DAC)"]
+    solar_ferm = systems["Solar PV + Fermentation (Backstop / Feed)"]
+    fusion_ferm = systems["Fusion + Fermentation (Backstop / Protein)"]
 
     assert 3.0 < (c4_ceiling / modern) < 7.0
-    # Reconciled to 18.57 W/m^2 + DAC overhead -> still ~1.7x-2.5x above C4 open-field ceiling
-    assert 1.5 * c4_ceiling < solar_ferm < 3.0 * c4_ceiling
+    # Automated open-field staples beat solar fermentation on cost (real adoption economics!)
+    assert auto_ag["total_usd_per_person_day"] < solar_ferm["total_usd_per_person_day"]
+    # Reconciled to 18.57 W/m^2 + DAC overhead -> still ~1.7x above C4 open-field ceiling
+    assert 1.5 * c4_ceiling < solar_ferm["people_fed_per_ha"] < 3.0 * c4_ceiling
     # Fusion food must NOT report a fake solar conversion percentage
     assert fusion_ferm["net_solar_to_edible_pct"] is None
-    assert fusion_ferm["people_fed_per_ha"] > solar_ferm * 5.0
+    assert fusion_ferm["people_fed_per_ha"] > solar_ferm["people_fed_per_ha"] * 5.0
 
     # Energy conservation identity for electro-fermentation:
     # elec_kwh/person/yr == (KWH_FOOD / eff) + dac_kwh
-    spec = default_food_systems()[4]
+    spec = default_food_systems()[5]
     out = compute_food_economics(spec)
     expected_kwh = KWH_FOOD_PER_PERSON_PER_YEAR / spec.electric_to_edible_efficiency + spec.dac_kwh_per_person_yr
     assert out["elec_kwh_per_person_yr"] == pytest.approx(expected_kwh, rel=1e-9)
@@ -198,6 +201,13 @@ def test_integrated_scenarios_sensitivity_and_plot_smoke(tmp_path: Path) -> None
         < by_name["Abundant_Solar_No_Fusion"]["basic_basket_per_person_usd_month"]
         < by_name["Constrained_Transition"]["basic_basket_per_person_usd_month"]
         < by_name["Baseline_2026"]["basic_basket_per_person_usd_month"]
+    )
+    # Food supply cost falls monotonically across increasingly abundant scenarios
+    assert (
+        by_name["Fusion_Post_Scarcity"]["food_usd_per_person_day"]
+        < by_name["Abundant_Solar_No_Fusion"]["food_usd_per_person_day"]
+        < by_name["Constrained_Transition"]["food_usd_per_person_day"]
+        < by_name["Baseline_2026"]["food_usd_per_person_day"]
     )
 
     bands = compute_sensitivity_bands()

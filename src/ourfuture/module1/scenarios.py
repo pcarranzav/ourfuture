@@ -54,11 +54,25 @@ def _evaluate_scenario(
     shelter_rural_spec: ShelterArchetypeSpec,
     shelter_prime_spec: ShelterArchetypeSpec,
     robot_compute_multiplier: float = 0.45,
+    flexible_energy_spec: EnergySourceSpec | None = None,
 ) -> dict[str, float | str]:
-    """Run all six physical pillars cleanly in dependency order without dead overrides."""
+    """Run all six physical pillars cleanly in dependency order without dead overrides.
+
+    When `flexible_energy_spec` is provided (e.g., co-located sunbelt solar+BESS without
+    long-haul 24/7 HVDC grid firming), flexible industrial loads (desalination and
+    electro-fermentation) draw from that rate while general grid loads use `energy_spec`.
+    """
     e = compute_lcoe(energy_spec)
     e_price = float(e["total_usd_per_kwh"])
     e_density = float(e["avg_power_density_w_m2"])
+
+    if flexible_energy_spec is not None:
+        ef = compute_lcoe(flexible_energy_spec)
+        flex_price = float(ef["total_usd_per_kwh"])
+        flex_density = float(ef["avg_power_density_w_m2"])
+    else:
+        flex_price = e_price
+        flex_density = e_density
 
     c_spec = ComputeRegimeSpec(
         name=name,
@@ -80,13 +94,13 @@ def _evaluate_scenario(
 
     f_kwargs = dict(food_kwargs)
     if f_kwargs["pathway"] in ("solar_electro_fermentation", "nuclear_electro_fermentation"):
-        f_kwargs["energy_land_power_density_w_m2"] = e_density
-    f_spec = FoodSystemSpec(name=name, electricity_usd_per_kwh=e_price, **f_kwargs)
+        f_kwargs["energy_land_power_density_w_m2"] = flex_density
+    f_spec = FoodSystemSpec(name=name, electricity_usd_per_kwh=flex_price, **f_kwargs)
     f = compute_food_economics(f_spec)
 
     w_spec = WaterSystemSpec(
         name=name,
-        electricity_usd_per_kwh=e_price,
+        electricity_usd_per_kwh=flex_price,
         wacc=energy_spec.wacc,
         **water_kwargs,
     )
@@ -241,6 +255,7 @@ def build_integrated_scenarios() -> list[dict[str, float | str]]:
                 0.25,
                 net_waste_heat_per_electric_w=desert_albedo_heat,
             ),
+            flexible_energy_spec=default_energy_sources()[1],  # Co-located solar+BESS ($0.022/kWh) for SWRO/flex loads
             compute_kwargs=dict(
                 pue=1.08,
                 joules_per_token=0.05,
@@ -259,15 +274,16 @@ def build_integrated_scenarios() -> list[dict[str, float | str]]:
                 uptime_availability=0.90,
                 human_equivalence_factor=1.20,
             ),
+            # Automated open-field agriculture remains cheaper and preferred over microbial
+            # staples in the no-fusion regime; solar electro-fermentation ($1.26/day at
+            # co-located $0.022/kWh, 349 ppl/ha) serves as the physical backstop & feed/protein cap.
             food_kwargs=dict(
-                pathway="solar_electro_fermentation",
-                solar_insolation_kwh_m2_yr=2100.0,
-                active_solar_fraction=1.0,
-                conversion_to_edible_efficiency=None,
-                electric_to_edible_efficiency=0.35,
-                dac_kwh_per_person_yr=700.0,
-                bioreactor_m2_per_person=2.0,
-                non_energy_cost_usd_per_person_day=1.00,
+                pathway="photosynthesis",
+                solar_insolation_kwh_m2_yr=1600.0,
+                active_solar_fraction=0.48,
+                conversion_to_edible_efficiency=0.0180,
+                electric_to_edible_efficiency=None,
+                non_energy_cost_usd_per_person_day=1.05,
             ),
             water_kwargs=dict(
                 desal_kwh_per_m3=2.3,
@@ -387,12 +403,13 @@ def compute_sensitivity_bands() -> dict[str, dict[str, float]]:
         RobotRegimeSpec("high", 20_000, 20_000, 4_200, 0.45, float(e_high), 0.12, 0.05, 0.07, 0.82, 0.95)
     )["usd_per_human_equiv_hr"]
 
-    # 4. Synthetic food ($/person/day)
+    # 4. Food supply ($/person/day):
+    # Optimistic (near-C4 bio-optimized robotic ag) -> Baseline (automated open-field ag) -> Conservative (slower gains / higher-cost backstop)
     f_opt = compute_food_economics(
-        FoodSystemSpec("opt", "solar_electro_fermentation", 2200, 1.0, None, float(e_opt), 0.42, 600, 18.6, 2.0, 0.70)
+        FoodSystemSpec("opt", "photosynthesis", 1600, 0.50, 0.030, float(e_opt), None, non_energy_cost_usd_per_person_day=0.85)
     )["total_usd_per_person_day"]
     f_base = compute_food_economics(
-        FoodSystemSpec("base", "solar_electro_fermentation", 2100, 1.0, None, float(e_base), 0.35, 700, 18.6, 2.0, 1.00)
+        FoodSystemSpec("base", "photosynthesis", 1600, 0.48, 0.018, float(e_opt), None, non_energy_cost_usd_per_person_day=1.05)
     )["total_usd_per_person_day"]
     f_high = compute_food_economics(
         FoodSystemSpec("high", "solar_electro_fermentation", 1900, 1.0, None, float(e_high), 0.25, 900, 12.8, 3.0, 1.45)
@@ -413,7 +430,7 @@ def compute_sensitivity_bands() -> dict[str, dict[str, float]]:
         WaterSystemSpec("opt", float(e_opt), 2.1, 50, 20, plant_capex_usd_per_m3_day=550, wacc=0.04, om_chem_membrane_usd_per_m3=0.08)
     )["monthly_municipal_usd_per_person"]
     w_base = compute_water_economics(
-        WaterSystemSpec("base", float(e_base), 2.3, 50, 20, plant_capex_usd_per_m3_day=700, wacc=0.05, om_chem_membrane_usd_per_m3=0.10)
+        WaterSystemSpec("base", float(e_opt), 2.3, 50, 20, plant_capex_usd_per_m3_day=700, wacc=0.05, om_chem_membrane_usd_per_m3=0.10)
     )["monthly_municipal_usd_per_person"]
     w_high = compute_water_economics(
         WaterSystemSpec("high", float(e_high), 2.6, 500, 300, plant_capex_usd_per_m3_day=900, wacc=0.07, om_chem_membrane_usd_per_m3=0.14)

@@ -822,6 +822,20 @@
       "total_usd_per_person_day": 1.8
     },
     {
+      "name": "Automated Open-Field Crops (Robotic + Bio)",
+      "pathway": "photosynthesis",
+      "net_solar_to_edible_pct": 0.8639999999999999,
+      "edible_mkcal_per_ha_yr": 118.94446079999997,
+      "people_fed_per_ha": 108.62507835616435,
+      "hectares_for_10b_millions": 92.05977248837134,
+      "pct_of_current_cropland_for_10b": 6.137318165891423,
+      "elec_kwh_per_person_yr": 0.0,
+      "power_tw_for_10b": 0.0,
+      "energy_usd_per_person_day": 0.0,
+      "non_energy_usd_per_person_day": 1.05,
+      "total_usd_per_person_day": 1.05
+    },
+    {
       "name": "C3 Temperate Ceiling (Zhu/Long)",
       "pathway": "photosynthesis",
       "net_solar_to_edible_pct": 1.265,
@@ -832,8 +846,8 @@
       "elec_kwh_per_person_yr": 0.0,
       "power_tw_for_10b": 0.0,
       "energy_usd_per_person_day": 0.0,
-      "non_energy_usd_per_person_day": 1.2,
-      "total_usd_per_person_day": 1.2
+      "non_energy_usd_per_person_day": 0.95,
+      "total_usd_per_person_day": 0.95
     },
     {
       "name": "C4 Temperate Ceiling (Speed of Light)",
@@ -846,11 +860,11 @@
       "elec_kwh_per_person_yr": 0.0,
       "power_tw_for_10b": 0.0,
       "energy_usd_per_person_day": 0.0,
-      "non_energy_usd_per_person_day": 1.0,
-      "total_usd_per_person_day": 1.0
+      "non_energy_usd_per_person_day": 0.85,
+      "total_usd_per_person_day": 0.85
     },
     {
-      "name": "Solar PV + Electro-Fermentation (DAC)",
+      "name": "Solar PV + Fermentation (Backstop / Feed)",
       "pathway": "solar_electro_fermentation",
       "net_solar_to_edible_pct": 2.1148512703132725,
       "edible_mkcal_per_ha_yr": 382.12866930061864,
@@ -864,7 +878,7 @@
       "total_usd_per_person_day": 1.2613538511729423
     },
     {
-      "name": "Fusion + Precision Fermentation (DAC)",
+      "name": "Fusion + Fermentation (Backstop / Protein)",
       "pathway": "nuclear_electro_fermentation",
       "net_solar_to_edible_pct": null,
       "edible_mkcal_per_ha_yr": 4909.833335896593,
@@ -1072,14 +1086,14 @@
       "cognitive_usd_per_human_hr": 0.000298,
       "cognitive_heavy_agentic_usd_hr": 0.00298,
       "robot_usd_per_human_hr": 0.68,
-      "food_usd_per_person_day": 1.47,
-      "food_people_per_ha": 246.0,
-      "water_usd_per_m3": 0.37,
+      "food_usd_per_person_day": 1.05,
+      "food_people_per_ha": 108.6,
+      "water_usd_per_m3": 0.33,
       "shelter_rural_100m2_usd_month": 455.6,
       "shelter_rural_land_share_pct": 29.4,
       "shelter_prime_100m2_usd_month": 4623.5,
       "prime_land_share_pct": 92.8,
-      "basic_basket_per_person_usd_month": 241.2
+      "basic_basket_per_person_usd_month": 228.1
     },
     {
       "scenario": "Fusion_Post_Scarcity",
@@ -1117,13 +1131,13 @@
       "conservative": 2.38
     },
     "food_usd_per_person_day": {
-      "optimistic": 0.92,
-      "baseline": 1.47,
+      "optimistic": 0.85,
+      "baseline": 1.05,
       "conservative": 2.8
     },
     "basic_basket_per_person_usd_month": {
-      "optimistic": 159.2,
-      "baseline": 241.2,
+      "optimistic": 157.0,
+      "baseline": 228.1,
       "conservative": 503.2
     }
   }

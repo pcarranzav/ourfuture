@@ -27,10 +27,10 @@ See [docs/plans/2026-12-30-roadmap-and-module1.md](docs/plans/2026-12-30-roadmap
 |---|---:|---:|---:|---:|---:|---:|
 | **Baseline (2026)** | $0.078/kWh | $0.085/hr | $19.08/hr | $1.80/day | $0.77/m³ | $707/mo |
 | **Constrained Transition** | $0.056/kWh | $0.0037/hr | $2.79/hr | $1.40/day | $0.67/m³ | $419/mo |
-| **Abundant Solar (24/7 Firm)** | $0.040/kWh | $0.00030/hr | $0.68/hr | $1.47/day | $0.37/m³ | $241/mo |
+| **Abundant Solar (No Fusion)** | $0.040/kWh | $0.00030/hr | $0.68/hr | $1.05/day | $0.33/m³ | $228/mo |
 | **Fusion / Post-Scarcity** | $0.016/kWh | $0.000016/hr | $0.18/hr | $0.76/day | $0.24/m³ | $152/mo |
 
-> <sup>*</sup>*Per-Person Basic Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² abundant-land home (2.5-person household, non-depreciating land carry) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (2026 USD). The 2040s no-fusion sensitivity band spans **$159–$503/person/mo**, while prime urban housing remains 77%–95% positional land.*
+> <sup>*</sup>*Per-Person Basic Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² abundant-land home (2.5-person household, non-depreciating land carry) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (2026 USD). In `Abundant Solar`, flexible industrial loads (SWRO water, optional fermentation backstop) use co-located solar ($0.022/kWh) while staple food stays on automated open-field agriculture ($1.05/day). The 2040s no-fusion sensitivity band spans **$157–$503/person/mo**, while prime urban housing remains 77%–95% positional land.*
 
 ![Cognitive and Physical Labor Cost Floors](docs/figures/fig2_labor_cost_floors.png)
 
