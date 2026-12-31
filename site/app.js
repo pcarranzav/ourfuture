@@ -42,7 +42,7 @@
     }
     return s
       .replace(/\\text\{([^}]+)\}/g, "$1")
-      .replace(/\\bar\{m\}/g, "m̄")
+      .replace(/\\bar\{m\}/g, '<span class="math-bar">m</span>')
       .replace(/\\approx/g, "≈")
       .replace(/\\times/g, "×")
       .replace(/\\sigma/g, "σ")

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <!-- Sticky Header & Reading Progress -->
@@ -272,8 +272,8 @@
               <strong>Optimistic / Baseline / Conservative</strong> 2040s intervals.
             </p>
             <div class="eq-box">
-              LCOE = (CapEx · CRF(r, N) + FOM) / (CF · 8760) + VOM + Fuel + Firming &nbsp;|&nbsp;
-              ΔT_waste ≈ λ · (P_electric / η_th) / A_Earth, &nbsp; λ = 0.81 K/(W/m²)
+              <div class="eq-line"><span class="eq-label">Electricity floor:</span> LCOE = (CapEx · CRF(<var>r</var>, <var>N</var>) + FOM) / (CF · 8760) + VOM + Fuel + Firming</div>
+              <div class="eq-line"><span class="eq-label">Waste heat:</span> Δ<var>T</var><sub>waste</sub> ≈ λ · (<var>P</var><sub>electric</sub> / η<sub>th</sub>) / <var>A</var><sub>Earth</sub>, &nbsp; λ = 0.81 K/(W/m²)</div>
             </div>
             <p style="margin:0.6rem 0 0;">
               Full derivations and logged assumptions (<code>A-001</code>–<code>A-015</code>):
@@ -536,9 +536,9 @@
               cognitive/physical skill migration and exact Stone-Geary COLI welfare.
             </p>
             <div class="eq-box">
-              I = Y_M + P_P·Q_P + P_H·Y_H &nbsp;|&nbsp;
-              P_P·Q_P = (β_P / β_M)·(Y_M − m̄) &nbsp;|&nbsp;
-              I_composite = m̄ + (I − m̄) / (P_P^β_P · (w_H/w_H0)^β_H)
+              <div class="eq-line"><span class="eq-label">3-Sector GDP:</span> <var>I</var> = <var>Y</var><sub>M</sub> + <var>P</var><sub>P</sub> · <var>Q</var><sub>P</sub> + <var>P</var><sub>H</sub> · <var>Y</var><sub>H</sub></div>
+              <div class="eq-line"><span class="eq-label">Positional demand:</span> <var>P</var><sub>P</sub> · <var>Q</var><sub>P</sub> = (β<sub>P</sub> / β<sub>M</sub>) · (<var>Y</var><sub>M</sub> − <span class="math-bar">m</span>)</div>
+              <div class="eq-line"><span class="eq-label">Stone-Geary real welfare:</span> <var>I</var><sub>composite</sub> = <span class="math-bar">m</span> + (<var>I</var> − <span class="math-bar">m</span>) / (<var>P</var><sub>P</sub><sup>β<sub>P</sub></sup> · (<var>w</var><sub>H</sub> / <var>w</var><sub>H0</sub>)<sup>β<sub>H</sub></sup>)</div>
             </div>
             <p style="margin:0.6rem 0 0;">
               Full derivations and logged assumptions (<code>A-016</code>–<code>A-020</code>):
@@ -722,9 +722,9 @@
               calibrated via <span class="gloss" data-term="Gompertz Mortality Law">Gompertz mortality</span> bisection to UN WPP 2024 period life expectancies.
             </p>
             <div class="eq-box">
-              U_g(t) = U_g(t−1)(1 − γ) + max(0, E_g(t−1) − D_g*(t)) − A_g(t) &nbsp;|&nbsp;
-              RealDebt(t) = NomPrincipal(t) / P_M_nom(t) &nbsp;|&nbsp;
-              Pop(t+5) = Σ Survived + Births·√s₀
+              <div class="eq-line"><span class="eq-label">Reallocation friction:</span> <var>U</var><sub>g</sub>(<var>t</var>) = <var>U</var><sub>g</sub>(<var>t</var> − 1)(1 − γ) + max(0, <var>E</var><sub>g</sub>(<var>t</var> − 1) − <var>D</var><sub>g</sub><sup>*</sup>(<var>t</var>)) − <var>A</var><sub>g</sub>(<var>t</var>)</div>
+              <div class="eq-line"><span class="eq-label">Fisher real debt:</span> RealDebt(<var>t</var>) = NomPrincipal(<var>t</var>) / <var>P</var><sub>M,nom</sub>(<var>t</var>)</div>
+              <div class="eq-line"><span class="eq-label">Leslie cohort balance:</span> Pop(<var>t</var> + 5) = Σ Survived + Births · √<var>s</var><sub>0</sub></div>
             </div>
             <p style="margin:0.6rem 0 0;">
               Full derivations and logged assumptions (<code>A-021</code>–<code>A-025</code>):
@@ -938,9 +938,9 @@
               nations against a Mercantilist Cartel, while treaty-backed <strong>Open Commodity Diffusion</strong> <code>(84, 84)</code> remains Pareto-optimal.
             </p>
             <div class="eq-box">
-              SPE Check: E_i(s*) ≥ E_i(s′) ∀ Period 1 &amp; 2 branches &nbsp;|&nbsp;
-              Capture Tipping: ρ_race ≈ 0.59 (0.60 on grid) vs. Never (Velocity Equity) &nbsp;|&nbsp;
-              Blocs: 1.8B + 1.9B + 4.5B = 8.2B
+              <div class="eq-line"><span class="eq-label">SPE optimality:</span> <var>E</var><sub>i</sub>(<var>s</var><sup>*</sup>) ≥ <var>E</var><sub>i</sub>(<var>s</var>′) &nbsp;∀ Period 1 &amp; 2 branches</div>
+              <div class="eq-line"><span class="eq-label">Capture tipping:</span> ρ<sub>race</sub> ≈ 0.59 (0.60 on grid) vs. None under Velocity Equity</div>
+              <div class="eq-line"><span class="eq-label">3-Bloc conservation:</span> 1.8B + 1.9B + 4.5B = 8.2B humans</div>
             </div>
             <p style="margin:0.6rem 0 0;">
               Full proofs and logged assumptions (<code>A-026</code>–<code>A-030</code>):
@@ -1156,7 +1156,7 @@
   </div>
 
   <!-- Auto-synced data bundle (works offline via file:// and online via GitHub Pages) -->
-  <script src="data/research_data.js?v=8"></script>
-  <script src="app.js?v=8"></script>
+  <script src="data/research_data.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

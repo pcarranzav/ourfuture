@@ -1069,15 +1069,49 @@ details.deep-dive[open] summary::after {
 }
 
 .eq-box {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.65;
   background: var(--surface-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 0.7rem 0.9rem;
-  margin: 0.65rem 0;
+  padding: 0.85rem 1.1rem;
+  margin: 0.7rem 0;
   overflow-x: auto;
   color: var(--ink);
+}
+
+.eq-box .eq-line {
+  white-space: nowrap;
+}
+
+.eq-box var {
+  font-style: italic;
+}
+
+.eq-box sub,
+.eq-box sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+
+.eq-box .eq-label {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-right: 0.4rem;
+}
+
+.math-bar {
+  display: inline-block;
+  border-top: 1.25px solid currentColor;
+  line-height: 0.95;
+  padding-top: 1px;
+  font-style: italic;
 }
 
 /* SVG Visualizations */
