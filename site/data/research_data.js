@@ -3,7 +3,7 @@ window.OURFUTURE_DATA = {
   "meta": {
     "project": "ourfuture",
     "repo_url": "https://github.com/pcarranzav/ourfuture",
-    "built_at_utc": "2026-12-31 14:46 UTC",
+    "built_at_utc": "2026-12-31 16:40 UTC",
     "modules": [
       {
         "id": "module1",
@@ -25246,7 +25246,7 @@ window.OURFUTURE_DATA = {
       {
         "term": "OECD",
         "expansion": "Organisation for Economic Co-operation and Development",
-        "meaning": "Developed economies \u2014 the 38 mostly high-income member countries used as our benchmark for developed-world wages, energy use, and housing standards."
+        "meaning": "Developed economies: the 38 mostly high-income member countries used as our benchmark for developed-world wages, energy use, and housing standards."
       },
       {
         "term": "OpEx",
@@ -25377,7 +25377,7 @@ window.OURFUTURE_DATA = {
       },
       {
         "term": "Comparative vs. Absolute Advantage",
-        "meaning": "Even if Artificial Intelligence (AI) and robots outperform humans at every task (absolute advantage), humans retain comparative advantage in their *least-disadvantaged* tasks whenever compute/robots are scarce\u2014though Ricardian trade theory does **not** guarantee that the market-clearing human wage stays above subsistence."
+        "meaning": "Even if Artificial Intelligence (AI) and robots outperform humans at every task (absolute advantage), humans retain comparative advantage in their *least-disadvantaged* tasks whenever compute/robots are scarce, though Ricardian trade theory does **not** guarantee that the market-clearing human wage stays above subsistence."
       },
       {
         "term": "Elasticity of Substitution ($\\sigma$)",

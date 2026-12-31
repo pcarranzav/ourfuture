@@ -6,11 +6,11 @@
 
 This open research project explores how Artificial Superintelligence (ASI), robotics, and energy breakthroughs could reshape prices, wages, capital concentration, demographics, social contracts, and international power across both developed (Organisation for Economic Co-operation and Development (OECD)) and developing economies over the next **20–30 years** (transition + early post-singularity) and beyond (**50–100+ years**).
 
-> **Scope & Boundaries:** This baseline models an **Earth-only economy** with broadly controllable ASI and non-nuclear interstate competition so we can isolate physical, macroeconomic, demographic, and institutional game-theoretic dynamics. Alignment failure (`p(doom)`) and kinetic superpower war are real exogenous tail risks outside the baseline—and on the upside, a likely future **space economy** (orbital solar/compute, off-world minerals, and habitats) would relax Earth's thermal, mineral, and eventually land limits.
+> **Scope & Boundaries:** This baseline models an **Earth-only economy** with broadly controllable ASI and non-nuclear interstate competition so we can isolate physical, macroeconomic, demographic, and institutional game-theoretic dynamics. Alignment failure (`p(doom)`) and kinetic superpower war are real exogenous tail risks outside the baseline. On the upside, a likely future **space economy** (orbital solar/compute, off-world minerals, and habitats) would relax Earth's thermal, mineral, and eventually land limits.
 
-- **Interactive Research Website (Living Atlas):** Explore all four live modules—animated economy flows, global OECD & Developing material baskets, waste-heat gauge, robot cohort buildout, substitutability $\sigma = \infty$, live Lorenz curve & redistribution sandbox, two-wave transition curves, Fisher mortgage debt-deflation, 2101 Leslie demographics, interactive 2D social-contract phase diagram, state-capture tipping cliff, and 3-bloc geopolitics—in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
+- **Interactive Research Website (Living Atlas):** Explore all four live modules (animated economy flows, global OECD & Developing material baskets, waste-heat gauge, robot cohort buildout, substitutability $\sigma = \infty$, live Lorenz curve & redistribution sandbox, two-wave transition curves, Fisher mortgage debt-deflation, 2101 Leslie demographics, interactive 2D social-contract phase diagram, state-capture tipping cliff, and 3-bloc geopolitics) in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
 - **Synthesis & Epilogue:** Six 10-year levers for the 2026–2036 window and reflections on human purpose beyond raw numbers in [docs/synthesis-and-epilogue.md](docs/synthesis-and-epilogue.md).
-- **Decisions & Assumptions Log:** Every modeling assumption and structural choice is tracked openly—with explicit `Human` / `Agent` / `Joint` attribution—in [docs/decisions-and-assumptions.md](docs/decisions-and-assumptions.md).
+- **Decisions & Assumptions Log:** Every modeling assumption and structural choice is tracked openly (with explicit `Human` / `Agent` / `Joint` attribution) in [docs/decisions-and-assumptions.md](docs/decisions-and-assumptions.md).
 - **Glossary:** Plain-language definitions of all acronyms and physics/economics/game-theory terms live in [docs/glossary.md](docs/glossary.md).
 
 ---
@@ -19,10 +19,10 @@ This open research project explores how Artificial Superintelligence (ASI), robo
 
 | Module | Topic | Status | Key Output |
 |---|---|---|---|
-| **Module 1** | **Physical Cost Floors ("Speed of Light" Ceilings)** — Energy & 24/7 Battery Energy Storage System (BESS) firming, Terawatts Electric (TW_e) waste heat & Photovoltaic (PV) albedo, compute, robotics cohort buildout & minerals, food photosynthesis vs. Direct Air Capture (DAC) fermentation, coastal Seawater Reverse Osmosis (SWRO) freshwater, shelter (OECD & Developing) vs. positional land | **Complete (v1.2)** | [Module 1 Report](docs/module1-physical-floors.md), [summary.json](results/module1/summary.json) |
-| **Module 2** | **Macroeconomic Production, Prices & Capital Concentration** — Nested Constant Elasticity of Substitution (CES) production (near-perfect ASI substitutability baseline + $\sigma = \infty$ limit), Application Programming Interface (API)-Markup vs. Vertical Buyout across Singleton / Oligopoly / Commoditized Artificial Intelligence (AI), deflation of necessities vs. inflation of positional goods, "chess economy", OECD vs. Developing macro asymmetry | **Complete (v1.2)** | [Module 2 Report](docs/module2-macro-distribution.md), [summary.json](results/module2/summary.json) |
-| **Module 3** | **Transition Dynamics & Demographics (2026–2101)** — 10–21 yr cognitive-vs.-physical unemployment waves, payroll-tax fiscal scissors vs. capital-tax modernization, Fisher mortgage debt-deflation across Consumer Price Index (CPI) / Nominal Gross Domestic Product (NGDP) / Fixed Money, exact 21-cohort Leslie global demographics to 2101 | **Complete (v1.0)** | [Module 3 Report](docs/module3-transition-demographics.md), [summary.json](results/module3/summary.json) |
-| **Module 4** | **Game Theory, Social Contracts & Geopolitics** — Two-period Selectorate bargaining Subgame-Perfect Equilibrium (SPE) phase diagrams (Universal Basic Equity (UBE) vs. Universal Basic Income (UBI) vs. Bread-and-Circuses vs. Coercion), Frontier AI Lab vs. Host State capture under race pressure, 3-bloc global diffusion & 2-superpower export-control game | **Complete (v1.0)** | [Module 4 Report](docs/module4-game-theory-geopolitics.md), [summary.json](results/module4/summary.json) |
+| **Module 1** | **Physical Cost Floors ("Speed of Light" Ceilings):** Energy & 24/7 Battery Energy Storage System (BESS) firming, Terawatts Electric (TW_e) waste heat & Photovoltaic (PV) albedo, compute, robotics cohort buildout & minerals, food photosynthesis vs. Direct Air Capture (DAC) fermentation, coastal Seawater Reverse Osmosis (SWRO) freshwater, shelter (OECD & Developing) vs. positional land | **Complete (v1.2)** | [Module 1 Report](docs/module1-physical-floors.md), [summary.json](results/module1/summary.json) |
+| **Module 2** | **Macroeconomic Production, Prices & Capital Concentration:** Nested Constant Elasticity of Substitution (CES) production (near-perfect ASI substitutability baseline + $\sigma = \infty$ limit), Application Programming Interface (API)-Markup vs. Vertical Buyout across Singleton / Oligopoly / Commoditized Artificial Intelligence (AI), deflation of necessities vs. inflation of positional goods, "chess economy", OECD vs. Developing macro asymmetry | **Complete (v1.2)** | [Module 2 Report](docs/module2-macro-distribution.md), [summary.json](results/module2/summary.json) |
+| **Module 3** | **Transition Dynamics & Demographics (2026–2101):** 10–21 yr cognitive-vs.-physical unemployment waves, payroll-tax fiscal scissors vs. capital-tax modernization, Fisher mortgage debt-deflation across Consumer Price Index (CPI) / Nominal Gross Domestic Product (NGDP) / Fixed Money, exact 21-cohort Leslie global demographics to 2101 | **Complete (v1.0)** | [Module 3 Report](docs/module3-transition-demographics.md), [summary.json](results/module3/summary.json) |
+| **Module 4** | **Game Theory, Social Contracts & Geopolitics:** Two-period Selectorate bargaining Subgame-Perfect Equilibrium (SPE) phase diagrams (Universal Basic Equity (UBE) vs. Universal Basic Income (UBI) vs. Bread-and-Circuses vs. Coercion), Frontier AI Lab vs. Host State capture under race pressure, 3-bloc global diffusion & 2-superpower export-control game | **Complete (v1.0)** | [Module 4 Report](docs/module4-game-theory-geopolitics.md), [summary.json](results/module4/summary.json) |
 
 ---
 
@@ -43,7 +43,7 @@ Read the full analysis in [docs/module1-physical-floors.md](docs/module1-physica
 
 ---
 
-## Snapshot of Module 2 Findings (v1.2 — Near-Perfect ASI Baseline, $\sigma_c = 5.0, \sigma_p = 3.5$)
+## Snapshot of Module 2 Findings (v1.2: Near-Perfect ASI Baseline, $\sigma_c = 5.0, \sigma_p = 3.5$)
 
 | Metric (`Abundant Solar`; market regime noted) | OECD (Developed) | Developing (Global South) |
 |---|---:|---:|
@@ -59,7 +59,7 @@ Read the full analysis in [docs/module2-macro-distribution.md](docs/module2-macr
 
 ---
 
-## Snapshot of Module 3 Findings (v1.0 — Transition Dynamics & 2101 Demographics)
+## Snapshot of Module 3 Findings (v1.0: Transition Dynamics & 2101 Demographics)
 
 | Dimension (`Baseline_Messy_Middle` / 2101 Attractors) | OECD (Developed) | Developing / Global |
 |---|---:|---:|
@@ -75,7 +75,7 @@ Read the full analysis in [docs/module3-transition-demographics.md](docs/module3
 
 ---
 
-## Snapshot of Module 4 Findings (v1.0 — Game Theory, Social Contracts & Geopolitics)
+## Snapshot of Module 4 Findings (v1.0: Game Theory, Social Contracts & Geopolitics)
 
 | Strategic Pillar | Key Equilibrium Result |
 |---|---|

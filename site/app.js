@@ -339,7 +339,7 @@
         const total = d.local_subsistence_basket_usd_month;
         const drop = Math.round((1 - total / base) * 100);
         const notes = {
-          Baseline_2026: `<strong>Developing Subsistence (${fmtUSD(total)}/mo):</strong> Local construction labor ($200/m²) is already inexpensive today, so basic 20 m²/person shelter, local staples (${fmtUSD(d.food_usd_per_person_day, 2)}/day), 80 kWh/mo, and 100 L/day cost 78% less than OECD—despite higher ${(d.wacc * 100).toFixed(0)}% WACC financing.`,
+          Baseline_2026: `<strong>Developing Subsistence (${fmtUSD(total)}/mo):</strong> Local construction labor ($200/m²) is already inexpensive today, so basic 20 m²/person shelter, local staples (${fmtUSD(d.food_usd_per_person_day, 2)}/day), 80 kWh/mo, and 100 L/day cost 78% less than OECD, even with higher ${(d.wacc * 100).toFixed(0)}% WACC financing.`,
           Constrained_Transition: `<strong>Smaller Early Drop (${fmtUSD(total)}/mo, −${drop}%):</strong> Because local trades are already $200/m², early $2.79/hr robots yield a much smaller −${drop}% dip than OECD's −41%; gains come mainly from cheaper grid power (${fmtUSD(d.energy_usd_per_kwh, 3)}/kWh), bio-improved crops, and slightly lower financing (${(d.wacc * 100).toFixed(0)}% WACC).`,
           Abundant_Solar_No_Fusion: `<strong>Sunbelt Solar &amp; Prefab (${fmtUSD(total)}/mo, −${drop}%):</strong> Cheap sunbelt solar+BESS (${fmtUSD(d.energy_usd_per_kwh, 3)}/kWh firm, ${fmtUSD(d.flex_energy_usd_per_kwh, 3)}/kWh co-located), automated crops (${fmtUSD(d.food_usd_per_person_day, 2)}/day), and $44k prefab homes cut subsistence nearly 40%.`,
           Fusion_Post_Scarcity: `<strong>Post-Scarcity Floor (${fmtUSD(total)}/mo, −${drop}%):</strong> Abundant clean power (${fmtUSD(d.energy_usd_per_kwh, 3)}/kWh), automated materials, and ${(d.wacc * 100).toFixed(0)}% WACC compress basic subsistence to ~${fmtUSD(total)}/person/mo.`,
@@ -365,10 +365,10 @@
       const total = d.upgraded_oecd_standard_basket_usd_month;
       const drop = Math.round((1 - total / base) * 100);
       const notes = {
-        Baseline_2026: `<strong>Upgrading to OECD Living Today (${fmtUSD(total)}/mo):</strong> Building a modern insulated 40 m²/person home ($97k upfront) with 300 kWh/mo and 200 L/day in a developing country costs ${fmtUSD(total)}/mo—42% below OECD thanks to lower labor/land ($8k), yet still 2.7× local subsistence due to ${(d.wacc * 100).toFixed(0)}% WACC.`,
+        Baseline_2026: `<strong>Upgrading to OECD Living Today (${fmtUSD(total)}/mo):</strong> Building a modern insulated 40 m²/person home ($97k upfront) with 300 kWh/mo and 200 L/day in a developing country costs ${fmtUSD(total)}/mo (42% below OECD thanks to lower labor and $8k land, yet still 2.7× local subsistence due to ${(d.wacc * 100).toFixed(0)}% WACC).`,
         Constrained_Transition: `<strong>Transition Upgrade Path (${fmtUSD(total)}/mo, −${drop}%):</strong> Cheaper energy (${fmtUSD(d.energy_usd_per_kwh, 3)}/kWh), prefab materials, and easing WACC (${(d.wacc * 100).toFixed(0)}%) narrow the gap to modern living standards.`,
-        Abundant_Solar_No_Fusion: `<strong>Global Material Convergence (${fmtUSD(total)}/mo, −${drop}%):</strong> An OECD-standard life in a developing country (${fmtUSD(total)}/mo) converges right alongside OECD (${fmtUSD(o.basic_basket_per_person_usd_month)}/mo)—cheaper abundant land ($8k vs. $25k) offsets the +2% developing WACC risk premium.`,
-        Fusion_Post_Scarcity: `<strong>OECD-Standard Physical Inputs at Today's Subsistence Price (${fmtUSD(total)}/mo, −${drop}%):</strong> Assuming capital-goods diffusion, the core 40 m²/person, 300 kWh/mo physical input floor in a developing country drops to <strong>${fmtUSD(total)}/mo</strong>—virtually identical to today's ${fmtUSD(devByName.Baseline_2026.local_subsistence_basket_usd_month)}/mo local subsistence cost.`,
+        Abundant_Solar_No_Fusion: `<strong>Global Material Convergence (${fmtUSD(total)}/mo, −${drop}%):</strong> An OECD-standard physical floor in a developing country (${fmtUSD(total)}/mo) converges right alongside OECD (${fmtUSD(o.basic_basket_per_person_usd_month)}/mo), because cheaper abundant land ($8k vs. $25k) offsets the +2% developing WACC risk premium.`,
+        Fusion_Post_Scarcity: `<strong>OECD-Standard Physical Inputs at Today's Subsistence Price (${fmtUSD(total)}/mo, −${drop}%):</strong> Assuming capital-goods diffusion, the core 40 m²/person, 300 kWh/mo physical input floor in a developing country drops to <strong>${fmtUSD(total)}/mo</strong>, virtually matching today's ${fmtUSD(devByName.Baseline_2026.local_subsistence_basket_usd_month)}/mo local subsistence cost.`,
       };
       return {
         trackName: "Developing → OECD Std.",
@@ -562,7 +562,7 @@
 
       $("#heat-callout").innerHTML =
         deltaT >= 1.0
-          ? `<strong>Wall Breached (+${deltaT.toFixed(2)}°C):</strong> Under ${spec.name}, <strong>${twE.toFixed(0)} TW_e</strong> injects ${twTh.toFixed(0)} TW_th into Earth's climate—pushing extreme compute &amp; industry off-world.`
+          ? `<strong>Wall Breached (+${deltaT.toFixed(2)}°C):</strong> Under ${spec.name}, <strong>${twE.toFixed(0)} TW_e</strong> injects ${twTh.toFixed(0)} TW_th into Earth's climate, pushing extreme compute &amp; industry off-world.`
           : `<strong>Within Earth Budget (+${deltaT.toFixed(2)}°C):</strong> Under ${spec.name}, Earth can absorb up to <strong>${spec.ceiling.toFixed(0)} TW_e</strong> before direct heat alone adds +1.0°C (regional continental warming binds earlier).`;
     }
 
@@ -631,7 +631,7 @@
       const rSolar = M1.robot_regimes.find((r) => r.name.includes("Solar")) || M1.robot_regimes[2];
       $("#labor-callout").innerHTML =
         tab === "cog"
-          ? `<strong>Raw marginal tokens (before reliability &amp; R&amp;D markups):</strong> Marginal inference is already <strong>${fmtUSD(c0.usd_per_human_cog_hour, 3)}/hr</strong> (${cUsRatio}× cheaper than US wages; ${cGlobRatio}× cheaper than global median)—and ${(c0.hardware_share_pct ?? 96.9).toFixed(1)}% of that cost is chip depreciation, not electricity.`
+          ? `<strong>Raw marginal tokens (before reliability &amp; R&amp;D markups):</strong> Marginal inference is already <strong>${fmtUSD(c0.usd_per_human_cog_hour, 3)}/hr</strong> (${cUsRatio}× cheaper than US wages; ${cGlobRatio}× cheaper than global median), and ${(c0.hardware_share_pct ?? 96.9).toFixed(1)}% of that cost is chip depreciation, not electricity.`
           : `<strong>Physical convergence:</strong> A ~60 kg robot has a raw material BOM floor of <strong>$1,050</strong>. At automotive scale it hits <strong>${fmtUSD(rSolar.usd_per_human_equiv_hr, 2)}–${fmtUSD(rScale.usd_per_human_equiv_hr, 2)}/hr</strong>, undercutting OECD wages first and developing-world wages ($2–$5/hr) years later.`;
     }
 
@@ -823,7 +823,7 @@
       $("#shelter-callout").innerHTML =
         sMode === "2026"
           ? `<strong>2026 Baseline:</strong> Construction labor dominates OECD rural housing ($${Math.round(oecdR26.labor_soft_usd / 1000)}k of $${Math.round(oecdR26.total_upfront_usd / 1000)}k), whereas Developing Rural homes already cost ~$${Math.round(devR26.total_upfront_usd / 1000)}k locally and Global Prime Urban cores are ${prime26.positional_land_share_pct.toFixed(0)}% land.`
-          : `<strong>Robotic Abundance:</strong> Autonomous prefab cuts OECD Rural homes by <strong>${ruralUpfrontDrop}% upfront</strong> ($${Math.round(oecdR26.total_upfront_usd / 1000)}k → $${Math.round(oecdRRob.total_upfront_usd / 1000)}k, −${ruralMonthlyDrop}% monthly) and Developing Rural by <strong>${devUpfrontDrop}% upfront</strong> ($${Math.round(devR26.total_upfront_usd / 1000)}k → $${Math.round(devRRob.total_upfront_usd / 1000)}k, −${devMonthlyDrop}% monthly)—yet Global Prime Urban stays <strong>${primeRob.positional_land_share_pct.toFixed(1)}% irreducible positional land</strong> ($${(primeRob.total_upfront_usd / 1e6).toFixed(2)}M).`;
+          : `<strong>Robotic Abundance:</strong> Autonomous prefab cuts OECD Rural homes by <strong>${ruralUpfrontDrop}% upfront</strong> ($${Math.round(oecdR26.total_upfront_usd / 1000)}k → $${Math.round(oecdRRob.total_upfront_usd / 1000)}k, −${ruralMonthlyDrop}% monthly) and Developing Rural by <strong>${devUpfrontDrop}% upfront</strong> ($${Math.round(devR26.total_upfront_usd / 1000)}k → $${Math.round(devRRob.total_upfront_usd / 1000)}k, −${devMonthlyDrop}% monthly), yet Global Prime Urban stays <strong>${primeRob.positional_land_share_pct.toFixed(1)}% irreducible positional land</strong> ($${(primeRob.total_upfront_usd / 1e6).toFixed(2)}M).`;
     }
 
     $("#shelter-regime-pills").querySelectorAll("button").forEach((b) =>
@@ -926,7 +926,7 @@
         flowCallout.innerHTML =
           fReg === "Baseline_2026"
             ? `<strong>2026 Baseline (1.00×):</strong> Human cognitive and physical labor capture <strong>${(row.share_human_labor_total * 100).toFixed(1)}%</strong> of ${fEcon} Material income today. Toggle to <em>Transition</em>, <em>Abundant Solar</em>, or <em>Fusion</em> above to watch real economic output expand.`
-            : `<strong>Positive-Sum Growth (Not Zero-Sum):</strong> Under <em>${regName}</em>, real ${fEcon} Material output grows to <strong>${row.real_output_y_m.toFixed(2)}×</strong> its 2026 size—so even as human labor's percentage slice shrinks to <strong>${(row.share_human_labor_total * 100).toFixed(1)}%</strong>, there is vastly more reproducible wealth to go around (while fixed prime land stays 1× in supply and gets bid up to <strong>${tsMatch ? tsMatch.positional_price_index_vs_material.toFixed(1) + "×" : "higher"}</strong>).`;
+            : `<strong>Positive-Sum Growth (Not Zero-Sum):</strong> Under <em>${regName}</em>, real ${fEcon} Material output grows to <strong>${row.real_output_y_m.toFixed(2)}×</strong> its 2026 size. Even as human labor's percentage slice shrinks to <strong>${(row.share_human_labor_total * 100).toFixed(1)}%</strong>, there is far more reproducible wealth to go around (while fixed prime land stays 1× in supply and gets bid up to <strong>${tsMatch ? tsMatch.positional_price_index_vs_material.toFixed(1) + "×" : "higher"}</strong>).`;
       }
     }
 
@@ -1057,9 +1057,9 @@
       const notes = {
         Commoditized_Multipolar: `<strong>Rent-Shifting at ${sigTag} (No Lab Buyout):</strong> Open-weight competition holds AI lab capture to ${sFront.toFixed(1)}% and prevents any single lab from buying out the economy. Instead, <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance sends <strong>${sLand.toFixed(1)}%</strong> of Material income to broad fixed-land owners (human Material labor: ${sLab < 2 ? sLab.toFixed(2) : sLab.toFixed(1)}%, Top 1%: ${top1Lf.toFixed(1)}%).`,
         Oligopoly_Frontier_Labs: `<strong>API-Only Oligopoly (${sigTag}):</strong> 3–5 labs extract <strong>${sFront.toFixed(1)}%</strong> via 2.5× API markups, slowing output to ${r.real_output_y_m.toFixed(2)}× while external landowners still capture ${sLand.toFixed(1)}%.`,
-        Oligopoly_Vertical_Conglomerates: `<strong>Vertical Oligopoly (${sigTag}):</strong> Deploying ASI internally near marginal cost restores output to <strong>${r.real_output_y_m.toFixed(2)}×</strong> while conglomerates absorb ${capAbs}% of productive capital and ${landAbs}% of land (<strong>${sFront.toFixed(1)}%</strong> capture, Top 1%: <strong>${top1Lf.toFixed(1)}%</strong>)—yet rival competition caps full takeover.`,
+        Oligopoly_Vertical_Conglomerates: `<strong>Vertical Oligopoly (${sigTag}):</strong> Deploying ASI internally near marginal cost restores output to <strong>${r.real_output_y_m.toFixed(2)}×</strong> while conglomerates absorb ${capAbs}% of productive capital and ${landAbs}% of land (<strong>${sFront.toFixed(1)}%</strong> capture, Top 1%: <strong>${top1Lf.toFixed(1)}%</strong>), though rival competition caps full takeover.`,
         Singleton_Monopoly: `<strong>API-Only Singleton (${sigTag}, Deadweight Loss):</strong> Charging a flat 10× API markup extracts ${sFront.toFixed(1)}% of income while choking off <strong>${chokePct}%</strong> of ${econ} abundance (${r.real_output_y_m.toFixed(2)}×, human labor: ${sLab < 2 ? sLab.toFixed(2) : sLab.toFixed(1)}%).`,
-        Singleton_Vertical_Buyout: `<strong>"Eats the Economy" Buyout Singleton (${sigTag}):</strong> Deploying ASI internally at ${r.mu_c}× eliminates flat-markup deadweight loss (restoring <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance!) while outcompeting incumbents to absorb ${capAbs}% of capital and ${landAbs}% of land—capturing <strong>${sFront.toFixed(1)}% of Material income</strong>, pushing Top 1% share to <strong>${top1Lf.toFixed(1)}%</strong> and Laissez-Faire Gini to <strong>${giniLf.toFixed(2)}</strong> (UBE: ${giniUbe.toFixed(2)}).`,
+        Singleton_Vertical_Buyout: `<strong>"Eats the Economy" Buyout Singleton (${sigTag}):</strong> Deploying ASI internally at ${r.mu_c}× eliminates flat-markup deadweight loss (restoring <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance) while outcompeting incumbents to absorb ${capAbs}% of capital and ${landAbs}% of land. That captures <strong>${sFront.toFixed(1)}% of Material income</strong>, pushing Top 1% share to <strong>${top1Lf.toFixed(1)}%</strong> and Laissez-Faire Gini to <strong>${giniLf.toFixed(2)}</strong> (UBE: ${giniUbe.toFixed(2)}).`,
       };
       $("#mkt-callout").innerHTML = notes[mkt];
     }
@@ -1123,7 +1123,7 @@
 
     const scCallout = $("#scissors-callout");
     if (scCallout && oecd.length >= 4 && dev.length >= 4) {
-      scCallout.innerHTML = `<strong>Positional Inflation:</strong> As material abundance expands ${oecd[2].y_m_material_output.toFixed(0)}×–${oecd[3].y_m_material_output.toFixed(0)}×, fixed prime real estate &amp; status assets get bid up <strong>${oecd[2].positional_price_index_vs_material.toFixed(1)}×–${oecd[3].positional_price_index_vs_material.toFixed(1)}×</strong> in OECD economies (${dev[2].positional_price_index_vs_material.toFixed(1)}×–${dev[3].positional_price_index_vs_material.toFixed(1)}× in Developing)—splitting wealth into two divergent worlds.`;
+      scCallout.innerHTML = `<strong>Positional Inflation:</strong> As material abundance expands ${oecd[2].y_m_material_output.toFixed(0)}×–${oecd[3].y_m_material_output.toFixed(0)}×, fixed prime real estate &amp; status assets get bid up <strong>${oecd[2].positional_price_index_vs_material.toFixed(1)}×–${oecd[3].positional_price_index_vs_material.toFixed(1)}×</strong> in OECD economies (${dev[2].positional_price_index_vs_material.toFixed(1)}×–${dev[3].positional_price_index_vs_material.toFixed(1)}× in Developing), splitting wealth into two divergent worlds.`;
     }
 
     // Interactive Chess Economy Slider
@@ -1143,7 +1143,7 @@
       $("#chess-callout").innerHTML =
         r.beta_h <= 0.04
           ? `<strong>Patronage Risk:</strong> If synthetic companions &amp; entertainment shrink human-only demand to 3%, total human labor falls to just <strong>${(r.total_human_labor_share_gdp * 100).toFixed(1)}% of GDP</strong>.`
-          : `<strong>Endogenous Wage Floor:</strong> At ${(r.beta_h * 100).toFixed(0)}% authenticity demand, ${(r.chess_workforce_share * 100).toFixed(0)}% of ${cEcon} workers shift into exclusively human services at <strong>${fmtUSD(r.w_h_approx_usd_hr, 1)}/hr</strong>—yet positional land prices still outpace wages without equity ownership.`;
+          : `<strong>Endogenous Wage Floor:</strong> At ${(r.beta_h * 100).toFixed(0)}% authenticity demand, ${(r.chess_workforce_share * 100).toFixed(0)}% of ${cEcon} workers shift into exclusively human services at <strong>${fmtUSD(r.w_h_approx_usd_hr, 1)}/hr</strong>, yet positional land prices still outpace wages without equity ownership.`;
     }
 
     $("#chess-econ-pills").querySelectorAll("button").forEach((b) =>
@@ -1298,7 +1298,7 @@
       $("#dist-callout").innerHTML =
         dEcon === "OECD"
           ? `<strong>Material vs. Positional Gap:</strong> Bottom 50% real material power reaches <strong>${cur.oecdBaskets.toFixed(1)}× OECD baskets</strong> (${fmtUSD(cur.b50Mat)}/yr), while positional inflation trims Stone-Geary composite welfare to <strong>${fmtUSD(cur.b50Comp)}/yr</strong>.`
-          : `<strong>Global Divergence Reality:</strong> Even with ${ubePct}% citizen equity and ${taxPct}% rent tax, Developing Bottom 50% reaches <strong>${cur.localBaskets.toFixed(2)}× local subsistence</strong> but only <strong>${cur.oecdBaskets.toFixed(2)}× of an OECD-standard material life</strong>—highlighting why cross-border capital-goods diffusion (Module 4) is decisive.`;
+          : `<strong>Global Divergence Reality:</strong> Even with ${ubePct}% citizen equity and ${taxPct}% rent tax, Developing Bottom 50% reaches <strong>${cur.localBaskets.toFixed(2)}× local subsistence</strong> but only <strong>${cur.oecdBaskets.toFixed(2)}× of an OECD-standard material floor</strong>, highlighting why cross-border capital-goods diffusion (Module 4) is decisive.`;
 
       // Render Lorenz SVG
       const x0 = 44, x1 = 355, y0 = 230, y1 = 18;
@@ -1566,11 +1566,11 @@
       if (dMon === "CPI_2pct_Target") {
         debtNote = `<strong>Stable Material CPI prevents nominal mortgage collapse (0 underwater years), not wealth stratification:</strong> Holding <em>Material</em> CPI at +2%/yr prevents deflationary defaults in ${dEcon} (at the trade-off of higher <em>headline</em> CPI via booming urban rents), yet Prime Urban equity still climbs <strong>${s.prime_equity_2050_multiple.toFixed(1)}×</strong> and Capital wealth <strong>${s.capital_wealth_2050_idx.toFixed(2)}×</strong> by 2050 while a Renting Knowledge Worker's market wage falls to <strong>${s.renting_worker_wage_2050_idx.toFixed(2)}×</strong>.`;
       } else if (s.peak_real_debt_multiplier <= 1.001) {
-        debtNote = `<strong>No Fisher Deflation Shock (${dMon.replace(/_/g, " ")} in ${dEcon}):</strong> Because ${dEcon} real output growth stays below the +5%/yr nominal target, prices drift modestly upward—keeping rural LTV capped at <strong>${s.peak_rural_ltv_pct.toFixed(1)}%</strong> (0 underwater years) while Prime Urban equity still jumps <strong>${s.prime_equity_2050_multiple.toFixed(1)}×</strong>.`;
+        debtNote = `<strong>No Fisher Deflation Shock (${dMon.replace(/_/g, " ")} in ${dEcon}):</strong> Because ${dEcon} real output growth stays below the +5%/yr nominal target, prices drift modestly upward, keeping rural LTV capped at <strong>${s.peak_rural_ltv_pct.toFixed(1)}%</strong> (0 underwater years) while Prime Urban equity still jumps <strong>${s.prime_equity_2050_multiple.toFixed(1)}×</strong>.`;
       } else if (s.rural_underwater_years === 0) {
         debtNote = `<strong>Moderate Real-Debt Rise Without Mortgage Default (${dMon.replace(/_/g, " ")} in ${dEcon}):</strong> Falling nominal prices lift real debt burdens <strong>${s.peak_real_debt_multiplier.toFixed(2)}×</strong>, but because local structure deflation is milder (−32.1% vs. −69.2% in OECD), rural LTV peaks at <strong>${s.peak_rural_ltv_pct.toFixed(1)}%</strong> (0 underwater years).`;
       } else {
-        debtNote = `<strong>Fisher Debt-Deflation Stress Bound (${dMon.replace(/_/g, " ")}):</strong> Holding a rigid 5.5% fixed contract (without refinancing or non-recourse default), falling nominal prices inflate real debt burdens <strong>${s.peak_real_debt_multiplier.toFixed(2)}×</strong> in ${dEcon}, driving abundant-land rural mortgages to <strong>${s.peak_rural_ltv_pct.toFixed(1)}% LTV</strong> (${s.rural_underwater_years} underwater years)—transferring severe credit losses onto mortgage lenders.`;
+        debtNote = `<strong>Fisher Debt-Deflation Stress Bound (${dMon.replace(/_/g, " ")}):</strong> Holding a rigid 5.5% fixed contract (without refinancing or non-recourse default), falling nominal prices inflate real debt burdens <strong>${s.peak_real_debt_multiplier.toFixed(2)}×</strong> in ${dEcon}, driving abundant-land rural mortgages to <strong>${s.peak_rural_ltv_pct.toFixed(1)}% LTV</strong> (${s.rural_underwater_years} underwater years) and transferring severe credit losses onto mortgage lenders.`;
       }
       $("#m3-debt-callout").innerHTML = debtNote;
     }
@@ -1741,9 +1741,9 @@
 
       const notes = {
         Pre_Committed_UBE: `<strong>Constitutional Equity Lock-In:</strong> Institutional commitment (κ = ${kVal.toFixed(2)}) exceeds the elite temptation to renege in Period 2, keeping broad citizen UBE dividends (${cell.p2_transfer_share_pct.toFixed(1)}% GDP, ${matB.toFixed(1)}× ${unitName} / <strong>${compB.toFixed(1)}× Stone-Geary composite</strong> after land inflation) strictly self-enforcing.`,
-        Fragile_Annual_UBI: `<strong>Moderate Commitment Equilibrium:</strong> Democratic norms sustain an annual ${cell.p2_transfer_share_pct.toFixed(1)}% GDP UBI (${matB.toFixed(1)}× ${unitName} / ${compB.toFixed(1)}× composite), but full constitutional equity lock-in is not yet credible—leaving redistribution vulnerable if institutional norms erode.`,
-        Bread_and_Circuses_Patronage: `<strong>Gilded Pacification Beats Coercion:</strong> Because Module 1 makes material comfort cheap relative to post-ASI output, elites find it strictly cheaper to pay ${cell.p2_transfer_share_pct.toFixed(1)}% GDP (${matB.toFixed(1)}× ${unitName} / ${compB.toFixed(1)}× composite) than to pay ${(cVal * 100).toFixed(1)}% GDP for all-in coercion &amp; coup-proofing—delivering material comfort with zero political power.`,
-        Neo_Feudal_Coercion: `<strong>Extreme Coercion Corner (Below 1.0× Floor!):</strong> Only when BOTH institutional constraints collapse (κ = ${kVal.toFixed(2)}) AND all-in policing + coup-proofing falls to ≤ ${maxCoeCsecPct}% of GDP in ${gEcon} (c_sec = ${(cVal * 100).toFixed(1)}%) does coercion beat cheap patronage—pushing citizens to <strong>${matB.toFixed(2)}×</strong> ${unitName}.`,
+        Fragile_Annual_UBI: `<strong>Moderate Commitment Equilibrium:</strong> Democratic norms sustain an annual ${cell.p2_transfer_share_pct.toFixed(1)}% GDP UBI (${matB.toFixed(1)}× ${unitName} / ${compB.toFixed(1)}× composite), but full constitutional equity lock-in is not yet credible, leaving redistribution vulnerable if institutional norms erode.`,
+        Bread_and_Circuses_Patronage: `<strong>Material Pacification Beats Coercion:</strong> Because Module 1 makes material comfort cheap relative to post-ASI output, elites find it strictly cheaper to pay ${cell.p2_transfer_share_pct.toFixed(1)}% GDP (${matB.toFixed(1)}× ${unitName} / ${compB.toFixed(1)}× composite) than to pay ${(cVal * 100).toFixed(1)}% GDP for all-in coercion &amp; coup-proofing, delivering material comfort with zero political power.`,
+        Neo_Feudal_Coercion: `<strong>Extreme Coercion Corner (Below 1.0× Floor):</strong> Only when BOTH institutional constraints collapse (κ = ${kVal.toFixed(2)}) AND all-in policing + coup-proofing falls to ≤ ${maxCoeCsecPct}% of GDP in ${gEcon} (c_sec = ${(cVal * 100).toFixed(1)}%) does coercion beat cheap patronage, pushing citizens to <strong>${matB.toFixed(2)}×</strong> ${unitName}.`,
         Period1_Disruptive_Conflict: `<strong>Pre-Emptive Resistance Wedge:</strong> Anticipating cheap Period-2 coercion under weak institutions, rational citizens reject low Period-1 offers before their pre-automation leverage vanishes.`,
       };
       $("#m4-spe-callout").innerHTML = notes[cell.regime] || "";
@@ -1833,9 +1833,9 @@
         <path d="${mkLine(activeC, "lab_payoff")}" fill="none" stroke="var(--indigo)" stroke-width="2.1"/>
         <circle cx="${mx(pt.rho_race)}" cy="${my(pt.state_payoff)}" r="5" fill="${isCoop ? "var(--teal)" : "var(--coral)"}" stroke="#ffffff" stroke-width="1.5"/>
         <circle cx="${mx(pt.rho_race)}" cy="${my(pt.lab_payoff)}" r="4.2" fill="var(--indigo)"/>
-        <text x="48" y="170" class="svg-label" fill="var(--teal)">-- State (Vel. Eq.)</text>
-        <text x="194" y="170" class="svg-label" fill="var(--coral)">— State (Base)</text>
-        <text x="322" y="170" class="svg-label" fill="var(--indigo)">— Frontier Lab</text>
+        <line x1="48" y1="166" x2="62" y2="166" stroke="var(--teal)" stroke-width="2.2" stroke-dasharray="4 2"/><text x="67" y="170" class="svg-label" fill="var(--teal)">State (Vel. Eq.)</text>
+        <line x1="194" y1="166" x2="208" y2="166" stroke="var(--coral)" stroke-width="2.2"/><text x="213" y="170" class="svg-label" fill="var(--coral)">State (Base)</text>
+        <line x1="322" y1="166" x2="336" y2="166" stroke="var(--indigo)" stroke-width="2.2"/><text x="341" y="170" class="svg-label" fill="var(--indigo)">Frontier Lab</text>
       `;
 
       $("#m4-cap-callout").innerHTML = isCoop
@@ -1898,8 +1898,8 @@
 
       const resRichVal = resRichRow ? resRichRow.oecd_standard_baskets_per_cap.toFixed(1) : "4.5";
       const geoNotes = {
-        Open_Commodity_Diffusion: `<strong>Pareto-Optimal Global Abundance:</strong> Open-weight AI + competitive robotic exports lift all ${(blocPopMap.Labor_Abundant_Developing || 4.5).toFixed(1)}B residents of Labor-Abundant nations to <strong>${reg.labor_abundant_oecd_baskets.toFixed(2)}× OECD baskets (${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence)</strong>—proving non-compute nations can fund UBI/UBE domestically via solar + imported robots.`,
-        Bipolar_Tech_Bloc_Competition: `<strong>Unique Non-Cooperative Nash Equilibrium:</strong> Rival superpowers bid down robotics prices and subsidize infrastructure to win non-aligned allies—making <strong>Resource-Rich States (${resRichVal}× OECD baskets)</strong> the biggest relative winner while cushioning Labor-Abundant nations to <strong>${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence</strong>.`,
+        Open_Commodity_Diffusion: `<strong>Pareto-Optimal Global Abundance:</strong> Open-weight AI + competitive robotic exports lift all ${(blocPopMap.Labor_Abundant_Developing || 4.5).toFixed(1)}B residents of Labor-Abundant nations to <strong>${reg.labor_abundant_oecd_baskets.toFixed(2)}× OECD baskets (${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence)</strong>, showing non-compute nations can fund UBI/UBE domestically via solar + imported robots.`,
+        Bipolar_Tech_Bloc_Competition: `<strong>Unique Non-Cooperative Nash Equilibrium:</strong> Rival superpowers bid down robotics prices and subsidize infrastructure to win non-aligned allies, making <strong>Resource-Rich States (${resRichVal}× OECD baskets)</strong> the biggest relative winner while cushioning Labor-Abundant nations to <strong>${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence</strong>.`,
         Mercantilist_Export_Controls: `<strong>The Global Bifurcation Trap:</strong> Compute/robotics export cartels provoke Resource-Rich mineral retaliation (+35% Frontier buildout cost) while crushing Labor-Abundant Developing economies to <strong>${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence</strong> (instability <strong>${reg.labor_abundant_instability.toFixed(2)}</strong>, gap <strong>${reg.frontier_to_labor_welfare_ratio.toFixed(1)}×</strong>).`,
       };
       $("#m4-geo-callout").innerHTML = geoNotes[geoReg] || escapeHtml(reg.description);
@@ -1922,7 +1922,7 @@
     // Glossary lookup map (both acronyms and concepts)
     const glossMap = new Map();
     DATA.glossary.acronyms.forEach((a) => {
-      glossMap.set(a.term.toLowerCase(), { title: `${a.term} — ${a.expansion}`, body: a.meaning });
+      glossMap.set(a.term.toLowerCase(), { title: `${a.term}: ${a.expansion}`, body: a.meaning });
     });
     DATA.glossary.concepts.forEach((c) => {
       const cleanTitle = stripMdPlain(c.term);
