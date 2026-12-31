@@ -155,21 +155,23 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: 999px;
   padding: 0.12rem 0.5rem;
+  white-space: nowrap;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 0.25rem;
-  flex-wrap: wrap;
+  gap: 0.2rem;
+  flex-wrap: nowrap;
 }
 
 .nav-pill {
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--ink-muted);
-  padding: 0.35rem 0.7rem;
+  padding: 0.35rem 0.64rem;
   border-radius: 999px;
+  white-space: nowrap;
   transition: background 0.18s ease, color 0.18s ease;
 }
 
@@ -200,6 +202,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  white-space: nowrap;
   transition: border-color 0.18s ease, transform 0.12s ease;
 }
 
@@ -858,6 +861,134 @@ input[type="range"]::-webkit-slider-thumb:hover {
   display: block;
 }
 
+/* Conclusions: 10-Year Levers Grid & Epilogue */
+.lever-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+.lever-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.lever-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lever-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--teal);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.lever-mod {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+}
+
+.lever-card h4 {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  line-height: 1.25;
+  margin: 0.1rem 0 0;
+  color: var(--ink);
+}
+
+.lever-card p {
+  margin: 0;
+  font-size: 0.87rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.lever-delta {
+  margin-top: auto;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink);
+}
+
+.epilogue-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2.1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.epilogue-lead {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: var(--ink);
+  max-width: 68ch;
+  margin: 0 0 1.4rem;
+}
+
+.pillar-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+  margin: 0 0 1.5rem;
+}
+
+.pillar-item {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+}
+
+.pillar-item.full-span {
+  grid-column: 1 / -1;
+}
+
+.pillar-item h4 {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  margin: 0 0 0.35rem;
+  color: var(--ink);
+}
+
+.pillar-item p {
+  margin: 0;
+  font-size: 0.87rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.epilogue-closing {
+  border-left: 3.5px solid var(--teal);
+  background: var(--teal-soft);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 1.05rem 1.25rem;
+  font-size: 0.93rem;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
 /* Deep-Dive Details Accordion */
 details.deep-dive {
   margin-top: 1.25rem;
@@ -1156,7 +1287,9 @@ footer {
   .roadmap-grid,
   .plain-compare,
   .regime-guide,
-  .regime-guide.cols-3 {
+  .regime-guide.cols-3,
+  .lever-grid,
+  .pillar-list {
     grid-template-columns: 1fr;
   }
   .grid-3 {
