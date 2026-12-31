@@ -1,12 +1,12 @@
 # ourfuture
 
-**First-principles modeling and simulation of post-singularity economic, physical, and game-theoretic futures.**
+**First-principles modeling and simulation of post-singularity economic, physical, demographic, and game-theoretic futures.**
 
 This open research project explores how Artificial Superintelligence (ASI), robotics, and energy breakthroughs could reshape prices, wages, capital concentration, demographics, social contracts, and international power across both developed (Organisation for Economic Co-operation and Development (OECD)) and developing economies over the next **20–30 years** (transition + early post-singularity) and beyond (**50–100+ years**).
 
-- **Interactive Research Website (Living Atlas):** Explore the visual story, animated economy flows, and interactive simulators (global OECD & Developing material baskets, waste-heat ceiling, robot fleet buildout, substitutability $\sigma$, Chess Economy, live Lorenz curve & redistribution sandbox) in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
+- **Interactive Research Website (Living Atlas):** Explore all four live modules—animated economy flows, global OECD & Developing material baskets, waste-heat gauge, robot cohort buildout, substitutability $\sigma = \infty$, live Lorenz curve & redistribution sandbox, two-wave transition curves, Fisher mortgage debt-deflation, 2101 Leslie demographics, interactive 2D social-contract phase diagram, state-capture tipping cliff, and 3-bloc geopolitics—in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
 - **Decisions & Assumptions Log:** Every modeling assumption and structural choice is tracked openly—with explicit `Human` / `Agent` / `Joint` attribution—in [docs/decisions-and-assumptions.md](docs/decisions-and-assumptions.md).
-- **Glossary:** Plain-language definitions of all acronyms and physics/economics terms live in [docs/glossary.md](docs/glossary.md).
+- **Glossary:** Plain-language definitions of all acronyms and physics/economics/game-theory terms live in [docs/glossary.md](docs/glossary.md).
 
 ---
 
@@ -16,10 +16,8 @@ This open research project explores how Artificial Superintelligence (ASI), robo
 |---|---|---|---|
 | **Module 1** | **Physical Cost Floors ("Speed of Light" Ceilings)** — Energy & 24/7 Battery Energy Storage System (BESS) firming, Terawatts Electric (TW_e) waste heat & Photovoltaic (PV) albedo, compute, robotics cohort buildout & minerals, food photosynthesis vs. Direct Air Capture (DAC) fermentation, coastal Seawater Reverse Osmosis (SWRO) freshwater, shelter (OECD & Developing) vs. positional land | **Complete (v1.2)** | [Module 1 Report](docs/module1-physical-floors.md), [summary.json](results/module1/summary.json) |
 | **Module 2** | **Macroeconomic Production, Prices & Capital Concentration** — Nested Constant Elasticity of Substitution (CES) production (near-perfect ASI substitutability baseline + $\sigma = \infty$ limit), Application Programming Interface (API)-Markup vs. Vertical Buyout across Singleton / Oligopoly / Commoditized Artificial Intelligence (AI), deflation of necessities vs. inflation of positional goods, "chess economy", OECD vs. Developing macro asymmetry | **Complete (v1.2)** | [Module 2 Report](docs/module2-macro-distribution.md), [summary.json](results/module2/summary.json) |
-| **Module 3** | **Transition Dynamics & Demographics** — 5–15 yr cognitive-vs-physical automation gap, capital buildout shocks, fertility & radical longevity | *Planned* | — |
-| **Module 4** | **Game Theory, Social Contracts & Geopolitics** — Universal Basic Income (UBI) vs. Universal Basic Equity (UBE) vs. patronage equilibria; Frontier vs. Resource-Rich vs. Labor-Abundant nations | *Planned* | — |
-
-See [docs/plans/2026-12-30-roadmap-and-module1.md](docs/plans/2026-12-30-roadmap-and-module1.md) for the overall roadmap and Module 1 design.
+| **Module 3** | **Transition Dynamics & Demographics (2026–2101)** — 10–21 yr cognitive-vs.-physical unemployment waves, payroll-tax fiscal scissors vs. capital-tax modernization, Fisher mortgage debt-deflation across Consumer Price Index (CPI) / Nominal Gross Domestic Product (NGDP) / Fixed Money, exact 21-cohort Leslie global demographics to 2101 | **Complete (v1.0)** | [Module 3 Report](docs/module3-transition-demographics.md), [summary.json](results/module3/summary.json) |
+| **Module 4** | **Game Theory, Social Contracts & Geopolitics** — Two-period Selectorate bargaining Subgame-Perfect Equilibrium (SPE) phase diagrams (Universal Basic Equity (UBE) vs. Universal Basic Income (UBI) vs. Bread-and-Circuses vs. Coercion), Frontier AI Lab vs. Host State capture under race pressure, 3-bloc global diffusion & 2-superpower export-control game | **Complete (v1.0)** | [Module 4 Report](docs/module4-game-theory-geopolitics.md), [summary.json](results/module4/summary.json) |
 
 ---
 
@@ -32,11 +30,11 @@ See [docs/plans/2026-12-30-roadmap-and-module1.md](docs/plans/2026-12-30-roadmap
 | **Abundant Solar (No Fusion)** | $0.040/kWh | $0.00030/hr | $0.68/hr | $1.05/day | $0.33/m³ | $228/mo |
 | **Fusion / Post-Scarcity** | $0.016/kWh | $0.000016/hr | $0.18/hr | $0.76/day | $0.24/m³ | $152/mo |
 
-> <sup>*</sup>*OECD-Standard Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² modern abundant-land home (2.5-person household, non-depreciating land carry) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (2026 USD). For global context, our **2026 Developing-World Subsistence Benchmark** (20 m²/person local-labor dwelling, $1.30/day local staples, 80 kWh/mo power, 100 L/day water) is **$153/person/mo** today—meaning post-abundance brings a full OECD-quality material life down toward today's developing-world subsistence price floor (2040s no-fusion sensitivity band **$157–$503/person/mo**), while prime urban housing remains 77%–95% positional land.*
+> <sup>*</sup>*OECD-Standard Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² modern abundant-land home (2.5-person household, non-depreciating land carry) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (2026 USD). Our **2026 Developing-World Subsistence Benchmark** is **$153/person/mo** today (falling to **$94/mo** under Abundant Solar and **$70/mo** under Fusion), while prime urban housing remains 77%–95% positional land.*
 
 ![Cognitive and Physical Labor Cost Floors](docs/figures/fig2_labor_cost_floors.png)
 
-Read the full analysis and all five figures in [docs/module1-physical-floors.md](docs/module1-physical-floors.md).
+Read the full analysis in [docs/module1-physical-floors.md](docs/module1-physical-floors.md).
 
 ---
 
@@ -52,7 +50,36 @@ Read the full analysis and all five figures in [docs/module1-physical-floors.md]
 
 ![Inequality and Redistribution Regimes](docs/figures/fig9_inequality_and_redistribution.png)
 
-Read the full analysis and all four figures in [docs/module2-macro-distribution.md](docs/module2-macro-distribution.md).
+Read the full analysis in [docs/module2-macro-distribution.md](docs/module2-macro-distribution.md).
+
+---
+
+## Snapshot of Module 3 Findings (v1.0 — Transition Dynamics & 2101 Demographics)
+
+| Dimension (`Baseline_Messy_Middle` / 2101 Attractors) | OECD (Developed) | Developing / Global |
+|---|---:|---:|
+| **Two-Wave Frictional Unemployment** | Cog **20.8%** (2031) → Phys **33.4%** (2046); Peak **38.1%** (+15y gap) | Cog **6.2%** (2033) → Phys **16.0%** (2053); Peak **22.5%** (+20y gap) |
+| **Fiscal Scissors (Legacy Deficit → Capital-Tax Reform)** | **−4.77% Gross Domestic Product (GDP)** (2031) → **+9.71% GDP** (2045) | **−2.09% GDP** (2052) → **+7.79% GDP** (2045) |
+| **Fisher Mortgage Peak Loan-to-Value (LTV) (`Fixed Money` vs. `CPI +2%`)** | **562.2%** (25 underwater yrs) vs. **80.0%** (0 yrs); Prime Urban **26.9×** | **87.5%** (0 underwater yrs) vs. **80.0%** (0 yrs); Prime Urban **7.7×** |
+| **2101 Global Population (21-Cohort Leslie, from 8.20B)** | Anti-Natalist **7.75B** • Cultural Selection **9.09B** | Longevity Escape Velocity (LEV) **10.76B** (med. age **59.4**) • Pro-Natalist **13.22B** |
+
+![Two-Wave Messy Middle Unemployment](docs/figures/fig10_messy_middle_unemployment.png)
+
+Read the full analysis in [docs/module3-transition-demographics.md](docs/module3-transition-demographics.md).
+
+---
+
+## Snapshot of Module 4 Findings (v1.0 — Game Theory, Social Contracts & Geopolitics)
+
+| Strategic Pillar | Key Equilibrium Result |
+|---|---|
+| **Domestic Social Contract (SPE)** | Pre-Committed Constitutional UBE (`28%–30%` GDP = **49.6×** OECD / **7.5×** Dev baskets) requires lock-in at $`\kappa \ge 0.28\text{–}0.30`$; below that, **Bread-and-Circuses Patronage** (`6.5%–7.5%` GDP) strictly beats violent coercion across realistic security costs ($`c_{\text{sec}} \ge 5.5\%\text{–}7.0\%`$). |
+| **Frontier Lab vs. Host State** | Under baseline regulation, international race pressure $\rho_{\text{race}} \ge 0.59$ tips the Nash equilibrium into a **State-Fused National Champion Singleton**; **Velocity-Preserving Sovereign Equity** keeps Cooperative UBE State-dominant across $\rho_{\text{race}} \in [0, 1]$. |
+| **3-Bloc Global Diffusion (~2045)** | Labor-Abundant Developing (`4.5B` people) reaches **4.42×** local subsistence under **Open Diffusion** and **3.00×** under **Bipolar Tech-Bloc Competition** (the unique 2-Superpower Nash Equilibrium), vs. collapsing to **0.43×** under a **Mercantilist Cartel** (`127.4×` global gap). |
+
+![Domestic Social-Contract SPE Phase Diagram](docs/figures/fig14_domestic_phase_diagram.png)
+
+Read the full analysis in [docs/module4-game-theory-geopolitics.md](docs/module4-game-theory-geopolitics.md).
 
 ---
 
@@ -62,9 +89,11 @@ Requires Python 3.11+ and [`uv`](https://docs.astral.sh/uv/):
 
 ```bash
 uv sync                                 # Install dependencies
-uv run pytest                           # Run unit tests & physical/economic sanity checks
+uv run pytest                           # Run unit tests & physical/economic/game-theoretic checks
 uv run python scripts/run_module1.py    # Recompute Module 1 JSON/CSV, figures, and interactive HTML
 uv run python scripts/run_module2.py    # Recompute Module 2 JSON/CSV, figures, and interactive HTML
+uv run python scripts/run_module3.py    # Recompute Module 3 JSON/CSV, figures, and interactive HTML
+uv run python scripts/run_module4.py    # Recompute Module 4 JSON/CSV, figures, and interactive HTML
 uv run python scripts/build_site.py     # Rebuild Living Research Atlas site data from models & docs
 uv run python scripts/check_markdown.py # Verify links & live GitHub Flavored Markdown (GFM) rendering
 ```

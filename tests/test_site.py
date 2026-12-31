@@ -37,6 +37,12 @@ def test_build_site_and_committed_bundle_in_sync(tmp_path: Path) -> None:
     assert "module2" in payload and payload["module2"]
     assert "wealth_profiles" in payload["module2"]
     assert "redistribution_regimes" in payload["module2"]
+    assert "module3" in payload and payload["module3"]
+    assert len(payload["module3"]["transitions"]) == 6
+    assert len(payload["module3"]["demographics"]) == 4
+    assert "module4" in payload and payload["module4"]
+    assert len(payload["module4"]["geopolitics"]["regimes"]) == 3
+    assert all(m["status"] == "live" for m in payload["meta"]["modules"])
 
     # Decisions/Assumptions log lives in the GitHub repo rather than on-site
     assert "decisions" not in payload
@@ -61,6 +67,9 @@ def test_build_site_and_committed_bundle_in_sync(tmp_path: Path) -> None:
     assert committed_cmp == fresh_cmp, (
         "Committed site/data/research_data.json is out of sync — run `uv run python scripts/build_site.py`."
     )
+    committed_js = COMMITTED_JS.read_text(encoding="utf-8")
+    assert "window.OURFUTURE_DATA = {" in committed_js
+    assert committed_js.rstrip().endswith(";")
 
 
 def test_site_glossary_terms_resolve_and_no_local_paths() -> None:
@@ -81,7 +90,7 @@ def test_site_glossary_terms_resolve_and_no_local_paths() -> None:
     assert not missing, f"Unresolved glossary tooltip terms in site/index.html: {missing}"
 
     # Privacy hygiene check: no local filesystem paths in site artifacts
-    for rel in ["index.html", "styles.css", "app.js", "data/research_data.json"]:
+    for rel in ["index.html", "styles.css", "app.js", "data/research_data.json", "data/research_data.js"]:
         content = (SITE_DIR / rel).read_text(encoding="utf-8")
         assert "/home/" not in content, f"Local /home/ path found in site/{rel}"
         assert "/Users/" not in content, f"Local /Users/ path found in site/{rel}"

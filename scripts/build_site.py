@@ -3,6 +3,8 @@
 Reads:
   - results/module1/summary.json
   - results/module2/summary.json
+  - results/module3/summary.json
+  - results/module4/summary.json
   - docs/glossary.md
 
 Writes:
@@ -66,10 +68,14 @@ def parse_glossary(md_path: Path) -> dict[str, list[dict[str, str]]]:
 def build_site_data(out_dir: Path | None = None) -> Path:
     m1_path = REPO_ROOT / "results" / "module1" / "summary.json"
     m2_path = REPO_ROOT / "results" / "module2" / "summary.json"
+    m3_path = REPO_ROOT / "results" / "module3" / "summary.json"
+    m4_path = REPO_ROOT / "results" / "module4" / "summary.json"
     gl_path = REPO_ROOT / "docs" / "glossary.md"
 
     m1 = json.loads(m1_path.read_text(encoding="utf-8"))
     m2 = json.loads(m2_path.read_text(encoding="utf-8"))
+    m3 = json.loads(m3_path.read_text(encoding="utf-8"))
+    m4 = json.loads(m4_path.read_text(encoding="utf-8"))
     gl = parse_glossary(gl_path)
 
     payload = {
@@ -99,25 +105,27 @@ def build_site_data(out_dir: Path | None = None) -> Path:
                 {
                     "id": "module3",
                     "number": 3,
-                    "title": "Transition Dynamics & Demographics",
-                    "subtitle": "The Messy Middle (2026–2056+)",
-                    "status": "planned",
-                    "version": "Planned",
-                    "doc_url": None,
+                    "title": "Transition & Demographics",
+                    "subtitle": "Messy Middle, Debt & 2101 Cohorts",
+                    "status": "live",
+                    "version": "v1.0",
+                    "doc_url": "https://github.com/pcarranzav/ourfuture/blob/main/docs/module3-transition-demographics.md",
                 },
                 {
                     "id": "module4",
                     "number": 4,
                     "title": "Game Theory & Geopolitics",
                     "subtitle": "Social Contracts & Global Diffusion",
-                    "status": "planned",
-                    "version": "Planned",
-                    "doc_url": None,
+                    "status": "live",
+                    "version": "v1.0",
+                    "doc_url": "https://github.com/pcarranzav/ourfuture/blob/main/docs/module4-game-theory-geopolitics.md",
                 },
             ],
         },
         "module1": m1,
         "module2": m2,
+        "module3": m3,
+        "module4": m4,
         "glossary": gl,
     }
 

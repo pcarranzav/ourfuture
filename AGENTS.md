@@ -4,7 +4,7 @@ This repository (`ourfuture`) is a **public, MIT-licensed** personal research pr
 
 ## 1. Privacy & Public-Repo Hygiene (Strict)
 
-- **No personal info or secrets:** Never commit API keys, credentials, email addresses, local filesystem paths (`/home/...`, `/Users/...`), private URLs, or personal anecdotes/details.
+- **No personal info or secrets:** Never commit Application Programming Interface (API) keys, credentials, email addresses, local filesystem paths (`/home/...`, `/Users/...`), private URLs, or personal anecdotes/details.
 - **Minimal attribution in logs:** In `docs/decisions-and-assumptions.md`, attribute entries using `Human`, `Agent`, or `Joint` — never include extraneous personal information.
 - **Gitignored handover context:** Keep conversation-specific handover notes, scratch reminders, and private working state in `context.md` at the repo root (which is `.gitignore`d). Never force-add `context.md`.
 
@@ -45,6 +45,8 @@ uv sync                                 # Create/update .venv from pyproject.tom
 uv run pytest                           # Run test suite
 uv run python scripts/run_module1.py    # Run Module 1 models & regenerate outputs/figures
 uv run python scripts/run_module2.py    # Run Module 2 models & regenerate outputs/figures
+uv run python scripts/run_module3.py    # Run Module 3 models & regenerate outputs/figures
+uv run python scripts/run_module4.py    # Run Module 4 models & regenerate outputs/figures
 uv run python scripts/build_site.py     # Sync Living Research Atlas site/data from results & docs
 uv run python scripts/check_markdown.py # Verify links & live GitHub GFM rendering
 ```

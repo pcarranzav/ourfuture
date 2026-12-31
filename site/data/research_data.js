@@ -3,7 +3,7 @@ window.OURFUTURE_DATA = {
   "meta": {
     "project": "ourfuture",
     "repo_url": "https://github.com/pcarranzav/ourfuture",
-    "built_at_utc": "2026-12-31 03:10 UTC",
+    "built_at_utc": "2026-12-31 03:53 UTC",
     "modules": [
       {
         "id": "module1",
@@ -26,20 +26,20 @@ window.OURFUTURE_DATA = {
       {
         "id": "module3",
         "number": 3,
-        "title": "Transition Dynamics & Demographics",
-        "subtitle": "The Messy Middle (2026\u20132056+)",
-        "status": "planned",
-        "version": "Planned",
-        "doc_url": null
+        "title": "Transition & Demographics",
+        "subtitle": "Messy Middle, Debt & 2101 Cohorts",
+        "status": "live",
+        "version": "v1.0",
+        "doc_url": "https://github.com/pcarranzav/ourfuture/blob/main/docs/module3-transition-demographics.md"
       },
       {
         "id": "module4",
         "number": 4,
         "title": "Game Theory & Geopolitics",
         "subtitle": "Social Contracts & Global Diffusion",
-        "status": "planned",
-        "version": "Planned",
-        "doc_url": null
+        "status": "live",
+        "version": "v1.0",
+        "doc_url": "https://github.com/pcarranzav/ourfuture/blob/main/docs/module4-game-theory-geopolitics.md"
       }
     ]
   },
@@ -7299,6 +7299,16256 @@ window.OURFUTURE_DATA = {
       }
     ]
   },
+  "module3": {
+    "transition_summaries": [
+      {
+        "economy": "OECD",
+        "path": "Fast_ASI_Fast_Robots",
+        "peak_unemployment_pct": 43.31,
+        "peak_unemployment_year": 2039,
+        "peak_cog_hump_pct": 24.29,
+        "peak_cog_hump_year": 2029,
+        "peak_phys_hump_pct": 37.58,
+        "peak_phys_hump_year": 2039,
+        "decoupling_gap_years": 10,
+        "peak_legacy_deficit_pct_gdp": 4.86,
+        "peak_legacy_deficit_year": 2029,
+        "min_legacy_tax_rev_pct_gdp": 18.15,
+        "tax_rev_2026_pct_gdp": 25.37,
+        "reformed_balance_2045_pct_gdp": 12.28
+      },
+      {
+        "economy": "OECD",
+        "path": "Baseline_Messy_Middle",
+        "peak_unemployment_pct": 38.06,
+        "peak_unemployment_year": 2046,
+        "peak_cog_hump_pct": 20.8,
+        "peak_cog_hump_year": 2031,
+        "peak_phys_hump_pct": 33.36,
+        "peak_phys_hump_year": 2046,
+        "decoupling_gap_years": 15,
+        "peak_legacy_deficit_pct_gdp": 4.77,
+        "peak_legacy_deficit_year": 2031,
+        "min_legacy_tax_rev_pct_gdp": 18.18,
+        "tax_rev_2026_pct_gdp": 25.37,
+        "reformed_balance_2045_pct_gdp": 9.71
+      },
+      {
+        "economy": "OECD",
+        "path": "Slow_Constrained_Rollout",
+        "peak_unemployment_pct": 17.94,
+        "peak_unemployment_year": 2035,
+        "peak_cog_hump_pct": 13.44,
+        "peak_cog_hump_year": 2035,
+        "peak_phys_hump_pct": 5.66,
+        "peak_phys_hump_year": 2056,
+        "decoupling_gap_years": 21,
+        "peak_legacy_deficit_pct_gdp": 4.16,
+        "peak_legacy_deficit_year": 2035,
+        "min_legacy_tax_rev_pct_gdp": 19.58,
+        "tax_rev_2026_pct_gdp": 25.37,
+        "reformed_balance_2045_pct_gdp": 9.41
+      },
+      {
+        "economy": "Developing",
+        "path": "Fast_ASI_Fast_Robots",
+        "peak_unemployment_pct": 56.45,
+        "peak_unemployment_year": 2045,
+        "peak_cog_hump_pct": 7.22,
+        "peak_cog_hump_year": 2030,
+        "peak_phys_hump_pct": 49.95,
+        "peak_phys_hump_year": 2045,
+        "decoupling_gap_years": 15,
+        "peak_legacy_deficit_pct_gdp": 3.29,
+        "peak_legacy_deficit_year": 2045,
+        "min_legacy_tax_rev_pct_gdp": 10.69,
+        "tax_rev_2026_pct_gdp": 13.31,
+        "reformed_balance_2045_pct_gdp": 9.95
+      },
+      {
+        "economy": "Developing",
+        "path": "Baseline_Messy_Middle",
+        "peak_unemployment_pct": 22.52,
+        "peak_unemployment_year": 2053,
+        "peak_cog_hump_pct": 6.24,
+        "peak_cog_hump_year": 2033,
+        "peak_phys_hump_pct": 16.02,
+        "peak_phys_hump_year": 2053,
+        "decoupling_gap_years": 20,
+        "peak_legacy_deficit_pct_gdp": 2.09,
+        "peak_legacy_deficit_year": 2052,
+        "min_legacy_tax_rev_pct_gdp": 11.26,
+        "tax_rev_2026_pct_gdp": 13.31,
+        "reformed_balance_2045_pct_gdp": 7.79
+      },
+      {
+        "economy": "Developing",
+        "path": "Slow_Constrained_Rollout",
+        "peak_unemployment_pct": 10.47,
+        "peak_unemployment_year": 2038,
+        "peak_cog_hump_pct": 3.97,
+        "peak_cog_hump_year": 2038,
+        "peak_phys_hump_pct": 0.0,
+        "peak_phys_hump_year": null,
+        "decoupling_gap_years": null,
+        "peak_legacy_deficit_pct_gdp": 1.46,
+        "peak_legacy_deficit_year": 2038,
+        "min_legacy_tax_rev_pct_gdp": 12.65,
+        "tax_rev_2026_pct_gdp": 13.31,
+        "reformed_balance_2045_pct_gdp": 7.48
+      }
+    ],
+    "transitions": [
+      {
+        "economy": "OECD",
+        "path": "Fast_ASI_Fast_Robots",
+        "summary": {
+          "peak_unemployment_pct": 43.31,
+          "peak_unemployment_year": 2039,
+          "peak_cog_hump_pct": 24.29,
+          "peak_cog_hump_year": 2029,
+          "peak_phys_hump_pct": 37.58,
+          "peak_phys_hump_year": 2039,
+          "decoupling_gap_years": 10,
+          "peak_legacy_deficit_pct_gdp": 4.86,
+          "peak_legacy_deficit_year": 2029,
+          "min_legacy_tax_rev_pct_gdp": 18.15,
+          "tax_rev_2026_pct_gdp": 25.37,
+          "reformed_balance_2045_pct_gdp": 12.28
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 0.0,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 60000.0,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 55.0,
+            "w_p_usd_hr": 28.0,
+            "w_h_usd_hr": 39.46,
+            "total_human_labor_share_pct": 52.07,
+            "material_labor_share_pct": 41.76,
+            "chess_labor_share_pct": 10.3,
+            "unemployment_total_pct": 4.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 25.0,
+            "transfer_spend_pct_gdp": 0.68,
+            "legacy_tax_rev_pct_gdp": 25.37,
+            "legacy_fiscal_deficit_pct_gdp": 0.3,
+            "reformed_fiscal_surplus_pct_gdp": -0.3
+          },
+          {
+            "year": 2027,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 8.84,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.18,
+            "y_m_output_multiple": 1.061,
+            "gdp_per_capita_material_usd": 64060.5,
+            "positional_price_index": 1.079,
+            "w_c_usd_hr": 55.06,
+            "w_p_usd_hr": 28.03,
+            "w_h_usd_hr": 39.5,
+            "total_human_labor_share_pct": 47.59,
+            "material_labor_share_pct": 37.18,
+            "chess_labor_share_pct": 10.41,
+            "unemployment_total_pct": 8.21,
+            "unemployment_cog_hump_pct": 3.71,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.8,
+            "transfer_spend_pct_gdp": 1.18,
+            "legacy_tax_rev_pct_gdp": 24.57,
+            "legacy_fiscal_deficit_pct_gdp": 1.42,
+            "reformed_fiscal_surplus_pct_gdp": -1.42
+          },
+          {
+            "year": 2028,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 24.47,
+            "phys_robot_saturation_pct": 0.03,
+            "global_robot_fleet_millions": 0.37,
+            "y_m_output_multiple": 1.346,
+            "gdp_per_capita_material_usd": 82884.6,
+            "positional_price_index": 1.444,
+            "w_c_usd_hr": 52.31,
+            "w_p_usd_hr": 31.52,
+            "w_h_usd_hr": 37.53,
+            "total_human_labor_share_pct": 34.59,
+            "material_labor_share_pct": 23.82,
+            "chess_labor_share_pct": 10.77,
+            "unemployment_total_pct": 21.18,
+            "unemployment_cog_hump_pct": 16.68,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.05,
+            "transfer_spend_pct_gdp": 2.62,
+            "legacy_tax_rev_pct_gdp": 22.23,
+            "legacy_fiscal_deficit_pct_gdp": 4.44,
+            "reformed_fiscal_surplus_pct_gdp": -3.13
+          },
+          {
+            "year": 2029,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 46.1,
+            "phys_robot_saturation_pct": 0.07,
+            "global_robot_fleet_millions": 0.76,
+            "y_m_output_multiple": 1.907,
+            "gdp_per_capita_material_usd": 120010.2,
+            "positional_price_index": 2.165,
+            "w_c_usd_hr": 49.82,
+            "w_p_usd_hr": 43.97,
+            "w_h_usd_hr": 39.39,
+            "total_human_labor_share_pct": 27.75,
+            "material_labor_share_pct": 16.6,
+            "chess_labor_share_pct": 11.15,
+            "unemployment_total_pct": 28.79,
+            "unemployment_cog_hump_pct": 24.29,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.0,
+            "transfer_spend_pct_gdp": 2.85,
+            "legacy_tax_rev_pct_gdp": 20.99,
+            "legacy_fiscal_deficit_pct_gdp": 4.86,
+            "reformed_fiscal_surplus_pct_gdp": -1.97
+          },
+          {
+            "year": 2030,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 67.72,
+            "phys_robot_saturation_pct": 0.16,
+            "global_robot_fleet_millions": 1.55,
+            "y_m_output_multiple": 2.534,
+            "gdp_per_capita_material_usd": 161449.3,
+            "positional_price_index": 2.969,
+            "w_c_usd_hr": 25.2,
+            "w_p_usd_hr": 54.11,
+            "w_h_usd_hr": 54.03,
+            "total_human_labor_share_pct": 26.37,
+            "material_labor_share_pct": 15.0,
+            "chess_labor_share_pct": 11.37,
+            "unemployment_total_pct": 22.2,
+            "unemployment_cog_hump_pct": 17.7,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.2,
+            "transfer_spend_pct_gdp": 1.84,
+            "legacy_tax_rev_pct_gdp": 20.75,
+            "legacy_fiscal_deficit_pct_gdp": 3.29,
+            "reformed_fiscal_surplus_pct_gdp": 1.13
+          },
+          {
+            "year": 2031,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 83.35,
+            "phys_robot_saturation_pct": 0.33,
+            "global_robot_fleet_millions": 3.09,
+            "y_m_output_multiple": 2.948,
+            "gdp_per_capita_material_usd": 188818.4,
+            "positional_price_index": 3.5,
+            "w_c_usd_hr": 15.05,
+            "w_p_usd_hr": 59.31,
+            "w_h_usd_hr": 63.69,
+            "total_human_labor_share_pct": 25.47,
+            "material_labor_share_pct": 14.01,
+            "chess_labor_share_pct": 11.46,
+            "unemployment_total_pct": 17.34,
+            "unemployment_cog_hump_pct": 12.84,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.79,
+            "transfer_spend_pct_gdp": 1.31,
+            "legacy_tax_rev_pct_gdp": 20.58,
+            "legacy_fiscal_deficit_pct_gdp": 2.51,
+            "reformed_fiscal_surplus_pct_gdp": 3.45
+          },
+          {
+            "year": 2032,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 92.19,
+            "phys_robot_saturation_pct": 0.67,
+            "global_robot_fleet_millions": 6.16,
+            "y_m_output_multiple": 3.174,
+            "gdp_per_capita_material_usd": 203808.0,
+            "positional_price_index": 3.791,
+            "w_c_usd_hr": 11.17,
+            "w_p_usd_hr": 61.5,
+            "w_h_usd_hr": 68.99,
+            "total_human_labor_share_pct": 24.94,
+            "material_labor_share_pct": 13.44,
+            "chess_labor_share_pct": 11.5,
+            "unemployment_total_pct": 13.76,
+            "unemployment_cog_hump_pct": 9.26,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.59,
+            "transfer_spend_pct_gdp": 0.99,
+            "legacy_tax_rev_pct_gdp": 20.49,
+            "legacy_fiscal_deficit_pct_gdp": 2.09,
+            "reformed_fiscal_surplus_pct_gdp": 5.42
+          },
+          {
+            "year": 2033,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 96.52,
+            "phys_robot_saturation_pct": 1.35,
+            "global_robot_fleet_millions": 12.22,
+            "y_m_output_multiple": 3.309,
+            "gdp_per_capita_material_usd": 212741.7,
+            "positional_price_index": 3.965,
+            "w_c_usd_hr": 9.66,
+            "w_p_usd_hr": 62.05,
+            "w_h_usd_hr": 72.14,
+            "total_human_labor_share_pct": 24.51,
+            "material_labor_share_pct": 12.98,
+            "chess_labor_share_pct": 11.52,
+            "unemployment_total_pct": 11.13,
+            "unemployment_cog_hump_pct": 6.63,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.48,
+            "transfer_spend_pct_gdp": 0.78,
+            "legacy_tax_rev_pct_gdp": 20.41,
+            "legacy_fiscal_deficit_pct_gdp": 1.85,
+            "reformed_fiscal_surplus_pct_gdp": 7.21
+          },
+          {
+            "year": 2034,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 98.48,
+            "phys_robot_saturation_pct": 2.67,
+            "global_robot_fleet_millions": 24.1,
+            "y_m_output_multiple": 3.425,
+            "gdp_per_capita_material_usd": 220425.7,
+            "positional_price_index": 4.114,
+            "w_c_usd_hr": 9.07,
+            "w_p_usd_hr": 61.44,
+            "w_h_usd_hr": 74.86,
+            "total_human_labor_share_pct": 23.94,
+            "material_labor_share_pct": 12.41,
+            "chess_labor_share_pct": 11.54,
+            "unemployment_total_pct": 9.21,
+            "unemployment_cog_hump_pct": 4.71,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.39,
+            "transfer_spend_pct_gdp": 0.63,
+            "legacy_tax_rev_pct_gdp": 20.31,
+            "legacy_fiscal_deficit_pct_gdp": 1.71,
+            "reformed_fiscal_surplus_pct_gdp": 8.94
+          },
+          {
+            "year": 2035,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.35,
+            "phys_robot_saturation_pct": 5.2,
+            "global_robot_fleet_millions": 46.89,
+            "y_m_output_multiple": 3.579,
+            "gdp_per_capita_material_usd": 230558.6,
+            "positional_price_index": 4.311,
+            "w_c_usd_hr": 8.87,
+            "w_p_usd_hr": 59.42,
+            "w_h_usd_hr": 78.43,
+            "total_human_labor_share_pct": 23.03,
+            "material_labor_share_pct": 11.47,
+            "chess_labor_share_pct": 11.56,
+            "unemployment_total_pct": 7.82,
+            "unemployment_cog_hump_pct": 3.32,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.27,
+            "transfer_spend_pct_gdp": 0.52,
+            "legacy_tax_rev_pct_gdp": 20.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.65,
+            "reformed_fiscal_surplus_pct_gdp": 10.67
+          },
+          {
+            "year": 2036,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.72,
+            "phys_robot_saturation_pct": 9.88,
+            "global_robot_fleet_millions": 89.05,
+            "y_m_output_multiple": 3.812,
+            "gdp_per_capita_material_usd": 246021.3,
+            "positional_price_index": 4.611,
+            "w_c_usd_hr": 8.87,
+            "w_p_usd_hr": 56.28,
+            "w_h_usd_hr": 79.32,
+            "total_human_labor_share_pct": 21.32,
+            "material_labor_share_pct": 9.74,
+            "chess_labor_share_pct": 11.59,
+            "unemployment_total_pct": 8.29,
+            "unemployment_cog_hump_pct": 2.59,
+            "unemployment_phys_hump_pct": 1.21,
+            "public_core_spend_pct_gdp": 21.11,
+            "transfer_spend_pct_gdp": 0.53,
+            "legacy_tax_rev_pct_gdp": 19.84,
+            "legacy_fiscal_deficit_pct_gdp": 1.8,
+            "reformed_fiscal_surplus_pct_gdp": 10.79
+          },
+          {
+            "year": 2037,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.88,
+            "phys_robot_saturation_pct": 18.02,
+            "global_robot_fleet_millions": 162.23,
+            "y_m_output_multiple": 4.191,
+            "gdp_per_capita_material_usd": 271071.4,
+            "positional_price_index": 5.097,
+            "w_c_usd_hr": 8.99,
+            "w_p_usd_hr": 52.12,
+            "w_h_usd_hr": 73.46,
+            "total_human_labor_share_pct": 18.47,
+            "material_labor_share_pct": 6.85,
+            "chess_labor_share_pct": 11.62,
+            "unemployment_total_pct": 16.25,
+            "unemployment_cog_hump_pct": 2.02,
+            "unemployment_phys_hump_pct": 9.73,
+            "public_core_spend_pct_gdp": 20.86,
+            "transfer_spend_pct_gdp": 0.99,
+            "legacy_tax_rev_pct_gdp": 19.32,
+            "legacy_fiscal_deficit_pct_gdp": 2.52,
+            "reformed_fiscal_surplus_pct_gdp": 10.52
+          },
+          {
+            "year": 2038,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.95,
+            "phys_robot_saturation_pct": 30.85,
+            "global_robot_fleet_millions": 277.69,
+            "y_m_output_multiple": 4.799,
+            "gdp_per_capita_material_usd": 311298.3,
+            "positional_price_index": 5.878,
+            "w_c_usd_hr": 9.21,
+            "w_p_usd_hr": 46.49,
+            "w_h_usd_hr": 65.51,
+            "total_human_labor_share_pct": 15.12,
+            "material_labor_share_pct": 3.44,
+            "chess_labor_share_pct": 11.67,
+            "unemployment_total_pct": 29.54,
+            "unemployment_cog_hump_pct": 1.57,
+            "unemployment_phys_hump_pct": 23.47,
+            "public_core_spend_pct_gdp": 20.52,
+            "transfer_spend_pct_gdp": 1.65,
+            "legacy_tax_rev_pct_gdp": 18.72,
+            "legacy_fiscal_deficit_pct_gdp": 3.45,
+            "reformed_fiscal_surplus_pct_gdp": 10.13
+          },
+          {
+            "year": 2039,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.98,
+            "phys_robot_saturation_pct": 48.73,
+            "global_robot_fleet_millions": 438.59,
+            "y_m_output_multiple": 5.628,
+            "gdp_per_capita_material_usd": 366082.4,
+            "positional_price_index": 6.941,
+            "w_c_usd_hr": 9.5,
+            "w_p_usd_hr": 43.05,
+            "w_h_usd_hr": 60.67,
+            "total_human_labor_share_pct": 12.64,
+            "material_labor_share_pct": 0.92,
+            "chess_labor_share_pct": 11.72,
+            "unemployment_total_pct": 43.31,
+            "unemployment_cog_hump_pct": 1.23,
+            "unemployment_phys_hump_pct": 37.58,
+            "public_core_spend_pct_gdp": 20.12,
+            "transfer_spend_pct_gdp": 2.2,
+            "legacy_tax_rev_pct_gdp": 18.28,
+            "legacy_fiscal_deficit_pct_gdp": 4.04,
+            "reformed_fiscal_surplus_pct_gdp": 9.93
+          },
+          {
+            "year": 2040,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 70.51,
+            "global_robot_fleet_millions": 634.59,
+            "y_m_output_multiple": 6.547,
+            "gdp_per_capita_material_usd": 426895.4,
+            "positional_price_index": 8.122,
+            "w_c_usd_hr": 9.59,
+            "w_p_usd_hr": 27.44,
+            "w_h_usd_hr": 68.93,
+            "total_human_labor_share_pct": 12.13,
+            "material_labor_share_pct": 0.37,
+            "chess_labor_share_pct": 11.76,
+            "unemployment_total_pct": 37.52,
+            "unemployment_cog_hump_pct": 0.93,
+            "unemployment_phys_hump_pct": 32.09,
+            "public_core_spend_pct_gdp": 19.76,
+            "transfer_spend_pct_gdp": 1.73,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 3.31,
+            "reformed_fiscal_surplus_pct_gdp": 10.75
+          },
+          {
+            "year": 2041,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 93.82,
+            "global_robot_fleet_millions": 844.43,
+            "y_m_output_multiple": 7.337,
+            "gdp_per_capita_material_usd": 479108.0,
+            "positional_price_index": 9.135,
+            "w_c_usd_hr": 9.56,
+            "w_p_usd_hr": 14.97,
+            "w_h_usd_hr": 77.53,
+            "total_human_labor_share_pct": 11.97,
+            "material_labor_share_pct": 0.19,
+            "chess_labor_share_pct": 11.79,
+            "unemployment_total_pct": 30.36,
+            "unemployment_cog_hump_pct": 0.68,
+            "unemployment_phys_hump_pct": 25.18,
+            "public_core_spend_pct_gdp": 19.48,
+            "transfer_spend_pct_gdp": 1.31,
+            "legacy_tax_rev_pct_gdp": 18.16,
+            "legacy_fiscal_deficit_pct_gdp": 2.64,
+            "reformed_fiscal_surplus_pct_gdp": 11.45
+          },
+          {
+            "year": 2042,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1042.92,
+            "y_m_output_multiple": 7.559,
+            "gdp_per_capita_material_usd": 493796.9,
+            "positional_price_index": 9.42,
+            "w_c_usd_hr": 9.56,
+            "w_p_usd_hr": 12.74,
+            "w_h_usd_hr": 79.95,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.16,
+            "chess_labor_share_pct": 11.79,
+            "unemployment_total_pct": 24.66,
+            "unemployment_cog_hump_pct": 0.48,
+            "unemployment_phys_hump_pct": 19.68,
+            "public_core_spend_pct_gdp": 19.41,
+            "transfer_spend_pct_gdp": 1.04,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 2.31,
+            "reformed_fiscal_surplus_pct_gdp": 11.78
+          },
+          {
+            "year": 2043,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1208.06,
+            "y_m_output_multiple": 7.611,
+            "gdp_per_capita_material_usd": 497282.2,
+            "positional_price_index": 9.488,
+            "w_c_usd_hr": 9.57,
+            "w_p_usd_hr": 12.76,
+            "w_h_usd_hr": 80.53,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.16,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 20.19,
+            "unemployment_cog_hump_pct": 0.33,
+            "unemployment_phys_hump_pct": 15.35,
+            "public_core_spend_pct_gdp": 19.4,
+            "transfer_spend_pct_gdp": 0.85,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 2.1,
+            "reformed_fiscal_surplus_pct_gdp": 11.99
+          },
+          {
+            "year": 2044,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1328.17,
+            "y_m_output_multiple": 7.655,
+            "gdp_per_capita_material_usd": 500189.7,
+            "positional_price_index": 9.544,
+            "w_c_usd_hr": 9.58,
+            "w_p_usd_hr": 12.78,
+            "w_h_usd_hr": 81.01,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.16,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 16.71,
+            "unemployment_cog_hump_pct": 0.23,
+            "unemployment_phys_hump_pct": 11.98,
+            "public_core_spend_pct_gdp": 19.38,
+            "transfer_spend_pct_gdp": 0.7,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.93,
+            "reformed_fiscal_surplus_pct_gdp": 12.15
+          },
+          {
+            "year": 2045,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1405.18,
+            "y_m_output_multiple": 7.691,
+            "gdp_per_capita_material_usd": 502527.3,
+            "positional_price_index": 9.59,
+            "w_c_usd_hr": 9.59,
+            "w_p_usd_hr": 12.8,
+            "w_h_usd_hr": 81.39,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 14.0,
+            "unemployment_cog_hump_pct": 0.15,
+            "unemployment_phys_hump_pct": 9.34,
+            "public_core_spend_pct_gdp": 19.37,
+            "transfer_spend_pct_gdp": 0.59,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.81,
+            "reformed_fiscal_surplus_pct_gdp": 12.28
+          },
+          {
+            "year": 2046,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1449.9,
+            "y_m_output_multiple": 7.718,
+            "gdp_per_capita_material_usd": 504349.6,
+            "positional_price_index": 9.625,
+            "w_c_usd_hr": 9.59,
+            "w_p_usd_hr": 12.82,
+            "w_h_usd_hr": 81.69,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 11.89,
+            "unemployment_cog_hump_pct": 0.1,
+            "unemployment_phys_hump_pct": 7.29,
+            "public_core_spend_pct_gdp": 19.36,
+            "transfer_spend_pct_gdp": 0.5,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.71,
+            "reformed_fiscal_surplus_pct_gdp": 12.38
+          },
+          {
+            "year": 2047,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1474.2,
+            "y_m_output_multiple": 7.739,
+            "gdp_per_capita_material_usd": 505735.0,
+            "positional_price_index": 9.652,
+            "w_c_usd_hr": 9.6,
+            "w_p_usd_hr": 12.83,
+            "w_h_usd_hr": 81.92,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 10.25,
+            "unemployment_cog_hump_pct": 0.06,
+            "unemployment_phys_hump_pct": 5.69,
+            "public_core_spend_pct_gdp": 19.36,
+            "transfer_spend_pct_gdp": 0.43,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.63,
+            "reformed_fiscal_surplus_pct_gdp": 12.45
+          },
+          {
+            "year": 2048,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1486.9,
+            "y_m_output_multiple": 7.755,
+            "gdp_per_capita_material_usd": 506767.8,
+            "positional_price_index": 9.672,
+            "w_c_usd_hr": 9.6,
+            "w_p_usd_hr": 12.83,
+            "w_h_usd_hr": 82.09,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 8.97,
+            "unemployment_cog_hump_pct": 0.04,
+            "unemployment_phys_hump_pct": 4.43,
+            "public_core_spend_pct_gdp": 19.35,
+            "transfer_spend_pct_gdp": 0.37,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.58,
+            "reformed_fiscal_surplus_pct_gdp": 12.51
+          },
+          {
+            "year": 2049,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1493.4,
+            "y_m_output_multiple": 7.766,
+            "gdp_per_capita_material_usd": 507526.2,
+            "positional_price_index": 9.687,
+            "w_c_usd_hr": 9.6,
+            "w_p_usd_hr": 12.84,
+            "w_h_usd_hr": 82.22,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 7.98,
+            "unemployment_cog_hump_pct": 0.02,
+            "unemployment_phys_hump_pct": 3.46,
+            "public_core_spend_pct_gdp": 19.35,
+            "transfer_spend_pct_gdp": 0.33,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.53,
+            "reformed_fiscal_surplus_pct_gdp": 12.56
+          },
+          {
+            "year": 2050,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1496.69,
+            "y_m_output_multiple": 7.774,
+            "gdp_per_capita_material_usd": 508076.9,
+            "positional_price_index": 9.697,
+            "w_c_usd_hr": 9.6,
+            "w_p_usd_hr": 12.84,
+            "w_h_usd_hr": 82.31,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 7.21,
+            "unemployment_cog_hump_pct": 0.01,
+            "unemployment_phys_hump_pct": 2.7,
+            "public_core_spend_pct_gdp": 19.35,
+            "transfer_spend_pct_gdp": 0.3,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.5,
+            "reformed_fiscal_surplus_pct_gdp": 12.59
+          },
+          {
+            "year": 2051,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1498.34,
+            "y_m_output_multiple": 7.78,
+            "gdp_per_capita_material_usd": 508473.3,
+            "positional_price_index": 9.705,
+            "w_c_usd_hr": 9.6,
+            "w_p_usd_hr": 12.85,
+            "w_h_usd_hr": 82.37,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 6.61,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 2.11,
+            "public_core_spend_pct_gdp": 19.34,
+            "transfer_spend_pct_gdp": 0.27,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.47,
+            "reformed_fiscal_surplus_pct_gdp": 12.62
+          },
+          {
+            "year": 2052,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1499.17,
+            "y_m_output_multiple": 7.785,
+            "gdp_per_capita_material_usd": 508757.0,
+            "positional_price_index": 9.711,
+            "w_c_usd_hr": 9.61,
+            "w_p_usd_hr": 12.85,
+            "w_h_usd_hr": 82.42,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 6.14,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 1.64,
+            "public_core_spend_pct_gdp": 19.34,
+            "transfer_spend_pct_gdp": 0.26,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.45,
+            "reformed_fiscal_surplus_pct_gdp": 12.64
+          },
+          {
+            "year": 2053,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1499.58,
+            "y_m_output_multiple": 7.788,
+            "gdp_per_capita_material_usd": 508959.1,
+            "positional_price_index": 9.715,
+            "w_c_usd_hr": 9.61,
+            "w_p_usd_hr": 12.85,
+            "w_h_usd_hr": 82.45,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 5.78,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 1.28,
+            "public_core_spend_pct_gdp": 19.34,
+            "transfer_spend_pct_gdp": 0.24,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.43,
+            "reformed_fiscal_surplus_pct_gdp": 12.66
+          },
+          {
+            "year": 2054,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1499.79,
+            "y_m_output_multiple": 7.79,
+            "gdp_per_capita_material_usd": 509102.6,
+            "positional_price_index": 9.717,
+            "w_c_usd_hr": 9.61,
+            "w_p_usd_hr": 12.85,
+            "w_h_usd_hr": 82.48,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 5.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 1.0,
+            "public_core_spend_pct_gdp": 19.34,
+            "transfer_spend_pct_gdp": 0.23,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.42,
+            "reformed_fiscal_surplus_pct_gdp": 12.67
+          },
+          {
+            "year": 2055,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1499.9,
+            "y_m_output_multiple": 7.792,
+            "gdp_per_capita_material_usd": 509204.3,
+            "positional_price_index": 9.719,
+            "w_c_usd_hr": 9.61,
+            "w_p_usd_hr": 12.85,
+            "w_h_usd_hr": 82.49,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 5.28,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.78,
+            "public_core_spend_pct_gdp": 19.34,
+            "transfer_spend_pct_gdp": 0.22,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.41,
+            "reformed_fiscal_surplus_pct_gdp": 12.68
+          },
+          {
+            "year": 2056,
+            "economy": "OECD",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1499.95,
+            "y_m_output_multiple": 7.793,
+            "gdp_per_capita_material_usd": 509276.3,
+            "positional_price_index": 9.721,
+            "w_c_usd_hr": 9.61,
+            "w_p_usd_hr": 12.85,
+            "w_h_usd_hr": 82.5,
+            "total_human_labor_share_pct": 11.95,
+            "material_labor_share_pct": 0.15,
+            "chess_labor_share_pct": 11.8,
+            "unemployment_total_pct": 5.11,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.61,
+            "public_core_spend_pct_gdp": 19.34,
+            "transfer_spend_pct_gdp": 0.21,
+            "legacy_tax_rev_pct_gdp": 18.15,
+            "legacy_fiscal_deficit_pct_gdp": 1.4,
+            "reformed_fiscal_surplus_pct_gdp": 12.69
+          }
+        ]
+      },
+      {
+        "economy": "OECD",
+        "path": "Baseline_Messy_Middle",
+        "summary": {
+          "peak_unemployment_pct": 38.06,
+          "peak_unemployment_year": 2046,
+          "peak_cog_hump_pct": 20.8,
+          "peak_cog_hump_year": 2031,
+          "peak_phys_hump_pct": 33.36,
+          "peak_phys_hump_year": 2046,
+          "decoupling_gap_years": 15,
+          "peak_legacy_deficit_pct_gdp": 4.77,
+          "peak_legacy_deficit_year": 2031,
+          "min_legacy_tax_rev_pct_gdp": 18.18,
+          "tax_rev_2026_pct_gdp": 25.37,
+          "reformed_balance_2045_pct_gdp": 9.71
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 0.0,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 60000.0,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 55.0,
+            "w_p_usd_hr": 28.0,
+            "w_h_usd_hr": 39.46,
+            "total_human_labor_share_pct": 52.07,
+            "material_labor_share_pct": 41.76,
+            "chess_labor_share_pct": 10.3,
+            "unemployment_total_pct": 4.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 25.0,
+            "transfer_spend_pct_gdp": 0.68,
+            "legacy_tax_rev_pct_gdp": 25.37,
+            "legacy_fiscal_deficit_pct_gdp": 0.3,
+            "reformed_fiscal_surplus_pct_gdp": -0.3
+          },
+          {
+            "year": 2027,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 4.0,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.16,
+            "y_m_output_multiple": 1.012,
+            "gdp_per_capita_material_usd": 60816.9,
+            "positional_price_index": 1.016,
+            "w_c_usd_hr": 55.03,
+            "w_p_usd_hr": 28.01,
+            "w_h_usd_hr": 39.48,
+            "total_human_labor_share_pct": 51.14,
+            "material_labor_share_pct": 40.81,
+            "chess_labor_share_pct": 10.33,
+            "unemployment_total_pct": 5.23,
+            "unemployment_cog_hump_pct": 0.73,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.96,
+            "transfer_spend_pct_gdp": 0.78,
+            "legacy_tax_rev_pct_gdp": 25.2,
+            "legacy_fiscal_deficit_pct_gdp": 0.53,
+            "reformed_fiscal_surplus_pct_gdp": -0.53
+          },
+          {
+            "year": 2028,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 11.15,
+            "phys_robot_saturation_pct": 0.02,
+            "global_robot_fleet_millions": 0.28,
+            "y_m_output_multiple": 1.048,
+            "gdp_per_capita_material_usd": 63162.4,
+            "positional_price_index": 1.061,
+            "w_c_usd_hr": 55.08,
+            "w_p_usd_hr": 28.04,
+            "w_h_usd_hr": 39.52,
+            "total_human_labor_share_pct": 48.58,
+            "material_labor_share_pct": 38.19,
+            "chess_labor_share_pct": 10.39,
+            "unemployment_total_pct": 7.1,
+            "unemployment_cog_hump_pct": 2.6,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.85,
+            "transfer_spend_pct_gdp": 1.03,
+            "legacy_tax_rev_pct_gdp": 24.74,
+            "legacy_fiscal_deficit_pct_gdp": 1.14,
+            "reformed_fiscal_surplus_pct_gdp": -0.11
+          },
+          {
+            "year": 2029,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 22.75,
+            "phys_robot_saturation_pct": 0.04,
+            "global_robot_fleet_millions": 0.47,
+            "y_m_output_multiple": 1.165,
+            "gdp_per_capita_material_usd": 70934.9,
+            "positional_price_index": 1.212,
+            "w_c_usd_hr": 55.42,
+            "w_p_usd_hr": 28.21,
+            "w_h_usd_hr": 39.76,
+            "total_human_labor_share_pct": 41.47,
+            "material_labor_share_pct": 30.9,
+            "chess_labor_share_pct": 10.57,
+            "unemployment_total_pct": 13.02,
+            "unemployment_cog_hump_pct": 8.52,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.5,
+            "transfer_spend_pct_gdp": 1.77,
+            "legacy_tax_rev_pct_gdp": 23.46,
+            "legacy_fiscal_deficit_pct_gdp": 2.81,
+            "reformed_fiscal_surplus_pct_gdp": -0.46
+          },
+          {
+            "year": 2030,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 38.82,
+            "phys_robot_saturation_pct": 0.08,
+            "global_robot_fleet_millions": 0.77,
+            "y_m_output_multiple": 1.412,
+            "gdp_per_capita_material_usd": 87235.8,
+            "positional_price_index": 1.529,
+            "w_c_usd_hr": 51.13,
+            "w_p_usd_hr": 33.19,
+            "w_h_usd_hr": 36.68,
+            "total_human_labor_share_pct": 33.01,
+            "material_labor_share_pct": 22.17,
+            "chess_labor_share_pct": 10.83,
+            "unemployment_total_pct": 20.77,
+            "unemployment_cog_hump_pct": 16.27,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.9,
+            "transfer_spend_pct_gdp": 2.49,
+            "legacy_tax_rev_pct_gdp": 21.94,
+            "legacy_fiscal_deficit_pct_gdp": 4.45,
+            "reformed_fiscal_surplus_pct_gdp": -0.43
+          },
+          {
+            "year": 2031,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 56.89,
+            "phys_robot_saturation_pct": 0.13,
+            "global_robot_fleet_millions": 1.23,
+            "y_m_output_multiple": 1.763,
+            "gdp_per_capita_material_usd": 110449.1,
+            "positional_price_index": 1.979,
+            "w_c_usd_hr": 51.28,
+            "w_p_usd_hr": 41.11,
+            "w_h_usd_hr": 36.8,
+            "total_human_labor_share_pct": 28.31,
+            "material_labor_share_pct": 17.23,
+            "chess_labor_share_pct": 11.08,
+            "unemployment_total_pct": 25.3,
+            "unemployment_cog_hump_pct": 20.8,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.23,
+            "transfer_spend_pct_gdp": 2.63,
+            "legacy_tax_rev_pct_gdp": 21.1,
+            "legacy_fiscal_deficit_pct_gdp": 4.77,
+            "reformed_fiscal_surplus_pct_gdp": 0.96
+          },
+          {
+            "year": 2032,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 72.97,
+            "phys_robot_saturation_pct": 0.21,
+            "global_robot_fleet_millions": 1.94,
+            "y_m_output_multiple": 2.129,
+            "gdp_per_capita_material_usd": 134700.2,
+            "positional_price_index": 2.45,
+            "w_c_usd_hr": 40.2,
+            "w_p_usd_hr": 47.88,
+            "w_h_usd_hr": 44.58,
+            "total_human_labor_share_pct": 27.26,
+            "material_labor_share_pct": 16.02,
+            "chess_labor_share_pct": 11.24,
+            "unemployment_total_pct": 20.59,
+            "unemployment_cog_hump_pct": 16.09,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.69,
+            "transfer_spend_pct_gdp": 1.9,
+            "legacy_tax_rev_pct_gdp": 20.91,
+            "legacy_fiscal_deficit_pct_gdp": 3.68,
+            "reformed_fiscal_surplus_pct_gdp": 3.59
+          },
+          {
+            "year": 2033,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 84.56,
+            "phys_robot_saturation_pct": 0.33,
+            "global_robot_fleet_millions": 3.08,
+            "y_m_output_multiple": 2.4,
+            "gdp_per_capita_material_usd": 152571.8,
+            "positional_price_index": 2.797,
+            "w_c_usd_hr": 30.34,
+            "w_p_usd_hr": 52.08,
+            "w_h_usd_hr": 50.89,
+            "total_human_labor_share_pct": 26.64,
+            "material_labor_share_pct": 15.31,
+            "chess_labor_share_pct": 11.33,
+            "unemployment_total_pct": 16.23,
+            "unemployment_cog_hump_pct": 11.73,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.35,
+            "transfer_spend_pct_gdp": 1.39,
+            "legacy_tax_rev_pct_gdp": 20.8,
+            "legacy_fiscal_deficit_pct_gdp": 2.95,
+            "reformed_fiscal_surplus_pct_gdp": 5.86
+          },
+          {
+            "year": 2034,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 91.72,
+            "phys_robot_saturation_pct": 0.53,
+            "global_robot_fleet_millions": 4.89,
+            "y_m_output_multiple": 2.572,
+            "gdp_per_capita_material_usd": 163955.5,
+            "positional_price_index": 3.018,
+            "w_c_usd_hr": 25.41,
+            "w_p_usd_hr": 54.39,
+            "w_h_usd_hr": 54.91,
+            "total_human_labor_share_pct": 26.23,
+            "material_labor_share_pct": 14.85,
+            "chess_labor_share_pct": 11.38,
+            "unemployment_total_pct": 13.01,
+            "unemployment_cog_hump_pct": 8.51,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.16,
+            "transfer_spend_pct_gdp": 1.07,
+            "legacy_tax_rev_pct_gdp": 20.72,
+            "legacy_fiscal_deficit_pct_gdp": 2.51,
+            "reformed_fiscal_surplus_pct_gdp": 7.82
+          },
+          {
+            "year": 2035,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 95.71,
+            "phys_robot_saturation_pct": 0.85,
+            "global_robot_fleet_millions": 7.74,
+            "y_m_output_multiple": 2.68,
+            "gdp_per_capita_material_usd": 171111.5,
+            "positional_price_index": 3.157,
+            "w_c_usd_hr": 23.0,
+            "w_p_usd_hr": 55.6,
+            "w_h_usd_hr": 57.44,
+            "total_human_labor_share_pct": 25.94,
+            "material_labor_share_pct": 14.53,
+            "chess_labor_share_pct": 11.41,
+            "unemployment_total_pct": 10.64,
+            "unemployment_cog_hump_pct": 6.14,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.05,
+            "transfer_spend_pct_gdp": 0.85,
+            "legacy_tax_rev_pct_gdp": 20.67,
+            "legacy_fiscal_deficit_pct_gdp": 2.23,
+            "reformed_fiscal_surplus_pct_gdp": 9.62
+          },
+          {
+            "year": 2036,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 97.83,
+            "phys_robot_saturation_pct": 1.35,
+            "global_robot_fleet_millions": 12.23,
+            "y_m_output_multiple": 2.755,
+            "gdp_per_capita_material_usd": 176097.9,
+            "positional_price_index": 3.254,
+            "w_c_usd_hr": 21.85,
+            "w_p_usd_hr": 56.15,
+            "w_h_usd_hr": 59.2,
+            "total_human_labor_share_pct": 25.68,
+            "material_labor_share_pct": 14.25,
+            "chess_labor_share_pct": 11.42,
+            "unemployment_total_pct": 8.9,
+            "unemployment_cog_hump_pct": 4.4,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.97,
+            "transfer_spend_pct_gdp": 0.7,
+            "legacy_tax_rev_pct_gdp": 20.62,
+            "legacy_fiscal_deficit_pct_gdp": 2.05,
+            "reformed_fiscal_surplus_pct_gdp": 9.84
+          },
+          {
+            "year": 2037,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 98.91,
+            "phys_robot_saturation_pct": 2.13,
+            "global_robot_fleet_millions": 19.28,
+            "y_m_output_multiple": 2.819,
+            "gdp_per_capita_material_usd": 180295.2,
+            "positional_price_index": 3.335,
+            "w_c_usd_hr": 21.31,
+            "w_p_usd_hr": 56.26,
+            "w_h_usd_hr": 60.68,
+            "total_human_labor_share_pct": 25.38,
+            "material_labor_share_pct": 13.95,
+            "chess_labor_share_pct": 11.44,
+            "unemployment_total_pct": 7.63,
+            "unemployment_cog_hump_pct": 3.13,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.91,
+            "transfer_spend_pct_gdp": 0.59,
+            "legacy_tax_rev_pct_gdp": 20.57,
+            "legacy_fiscal_deficit_pct_gdp": 1.93,
+            "reformed_fiscal_surplus_pct_gdp": 10.01
+          },
+          {
+            "year": 2038,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.46,
+            "phys_robot_saturation_pct": 3.36,
+            "global_robot_fleet_millions": 30.3,
+            "y_m_output_multiple": 2.884,
+            "gdp_per_capita_material_usd": 184617.2,
+            "positional_price_index": 3.419,
+            "w_c_usd_hr": 21.1,
+            "w_p_usd_hr": 55.98,
+            "w_h_usd_hr": 62.21,
+            "total_human_labor_share_pct": 25.0,
+            "material_labor_share_pct": 13.55,
+            "chess_labor_share_pct": 11.45,
+            "unemployment_total_pct": 6.7,
+            "unemployment_cog_hump_pct": 2.2,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.85,
+            "transfer_spend_pct_gdp": 0.51,
+            "legacy_tax_rev_pct_gdp": 20.5,
+            "legacy_fiscal_deficit_pct_gdp": 1.86,
+            "reformed_fiscal_surplus_pct_gdp": 10.14
+          },
+          {
+            "year": 2039,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.73,
+            "phys_robot_saturation_pct": 5.25,
+            "global_robot_fleet_millions": 47.33,
+            "y_m_output_multiple": 2.962,
+            "gdp_per_capita_material_usd": 189803.3,
+            "positional_price_index": 3.52,
+            "w_c_usd_hr": 21.06,
+            "w_p_usd_hr": 55.2,
+            "w_h_usd_hr": 64.04,
+            "total_human_labor_share_pct": 24.46,
+            "material_labor_share_pct": 13.0,
+            "chess_labor_share_pct": 11.46,
+            "unemployment_total_pct": 6.03,
+            "unemployment_cog_hump_pct": 1.53,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.77,
+            "transfer_spend_pct_gdp": 0.45,
+            "legacy_tax_rev_pct_gdp": 20.4,
+            "legacy_fiscal_deficit_pct_gdp": 1.82,
+            "reformed_fiscal_surplus_pct_gdp": 10.26
+          },
+          {
+            "year": 2040,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.87,
+            "phys_robot_saturation_pct": 8.13,
+            "global_robot_fleet_millions": 73.29,
+            "y_m_output_multiple": 3.066,
+            "gdp_per_capita_material_usd": 196655.7,
+            "positional_price_index": 3.653,
+            "w_c_usd_hr": 21.12,
+            "w_p_usd_hr": 53.73,
+            "w_h_usd_hr": 66.46,
+            "total_human_labor_share_pct": 23.7,
+            "material_labor_share_pct": 12.21,
+            "chess_labor_share_pct": 11.48,
+            "unemployment_total_pct": 5.55,
+            "unemployment_cog_hump_pct": 1.05,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.68,
+            "transfer_spend_pct_gdp": 0.41,
+            "legacy_tax_rev_pct_gdp": 20.27,
+            "legacy_fiscal_deficit_pct_gdp": 1.82,
+            "reformed_fiscal_surplus_pct_gdp": 10.38
+          },
+          {
+            "year": 2041,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.93,
+            "phys_robot_saturation_pct": 12.44,
+            "global_robot_fleet_millions": 112.03,
+            "y_m_output_multiple": 3.21,
+            "gdp_per_capita_material_usd": 206199.7,
+            "positional_price_index": 3.838,
+            "w_c_usd_hr": 21.28,
+            "w_p_usd_hr": 51.3,
+            "w_h_usd_hr": 69.83,
+            "total_human_labor_share_pct": 22.63,
+            "material_labor_share_pct": 11.13,
+            "chess_labor_share_pct": 11.51,
+            "unemployment_total_pct": 5.21,
+            "unemployment_cog_hump_pct": 0.71,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 21.56,
+            "transfer_spend_pct_gdp": 0.37,
+            "legacy_tax_rev_pct_gdp": 20.07,
+            "legacy_fiscal_deficit_pct_gdp": 1.86,
+            "reformed_fiscal_surplus_pct_gdp": 10.52
+          },
+          {
+            "year": 2042,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.97,
+            "phys_robot_saturation_pct": 18.67,
+            "global_robot_fleet_millions": 168.14,
+            "y_m_output_multiple": 3.394,
+            "gdp_per_capita_material_usd": 218329.8,
+            "positional_price_index": 4.073,
+            "w_c_usd_hr": 21.5,
+            "w_p_usd_hr": 48.84,
+            "w_h_usd_hr": 68.83,
+            "total_human_labor_share_pct": 20.96,
+            "material_labor_share_pct": 9.43,
+            "chess_labor_share_pct": 11.53,
+            "unemployment_total_pct": 7.95,
+            "unemployment_cog_hump_pct": 0.55,
+            "unemployment_phys_hump_pct": 2.89,
+            "public_core_spend_pct_gdp": 21.41,
+            "transfer_spend_pct_gdp": 0.55,
+            "legacy_tax_rev_pct_gdp": 19.77,
+            "legacy_fiscal_deficit_pct_gdp": 2.19,
+            "reformed_fiscal_surplus_pct_gdp": 10.46
+          },
+          {
+            "year": 2043,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.98,
+            "phys_robot_saturation_pct": 27.34,
+            "global_robot_fleet_millions": 246.09,
+            "y_m_output_multiple": 3.646,
+            "gdp_per_capita_material_usd": 234992.7,
+            "positional_price_index": 4.397,
+            "w_c_usd_hr": 21.8,
+            "w_p_usd_hr": 45.92,
+            "w_h_usd_hr": 64.71,
+            "total_human_labor_share_pct": 18.75,
+            "material_labor_share_pct": 7.18,
+            "chess_labor_share_pct": 11.57,
+            "unemployment_total_pct": 14.03,
+            "unemployment_cog_hump_pct": 0.43,
+            "unemployment_phys_hump_pct": 9.1,
+            "public_core_spend_pct_gdp": 21.22,
+            "transfer_spend_pct_gdp": 0.93,
+            "legacy_tax_rev_pct_gdp": 19.37,
+            "legacy_fiscal_deficit_pct_gdp": 2.78,
+            "reformed_fiscal_surplus_pct_gdp": 10.22
+          },
+          {
+            "year": 2044,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 38.75,
+            "global_robot_fleet_millions": 348.78,
+            "y_m_output_multiple": 3.989,
+            "gdp_per_capita_material_usd": 257690.8,
+            "positional_price_index": 4.837,
+            "w_c_usd_hr": 22.2,
+            "w_p_usd_hr": 42.36,
+            "w_h_usd_hr": 59.69,
+            "total_human_labor_share_pct": 16.32,
+            "material_labor_share_pct": 4.72,
+            "chess_labor_share_pct": 11.61,
+            "unemployment_total_pct": 22.16,
+            "unemployment_cog_hump_pct": 0.34,
+            "unemployment_phys_hump_pct": 17.33,
+            "public_core_spend_pct_gdp": 20.99,
+            "transfer_spend_pct_gdp": 1.39,
+            "legacy_tax_rev_pct_gdp": 18.94,
+            "legacy_fiscal_deficit_pct_gdp": 3.44,
+            "reformed_fiscal_surplus_pct_gdp": 9.95
+          },
+          {
+            "year": 2045,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 52.85,
+            "global_robot_fleet_millions": 475.69,
+            "y_m_output_multiple": 4.419,
+            "gdp_per_capita_material_usd": 286109.2,
+            "positional_price_index": 5.389,
+            "w_c_usd_hr": 22.65,
+            "w_p_usd_hr": 39.04,
+            "w_h_usd_hr": 55.01,
+            "total_human_labor_share_pct": 14.14,
+            "material_labor_share_pct": 2.49,
+            "chess_labor_share_pct": 11.64,
+            "unemployment_total_pct": 31.49,
+            "unemployment_cog_hump_pct": 0.26,
+            "unemployment_phys_hump_pct": 26.73,
+            "public_core_spend_pct_gdp": 20.73,
+            "transfer_spend_pct_gdp": 1.85,
+            "legacy_tax_rev_pct_gdp": 18.54,
+            "legacy_fiscal_deficit_pct_gdp": 4.03,
+            "reformed_fiscal_surplus_pct_gdp": 9.71
+          },
+          {
+            "year": 2046,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 69.07,
+            "global_robot_fleet_millions": 621.67,
+            "y_m_output_multiple": 4.903,
+            "gdp_per_capita_material_usd": 318161.7,
+            "positional_price_index": 6.011,
+            "w_c_usd_hr": 23.13,
+            "w_p_usd_hr": 37.42,
+            "w_h_usd_hr": 52.74,
+            "total_human_labor_share_pct": 12.67,
+            "material_labor_share_pct": 0.99,
+            "chess_labor_share_pct": 11.68,
+            "unemployment_total_pct": 38.06,
+            "unemployment_cog_hump_pct": 0.2,
+            "unemployment_phys_hump_pct": 33.36,
+            "public_core_spend_pct_gdp": 20.46,
+            "transfer_spend_pct_gdp": 2.1,
+            "legacy_tax_rev_pct_gdp": 18.28,
+            "legacy_fiscal_deficit_pct_gdp": 4.28,
+            "reformed_fiscal_surplus_pct_gdp": 9.69
+          },
+          {
+            "year": 2047,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 86.37,
+            "global_robot_fleet_millions": 777.31,
+            "y_m_output_multiple": 5.399,
+            "gdp_per_capita_material_usd": 350928.5,
+            "positional_price_index": 6.647,
+            "w_c_usd_hr": 23.34,
+            "w_p_usd_hr": 29.97,
+            "w_h_usd_hr": 56.42,
+            "total_human_labor_share_pct": 12.23,
+            "material_labor_share_pct": 0.52,
+            "chess_labor_share_pct": 11.71,
+            "unemployment_total_pct": 33.72,
+            "unemployment_cog_hump_pct": 0.15,
+            "unemployment_phys_hump_pct": 29.07,
+            "public_core_spend_pct_gdp": 20.23,
+            "transfer_spend_pct_gdp": 1.75,
+            "legacy_tax_rev_pct_gdp": 18.2,
+            "legacy_fiscal_deficit_pct_gdp": 3.78,
+            "reformed_fiscal_surplus_pct_gdp": 10.27
+          },
+          {
+            "year": 2048,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 930.85,
+            "y_m_output_multiple": 5.751,
+            "gdp_per_capita_material_usd": 374268.3,
+            "positional_price_index": 7.1,
+            "w_c_usd_hr": 23.37,
+            "w_p_usd_hr": 22.98,
+            "w_h_usd_hr": 60.26,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 27.33,
+            "unemployment_cog_hump_pct": 0.09,
+            "unemployment_phys_hump_pct": 22.74,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 1.37,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 3.26,
+            "reformed_fiscal_surplus_pct_gdp": 10.81
+          },
+          {
+            "year": 2049,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1071.07,
+            "y_m_output_multiple": 5.754,
+            "gdp_per_capita_material_usd": 374463.9,
+            "positional_price_index": 7.104,
+            "w_c_usd_hr": 23.37,
+            "w_p_usd_hr": 22.98,
+            "w_h_usd_hr": 60.29,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 22.29,
+            "unemployment_cog_hump_pct": 0.05,
+            "unemployment_phys_hump_pct": 17.74,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 1.11,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 3.0,
+            "reformed_fiscal_surplus_pct_gdp": 11.06
+          },
+          {
+            "year": 2050,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1189.87,
+            "y_m_output_multiple": 5.756,
+            "gdp_per_capita_material_usd": 374603.5,
+            "positional_price_index": 7.107,
+            "w_c_usd_hr": 23.37,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.32,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 18.36,
+            "unemployment_cog_hump_pct": 0.03,
+            "unemployment_phys_hump_pct": 13.83,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.8,
+            "reformed_fiscal_surplus_pct_gdp": 11.26
+          },
+          {
+            "year": 2051,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1283.79,
+            "y_m_output_multiple": 5.758,
+            "gdp_per_capita_material_usd": 374702.8,
+            "positional_price_index": 7.109,
+            "w_c_usd_hr": 23.37,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.33,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 15.3,
+            "unemployment_cog_hump_pct": 0.01,
+            "unemployment_phys_hump_pct": 10.79,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.76,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.65,
+            "reformed_fiscal_surplus_pct_gdp": 11.41
+          },
+          {
+            "year": 2052,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1353.68,
+            "y_m_output_multiple": 5.759,
+            "gdp_per_capita_material_usd": 374773.2,
+            "positional_price_index": 7.11,
+            "w_c_usd_hr": 23.37,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.35,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 12.92,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 8.42,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.65,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.53,
+            "reformed_fiscal_surplus_pct_gdp": 11.53
+          },
+          {
+            "year": 2053,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1403.2,
+            "y_m_output_multiple": 5.76,
+            "gdp_per_capita_material_usd": 374823.1,
+            "positional_price_index": 7.111,
+            "w_c_usd_hr": 23.37,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.35,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 11.07,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 6.57,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.55,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.44,
+            "reformed_fiscal_surplus_pct_gdp": 11.62
+          },
+          {
+            "year": 2054,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1436.99,
+            "y_m_output_multiple": 5.76,
+            "gdp_per_capita_material_usd": 374858.3,
+            "positional_price_index": 7.112,
+            "w_c_usd_hr": 23.38,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.36,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 9.62,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 5.12,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.48,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.37,
+            "reformed_fiscal_surplus_pct_gdp": 11.7
+          },
+          {
+            "year": 2055,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1459.45,
+            "y_m_output_multiple": 5.761,
+            "gdp_per_capita_material_usd": 374883.2,
+            "positional_price_index": 7.112,
+            "w_c_usd_hr": 23.38,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.36,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 8.49,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 3.99,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.42,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.31,
+            "reformed_fiscal_surplus_pct_gdp": 11.75
+          },
+          {
+            "year": 2056,
+            "economy": "OECD",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1474.1,
+            "y_m_output_multiple": 5.761,
+            "gdp_per_capita_material_usd": 374900.8,
+            "positional_price_index": 7.112,
+            "w_c_usd_hr": 23.38,
+            "w_p_usd_hr": 22.99,
+            "w_h_usd_hr": 60.37,
+            "total_human_labor_share_pct": 12.12,
+            "material_labor_share_pct": 0.39,
+            "chess_labor_share_pct": 11.73,
+            "unemployment_total_pct": 7.62,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 3.12,
+            "public_core_spend_pct_gdp": 20.07,
+            "transfer_spend_pct_gdp": 0.38,
+            "legacy_tax_rev_pct_gdp": 18.18,
+            "legacy_fiscal_deficit_pct_gdp": 2.26,
+            "reformed_fiscal_surplus_pct_gdp": 11.8
+          }
+        ]
+      },
+      {
+        "economy": "OECD",
+        "path": "Slow_Constrained_Rollout",
+        "summary": {
+          "peak_unemployment_pct": 17.94,
+          "peak_unemployment_year": 2035,
+          "peak_cog_hump_pct": 13.44,
+          "peak_cog_hump_year": 2035,
+          "peak_phys_hump_pct": 5.66,
+          "peak_phys_hump_year": 2056,
+          "decoupling_gap_years": 21,
+          "peak_legacy_deficit_pct_gdp": 4.16,
+          "peak_legacy_deficit_year": 2035,
+          "min_legacy_tax_rev_pct_gdp": 19.58,
+          "tax_rev_2026_pct_gdp": 25.37,
+          "reformed_balance_2045_pct_gdp": 9.41
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 0.0,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 60000.0,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 55.0,
+            "w_p_usd_hr": 28.0,
+            "w_h_usd_hr": 39.46,
+            "total_human_labor_share_pct": 52.07,
+            "material_labor_share_pct": 41.76,
+            "chess_labor_share_pct": 10.3,
+            "unemployment_total_pct": 4.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 25.0,
+            "transfer_spend_pct_gdp": 0.68,
+            "legacy_tax_rev_pct_gdp": 25.37,
+            "legacy_fiscal_deficit_pct_gdp": 0.3,
+            "reformed_fiscal_surplus_pct_gdp": -0.3
+          },
+          {
+            "year": 2027,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 2.28,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.15,
+            "y_m_output_multiple": 1.004,
+            "gdp_per_capita_material_usd": 60244.3,
+            "positional_price_index": 1.005,
+            "w_c_usd_hr": 55.0,
+            "w_p_usd_hr": 28.0,
+            "w_h_usd_hr": 39.46,
+            "total_human_labor_share_pct": 51.78,
+            "material_labor_share_pct": 41.47,
+            "chess_labor_share_pct": 10.31,
+            "unemployment_total_pct": 4.72,
+            "unemployment_cog_hump_pct": 0.22,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.99,
+            "transfer_spend_pct_gdp": 0.71,
+            "legacy_tax_rev_pct_gdp": 25.32,
+            "legacy_fiscal_deficit_pct_gdp": 0.37,
+            "reformed_fiscal_surplus_pct_gdp": -0.37
+          },
+          {
+            "year": 2028,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 5.66,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.22,
+            "y_m_output_multiple": 1.01,
+            "gdp_per_capita_material_usd": 60676.6,
+            "positional_price_index": 1.013,
+            "w_c_usd_hr": 55.0,
+            "w_p_usd_hr": 28.0,
+            "w_h_usd_hr": 39.46,
+            "total_human_labor_share_pct": 51.27,
+            "material_labor_share_pct": 40.95,
+            "chess_labor_share_pct": 10.32,
+            "unemployment_total_pct": 5.04,
+            "unemployment_cog_hump_pct": 0.54,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.97,
+            "transfer_spend_pct_gdp": 0.75,
+            "legacy_tax_rev_pct_gdp": 25.23,
+            "legacy_fiscal_deficit_pct_gdp": 0.49,
+            "reformed_fiscal_surplus_pct_gdp": 0.49
+          },
+          {
+            "year": 2029,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 10.51,
+            "phys_robot_saturation_pct": 0.03,
+            "global_robot_fleet_millions": 0.33,
+            "y_m_output_multiple": 1.022,
+            "gdp_per_capita_material_usd": 61479.9,
+            "positional_price_index": 1.029,
+            "w_c_usd_hr": 55.01,
+            "w_p_usd_hr": 28.01,
+            "w_h_usd_hr": 39.47,
+            "total_human_labor_share_pct": 50.36,
+            "material_labor_share_pct": 40.01,
+            "chess_labor_share_pct": 10.34,
+            "unemployment_total_pct": 5.59,
+            "unemployment_cog_hump_pct": 1.09,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.93,
+            "transfer_spend_pct_gdp": 0.83,
+            "legacy_tax_rev_pct_gdp": 25.06,
+            "legacy_fiscal_deficit_pct_gdp": 0.69,
+            "reformed_fiscal_surplus_pct_gdp": 1.3
+          },
+          {
+            "year": 2030,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 17.18,
+            "phys_robot_saturation_pct": 0.04,
+            "global_robot_fleet_millions": 0.47,
+            "y_m_output_multiple": 1.046,
+            "gdp_per_capita_material_usd": 63052.8,
+            "positional_price_index": 1.059,
+            "w_c_usd_hr": 55.03,
+            "w_p_usd_hr": 28.01,
+            "w_h_usd_hr": 39.48,
+            "total_human_labor_share_pct": 48.63,
+            "material_labor_share_pct": 38.25,
+            "chess_labor_share_pct": 10.39,
+            "unemployment_total_pct": 6.64,
+            "unemployment_cog_hump_pct": 2.14,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.85,
+            "transfer_spend_pct_gdp": 0.97,
+            "legacy_tax_rev_pct_gdp": 24.75,
+            "legacy_fiscal_deficit_pct_gdp": 1.06,
+            "reformed_fiscal_surplus_pct_gdp": 2.02
+          },
+          {
+            "year": 2031,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 25.86,
+            "phys_robot_saturation_pct": 0.06,
+            "global_robot_fleet_millions": 0.62,
+            "y_m_output_multiple": 1.094,
+            "gdp_per_capita_material_usd": 66225.8,
+            "positional_price_index": 1.121,
+            "w_c_usd_hr": 55.11,
+            "w_p_usd_hr": 28.05,
+            "w_h_usd_hr": 39.53,
+            "total_human_labor_share_pct": 45.45,
+            "material_labor_share_pct": 34.99,
+            "chess_labor_share_pct": 10.46,
+            "unemployment_total_pct": 8.73,
+            "unemployment_cog_hump_pct": 4.23,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.71,
+            "transfer_spend_pct_gdp": 1.23,
+            "legacy_tax_rev_pct_gdp": 24.18,
+            "legacy_fiscal_deficit_pct_gdp": 1.76,
+            "reformed_fiscal_surplus_pct_gdp": 2.61
+          },
+          {
+            "year": 2032,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 36.32,
+            "phys_robot_saturation_pct": 0.08,
+            "global_robot_fleet_millions": 0.82,
+            "y_m_output_multiple": 1.187,
+            "gdp_per_capita_material_usd": 72346.1,
+            "positional_price_index": 1.24,
+            "w_c_usd_hr": 55.45,
+            "w_p_usd_hr": 28.23,
+            "w_h_usd_hr": 39.78,
+            "total_human_labor_share_pct": 40.3,
+            "material_labor_share_pct": 29.71,
+            "chess_labor_share_pct": 10.59,
+            "unemployment_total_pct": 12.49,
+            "unemployment_cog_hump_pct": 7.99,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.44,
+            "transfer_spend_pct_gdp": 1.67,
+            "legacy_tax_rev_pct_gdp": 23.25,
+            "legacy_fiscal_deficit_pct_gdp": 2.87,
+            "reformed_fiscal_surplus_pct_gdp": 3.1
+          },
+          {
+            "year": 2033,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 47.86,
+            "phys_robot_saturation_pct": 0.11,
+            "global_robot_fleet_millions": 1.08,
+            "y_m_output_multiple": 1.309,
+            "gdp_per_capita_material_usd": 80441.5,
+            "positional_price_index": 1.397,
+            "w_c_usd_hr": 53.23,
+            "w_p_usd_hr": 30.55,
+            "w_h_usd_hr": 38.19,
+            "total_human_labor_share_pct": 35.65,
+            "material_labor_share_pct": 24.91,
+            "chess_labor_share_pct": 10.73,
+            "unemployment_total_pct": 15.1,
+            "unemployment_cog_hump_pct": 10.6,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 24.14,
+            "transfer_spend_pct_gdp": 1.9,
+            "legacy_tax_rev_pct_gdp": 22.42,
+            "legacy_fiscal_deficit_pct_gdp": 3.62,
+            "reformed_fiscal_surplus_pct_gdp": 4.1
+          },
+          {
+            "year": 2034,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 59.4,
+            "phys_robot_saturation_pct": 0.15,
+            "global_robot_fleet_millions": 1.42,
+            "y_m_output_multiple": 1.446,
+            "gdp_per_capita_material_usd": 89486.5,
+            "positional_price_index": 1.572,
+            "w_c_usd_hr": 50.44,
+            "w_p_usd_hr": 34.02,
+            "w_h_usd_hr": 36.19,
+            "total_human_labor_share_pct": 32.21,
+            "material_labor_share_pct": 21.34,
+            "chess_labor_share_pct": 10.86,
+            "unemployment_total_pct": 16.95,
+            "unemployment_cog_hump_pct": 12.45,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.83,
+            "transfer_spend_pct_gdp": 2.0,
+            "legacy_tax_rev_pct_gdp": 21.8,
+            "legacy_fiscal_deficit_pct_gdp": 4.03,
+            "reformed_fiscal_surplus_pct_gdp": 5.46
+          },
+          {
+            "year": 2035,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 69.86,
+            "phys_robot_saturation_pct": 0.2,
+            "global_robot_fleet_millions": 1.88,
+            "y_m_output_multiple": 1.589,
+            "gdp_per_capita_material_usd": 98934.6,
+            "positional_price_index": 1.756,
+            "w_c_usd_hr": 49.52,
+            "w_p_usd_hr": 37.37,
+            "w_h_usd_hr": 35.53,
+            "total_human_labor_share_pct": 29.86,
+            "material_labor_share_pct": 18.89,
+            "chess_labor_share_pct": 10.97,
+            "unemployment_total_pct": 17.94,
+            "unemployment_cog_hump_pct": 13.44,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.54,
+            "transfer_spend_pct_gdp": 1.99,
+            "legacy_tax_rev_pct_gdp": 21.37,
+            "legacy_fiscal_deficit_pct_gdp": 4.16,
+            "reformed_fiscal_surplus_pct_gdp": 7.06
+          },
+          {
+            "year": 2036,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 78.53,
+            "phys_robot_saturation_pct": 0.26,
+            "global_robot_fleet_millions": 2.47,
+            "y_m_output_multiple": 1.72,
+            "gdp_per_capita_material_usd": 107647.6,
+            "positional_price_index": 1.925,
+            "w_c_usd_hr": 50.56,
+            "w_p_usd_hr": 40.21,
+            "w_h_usd_hr": 36.27,
+            "total_human_labor_share_pct": 28.57,
+            "material_labor_share_pct": 17.51,
+            "chess_labor_share_pct": 11.05,
+            "unemployment_total_pct": 17.11,
+            "unemployment_cog_hump_pct": 12.61,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.31,
+            "transfer_spend_pct_gdp": 1.81,
+            "legacy_tax_rev_pct_gdp": 21.14,
+            "legacy_fiscal_deficit_pct_gdp": 3.97,
+            "reformed_fiscal_surplus_pct_gdp": 7.46
+          },
+          {
+            "year": 2037,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 85.21,
+            "phys_robot_saturation_pct": 0.35,
+            "global_robot_fleet_millions": 3.26,
+            "y_m_output_multiple": 1.83,
+            "gdp_per_capita_material_usd": 114881.1,
+            "positional_price_index": 2.065,
+            "w_c_usd_hr": 52.58,
+            "w_p_usd_hr": 42.41,
+            "w_h_usd_hr": 37.74,
+            "total_human_labor_share_pct": 27.93,
+            "material_labor_share_pct": 16.82,
+            "chess_labor_share_pct": 11.11,
+            "unemployment_total_pct": 15.07,
+            "unemployment_cog_hump_pct": 10.57,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 23.13,
+            "transfer_spend_pct_gdp": 1.53,
+            "legacy_tax_rev_pct_gdp": 21.03,
+            "legacy_fiscal_deficit_pct_gdp": 3.63,
+            "reformed_fiscal_surplus_pct_gdp": 7.9
+          },
+          {
+            "year": 2038,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 90.06,
+            "phys_robot_saturation_pct": 0.47,
+            "global_robot_fleet_millions": 4.3,
+            "y_m_output_multiple": 1.915,
+            "gdp_per_capita_material_usd": 120535.1,
+            "positional_price_index": 2.175,
+            "w_c_usd_hr": 50.02,
+            "w_p_usd_hr": 44.02,
+            "w_h_usd_hr": 39.58,
+            "total_human_labor_share_pct": 27.7,
+            "material_labor_share_pct": 16.54,
+            "chess_labor_share_pct": 11.16,
+            "unemployment_total_pct": 12.49,
+            "unemployment_cog_hump_pct": 7.99,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.99,
+            "transfer_spend_pct_gdp": 1.23,
+            "legacy_tax_rev_pct_gdp": 20.99,
+            "legacy_fiscal_deficit_pct_gdp": 3.24,
+            "reformed_fiscal_surplus_pct_gdp": 8.33
+          },
+          {
+            "year": 2039,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 93.43,
+            "phys_robot_saturation_pct": 0.62,
+            "global_robot_fleet_millions": 5.67,
+            "y_m_output_multiple": 1.979,
+            "gdp_per_capita_material_usd": 124735.6,
+            "positional_price_index": 2.257,
+            "w_c_usd_hr": 47.2,
+            "w_p_usd_hr": 45.14,
+            "w_h_usd_hr": 41.06,
+            "total_human_labor_share_pct": 27.55,
+            "material_labor_share_pct": 16.37,
+            "chess_labor_share_pct": 11.18,
+            "unemployment_total_pct": 10.39,
+            "unemployment_cog_hump_pct": 5.89,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.9,
+            "transfer_spend_pct_gdp": 1.0,
+            "legacy_tax_rev_pct_gdp": 20.96,
+            "legacy_fiscal_deficit_pct_gdp": 2.94,
+            "reformed_fiscal_surplus_pct_gdp": 8.65
+          },
+          {
+            "year": 2040,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 95.71,
+            "phys_robot_saturation_pct": 0.82,
+            "global_robot_fleet_millions": 7.47,
+            "y_m_output_multiple": 2.026,
+            "gdp_per_capita_material_usd": 127858.7,
+            "positional_price_index": 2.317,
+            "w_c_usd_hr": 45.39,
+            "w_p_usd_hr": 45.91,
+            "w_h_usd_hr": 42.16,
+            "total_human_labor_share_pct": 27.43,
+            "material_labor_share_pct": 16.23,
+            "chess_labor_share_pct": 11.2,
+            "unemployment_total_pct": 8.82,
+            "unemployment_cog_hump_pct": 4.32,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.83,
+            "transfer_spend_pct_gdp": 0.84,
+            "legacy_tax_rev_pct_gdp": 20.94,
+            "legacy_fiscal_deficit_pct_gdp": 2.73,
+            "reformed_fiscal_surplus_pct_gdp": 8.88
+          },
+          {
+            "year": 2041,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 97.23,
+            "phys_robot_saturation_pct": 1.08,
+            "global_robot_fleet_millions": 9.84,
+            "y_m_output_multiple": 2.062,
+            "gdp_per_capita_material_usd": 130268.5,
+            "positional_price_index": 2.364,
+            "w_c_usd_hr": 44.24,
+            "w_p_usd_hr": 46.45,
+            "w_h_usd_hr": 43.01,
+            "total_human_labor_share_pct": 27.32,
+            "material_labor_share_pct": 16.1,
+            "chess_labor_share_pct": 11.22,
+            "unemployment_total_pct": 7.66,
+            "unemployment_cog_hump_pct": 3.16,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.78,
+            "transfer_spend_pct_gdp": 0.72,
+            "legacy_tax_rev_pct_gdp": 20.92,
+            "legacy_fiscal_deficit_pct_gdp": 2.58,
+            "reformed_fiscal_surplus_pct_gdp": 9.05
+          },
+          {
+            "year": 2042,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 98.21,
+            "phys_robot_saturation_pct": 1.43,
+            "global_robot_fleet_millions": 12.95,
+            "y_m_output_multiple": 2.092,
+            "gdp_per_capita_material_usd": 132239.6,
+            "positional_price_index": 2.402,
+            "w_c_usd_hr": 43.53,
+            "w_p_usd_hr": 46.83,
+            "w_h_usd_hr": 43.71,
+            "total_human_labor_share_pct": 27.22,
+            "material_labor_share_pct": 15.99,
+            "chess_labor_share_pct": 11.23,
+            "unemployment_total_pct": 6.81,
+            "unemployment_cog_hump_pct": 2.31,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.74,
+            "transfer_spend_pct_gdp": 0.64,
+            "legacy_tax_rev_pct_gdp": 20.9,
+            "legacy_fiscal_deficit_pct_gdp": 2.47,
+            "reformed_fiscal_surplus_pct_gdp": 9.17
+          },
+          {
+            "year": 2043,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 98.85,
+            "phys_robot_saturation_pct": 1.88,
+            "global_robot_fleet_millions": 17.04,
+            "y_m_output_multiple": 2.118,
+            "gdp_per_capita_material_usd": 133959.8,
+            "positional_price_index": 2.436,
+            "w_c_usd_hr": 43.1,
+            "w_p_usd_hr": 47.1,
+            "w_h_usd_hr": 44.32,
+            "total_human_labor_share_pct": 27.11,
+            "material_labor_share_pct": 15.87,
+            "chess_labor_share_pct": 11.24,
+            "unemployment_total_pct": 6.17,
+            "unemployment_cog_hump_pct": 1.67,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.7,
+            "transfer_spend_pct_gdp": 0.57,
+            "legacy_tax_rev_pct_gdp": 20.88,
+            "legacy_fiscal_deficit_pct_gdp": 2.4,
+            "reformed_fiscal_surplus_pct_gdp": 9.27
+          },
+          {
+            "year": 2044,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.27,
+            "phys_robot_saturation_pct": 2.48,
+            "global_robot_fleet_millions": 22.39,
+            "y_m_output_multiple": 2.142,
+            "gdp_per_capita_material_usd": 135550.9,
+            "positional_price_index": 2.466,
+            "w_c_usd_hr": 42.85,
+            "w_p_usd_hr": 47.26,
+            "w_h_usd_hr": 44.88,
+            "total_human_labor_share_pct": 26.98,
+            "material_labor_share_pct": 15.73,
+            "chess_labor_share_pct": 11.25,
+            "unemployment_total_pct": 5.71,
+            "unemployment_cog_hump_pct": 1.21,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.67,
+            "transfer_spend_pct_gdp": 0.52,
+            "legacy_tax_rev_pct_gdp": 20.86,
+            "legacy_fiscal_deficit_pct_gdp": 2.34,
+            "reformed_fiscal_surplus_pct_gdp": 9.34
+          },
+          {
+            "year": 2045,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.53,
+            "phys_robot_saturation_pct": 3.25,
+            "global_robot_fleet_millions": 29.38,
+            "y_m_output_multiple": 2.166,
+            "gdp_per_capita_material_usd": 137094.6,
+            "positional_price_index": 2.496,
+            "w_c_usd_hr": 42.73,
+            "w_p_usd_hr": 47.33,
+            "w_h_usd_hr": 45.42,
+            "total_human_labor_share_pct": 26.84,
+            "material_labor_share_pct": 15.58,
+            "chess_labor_share_pct": 11.26,
+            "unemployment_total_pct": 5.36,
+            "unemployment_cog_hump_pct": 0.86,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.64,
+            "transfer_spend_pct_gdp": 0.49,
+            "legacy_tax_rev_pct_gdp": 20.83,
+            "legacy_fiscal_deficit_pct_gdp": 2.3,
+            "reformed_fiscal_surplus_pct_gdp": 9.41
+          },
+          {
+            "year": 2046,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.7,
+            "phys_robot_saturation_pct": 4.27,
+            "global_robot_fleet_millions": 38.49,
+            "y_m_output_multiple": 2.189,
+            "gdp_per_capita_material_usd": 138658.7,
+            "positional_price_index": 2.527,
+            "w_c_usd_hr": 42.68,
+            "w_p_usd_hr": 47.3,
+            "w_h_usd_hr": 45.98,
+            "total_human_labor_share_pct": 26.66,
+            "material_labor_share_pct": 15.39,
+            "chess_labor_share_pct": 11.27,
+            "unemployment_total_pct": 5.11,
+            "unemployment_cog_hump_pct": 0.61,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.61,
+            "transfer_spend_pct_gdp": 0.46,
+            "legacy_tax_rev_pct_gdp": 20.8,
+            "legacy_fiscal_deficit_pct_gdp": 2.27,
+            "reformed_fiscal_surplus_pct_gdp": 9.46
+          },
+          {
+            "year": 2047,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.81,
+            "phys_robot_saturation_pct": 5.58,
+            "global_robot_fleet_millions": 50.32,
+            "y_m_output_multiple": 2.214,
+            "gdp_per_capita_material_usd": 140316.3,
+            "positional_price_index": 2.559,
+            "w_c_usd_hr": 42.69,
+            "w_p_usd_hr": 47.16,
+            "w_h_usd_hr": 46.56,
+            "total_human_labor_share_pct": 26.44,
+            "material_labor_share_pct": 15.16,
+            "chess_labor_share_pct": 11.27,
+            "unemployment_total_pct": 4.93,
+            "unemployment_cog_hump_pct": 0.43,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.58,
+            "transfer_spend_pct_gdp": 0.44,
+            "legacy_tax_rev_pct_gdp": 20.76,
+            "legacy_fiscal_deficit_pct_gdp": 2.26,
+            "reformed_fiscal_surplus_pct_gdp": 9.51
+          },
+          {
+            "year": 2048,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.88,
+            "phys_robot_saturation_pct": 7.28,
+            "global_robot_fleet_millions": 65.59,
+            "y_m_output_multiple": 2.242,
+            "gdp_per_capita_material_usd": 142159.6,
+            "positional_price_index": 2.595,
+            "w_c_usd_hr": 42.74,
+            "w_p_usd_hr": 46.88,
+            "w_h_usd_hr": 47.21,
+            "total_human_labor_share_pct": 26.17,
+            "material_labor_share_pct": 14.88,
+            "chess_labor_share_pct": 11.28,
+            "unemployment_total_pct": 4.8,
+            "unemployment_cog_hump_pct": 0.3,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.54,
+            "transfer_spend_pct_gdp": 0.43,
+            "legacy_tax_rev_pct_gdp": 20.71,
+            "legacy_fiscal_deficit_pct_gdp": 2.26,
+            "reformed_fiscal_surplus_pct_gdp": 9.55
+          },
+          {
+            "year": 2049,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.92,
+            "phys_robot_saturation_pct": 9.46,
+            "global_robot_fleet_millions": 85.2,
+            "y_m_output_multiple": 2.275,
+            "gdp_per_capita_material_usd": 144306.1,
+            "positional_price_index": 2.636,
+            "w_c_usd_hr": 42.83,
+            "w_p_usd_hr": 46.45,
+            "w_h_usd_hr": 47.97,
+            "total_human_labor_share_pct": 25.82,
+            "material_labor_share_pct": 14.53,
+            "chess_labor_share_pct": 11.29,
+            "unemployment_total_pct": 4.71,
+            "unemployment_cog_hump_pct": 0.21,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.5,
+            "transfer_spend_pct_gdp": 0.42,
+            "legacy_tax_rev_pct_gdp": 20.65,
+            "legacy_fiscal_deficit_pct_gdp": 2.27,
+            "reformed_fiscal_surplus_pct_gdp": 9.6
+          },
+          {
+            "year": 2050,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.95,
+            "phys_robot_saturation_pct": 12.23,
+            "global_robot_fleet_millions": 110.17,
+            "y_m_output_multiple": 2.314,
+            "gdp_per_capita_material_usd": 146902.4,
+            "positional_price_index": 2.687,
+            "w_c_usd_hr": 42.96,
+            "w_p_usd_hr": 45.83,
+            "w_h_usd_hr": 48.89,
+            "total_human_labor_share_pct": 25.39,
+            "material_labor_share_pct": 14.08,
+            "chess_labor_share_pct": 11.31,
+            "unemployment_total_pct": 4.64,
+            "unemployment_cog_hump_pct": 0.14,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.45,
+            "transfer_spend_pct_gdp": 0.41,
+            "legacy_tax_rev_pct_gdp": 20.57,
+            "legacy_fiscal_deficit_pct_gdp": 2.29,
+            "reformed_fiscal_surplus_pct_gdp": 9.65
+          },
+          {
+            "year": 2051,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.97,
+            "phys_robot_saturation_pct": 15.73,
+            "global_robot_fleet_millions": 141.63,
+            "y_m_output_multiple": 2.363,
+            "gdp_per_capita_material_usd": 150125.1,
+            "positional_price_index": 2.749,
+            "w_c_usd_hr": 43.12,
+            "w_p_usd_hr": 44.98,
+            "w_h_usd_hr": 50.03,
+            "total_human_labor_share_pct": 24.85,
+            "material_labor_share_pct": 13.53,
+            "chess_labor_share_pct": 11.32,
+            "unemployment_total_pct": 4.59,
+            "unemployment_cog_hump_pct": 0.09,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.39,
+            "transfer_spend_pct_gdp": 0.4,
+            "legacy_tax_rev_pct_gdp": 20.47,
+            "legacy_fiscal_deficit_pct_gdp": 2.32,
+            "reformed_fiscal_surplus_pct_gdp": 9.71
+          },
+          {
+            "year": 2052,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.98,
+            "phys_robot_saturation_pct": 20.08,
+            "global_robot_fleet_millions": 180.79,
+            "y_m_output_multiple": 2.424,
+            "gdp_per_capita_material_usd": 154178.0,
+            "positional_price_index": 2.828,
+            "w_c_usd_hr": 43.34,
+            "w_p_usd_hr": 43.85,
+            "w_h_usd_hr": 51.46,
+            "total_human_labor_share_pct": 24.19,
+            "material_labor_share_pct": 12.85,
+            "chess_labor_share_pct": 11.34,
+            "unemployment_total_pct": 4.56,
+            "unemployment_cog_hump_pct": 0.06,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.32,
+            "transfer_spend_pct_gdp": 0.39,
+            "legacy_tax_rev_pct_gdp": 20.35,
+            "legacy_fiscal_deficit_pct_gdp": 2.36,
+            "reformed_fiscal_surplus_pct_gdp": 9.77
+          },
+          {
+            "year": 2053,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 25.41,
+            "global_robot_fleet_millions": 228.77,
+            "y_m_output_multiple": 2.501,
+            "gdp_per_capita_material_usd": 159281.9,
+            "positional_price_index": 2.927,
+            "w_c_usd_hr": 43.61,
+            "w_p_usd_hr": 42.41,
+            "w_h_usd_hr": 53.26,
+            "total_human_labor_share_pct": 23.4,
+            "material_labor_share_pct": 12.04,
+            "chess_labor_share_pct": 11.36,
+            "unemployment_total_pct": 4.53,
+            "unemployment_cog_hump_pct": 0.03,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.24,
+            "transfer_spend_pct_gdp": 0.38,
+            "legacy_tax_rev_pct_gdp": 20.21,
+            "legacy_fiscal_deficit_pct_gdp": 2.4,
+            "reformed_fiscal_surplus_pct_gdp": 9.85
+          },
+          {
+            "year": 2054,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 31.83,
+            "global_robot_fleet_millions": 286.49,
+            "y_m_output_multiple": 2.597,
+            "gdp_per_capita_material_usd": 165650.4,
+            "positional_price_index": 3.051,
+            "w_c_usd_hr": 43.94,
+            "w_p_usd_hr": 40.6,
+            "w_h_usd_hr": 55.51,
+            "total_human_labor_share_pct": 22.48,
+            "material_labor_share_pct": 11.09,
+            "chess_labor_share_pct": 11.39,
+            "unemployment_total_pct": 4.52,
+            "unemployment_cog_hump_pct": 0.02,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 22.13,
+            "transfer_spend_pct_gdp": 0.37,
+            "legacy_tax_rev_pct_gdp": 20.05,
+            "legacy_fiscal_deficit_pct_gdp": 2.45,
+            "reformed_fiscal_surplus_pct_gdp": 9.95
+          },
+          {
+            "year": 2055,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 39.38,
+            "global_robot_fleet_millions": 354.43,
+            "y_m_output_multiple": 2.702,
+            "gdp_per_capita_material_usd": 172548.5,
+            "positional_price_index": 3.185,
+            "w_c_usd_hr": 44.29,
+            "w_p_usd_hr": 39.11,
+            "w_h_usd_hr": 55.11,
+            "total_human_labor_share_pct": 21.28,
+            "material_labor_share_pct": 9.87,
+            "chess_labor_share_pct": 11.41,
+            "unemployment_total_pct": 6.69,
+            "unemployment_cog_hump_pct": 0.01,
+            "unemployment_phys_hump_pct": 2.18,
+            "public_core_spend_pct_gdp": 22.02,
+            "transfer_spend_pct_gdp": 0.53,
+            "legacy_tax_rev_pct_gdp": 19.83,
+            "legacy_fiscal_deficit_pct_gdp": 2.73,
+            "reformed_fiscal_surplus_pct_gdp": 9.87
+          },
+          {
+            "year": 2056,
+            "economy": "OECD",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 48.04,
+            "global_robot_fleet_millions": 432.41,
+            "y_m_output_multiple": 2.822,
+            "gdp_per_capita_material_usd": 180523.6,
+            "positional_price_index": 3.339,
+            "w_c_usd_hr": 44.68,
+            "w_p_usd_hr": 37.7,
+            "w_h_usd_hr": 53.12,
+            "total_human_labor_share_pct": 19.88,
+            "material_labor_share_pct": 8.45,
+            "chess_labor_share_pct": 11.44,
+            "unemployment_total_pct": 10.18,
+            "unemployment_cog_hump_pct": 0.01,
+            "unemployment_phys_hump_pct": 5.66,
+            "public_core_spend_pct_gdp": 21.9,
+            "transfer_spend_pct_gdp": 0.79,
+            "legacy_tax_rev_pct_gdp": 19.58,
+            "legacy_fiscal_deficit_pct_gdp": 3.11,
+            "reformed_fiscal_surplus_pct_gdp": 9.71
+          }
+        ]
+      },
+      {
+        "economy": "Developing",
+        "path": "Fast_ASI_Fast_Robots",
+        "summary": {
+          "peak_unemployment_pct": 56.45,
+          "peak_unemployment_year": 2045,
+          "peak_cog_hump_pct": 7.22,
+          "peak_cog_hump_year": 2030,
+          "peak_phys_hump_pct": 49.95,
+          "peak_phys_hump_year": 2045,
+          "decoupling_gap_years": 15,
+          "peak_legacy_deficit_pct_gdp": 3.29,
+          "peak_legacy_deficit_year": 2045,
+          "min_legacy_tax_rev_pct_gdp": 10.69,
+          "tax_rev_2026_pct_gdp": 13.31,
+          "reformed_balance_2045_pct_gdp": 9.95
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 0.0,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 8500.0,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.15,
+            "material_labor_share_pct": 47.31,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.31,
+            "legacy_fiscal_deficit_pct_gdp": 0.61,
+            "reformed_fiscal_surplus_pct_gdp": -0.61
+          },
+          {
+            "year": 2027,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 2.78,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.002,
+            "gdp_per_capita_material_usd": 8515.7,
+            "positional_price_index": 1.002,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.98,
+            "material_labor_share_pct": 47.14,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.61,
+            "unemployment_cog_hump_pct": 0.11,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.93,
+            "legacy_tax_rev_pct_gdp": 13.3,
+            "legacy_fiscal_deficit_pct_gdp": 0.63,
+            "reformed_fiscal_surplus_pct_gdp": -0.63
+          },
+          {
+            "year": 2028,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 8.72,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.007,
+            "gdp_per_capita_material_usd": 8568.8,
+            "positional_price_index": 1.01,
+            "w_c_usd_hr": 10.01,
+            "w_p_usd_hr": 4.01,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.37,
+            "material_labor_share_pct": 46.51,
+            "chess_labor_share_pct": 7.86,
+            "unemployment_total_pct": 6.99,
+            "unemployment_cog_hump_pct": 0.49,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.99,
+            "transfer_spend_pct_gdp": 0.98,
+            "legacy_tax_rev_pct_gdp": 13.26,
+            "legacy_fiscal_deficit_pct_gdp": 0.71,
+            "reformed_fiscal_surplus_pct_gdp": 0.15
+          },
+          {
+            "year": 2029,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 20.13,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.035,
+            "gdp_per_capita_material_usd": 8830.6,
+            "positional_price_index": 1.05,
+            "w_c_usd_hr": 10.06,
+            "w_p_usd_hr": 4.02,
+            "w_h_usd_hr": 4.8,
+            "total_human_labor_share_pct": 51.47,
+            "material_labor_share_pct": 43.55,
+            "chess_labor_share_pct": 7.92,
+            "unemployment_total_pct": 8.86,
+            "unemployment_cog_hump_pct": 2.36,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.94,
+            "transfer_spend_pct_gdp": 1.22,
+            "legacy_tax_rev_pct_gdp": 13.09,
+            "legacy_fiscal_deficit_pct_gdp": 1.08,
+            "reformed_fiscal_surplus_pct_gdp": 0.74
+          },
+          {
+            "year": 2030,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 38.21,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.13,
+            "y_m_output_multiple": 1.137,
+            "gdp_per_capita_material_usd": 9797.8,
+            "positional_price_index": 1.195,
+            "w_c_usd_hr": 10.34,
+            "w_p_usd_hr": 4.24,
+            "w_h_usd_hr": 4.94,
+            "total_human_labor_share_pct": 44.66,
+            "material_labor_share_pct": 36.54,
+            "chess_labor_share_pct": 8.13,
+            "unemployment_total_pct": 13.72,
+            "unemployment_cog_hump_pct": 7.22,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.78,
+            "transfer_spend_pct_gdp": 1.78,
+            "legacy_tax_rev_pct_gdp": 12.68,
+            "legacy_fiscal_deficit_pct_gdp": 1.88,
+            "reformed_fiscal_surplus_pct_gdp": 1.23
+          },
+          {
+            "year": 2031,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 59.61,
+            "phys_robot_saturation_pct": 0.02,
+            "global_robot_fleet_millions": 0.27,
+            "y_m_output_multiple": 1.242,
+            "gdp_per_capita_material_usd": 10787.9,
+            "positional_price_index": 1.343,
+            "w_c_usd_hr": 7.9,
+            "w_p_usd_hr": 4.82,
+            "w_h_usd_hr": 5.1,
+            "total_human_labor_share_pct": 44.43,
+            "material_labor_share_pct": 36.13,
+            "chess_labor_share_pct": 8.3,
+            "unemployment_total_pct": 12.99,
+            "unemployment_cog_hump_pct": 6.49,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.63,
+            "transfer_spend_pct_gdp": 1.59,
+            "legacy_tax_rev_pct_gdp": 12.67,
+            "legacy_fiscal_deficit_pct_gdp": 1.56,
+            "reformed_fiscal_surplus_pct_gdp": 2.61
+          },
+          {
+            "year": 2032,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 77.68,
+            "phys_robot_saturation_pct": 0.05,
+            "global_robot_fleet_millions": 0.56,
+            "y_m_output_multiple": 1.32,
+            "gdp_per_capita_material_usd": 11526.7,
+            "positional_price_index": 1.454,
+            "w_c_usd_hr": 4.54,
+            "w_p_usd_hr": 5.26,
+            "w_h_usd_hr": 5.53,
+            "total_human_labor_share_pct": 45.18,
+            "material_labor_share_pct": 36.77,
+            "chess_labor_share_pct": 8.41,
+            "unemployment_total_pct": 11.11,
+            "unemployment_cog_hump_pct": 4.61,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.53,
+            "transfer_spend_pct_gdp": 1.31,
+            "legacy_tax_rev_pct_gdp": 12.71,
+            "legacy_fiscal_deficit_pct_gdp": 1.13,
+            "reformed_fiscal_surplus_pct_gdp": 4.01
+          },
+          {
+            "year": 2033,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 89.1,
+            "phys_robot_saturation_pct": 0.12,
+            "global_robot_fleet_millions": 1.15,
+            "y_m_output_multiple": 1.364,
+            "gdp_per_capita_material_usd": 11940.9,
+            "positional_price_index": 1.516,
+            "w_c_usd_hr": 3.17,
+            "w_p_usd_hr": 5.5,
+            "w_h_usd_hr": 5.76,
+            "total_human_labor_share_pct": 45.55,
+            "material_labor_share_pct": 37.09,
+            "chess_labor_share_pct": 8.46,
+            "unemployment_total_pct": 9.68,
+            "unemployment_cog_hump_pct": 3.18,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.48,
+            "transfer_spend_pct_gdp": 1.11,
+            "legacy_tax_rev_pct_gdp": 12.73,
+            "legacy_fiscal_deficit_pct_gdp": 0.86,
+            "reformed_fiscal_surplus_pct_gdp": 5.26
+          },
+          {
+            "year": 2034,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 95.04,
+            "phys_robot_saturation_pct": 0.25,
+            "global_robot_fleet_millions": 2.32,
+            "y_m_output_multiple": 1.388,
+            "gdp_per_capita_material_usd": 12160.4,
+            "positional_price_index": 1.549,
+            "w_c_usd_hr": 2.63,
+            "w_p_usd_hr": 5.63,
+            "w_h_usd_hr": 5.89,
+            "total_human_labor_share_pct": 45.73,
+            "material_labor_share_pct": 37.24,
+            "chess_labor_share_pct": 8.49,
+            "unemployment_total_pct": 8.6,
+            "unemployment_cog_hump_pct": 2.1,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.45,
+            "transfer_spend_pct_gdp": 0.98,
+            "legacy_tax_rev_pct_gdp": 12.74,
+            "legacy_fiscal_deficit_pct_gdp": 0.69,
+            "reformed_fiscal_surplus_pct_gdp": 6.43
+          },
+          {
+            "year": 2035,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 97.82,
+            "phys_robot_saturation_pct": 0.5,
+            "global_robot_fleet_millions": 4.62,
+            "y_m_output_multiple": 1.402,
+            "gdp_per_capita_material_usd": 12294.1,
+            "positional_price_index": 1.569,
+            "w_c_usd_hr": 2.41,
+            "w_p_usd_hr": 5.7,
+            "w_h_usd_hr": 5.96,
+            "total_human_labor_share_pct": 45.8,
+            "material_labor_share_pct": 37.29,
+            "chess_labor_share_pct": 8.51,
+            "unemployment_total_pct": 7.8,
+            "unemployment_cog_hump_pct": 1.3,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.44,
+            "transfer_spend_pct_gdp": 0.88,
+            "legacy_tax_rev_pct_gdp": 12.75,
+            "legacy_fiscal_deficit_pct_gdp": 0.57,
+            "reformed_fiscal_surplus_pct_gdp": 7.56
+          },
+          {
+            "year": 2036,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.06,
+            "phys_robot_saturation_pct": 1.01,
+            "global_robot_fleet_millions": 9.19,
+            "y_m_output_multiple": 1.414,
+            "gdp_per_capita_material_usd": 12405.9,
+            "positional_price_index": 1.586,
+            "w_c_usd_hr": 2.32,
+            "w_p_usd_hr": 5.75,
+            "w_h_usd_hr": 6.03,
+            "total_human_labor_share_pct": 45.81,
+            "material_labor_share_pct": 37.29,
+            "chess_labor_share_pct": 8.52,
+            "unemployment_total_pct": 7.21,
+            "unemployment_cog_hump_pct": 0.71,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.42,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.75,
+            "legacy_fiscal_deficit_pct_gdp": 0.49,
+            "reformed_fiscal_surplus_pct_gdp": 7.64
+          },
+          {
+            "year": 2037,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.59,
+            "phys_robot_saturation_pct": 2.01,
+            "global_robot_fleet_millions": 18.16,
+            "y_m_output_multiple": 1.427,
+            "gdp_per_capita_material_usd": 12536.6,
+            "positional_price_index": 1.606,
+            "w_c_usd_hr": 2.28,
+            "w_p_usd_hr": 5.8,
+            "w_h_usd_hr": 6.1,
+            "total_human_labor_share_pct": 45.73,
+            "material_labor_share_pct": 37.2,
+            "chess_labor_share_pct": 8.54,
+            "unemployment_total_pct": 6.78,
+            "unemployment_cog_hump_pct": 0.28,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.41,
+            "transfer_spend_pct_gdp": 0.76,
+            "legacy_tax_rev_pct_gdp": 12.74,
+            "legacy_fiscal_deficit_pct_gdp": 0.42,
+            "reformed_fiscal_surplus_pct_gdp": 7.72
+          },
+          {
+            "year": 2038,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.83,
+            "phys_robot_saturation_pct": 3.93,
+            "global_robot_fleet_millions": 35.5,
+            "y_m_output_multiple": 1.447,
+            "gdp_per_capita_material_usd": 12726.8,
+            "positional_price_index": 1.634,
+            "w_c_usd_hr": 2.27,
+            "w_p_usd_hr": 5.85,
+            "w_h_usd_hr": 6.21,
+            "total_human_labor_share_pct": 45.5,
+            "material_labor_share_pct": 36.94,
+            "chess_labor_share_pct": 8.56,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.39,
+            "transfer_spend_pct_gdp": 0.72,
+            "legacy_tax_rev_pct_gdp": 12.73,
+            "legacy_fiscal_deficit_pct_gdp": 0.38,
+            "reformed_fiscal_surplus_pct_gdp": 7.8
+          },
+          {
+            "year": 2039,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.93,
+            "phys_robot_saturation_pct": 7.54,
+            "global_robot_fleet_millions": 67.97,
+            "y_m_output_multiple": 1.481,
+            "gdp_per_capita_material_usd": 13046.5,
+            "positional_price_index": 1.682,
+            "w_c_usd_hr": 2.27,
+            "w_p_usd_hr": 5.89,
+            "w_h_usd_hr": 6.39,
+            "total_human_labor_share_pct": 44.89,
+            "material_labor_share_pct": 36.3,
+            "chess_labor_share_pct": 8.59,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.35,
+            "transfer_spend_pct_gdp": 0.71,
+            "legacy_tax_rev_pct_gdp": 12.69,
+            "legacy_fiscal_deficit_pct_gdp": 0.36,
+            "reformed_fiscal_surplus_pct_gdp": 7.9
+          },
+          {
+            "year": 2040,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.97,
+            "phys_robot_saturation_pct": 13.95,
+            "global_robot_fleet_millions": 125.64,
+            "y_m_output_multiple": 1.547,
+            "gdp_per_capita_material_usd": 13665.6,
+            "positional_price_index": 1.775,
+            "w_c_usd_hr": 2.29,
+            "w_p_usd_hr": 5.9,
+            "w_h_usd_hr": 6.75,
+            "total_human_labor_share_pct": 43.39,
+            "material_labor_share_pct": 34.74,
+            "chess_labor_share_pct": 8.66,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.28,
+            "transfer_spend_pct_gdp": 0.69,
+            "legacy_tax_rev_pct_gdp": 12.6,
+            "legacy_fiscal_deficit_pct_gdp": 0.37,
+            "reformed_fiscal_surplus_pct_gdp": 8.12
+          },
+          {
+            "year": 2041,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 24.43,
+            "global_robot_fleet_millions": 219.96,
+            "y_m_output_multiple": 1.681,
+            "gdp_per_capita_material_usd": 14933.8,
+            "positional_price_index": 1.965,
+            "w_c_usd_hr": 2.33,
+            "w_p_usd_hr": 5.86,
+            "w_h_usd_hr": 7.0,
+            "total_human_labor_share_pct": 39.86,
+            "material_labor_share_pct": 31.08,
+            "chess_labor_share_pct": 8.77,
+            "unemployment_total_pct": 6.86,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.36,
+            "public_core_spend_pct_gdp": 12.15,
+            "transfer_spend_pct_gdp": 0.69,
+            "legacy_tax_rev_pct_gdp": 12.39,
+            "legacy_fiscal_deficit_pct_gdp": 0.45,
+            "reformed_fiscal_surplus_pct_gdp": 8.57
+          },
+          {
+            "year": 2042,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 39.79,
+            "global_robot_fleet_millions": 358.14,
+            "y_m_output_multiple": 1.986,
+            "gdp_per_capita_material_usd": 17812.3,
+            "positional_price_index": 2.397,
+            "w_c_usd_hr": 2.41,
+            "w_p_usd_hr": 5.65,
+            "w_h_usd_hr": 6.75,
+            "total_human_labor_share_pct": 32.54,
+            "material_labor_share_pct": 23.57,
+            "chess_labor_share_pct": 8.97,
+            "unemployment_total_pct": 11.84,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 5.34,
+            "public_core_spend_pct_gdp": 11.9,
+            "transfer_spend_pct_gdp": 1.07,
+            "legacy_tax_rev_pct_gdp": 11.95,
+            "legacy_fiscal_deficit_pct_gdp": 1.02,
+            "reformed_fiscal_surplus_pct_gdp": 9.1
+          },
+          {
+            "year": 2043,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 59.62,
+            "global_robot_fleet_millions": 536.59,
+            "y_m_output_multiple": 2.608,
+            "gdp_per_capita_material_usd": 23692.1,
+            "positional_price_index": 3.28,
+            "w_c_usd_hr": 2.54,
+            "w_p_usd_hr": 5.11,
+            "w_h_usd_hr": 6.1,
+            "total_human_labor_share_pct": 22.62,
+            "material_labor_share_pct": 13.4,
+            "chess_labor_share_pct": 9.23,
+            "unemployment_total_pct": 23.33,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 16.83,
+            "public_core_spend_pct_gdp": 11.5,
+            "transfer_spend_pct_gdp": 1.78,
+            "legacy_tax_rev_pct_gdp": 11.36,
+            "legacy_fiscal_deficit_pct_gdp": 1.92,
+            "reformed_fiscal_surplus_pct_gdp": 9.69
+          },
+          {
+            "year": 2044,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 82.17,
+            "global_robot_fleet_millions": 739.51,
+            "y_m_output_multiple": 3.507,
+            "gdp_per_capita_material_usd": 32183.7,
+            "positional_price_index": 4.554,
+            "w_c_usd_hr": 2.7,
+            "w_p_usd_hr": 4.4,
+            "w_h_usd_hr": 5.26,
+            "total_human_labor_share_pct": 14.94,
+            "material_labor_share_pct": 5.51,
+            "chess_labor_share_pct": 9.43,
+            "unemployment_total_pct": 42.78,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 36.28,
+            "public_core_spend_pct_gdp": 11.08,
+            "transfer_spend_pct_gdp": 2.72,
+            "legacy_tax_rev_pct_gdp": 10.9,
+            "legacy_fiscal_deficit_pct_gdp": 2.9,
+            "reformed_fiscal_surplus_pct_gdp": 9.86
+          },
+          {
+            "year": 2045,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 943.67,
+            "y_m_output_multiple": 4.266,
+            "gdp_per_capita_material_usd": 39349.8,
+            "positional_price_index": 5.629,
+            "w_c_usd_hr": 2.81,
+            "w_p_usd_hr": 4.07,
+            "w_h_usd_hr": 4.86,
+            "total_human_labor_share_pct": 11.69,
+            "material_labor_share_pct": 2.16,
+            "chess_labor_share_pct": 9.53,
+            "unemployment_total_pct": 56.45,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 49.95,
+            "public_core_spend_pct_gdp": 10.82,
+            "transfer_spend_pct_gdp": 3.18,
+            "legacy_tax_rev_pct_gdp": 10.7,
+            "legacy_fiscal_deficit_pct_gdp": 3.29,
+            "reformed_fiscal_surplus_pct_gdp": 9.95
+          },
+          {
+            "year": 2046,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1125.49,
+            "y_m_output_multiple": 4.317,
+            "gdp_per_capita_material_usd": 39834.6,
+            "positional_price_index": 5.702,
+            "w_c_usd_hr": 2.82,
+            "w_p_usd_hr": 4.1,
+            "w_h_usd_hr": 4.9,
+            "total_human_labor_share_pct": 11.65,
+            "material_labor_share_pct": 2.11,
+            "chess_labor_share_pct": 9.54,
+            "unemployment_total_pct": 48.29,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 41.79,
+            "public_core_spend_pct_gdp": 10.8,
+            "transfer_spend_pct_gdp": 2.7,
+            "legacy_tax_rev_pct_gdp": 10.7,
+            "legacy_fiscal_deficit_pct_gdp": 2.8,
+            "reformed_fiscal_surplus_pct_gdp": 10.45
+          },
+          {
+            "year": 2047,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1268.12,
+            "y_m_output_multiple": 4.36,
+            "gdp_per_capita_material_usd": 40237.9,
+            "positional_price_index": 5.763,
+            "w_c_usd_hr": 2.82,
+            "w_p_usd_hr": 4.13,
+            "w_h_usd_hr": 4.94,
+            "total_human_labor_share_pct": 11.62,
+            "material_labor_share_pct": 2.08,
+            "chess_labor_share_pct": 9.54,
+            "unemployment_total_pct": 41.45,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 34.95,
+            "public_core_spend_pct_gdp": 10.79,
+            "transfer_spend_pct_gdp": 2.3,
+            "legacy_tax_rev_pct_gdp": 10.7,
+            "legacy_fiscal_deficit_pct_gdp": 2.39,
+            "reformed_fiscal_surplus_pct_gdp": 10.86
+          },
+          {
+            "year": 2048,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1366.68,
+            "y_m_output_multiple": 4.394,
+            "gdp_per_capita_material_usd": 40561.0,
+            "positional_price_index": 5.811,
+            "w_c_usd_hr": 2.83,
+            "w_p_usd_hr": 4.16,
+            "w_h_usd_hr": 4.96,
+            "total_human_labor_share_pct": 11.6,
+            "material_labor_share_pct": 2.05,
+            "chess_labor_share_pct": 9.55,
+            "unemployment_total_pct": 35.73,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 29.23,
+            "public_core_spend_pct_gdp": 10.78,
+            "transfer_spend_pct_gdp": 1.97,
+            "legacy_tax_rev_pct_gdp": 10.7,
+            "legacy_fiscal_deficit_pct_gdp": 2.06,
+            "reformed_fiscal_surplus_pct_gdp": 11.2
+          },
+          {
+            "year": 2049,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1427.54,
+            "y_m_output_multiple": 4.421,
+            "gdp_per_capita_material_usd": 40812.3,
+            "positional_price_index": 5.849,
+            "w_c_usd_hr": 2.83,
+            "w_p_usd_hr": 4.18,
+            "w_h_usd_hr": 4.99,
+            "total_human_labor_share_pct": 11.58,
+            "material_labor_share_pct": 2.03,
+            "chess_labor_share_pct": 9.55,
+            "unemployment_total_pct": 30.92,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 24.42,
+            "public_core_spend_pct_gdp": 10.77,
+            "transfer_spend_pct_gdp": 1.7,
+            "legacy_tax_rev_pct_gdp": 10.7,
+            "legacy_fiscal_deficit_pct_gdp": 1.78,
+            "reformed_fiscal_surplus_pct_gdp": 11.49
+          },
+          {
+            "year": 2050,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1462.05,
+            "y_m_output_multiple": 4.441,
+            "gdp_per_capita_material_usd": 41002.7,
+            "positional_price_index": 5.877,
+            "w_c_usd_hr": 2.83,
+            "w_p_usd_hr": 4.19,
+            "w_h_usd_hr": 5.0,
+            "total_human_labor_share_pct": 11.57,
+            "material_labor_share_pct": 2.02,
+            "chess_labor_share_pct": 9.55,
+            "unemployment_total_pct": 26.89,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 20.39,
+            "public_core_spend_pct_gdp": 10.76,
+            "transfer_spend_pct_gdp": 1.48,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 1.55,
+            "reformed_fiscal_surplus_pct_gdp": 11.72
+          },
+          {
+            "year": 2051,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1480.55,
+            "y_m_output_multiple": 4.456,
+            "gdp_per_capita_material_usd": 41144.4,
+            "positional_price_index": 5.899,
+            "w_c_usd_hr": 2.83,
+            "w_p_usd_hr": 4.2,
+            "w_h_usd_hr": 5.01,
+            "total_human_labor_share_pct": 11.56,
+            "material_labor_share_pct": 2.01,
+            "chess_labor_share_pct": 9.55,
+            "unemployment_total_pct": 23.52,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 17.02,
+            "public_core_spend_pct_gdp": 10.76,
+            "transfer_spend_pct_gdp": 1.29,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 1.35,
+            "reformed_fiscal_surplus_pct_gdp": 11.91
+          },
+          {
+            "year": 2052,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1490.15,
+            "y_m_output_multiple": 4.467,
+            "gdp_per_capita_material_usd": 41248.3,
+            "positional_price_index": 5.914,
+            "w_c_usd_hr": 2.83,
+            "w_p_usd_hr": 4.21,
+            "w_h_usd_hr": 5.02,
+            "total_human_labor_share_pct": 11.55,
+            "material_labor_share_pct": 2.0,
+            "chess_labor_share_pct": 9.55,
+            "unemployment_total_pct": 20.69,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 14.19,
+            "public_core_spend_pct_gdp": 10.76,
+            "transfer_spend_pct_gdp": 1.13,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 1.19,
+            "reformed_fiscal_surplus_pct_gdp": 12.07
+          },
+          {
+            "year": 2053,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1495.04,
+            "y_m_output_multiple": 4.475,
+            "gdp_per_capita_material_usd": 41323.6,
+            "positional_price_index": 5.926,
+            "w_c_usd_hr": 2.84,
+            "w_p_usd_hr": 4.21,
+            "w_h_usd_hr": 5.03,
+            "total_human_labor_share_pct": 11.55,
+            "material_labor_share_pct": 1.99,
+            "chess_labor_share_pct": 9.56,
+            "unemployment_total_pct": 18.33,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 11.83,
+            "public_core_spend_pct_gdp": 10.75,
+            "transfer_spend_pct_gdp": 1.0,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 1.06,
+            "reformed_fiscal_surplus_pct_gdp": 12.21
+          },
+          {
+            "year": 2054,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1497.51,
+            "y_m_output_multiple": 4.481,
+            "gdp_per_capita_material_usd": 41377.8,
+            "positional_price_index": 5.934,
+            "w_c_usd_hr": 2.84,
+            "w_p_usd_hr": 4.22,
+            "w_h_usd_hr": 5.04,
+            "total_human_labor_share_pct": 11.55,
+            "material_labor_share_pct": 1.99,
+            "chess_labor_share_pct": 9.56,
+            "unemployment_total_pct": 16.35,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 9.85,
+            "public_core_spend_pct_gdp": 10.75,
+            "transfer_spend_pct_gdp": 0.89,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 0.95,
+            "reformed_fiscal_surplus_pct_gdp": 12.32
+          },
+          {
+            "year": 2055,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1498.76,
+            "y_m_output_multiple": 4.485,
+            "gdp_per_capita_material_usd": 41416.6,
+            "positional_price_index": 5.939,
+            "w_c_usd_hr": 2.84,
+            "w_p_usd_hr": 4.22,
+            "w_h_usd_hr": 5.04,
+            "total_human_labor_share_pct": 11.54,
+            "material_labor_share_pct": 1.99,
+            "chess_labor_share_pct": 9.56,
+            "unemployment_total_pct": 14.7,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 8.2,
+            "public_core_spend_pct_gdp": 10.75,
+            "transfer_spend_pct_gdp": 0.8,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 0.86,
+            "reformed_fiscal_surplus_pct_gdp": 12.41
+          },
+          {
+            "year": 2056,
+            "economy": "Developing",
+            "path": "Fast_ASI_Fast_Robots",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1499.38,
+            "y_m_output_multiple": 4.488,
+            "gdp_per_capita_material_usd": 41444.1,
+            "positional_price_index": 5.944,
+            "w_c_usd_hr": 2.84,
+            "w_p_usd_hr": 4.22,
+            "w_h_usd_hr": 5.04,
+            "total_human_labor_share_pct": 11.54,
+            "material_labor_share_pct": 1.98,
+            "chess_labor_share_pct": 9.56,
+            "unemployment_total_pct": 13.33,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 6.83,
+            "public_core_spend_pct_gdp": 10.75,
+            "transfer_spend_pct_gdp": 0.73,
+            "legacy_tax_rev_pct_gdp": 10.69,
+            "legacy_fiscal_deficit_pct_gdp": 0.78,
+            "reformed_fiscal_surplus_pct_gdp": 12.48
+          }
+        ]
+      },
+      {
+        "economy": "Developing",
+        "path": "Baseline_Messy_Middle",
+        "summary": {
+          "peak_unemployment_pct": 22.52,
+          "peak_unemployment_year": 2053,
+          "peak_cog_hump_pct": 6.24,
+          "peak_cog_hump_year": 2033,
+          "peak_phys_hump_pct": 16.02,
+          "peak_phys_hump_year": 2053,
+          "decoupling_gap_years": 20,
+          "peak_legacy_deficit_pct_gdp": 2.09,
+          "peak_legacy_deficit_year": 2052,
+          "min_legacy_tax_rev_pct_gdp": 11.26,
+          "tax_rev_2026_pct_gdp": 13.31,
+          "reformed_balance_2045_pct_gdp": 7.79
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 0.0,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 8500.0,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.15,
+            "material_labor_share_pct": 47.31,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.31,
+            "legacy_fiscal_deficit_pct_gdp": 0.61,
+            "reformed_fiscal_surplus_pct_gdp": -0.61
+          },
+          {
+            "year": 2027,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 1.48,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.001,
+            "gdp_per_capita_material_usd": 8505.5,
+            "positional_price_index": 1.001,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.1,
+            "material_labor_share_pct": 47.26,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.53,
+            "unemployment_cog_hump_pct": 0.03,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.31,
+            "legacy_fiscal_deficit_pct_gdp": 0.61,
+            "reformed_fiscal_surplus_pct_gdp": -0.61
+          },
+          {
+            "year": 2028,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 4.32,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.002,
+            "gdp_per_capita_material_usd": 8516.7,
+            "positional_price_index": 1.003,
+            "w_c_usd_hr": 10.01,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.99,
+            "material_labor_share_pct": 47.15,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.6,
+            "unemployment_cog_hump_pct": 0.1,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.93,
+            "legacy_tax_rev_pct_gdp": 13.3,
+            "legacy_fiscal_deficit_pct_gdp": 0.63,
+            "reformed_fiscal_surplus_pct_gdp": 0.22
+          },
+          {
+            "year": 2029,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 9.57,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.005,
+            "gdp_per_capita_material_usd": 8543.3,
+            "positional_price_index": 1.006,
+            "w_c_usd_hr": 10.01,
+            "w_p_usd_hr": 4.01,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.71,
+            "material_labor_share_pct": 46.86,
+            "chess_labor_share_pct": 7.85,
+            "unemployment_total_pct": 6.76,
+            "unemployment_cog_hump_pct": 0.26,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.99,
+            "transfer_spend_pct_gdp": 0.95,
+            "legacy_tax_rev_pct_gdp": 13.28,
+            "legacy_fiscal_deficit_pct_gdp": 0.66,
+            "reformed_fiscal_surplus_pct_gdp": 1.04
+          },
+          {
+            "year": 2030,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 18.58,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.013,
+            "gdp_per_capita_material_usd": 8620.6,
+            "positional_price_index": 1.018,
+            "w_c_usd_hr": 10.03,
+            "w_p_usd_hr": 4.01,
+            "w_h_usd_hr": 4.79,
+            "total_human_labor_share_pct": 53.84,
+            "material_labor_share_pct": 45.97,
+            "chess_labor_share_pct": 7.87,
+            "unemployment_total_pct": 7.27,
+            "unemployment_cog_hump_pct": 0.77,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.98,
+            "transfer_spend_pct_gdp": 1.02,
+            "legacy_tax_rev_pct_gdp": 13.23,
+            "legacy_fiscal_deficit_pct_gdp": 0.77,
+            "reformed_fiscal_surplus_pct_gdp": 1.83
+          },
+          {
+            "year": 2031,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 32.18,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.12,
+            "y_m_output_multiple": 1.041,
+            "gdp_per_capita_material_usd": 8884.8,
+            "positional_price_index": 1.058,
+            "w_c_usd_hr": 10.08,
+            "w_p_usd_hr": 4.03,
+            "w_h_usd_hr": 4.81,
+            "total_human_labor_share_pct": 51.02,
+            "material_labor_share_pct": 43.09,
+            "chess_labor_share_pct": 7.93,
+            "unemployment_total_pct": 9.03,
+            "unemployment_cog_hump_pct": 2.53,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.93,
+            "transfer_spend_pct_gdp": 1.24,
+            "legacy_tax_rev_pct_gdp": 13.06,
+            "legacy_fiscal_deficit_pct_gdp": 1.11,
+            "reformed_fiscal_surplus_pct_gdp": 2.56
+          },
+          {
+            "year": 2032,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 49.25,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.22,
+            "y_m_output_multiple": 1.112,
+            "gdp_per_capita_material_usd": 9556.4,
+            "positional_price_index": 1.159,
+            "w_c_usd_hr": 10.36,
+            "w_p_usd_hr": 4.14,
+            "w_h_usd_hr": 4.95,
+            "total_human_labor_share_pct": 45.77,
+            "material_labor_share_pct": 37.69,
+            "chess_labor_share_pct": 8.08,
+            "unemployment_total_pct": 12.39,
+            "unemployment_cog_hump_pct": 5.89,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.82,
+            "transfer_spend_pct_gdp": 1.63,
+            "legacy_tax_rev_pct_gdp": 12.75,
+            "legacy_fiscal_deficit_pct_gdp": 1.7,
+            "reformed_fiscal_surplus_pct_gdp": 3.38
+          },
+          {
+            "year": 2033,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 66.32,
+            "phys_robot_saturation_pct": 0.03,
+            "global_robot_fleet_millions": 0.37,
+            "y_m_output_multiple": 1.179,
+            "gdp_per_capita_material_usd": 10188.5,
+            "positional_price_index": 1.253,
+            "w_c_usd_hr": 10.17,
+            "w_p_usd_hr": 4.47,
+            "w_h_usd_hr": 4.86,
+            "total_human_labor_share_pct": 44.07,
+            "material_labor_share_pct": 35.87,
+            "chess_labor_share_pct": 8.2,
+            "unemployment_total_pct": 12.74,
+            "unemployment_cog_hump_pct": 6.24,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.72,
+            "transfer_spend_pct_gdp": 1.61,
+            "legacy_tax_rev_pct_gdp": 12.64,
+            "legacy_fiscal_deficit_pct_gdp": 1.69,
+            "reformed_fiscal_surplus_pct_gdp": 4.6
+          },
+          {
+            "year": 2034,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 79.92,
+            "phys_robot_saturation_pct": 0.06,
+            "global_robot_fleet_millions": 0.62,
+            "y_m_output_multiple": 1.231,
+            "gdp_per_capita_material_usd": 10679.7,
+            "positional_price_index": 1.327,
+            "w_c_usd_hr": 8.76,
+            "w_p_usd_hr": 4.76,
+            "w_h_usd_hr": 5.04,
+            "total_human_labor_share_pct": 44.32,
+            "material_labor_share_pct": 36.04,
+            "chess_labor_share_pct": 8.28,
+            "unemployment_total_pct": 11.26,
+            "unemployment_cog_hump_pct": 4.76,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.65,
+            "transfer_spend_pct_gdp": 1.39,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 1.38,
+            "reformed_fiscal_surplus_pct_gdp": 5.93
+          },
+          {
+            "year": 2035,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 88.93,
+            "phys_robot_saturation_pct": 0.1,
+            "global_robot_fleet_millions": 1.0,
+            "y_m_output_multiple": 1.265,
+            "gdp_per_capita_material_usd": 11006.3,
+            "positional_price_index": 1.376,
+            "w_c_usd_hr": 7.14,
+            "w_p_usd_hr": 4.95,
+            "w_h_usd_hr": 5.23,
+            "total_human_labor_share_pct": 44.67,
+            "material_labor_share_pct": 36.33,
+            "chess_labor_share_pct": 8.33,
+            "unemployment_total_pct": 9.8,
+            "unemployment_cog_hump_pct": 3.3,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.6,
+            "transfer_spend_pct_gdp": 1.19,
+            "legacy_tax_rev_pct_gdp": 12.68,
+            "legacy_fiscal_deficit_pct_gdp": 1.11,
+            "reformed_fiscal_surplus_pct_gdp": 7.19
+          },
+          {
+            "year": 2036,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 94.18,
+            "phys_robot_saturation_pct": 0.17,
+            "global_robot_fleet_millions": 1.58,
+            "y_m_output_multiple": 1.287,
+            "gdp_per_capita_material_usd": 11210.9,
+            "positional_price_index": 1.407,
+            "w_c_usd_hr": 6.33,
+            "w_p_usd_hr": 5.07,
+            "w_h_usd_hr": 5.35,
+            "total_human_labor_share_pct": 44.87,
+            "material_labor_share_pct": 36.51,
+            "chess_labor_share_pct": 8.36,
+            "unemployment_total_pct": 8.7,
+            "unemployment_cog_hump_pct": 2.2,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.58,
+            "transfer_spend_pct_gdp": 1.04,
+            "legacy_tax_rev_pct_gdp": 12.69,
+            "legacy_fiscal_deficit_pct_gdp": 0.92,
+            "reformed_fiscal_surplus_pct_gdp": 7.35
+          },
+          {
+            "year": 2037,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 97.02,
+            "phys_robot_saturation_pct": 0.27,
+            "global_robot_fleet_millions": 2.51,
+            "y_m_output_multiple": 1.302,
+            "gdp_per_capita_material_usd": 11348.2,
+            "positional_price_index": 1.427,
+            "w_c_usd_hr": 5.94,
+            "w_p_usd_hr": 5.15,
+            "w_h_usd_hr": 5.42,
+            "total_human_labor_share_pct": 45.01,
+            "material_labor_share_pct": 36.62,
+            "chess_labor_share_pct": 8.38,
+            "unemployment_total_pct": 7.89,
+            "unemployment_cog_hump_pct": 1.39,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.56,
+            "transfer_spend_pct_gdp": 0.94,
+            "legacy_tax_rev_pct_gdp": 12.7,
+            "legacy_fiscal_deficit_pct_gdp": 0.79,
+            "reformed_fiscal_surplus_pct_gdp": 7.46
+          },
+          {
+            "year": 2038,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 98.5,
+            "phys_robot_saturation_pct": 0.43,
+            "global_robot_fleet_millions": 3.98,
+            "y_m_output_multiple": 1.313,
+            "gdp_per_capita_material_usd": 11454.6,
+            "positional_price_index": 1.443,
+            "w_c_usd_hr": 5.74,
+            "w_p_usd_hr": 5.21,
+            "w_h_usd_hr": 5.49,
+            "total_human_labor_share_pct": 45.1,
+            "material_labor_share_pct": 36.71,
+            "chess_labor_share_pct": 8.4,
+            "unemployment_total_pct": 7.28,
+            "unemployment_cog_hump_pct": 0.78,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.54,
+            "transfer_spend_pct_gdp": 0.86,
+            "legacy_tax_rev_pct_gdp": 12.71,
+            "legacy_fiscal_deficit_pct_gdp": 0.7,
+            "reformed_fiscal_surplus_pct_gdp": 7.54
+          },
+          {
+            "year": 2039,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.25,
+            "phys_robot_saturation_pct": 0.69,
+            "global_robot_fleet_millions": 6.31,
+            "y_m_output_multiple": 1.323,
+            "gdp_per_capita_material_usd": 11550.1,
+            "positional_price_index": 1.458,
+            "w_c_usd_hr": 5.65,
+            "w_p_usd_hr": 5.27,
+            "w_h_usd_hr": 5.54,
+            "total_human_labor_share_pct": 45.18,
+            "material_labor_share_pct": 36.77,
+            "chess_labor_share_pct": 8.41,
+            "unemployment_total_pct": 6.84,
+            "unemployment_cog_hump_pct": 0.34,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.53,
+            "transfer_spend_pct_gdp": 0.8,
+            "legacy_tax_rev_pct_gdp": 12.71,
+            "legacy_fiscal_deficit_pct_gdp": 0.62,
+            "reformed_fiscal_surplus_pct_gdp": 7.6
+          },
+          {
+            "year": 2040,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.63,
+            "phys_robot_saturation_pct": 1.1,
+            "global_robot_fleet_millions": 9.98,
+            "y_m_output_multiple": 1.333,
+            "gdp_per_capita_material_usd": 11644.1,
+            "positional_price_index": 1.472,
+            "w_c_usd_hr": 5.61,
+            "w_p_usd_hr": 5.32,
+            "w_h_usd_hr": 5.59,
+            "total_human_labor_share_pct": 45.24,
+            "material_labor_share_pct": 36.81,
+            "chess_labor_share_pct": 8.42,
+            "unemployment_total_pct": 6.53,
+            "unemployment_cog_hump_pct": 0.03,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.52,
+            "transfer_spend_pct_gdp": 0.76,
+            "legacy_tax_rev_pct_gdp": 12.71,
+            "legacy_fiscal_deficit_pct_gdp": 0.57,
+            "reformed_fiscal_surplus_pct_gdp": 7.65
+          },
+          {
+            "year": 2041,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.81,
+            "phys_robot_saturation_pct": 1.74,
+            "global_robot_fleet_millions": 15.76,
+            "y_m_output_multiple": 1.343,
+            "gdp_per_capita_material_usd": 11740.3,
+            "positional_price_index": 1.486,
+            "w_c_usd_hr": 5.59,
+            "w_p_usd_hr": 5.36,
+            "w_h_usd_hr": 5.65,
+            "total_human_labor_share_pct": 45.27,
+            "material_labor_share_pct": 36.83,
+            "chess_labor_share_pct": 8.44,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.51,
+            "transfer_spend_pct_gdp": 0.76,
+            "legacy_tax_rev_pct_gdp": 12.72,
+            "legacy_fiscal_deficit_pct_gdp": 0.55,
+            "reformed_fiscal_surplus_pct_gdp": 7.66
+          },
+          {
+            "year": 2042,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.91,
+            "phys_robot_saturation_pct": 2.74,
+            "global_robot_fleet_millions": 24.79,
+            "y_m_output_multiple": 1.354,
+            "gdp_per_capita_material_usd": 11840.4,
+            "positional_price_index": 1.501,
+            "w_c_usd_hr": 5.59,
+            "w_p_usd_hr": 5.41,
+            "w_h_usd_hr": 5.71,
+            "total_human_labor_share_pct": 45.27,
+            "material_labor_share_pct": 36.82,
+            "chess_labor_share_pct": 8.45,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.49,
+            "transfer_spend_pct_gdp": 0.75,
+            "legacy_tax_rev_pct_gdp": 12.72,
+            "legacy_fiscal_deficit_pct_gdp": 0.53,
+            "reformed_fiscal_surplus_pct_gdp": 7.68
+          },
+          {
+            "year": 2043,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.95,
+            "phys_robot_saturation_pct": 4.3,
+            "global_robot_fleet_millions": 38.81,
+            "y_m_output_multiple": 1.365,
+            "gdp_per_capita_material_usd": 11947.4,
+            "positional_price_index": 1.517,
+            "w_c_usd_hr": 5.59,
+            "w_p_usd_hr": 5.44,
+            "w_h_usd_hr": 5.77,
+            "total_human_labor_share_pct": 45.2,
+            "material_labor_share_pct": 36.74,
+            "chess_labor_share_pct": 8.46,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.48,
+            "transfer_spend_pct_gdp": 0.75,
+            "legacy_tax_rev_pct_gdp": 12.71,
+            "legacy_fiscal_deficit_pct_gdp": 0.52,
+            "reformed_fiscal_surplus_pct_gdp": 7.7
+          },
+          {
+            "year": 2044,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.98,
+            "phys_robot_saturation_pct": 6.69,
+            "global_robot_fleet_millions": 60.31,
+            "y_m_output_multiple": 1.378,
+            "gdp_per_capita_material_usd": 12069.1,
+            "positional_price_index": 1.536,
+            "w_c_usd_hr": 5.6,
+            "w_p_usd_hr": 5.47,
+            "w_h_usd_hr": 5.84,
+            "total_human_labor_share_pct": 45.03,
+            "material_labor_share_pct": 36.55,
+            "chess_labor_share_pct": 8.48,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.46,
+            "transfer_spend_pct_gdp": 0.74,
+            "legacy_tax_rev_pct_gdp": 12.7,
+            "legacy_fiscal_deficit_pct_gdp": 0.51,
+            "reformed_fiscal_surplus_pct_gdp": 7.74
+          },
+          {
+            "year": 2045,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 10.29,
+            "global_robot_fleet_millions": 92.66,
+            "y_m_output_multiple": 1.394,
+            "gdp_per_capita_material_usd": 12222.2,
+            "positional_price_index": 1.559,
+            "w_c_usd_hr": 5.61,
+            "w_p_usd_hr": 5.49,
+            "w_h_usd_hr": 5.92,
+            "total_human_labor_share_pct": 44.7,
+            "material_labor_share_pct": 36.2,
+            "chess_labor_share_pct": 8.5,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.45,
+            "transfer_spend_pct_gdp": 0.74,
+            "legacy_tax_rev_pct_gdp": 12.68,
+            "legacy_fiscal_deficit_pct_gdp": 0.5,
+            "reformed_fiscal_surplus_pct_gdp": 7.79
+          },
+          {
+            "year": 2046,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 15.56,
+            "global_robot_fleet_millions": 140.09,
+            "y_m_output_multiple": 1.417,
+            "gdp_per_capita_material_usd": 12440.0,
+            "positional_price_index": 1.591,
+            "w_c_usd_hr": 5.63,
+            "w_p_usd_hr": 5.49,
+            "w_h_usd_hr": 6.05,
+            "total_human_labor_share_pct": 44.09,
+            "material_labor_share_pct": 35.57,
+            "chess_labor_share_pct": 8.52,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.42,
+            "transfer_spend_pct_gdp": 0.73,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.5,
+            "reformed_fiscal_surplus_pct_gdp": 7.88
+          },
+          {
+            "year": 2047,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 23.0,
+            "global_robot_fleet_millions": 207.11,
+            "y_m_output_multiple": 1.454,
+            "gdp_per_capita_material_usd": 12785.9,
+            "positional_price_index": 1.643,
+            "w_c_usd_hr": 5.66,
+            "w_p_usd_hr": 5.46,
+            "w_h_usd_hr": 6.24,
+            "total_human_labor_share_pct": 43.02,
+            "material_labor_share_pct": 34.45,
+            "chess_labor_share_pct": 8.56,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.38,
+            "transfer_spend_pct_gdp": 0.72,
+            "legacy_tax_rev_pct_gdp": 12.58,
+            "legacy_fiscal_deficit_pct_gdp": 0.52,
+            "reformed_fiscal_surplus_pct_gdp": 8.03
+          },
+          {
+            "year": 2048,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 33.04,
+            "global_robot_fleet_millions": 297.43,
+            "y_m_output_multiple": 1.514,
+            "gdp_per_capita_material_usd": 13352.2,
+            "positional_price_index": 1.728,
+            "w_c_usd_hr": 5.7,
+            "w_p_usd_hr": 5.41,
+            "w_h_usd_hr": 6.46,
+            "total_human_labor_share_pct": 41.17,
+            "material_labor_share_pct": 32.54,
+            "chess_labor_share_pct": 8.62,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.31,
+            "transfer_spend_pct_gdp": 0.7,
+            "legacy_tax_rev_pct_gdp": 12.47,
+            "legacy_fiscal_deficit_pct_gdp": 0.54,
+            "reformed_fiscal_surplus_pct_gdp": 8.28
+          },
+          {
+            "year": 2049,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 45.8,
+            "global_robot_fleet_millions": 412.23,
+            "y_m_output_multiple": 1.61,
+            "gdp_per_capita_material_usd": 14259.0,
+            "positional_price_index": 1.864,
+            "w_c_usd_hr": 5.77,
+            "w_p_usd_hr": 5.33,
+            "w_h_usd_hr": 6.36,
+            "total_human_labor_share_pct": 38.09,
+            "material_labor_share_pct": 29.38,
+            "chess_labor_share_pct": 8.71,
+            "unemployment_total_pct": 8.21,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 1.71,
+            "public_core_spend_pct_gdp": 12.22,
+            "transfer_spend_pct_gdp": 0.85,
+            "legacy_tax_rev_pct_gdp": 12.29,
+            "legacy_fiscal_deficit_pct_gdp": 0.78,
+            "reformed_fiscal_surplus_pct_gdp": 8.51
+          },
+          {
+            "year": 2050,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 60.96,
+            "global_robot_fleet_millions": 548.68,
+            "y_m_output_multiple": 1.776,
+            "gdp_per_capita_material_usd": 15834.6,
+            "positional_price_index": 2.101,
+            "w_c_usd_hr": 5.89,
+            "w_p_usd_hr": 5.17,
+            "w_h_usd_hr": 6.17,
+            "total_human_labor_share_pct": 33.49,
+            "material_labor_share_pct": 24.65,
+            "chess_labor_share_pct": 8.84,
+            "unemployment_total_pct": 11.13,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 4.63,
+            "public_core_spend_pct_gdp": 12.06,
+            "transfer_spend_pct_gdp": 1.08,
+            "legacy_tax_rev_pct_gdp": 12.01,
+            "legacy_fiscal_deficit_pct_gdp": 1.14,
+            "reformed_fiscal_surplus_pct_gdp": 8.84
+          },
+          {
+            "year": 2051,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 77.72,
+            "global_robot_fleet_millions": 699.49,
+            "y_m_output_multiple": 2.036,
+            "gdp_per_capita_material_usd": 18289.4,
+            "positional_price_index": 2.469,
+            "w_c_usd_hr": 6.06,
+            "w_p_usd_hr": 4.91,
+            "w_h_usd_hr": 5.87,
+            "total_human_labor_share_pct": 27.85,
+            "material_labor_share_pct": 18.85,
+            "chess_labor_share_pct": 9.0,
+            "unemployment_total_pct": 15.81,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 9.31,
+            "public_core_spend_pct_gdp": 11.86,
+            "transfer_spend_pct_gdp": 1.41,
+            "legacy_tax_rev_pct_gdp": 11.67,
+            "legacy_fiscal_deficit_pct_gdp": 1.6,
+            "reformed_fiscal_surplus_pct_gdp": 9.23
+          },
+          {
+            "year": 2052,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 94.9,
+            "global_robot_fleet_millions": 854.08,
+            "y_m_output_multiple": 2.378,
+            "gdp_per_capita_material_usd": 21514.5,
+            "positional_price_index": 2.953,
+            "w_c_usd_hr": 6.25,
+            "w_p_usd_hr": 4.58,
+            "w_h_usd_hr": 5.47,
+            "total_human_labor_share_pct": 22.41,
+            "material_labor_share_pct": 13.27,
+            "chess_labor_share_pct": 9.15,
+            "unemployment_total_pct": 22.3,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 15.8,
+            "public_core_spend_pct_gdp": 11.63,
+            "transfer_spend_pct_gdp": 1.8,
+            "legacy_tax_rev_pct_gdp": 11.34,
+            "legacy_fiscal_deficit_pct_gdp": 2.09,
+            "reformed_fiscal_surplus_pct_gdp": 9.55
+          },
+          {
+            "year": 2053,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1000.96,
+            "y_m_output_multiple": 2.492,
+            "gdp_per_capita_material_usd": 22590.7,
+            "positional_price_index": 3.114,
+            "w_c_usd_hr": 6.31,
+            "w_p_usd_hr": 4.48,
+            "w_h_usd_hr": 5.35,
+            "total_human_labor_share_pct": 20.97,
+            "material_labor_share_pct": 11.78,
+            "chess_labor_share_pct": 9.19,
+            "unemployment_total_pct": 22.52,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 16.02,
+            "public_core_spend_pct_gdp": 11.56,
+            "transfer_spend_pct_gdp": 1.77,
+            "legacy_tax_rev_pct_gdp": 11.26,
+            "legacy_fiscal_deficit_pct_gdp": 2.07,
+            "reformed_fiscal_surplus_pct_gdp": 9.78
+          },
+          {
+            "year": 2054,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1130.47,
+            "y_m_output_multiple": 2.493,
+            "gdp_per_capita_material_usd": 22600.6,
+            "positional_price_index": 3.116,
+            "w_c_usd_hr": 6.31,
+            "w_p_usd_hr": 4.48,
+            "w_h_usd_hr": 5.35,
+            "total_human_labor_share_pct": 20.97,
+            "material_labor_share_pct": 11.78,
+            "chess_labor_share_pct": 9.19,
+            "unemployment_total_pct": 19.8,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 13.3,
+            "public_core_spend_pct_gdp": 11.56,
+            "transfer_spend_pct_gdp": 1.55,
+            "legacy_tax_rev_pct_gdp": 11.26,
+            "legacy_fiscal_deficit_pct_gdp": 1.86,
+            "reformed_fiscal_surplus_pct_gdp": 10.0
+          },
+          {
+            "year": 2055,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1236.83,
+            "y_m_output_multiple": 2.494,
+            "gdp_per_capita_material_usd": 22607.6,
+            "positional_price_index": 3.117,
+            "w_c_usd_hr": 6.31,
+            "w_p_usd_hr": 4.48,
+            "w_h_usd_hr": 5.35,
+            "total_human_labor_share_pct": 20.96,
+            "material_labor_share_pct": 11.78,
+            "chess_labor_share_pct": 9.19,
+            "unemployment_total_pct": 17.55,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 11.05,
+            "public_core_spend_pct_gdp": 11.56,
+            "transfer_spend_pct_gdp": 1.38,
+            "legacy_tax_rev_pct_gdp": 11.26,
+            "legacy_fiscal_deficit_pct_gdp": 1.68,
+            "reformed_fiscal_surplus_pct_gdp": 10.18
+          },
+          {
+            "year": 2056,
+            "economy": "Developing",
+            "path": "Baseline_Messy_Middle",
+            "cog_adoption_pct": 100.0,
+            "phys_robot_saturation_pct": 100.0,
+            "global_robot_fleet_millions": 1318.74,
+            "y_m_output_multiple": 2.494,
+            "gdp_per_capita_material_usd": 22612.6,
+            "positional_price_index": 3.118,
+            "w_c_usd_hr": 6.31,
+            "w_p_usd_hr": 4.48,
+            "w_h_usd_hr": 5.35,
+            "total_human_labor_share_pct": 20.96,
+            "material_labor_share_pct": 11.77,
+            "chess_labor_share_pct": 9.19,
+            "unemployment_total_pct": 15.68,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 9.18,
+            "public_core_spend_pct_gdp": 11.56,
+            "transfer_spend_pct_gdp": 1.23,
+            "legacy_tax_rev_pct_gdp": 11.26,
+            "legacy_fiscal_deficit_pct_gdp": 1.53,
+            "reformed_fiscal_surplus_pct_gdp": 10.32
+          }
+        ]
+      },
+      {
+        "economy": "Developing",
+        "path": "Slow_Constrained_Rollout",
+        "summary": {
+          "peak_unemployment_pct": 10.47,
+          "peak_unemployment_year": 2038,
+          "peak_cog_hump_pct": 3.97,
+          "peak_cog_hump_year": 2038,
+          "peak_phys_hump_pct": 0.0,
+          "peak_phys_hump_year": null,
+          "decoupling_gap_years": null,
+          "peak_legacy_deficit_pct_gdp": 1.46,
+          "peak_legacy_deficit_year": 2038,
+          "min_legacy_tax_rev_pct_gdp": 12.65,
+          "tax_rev_2026_pct_gdp": 13.31,
+          "reformed_balance_2045_pct_gdp": 7.48
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 0.0,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 8500.0,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.15,
+            "material_labor_share_pct": 47.31,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.31,
+            "legacy_fiscal_deficit_pct_gdp": 0.61,
+            "reformed_fiscal_surplus_pct_gdp": -0.61
+          },
+          {
+            "year": 2027,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 0.96,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 8501.4,
+            "positional_price_index": 1.0,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.13,
+            "material_labor_share_pct": 47.29,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.51,
+            "unemployment_cog_hump_pct": 0.01,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.31,
+            "legacy_fiscal_deficit_pct_gdp": 0.61,
+            "reformed_fiscal_surplus_pct_gdp": -0.61
+          },
+          {
+            "year": 2028,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 2.44,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.0,
+            "gdp_per_capita_material_usd": 8503.7,
+            "positional_price_index": 1.001,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.11,
+            "material_labor_share_pct": 47.26,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.52,
+            "unemployment_cog_hump_pct": 0.02,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.31,
+            "legacy_fiscal_deficit_pct_gdp": 0.61,
+            "reformed_fiscal_surplus_pct_gdp": 0.23
+          },
+          {
+            "year": 2029,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 4.66,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.001,
+            "gdp_per_capita_material_usd": 8507.5,
+            "positional_price_index": 1.001,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 55.06,
+            "material_labor_share_pct": 47.22,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.55,
+            "unemployment_cog_hump_pct": 0.05,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 13.3,
+            "legacy_fiscal_deficit_pct_gdp": 0.62,
+            "reformed_fiscal_surplus_pct_gdp": 1.07
+          },
+          {
+            "year": 2030,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 7.96,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.001,
+            "gdp_per_capita_material_usd": 8514.0,
+            "positional_price_index": 1.002,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.99,
+            "material_labor_share_pct": 47.14,
+            "chess_labor_share_pct": 7.84,
+            "unemployment_total_pct": 6.58,
+            "unemployment_cog_hump_pct": 0.08,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.93,
+            "legacy_tax_rev_pct_gdp": 13.3,
+            "legacy_fiscal_deficit_pct_gdp": 0.63,
+            "reformed_fiscal_surplus_pct_gdp": 1.91
+          },
+          {
+            "year": 2031,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 12.69,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.003,
+            "gdp_per_capita_material_usd": 8525.7,
+            "positional_price_index": 1.004,
+            "w_c_usd_hr": 10.0,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.85,
+            "material_labor_share_pct": 47.0,
+            "chess_labor_share_pct": 7.85,
+            "unemployment_total_pct": 6.65,
+            "unemployment_cog_hump_pct": 0.15,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 13.0,
+            "transfer_spend_pct_gdp": 0.94,
+            "legacy_tax_rev_pct_gdp": 13.29,
+            "legacy_fiscal_deficit_pct_gdp": 0.64,
+            "reformed_fiscal_surplus_pct_gdp": 2.74
+          },
+          {
+            "year": 2032,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 19.2,
+            "phys_robot_saturation_pct": 0.0,
+            "global_robot_fleet_millions": 0.09,
+            "y_m_output_multiple": 1.005,
+            "gdp_per_capita_material_usd": 8547.8,
+            "positional_price_index": 1.007,
+            "w_c_usd_hr": 10.01,
+            "w_p_usd_hr": 4.0,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.59,
+            "material_labor_share_pct": 46.73,
+            "chess_labor_share_pct": 7.85,
+            "unemployment_total_pct": 6.78,
+            "unemployment_cog_hump_pct": 0.28,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.99,
+            "transfer_spend_pct_gdp": 0.95,
+            "legacy_tax_rev_pct_gdp": 13.28,
+            "legacy_fiscal_deficit_pct_gdp": 0.67,
+            "reformed_fiscal_surplus_pct_gdp": 3.59
+          },
+          {
+            "year": 2033,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 27.67,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.15,
+            "y_m_output_multiple": 1.01,
+            "gdp_per_capita_material_usd": 8591.3,
+            "positional_price_index": 1.014,
+            "w_c_usd_hr": 10.01,
+            "w_p_usd_hr": 4.01,
+            "w_h_usd_hr": 4.78,
+            "total_human_labor_share_pct": 54.08,
+            "material_labor_share_pct": 46.21,
+            "chess_labor_share_pct": 7.86,
+            "unemployment_total_pct": 7.03,
+            "unemployment_cog_hump_pct": 0.53,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.98,
+            "transfer_spend_pct_gdp": 0.99,
+            "legacy_tax_rev_pct_gdp": 13.24,
+            "legacy_fiscal_deficit_pct_gdp": 0.73,
+            "reformed_fiscal_surplus_pct_gdp": 4.44
+          },
+          {
+            "year": 2034,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 37.87,
+            "phys_robot_saturation_pct": 0.01,
+            "global_robot_fleet_millions": 0.22,
+            "y_m_output_multiple": 1.019,
+            "gdp_per_capita_material_usd": 8678.2,
+            "positional_price_index": 1.027,
+            "w_c_usd_hr": 10.03,
+            "w_p_usd_hr": 4.01,
+            "w_h_usd_hr": 4.79,
+            "total_human_labor_share_pct": 53.08,
+            "material_labor_share_pct": 45.2,
+            "chess_labor_share_pct": 7.88,
+            "unemployment_total_pct": 7.55,
+            "unemployment_cog_hump_pct": 1.05,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.97,
+            "transfer_spend_pct_gdp": 1.05,
+            "legacy_tax_rev_pct_gdp": 13.18,
+            "legacy_fiscal_deficit_pct_gdp": 0.84,
+            "reformed_fiscal_surplus_pct_gdp": 5.32
+          },
+          {
+            "year": 2035,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 49.13,
+            "phys_robot_saturation_pct": 0.03,
+            "global_robot_fleet_millions": 0.33,
+            "y_m_output_multiple": 1.036,
+            "gdp_per_capita_material_usd": 8840.6,
+            "positional_price_index": 1.051,
+            "w_c_usd_hr": 10.06,
+            "w_p_usd_hr": 4.02,
+            "w_h_usd_hr": 4.8,
+            "total_human_labor_share_pct": 51.33,
+            "material_labor_share_pct": 43.41,
+            "chess_labor_share_pct": 7.92,
+            "unemployment_total_pct": 8.45,
+            "unemployment_cog_hump_pct": 1.95,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.94,
+            "transfer_spend_pct_gdp": 1.17,
+            "legacy_tax_rev_pct_gdp": 13.08,
+            "legacy_fiscal_deficit_pct_gdp": 1.02,
+            "reformed_fiscal_surplus_pct_gdp": 6.28
+          },
+          {
+            "year": 2036,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 60.39,
+            "phys_robot_saturation_pct": 0.04,
+            "global_robot_fleet_millions": 0.47,
+            "y_m_output_multiple": 1.063,
+            "gdp_per_capita_material_usd": 9093.5,
+            "positional_price_index": 1.089,
+            "w_c_usd_hr": 10.13,
+            "w_p_usd_hr": 4.05,
+            "w_h_usd_hr": 4.84,
+            "total_human_labor_share_pct": 48.94,
+            "material_labor_share_pct": 40.96,
+            "chess_labor_share_pct": 7.98,
+            "unemployment_total_pct": 9.62,
+            "unemployment_cog_hump_pct": 3.12,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.9,
+            "transfer_spend_pct_gdp": 1.3,
+            "legacy_tax_rev_pct_gdp": 12.94,
+            "legacy_fiscal_deficit_pct_gdp": 1.26,
+            "reformed_fiscal_surplus_pct_gdp": 6.4
+          },
+          {
+            "year": 2037,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 70.59,
+            "phys_robot_saturation_pct": 0.06,
+            "global_robot_fleet_millions": 0.62,
+            "y_m_output_multiple": 1.095,
+            "gdp_per_capita_material_usd": 9393.3,
+            "positional_price_index": 1.134,
+            "w_c_usd_hr": 10.25,
+            "w_p_usd_hr": 4.1,
+            "w_h_usd_hr": 4.9,
+            "total_human_labor_share_pct": 46.65,
+            "material_labor_share_pct": 38.61,
+            "chess_labor_share_pct": 8.05,
+            "unemployment_total_pct": 10.45,
+            "unemployment_cog_hump_pct": 3.95,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.85,
+            "transfer_spend_pct_gdp": 1.39,
+            "legacy_tax_rev_pct_gdp": 12.8,
+            "legacy_fiscal_deficit_pct_gdp": 1.44,
+            "reformed_fiscal_surplus_pct_gdp": 6.57
+          },
+          {
+            "year": 2038,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 79.05,
+            "phys_robot_saturation_pct": 0.08,
+            "global_robot_fleet_millions": 0.82,
+            "y_m_output_multiple": 1.124,
+            "gdp_per_capita_material_usd": 9668.4,
+            "positional_price_index": 1.175,
+            "w_c_usd_hr": 10.43,
+            "w_p_usd_hr": 4.17,
+            "w_h_usd_hr": 4.98,
+            "total_human_labor_share_pct": 45.15,
+            "material_labor_share_pct": 37.04,
+            "chess_labor_share_pct": 8.1,
+            "unemployment_total_pct": 10.47,
+            "unemployment_cog_hump_pct": 3.97,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.8,
+            "transfer_spend_pct_gdp": 1.37,
+            "legacy_tax_rev_pct_gdp": 12.71,
+            "legacy_fiscal_deficit_pct_gdp": 1.46,
+            "reformed_fiscal_surplus_pct_gdp": 6.77
+          },
+          {
+            "year": 2039,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 85.57,
+            "phys_robot_saturation_pct": 0.11,
+            "global_robot_fleet_millions": 1.08,
+            "y_m_output_multiple": 1.142,
+            "gdp_per_capita_material_usd": 9840.9,
+            "positional_price_index": 1.201,
+            "w_c_usd_hr": 10.32,
+            "w_p_usd_hr": 4.26,
+            "w_h_usd_hr": 4.93,
+            "total_human_labor_share_pct": 44.58,
+            "material_labor_share_pct": 36.45,
+            "chess_labor_share_pct": 8.13,
+            "unemployment_total_pct": 9.77,
+            "unemployment_cog_hump_pct": 3.27,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.77,
+            "transfer_spend_pct_gdp": 1.26,
+            "legacy_tax_rev_pct_gdp": 12.68,
+            "legacy_fiscal_deficit_pct_gdp": 1.36,
+            "reformed_fiscal_surplus_pct_gdp": 6.95
+          },
+          {
+            "year": 2040,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 90.3,
+            "phys_robot_saturation_pct": 0.15,
+            "global_robot_fleet_millions": 1.42,
+            "y_m_output_multiple": 1.155,
+            "gdp_per_capita_material_usd": 9965.8,
+            "positional_price_index": 1.22,
+            "w_c_usd_hr": 10.23,
+            "w_p_usd_hr": 4.33,
+            "w_h_usd_hr": 4.89,
+            "total_human_labor_share_pct": 44.33,
+            "material_labor_share_pct": 36.18,
+            "chess_labor_share_pct": 8.16,
+            "unemployment_total_pct": 9.01,
+            "unemployment_cog_hump_pct": 2.51,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.75,
+            "transfer_spend_pct_gdp": 1.16,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 1.25,
+            "reformed_fiscal_surplus_pct_gdp": 7.1
+          },
+          {
+            "year": 2041,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 93.59,
+            "phys_robot_saturation_pct": 0.2,
+            "global_robot_fleet_millions": 1.88,
+            "y_m_output_multiple": 1.165,
+            "gdp_per_capita_material_usd": 10061.2,
+            "positional_price_index": 1.234,
+            "w_c_usd_hr": 10.21,
+            "w_p_usd_hr": 4.39,
+            "w_h_usd_hr": 4.87,
+            "total_human_labor_share_pct": 44.22,
+            "material_labor_share_pct": 36.04,
+            "chess_labor_share_pct": 8.18,
+            "unemployment_total_pct": 8.33,
+            "unemployment_cog_hump_pct": 1.83,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.74,
+            "transfer_spend_pct_gdp": 1.06,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 1.15,
+            "reformed_fiscal_surplus_pct_gdp": 7.22
+          },
+          {
+            "year": 2042,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 95.82,
+            "phys_robot_saturation_pct": 0.26,
+            "global_robot_fleet_millions": 2.47,
+            "y_m_output_multiple": 1.173,
+            "gdp_per_capita_material_usd": 10135.7,
+            "positional_price_index": 1.245,
+            "w_c_usd_hr": 10.21,
+            "w_p_usd_hr": 4.43,
+            "w_h_usd_hr": 4.88,
+            "total_human_labor_share_pct": 44.17,
+            "material_labor_share_pct": 35.98,
+            "chess_labor_share_pct": 8.19,
+            "unemployment_total_pct": 7.76,
+            "unemployment_cog_hump_pct": 1.26,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.73,
+            "transfer_spend_pct_gdp": 0.99,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 1.06,
+            "reformed_fiscal_surplus_pct_gdp": 7.31
+          },
+          {
+            "year": 2043,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 97.29,
+            "phys_robot_saturation_pct": 0.35,
+            "global_robot_fleet_millions": 3.26,
+            "y_m_output_multiple": 1.18,
+            "gdp_per_capita_material_usd": 10197.1,
+            "positional_price_index": 1.255,
+            "w_c_usd_hr": 10.23,
+            "w_p_usd_hr": 4.47,
+            "w_h_usd_hr": 4.89,
+            "total_human_labor_share_pct": 44.16,
+            "material_labor_share_pct": 35.96,
+            "chess_labor_share_pct": 8.2,
+            "unemployment_total_pct": 7.29,
+            "unemployment_cog_hump_pct": 0.79,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.72,
+            "transfer_spend_pct_gdp": 0.92,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.99,
+            "reformed_fiscal_surplus_pct_gdp": 7.38
+          },
+          {
+            "year": 2044,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 98.26,
+            "phys_robot_saturation_pct": 0.47,
+            "global_robot_fleet_millions": 4.3,
+            "y_m_output_multiple": 1.185,
+            "gdp_per_capita_material_usd": 10251.0,
+            "positional_price_index": 1.263,
+            "w_c_usd_hr": 10.26,
+            "w_p_usd_hr": 4.5,
+            "w_h_usd_hr": 4.9,
+            "total_human_labor_share_pct": 44.17,
+            "material_labor_share_pct": 35.96,
+            "chess_labor_share_pct": 8.21,
+            "unemployment_total_pct": 6.93,
+            "unemployment_cog_hump_pct": 0.43,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.71,
+            "transfer_spend_pct_gdp": 0.87,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.94,
+            "reformed_fiscal_surplus_pct_gdp": 7.44
+          },
+          {
+            "year": 2045,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 98.88,
+            "phys_robot_saturation_pct": 0.62,
+            "global_robot_fleet_millions": 5.67,
+            "y_m_output_multiple": 1.191,
+            "gdp_per_capita_material_usd": 10301.0,
+            "positional_price_index": 1.27,
+            "w_c_usd_hr": 10.3,
+            "w_p_usd_hr": 4.53,
+            "w_h_usd_hr": 4.92,
+            "total_human_labor_share_pct": 44.19,
+            "material_labor_share_pct": 35.98,
+            "chess_labor_share_pct": 8.22,
+            "unemployment_total_pct": 6.67,
+            "unemployment_cog_hump_pct": 0.17,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.7,
+            "transfer_spend_pct_gdp": 0.84,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.89,
+            "reformed_fiscal_surplus_pct_gdp": 7.48
+          },
+          {
+            "year": 2046,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.28,
+            "phys_robot_saturation_pct": 0.82,
+            "global_robot_fleet_millions": 7.47,
+            "y_m_output_multiple": 1.196,
+            "gdp_per_capita_material_usd": 10348.4,
+            "positional_price_index": 1.277,
+            "w_c_usd_hr": 10.34,
+            "w_p_usd_hr": 4.56,
+            "w_h_usd_hr": 4.94,
+            "total_human_labor_share_pct": 44.22,
+            "material_labor_share_pct": 36.0,
+            "chess_labor_share_pct": 8.23,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.7,
+            "transfer_spend_pct_gdp": 0.82,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.86,
+            "reformed_fiscal_surplus_pct_gdp": 7.51
+          },
+          {
+            "year": 2047,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.54,
+            "phys_robot_saturation_pct": 1.08,
+            "global_robot_fleet_millions": 9.84,
+            "y_m_output_multiple": 1.2,
+            "gdp_per_capita_material_usd": 10393.3,
+            "positional_price_index": 1.284,
+            "w_c_usd_hr": 10.38,
+            "w_p_usd_hr": 4.58,
+            "w_h_usd_hr": 4.96,
+            "total_human_labor_share_pct": 44.26,
+            "material_labor_share_pct": 36.02,
+            "chess_labor_share_pct": 8.23,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.69,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.85,
+            "reformed_fiscal_surplus_pct_gdp": 7.51
+          },
+          {
+            "year": 2048,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.71,
+            "phys_robot_saturation_pct": 1.43,
+            "global_robot_fleet_millions": 12.95,
+            "y_m_output_multiple": 1.205,
+            "gdp_per_capita_material_usd": 10434.8,
+            "positional_price_index": 1.29,
+            "w_c_usd_hr": 10.42,
+            "w_p_usd_hr": 4.61,
+            "w_h_usd_hr": 4.98,
+            "total_human_labor_share_pct": 44.29,
+            "material_labor_share_pct": 36.05,
+            "chess_labor_share_pct": 8.24,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.68,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.84,
+            "reformed_fiscal_surplus_pct_gdp": 7.52
+          },
+          {
+            "year": 2049,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.81,
+            "phys_robot_saturation_pct": 1.88,
+            "global_robot_fleet_millions": 17.04,
+            "y_m_output_multiple": 1.209,
+            "gdp_per_capita_material_usd": 10471.9,
+            "positional_price_index": 1.296,
+            "w_c_usd_hr": 10.46,
+            "w_p_usd_hr": 4.63,
+            "w_h_usd_hr": 5.0,
+            "total_human_labor_share_pct": 44.31,
+            "material_labor_share_pct": 36.06,
+            "chess_labor_share_pct": 8.25,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.68,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.83,
+            "reformed_fiscal_surplus_pct_gdp": 7.52
+          },
+          {
+            "year": 2050,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.88,
+            "phys_robot_saturation_pct": 2.48,
+            "global_robot_fleet_millions": 22.39,
+            "y_m_output_multiple": 1.212,
+            "gdp_per_capita_material_usd": 10504.3,
+            "positional_price_index": 1.301,
+            "w_c_usd_hr": 10.49,
+            "w_p_usd_hr": 4.65,
+            "w_h_usd_hr": 5.01,
+            "total_human_labor_share_pct": 44.33,
+            "material_labor_share_pct": 36.08,
+            "chess_labor_share_pct": 8.25,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.67,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.82,
+            "reformed_fiscal_surplus_pct_gdp": 7.53
+          },
+          {
+            "year": 2051,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.92,
+            "phys_robot_saturation_pct": 3.25,
+            "global_robot_fleet_millions": 29.38,
+            "y_m_output_multiple": 1.215,
+            "gdp_per_capita_material_usd": 10532.0,
+            "positional_price_index": 1.305,
+            "w_c_usd_hr": 10.52,
+            "w_p_usd_hr": 4.66,
+            "w_h_usd_hr": 5.03,
+            "total_human_labor_share_pct": 44.33,
+            "material_labor_share_pct": 36.08,
+            "chess_labor_share_pct": 8.26,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.67,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.82,
+            "reformed_fiscal_surplus_pct_gdp": 7.53
+          },
+          {
+            "year": 2052,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.95,
+            "phys_robot_saturation_pct": 4.27,
+            "global_robot_fleet_millions": 38.49,
+            "y_m_output_multiple": 1.218,
+            "gdp_per_capita_material_usd": 10555.9,
+            "positional_price_index": 1.309,
+            "w_c_usd_hr": 10.55,
+            "w_p_usd_hr": 4.67,
+            "w_h_usd_hr": 5.04,
+            "total_human_labor_share_pct": 44.33,
+            "material_labor_share_pct": 36.07,
+            "chess_labor_share_pct": 8.26,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.67,
+            "transfer_spend_pct_gdp": 0.81,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.81,
+            "reformed_fiscal_surplus_pct_gdp": 7.54
+          },
+          {
+            "year": 2053,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.97,
+            "phys_robot_saturation_pct": 5.58,
+            "global_robot_fleet_millions": 50.32,
+            "y_m_output_multiple": 1.22,
+            "gdp_per_capita_material_usd": 10577.1,
+            "positional_price_index": 1.312,
+            "w_c_usd_hr": 10.57,
+            "w_p_usd_hr": 4.68,
+            "w_h_usd_hr": 5.05,
+            "total_human_labor_share_pct": 44.32,
+            "material_labor_share_pct": 36.05,
+            "chess_labor_share_pct": 8.26,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.66,
+            "transfer_spend_pct_gdp": 0.8,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.81,
+            "reformed_fiscal_surplus_pct_gdp": 7.54
+          },
+          {
+            "year": 2054,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.98,
+            "phys_robot_saturation_pct": 7.28,
+            "global_robot_fleet_millions": 65.59,
+            "y_m_output_multiple": 1.222,
+            "gdp_per_capita_material_usd": 10596.9,
+            "positional_price_index": 1.315,
+            "w_c_usd_hr": 10.59,
+            "w_p_usd_hr": 4.68,
+            "w_h_usd_hr": 5.06,
+            "total_human_labor_share_pct": 44.29,
+            "material_labor_share_pct": 36.02,
+            "chess_labor_share_pct": 8.27,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.66,
+            "transfer_spend_pct_gdp": 0.8,
+            "legacy_tax_rev_pct_gdp": 12.66,
+            "legacy_fiscal_deficit_pct_gdp": 0.81,
+            "reformed_fiscal_surplus_pct_gdp": 7.55
+          },
+          {
+            "year": 2055,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 9.46,
+            "global_robot_fleet_millions": 85.2,
+            "y_m_output_multiple": 1.224,
+            "gdp_per_capita_material_usd": 10617.0,
+            "positional_price_index": 1.318,
+            "w_c_usd_hr": 10.61,
+            "w_p_usd_hr": 4.69,
+            "w_h_usd_hr": 5.07,
+            "total_human_labor_share_pct": 44.24,
+            "material_labor_share_pct": 35.97,
+            "chess_labor_share_pct": 8.27,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.66,
+            "transfer_spend_pct_gdp": 0.8,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.81,
+            "reformed_fiscal_surplus_pct_gdp": 7.56
+          },
+          {
+            "year": 2056,
+            "economy": "Developing",
+            "path": "Slow_Constrained_Rollout",
+            "cog_adoption_pct": 99.99,
+            "phys_robot_saturation_pct": 12.23,
+            "global_robot_fleet_millions": 110.17,
+            "y_m_output_multiple": 1.226,
+            "gdp_per_capita_material_usd": 10639.0,
+            "positional_price_index": 1.321,
+            "w_c_usd_hr": 10.63,
+            "w_p_usd_hr": 4.69,
+            "w_h_usd_hr": 5.08,
+            "total_human_labor_share_pct": 44.18,
+            "material_labor_share_pct": 35.9,
+            "chess_labor_share_pct": 8.27,
+            "unemployment_total_pct": 6.5,
+            "unemployment_cog_hump_pct": 0.0,
+            "unemployment_phys_hump_pct": 0.0,
+            "public_core_spend_pct_gdp": 12.65,
+            "transfer_spend_pct_gdp": 0.8,
+            "legacy_tax_rev_pct_gdp": 12.65,
+            "legacy_fiscal_deficit_pct_gdp": 0.81,
+            "reformed_fiscal_surplus_pct_gdp": 7.57
+          }
+        ]
+      }
+    ],
+    "debt_summaries": [
+      {
+        "economy": "OECD",
+        "monetary_regime": "CPI_2pct_Target",
+        "peak_rural_ltv_pct": 80.0,
+        "peak_rural_ltv_year": 2026,
+        "rural_underwater_years": 0,
+        "peak_real_debt_multiplier": 1.0,
+        "prime_equity_2050_multiple": 26.9,
+        "renting_worker_wage_2050_idx": 0.425,
+        "capital_wealth_2050_idx": 11.45
+      },
+      {
+        "economy": "OECD",
+        "monetary_regime": "NGDP_5pct_Target",
+        "peak_rural_ltv_pct": 192.2,
+        "peak_rural_ltv_year": 2048,
+        "rural_underwater_years": 19,
+        "peak_real_debt_multiplier": 2.132,
+        "prime_equity_2050_multiple": 25.1,
+        "renting_worker_wage_2050_idx": 0.425,
+        "capital_wealth_2050_idx": 11.45
+      },
+      {
+        "economy": "OECD",
+        "monetary_regime": "Fixed_Money_Deflation",
+        "peak_rural_ltv_pct": 562.2,
+        "peak_rural_ltv_year": 2048,
+        "rural_underwater_years": 25,
+        "peak_real_debt_multiplier": 6.248,
+        "prime_equity_2050_multiple": 19.2,
+        "renting_worker_wage_2050_idx": 0.425,
+        "capital_wealth_2050_idx": 11.45
+      },
+      {
+        "economy": "Developing",
+        "monetary_regime": "CPI_2pct_Target",
+        "peak_rural_ltv_pct": 80.0,
+        "peak_rural_ltv_year": 2026,
+        "rural_underwater_years": 0,
+        "peak_real_debt_multiplier": 1.0,
+        "prime_equity_2050_multiple": 7.7,
+        "renting_worker_wage_2050_idx": 0.589,
+        "capital_wealth_2050_idx": 2.76
+      },
+      {
+        "economy": "Developing",
+        "monetary_regime": "NGDP_5pct_Target",
+        "peak_rural_ltv_pct": 80.0,
+        "peak_rural_ltv_year": 2026,
+        "rural_underwater_years": 0,
+        "peak_real_debt_multiplier": 1.0,
+        "prime_equity_2050_multiple": 7.8,
+        "renting_worker_wage_2050_idx": 0.589,
+        "capital_wealth_2050_idx": 2.76
+      },
+      {
+        "economy": "Developing",
+        "monetary_regime": "Fixed_Money_Deflation",
+        "peak_rural_ltv_pct": 87.5,
+        "peak_rural_ltv_year": 2035,
+        "rural_underwater_years": 0,
+        "peak_real_debt_multiplier": 2.66,
+        "prime_equity_2050_multiple": 6.0,
+        "renting_worker_wage_2050_idx": 0.589,
+        "capital_wealth_2050_idx": 2.76
+      }
+    ],
+    "debt_repricing": [
+      {
+        "monetary_regime": "CPI_2pct_Target",
+        "initial_ltv": 0.8,
+        "summary": {
+          "peak_rural_ltv_pct": 80.0,
+          "peak_rural_ltv_year": 2026,
+          "rural_underwater_years": 0,
+          "peak_real_debt_multiplier": 1.0,
+          "prime_equity_2050_multiple": 26.9,
+          "renting_worker_wage_2050_idx": 0.425,
+          "capital_wealth_2050_idx": 11.45
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0,
+            "real_debt_burden_multiplier": 1.0,
+            "real_mortgage_payment_index": 1.0,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.0,
+            "prime_mortgage_ltv_pct": 80.0,
+            "prime_net_equity_idx": 0.2,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2027,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.02,
+            "real_debt_burden_multiplier": 0.98,
+            "real_mortgage_payment_index": 0.98,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 77.4,
+            "rural_net_equity_idx": 0.226,
+            "prime_home_real_value_idx": 1.012,
+            "prime_mortgage_ltv_pct": 76.4,
+            "prime_net_equity_idx": 0.239,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.03,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2028,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0404,
+            "real_debt_burden_multiplier": 0.961,
+            "real_mortgage_payment_index": 0.961,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 74.7,
+            "rural_net_equity_idx": 0.253,
+            "prime_home_real_value_idx": 1.047,
+            "prime_mortgage_ltv_pct": 71.4,
+            "prime_net_equity_idx": 0.3,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.13,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2029,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0612,
+            "real_debt_burden_multiplier": 0.942,
+            "real_mortgage_payment_index": 0.942,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 72.1,
+            "rural_net_equity_idx": 0.279,
+            "prime_home_real_value_idx": 1.164,
+            "prime_mortgage_ltv_pct": 62.0,
+            "prime_net_equity_idx": 0.443,
+            "renting_worker_wage_idx": 1.008,
+            "frontier_capital_wealth_idx": 1.44,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2030,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0824,
+            "real_debt_burden_multiplier": 0.924,
+            "real_mortgage_payment_index": 0.924,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 69.5,
+            "rural_net_equity_idx": 0.305,
+            "prime_home_real_value_idx": 1.408,
+            "prime_mortgage_ltv_pct": 49.3,
+            "prime_net_equity_idx": 0.713,
+            "renting_worker_wage_idx": 0.93,
+            "frontier_capital_wealth_idx": 2.03,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2031,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1041,
+            "real_debt_burden_multiplier": 0.906,
+            "real_mortgage_payment_index": 0.906,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 66.9,
+            "rural_net_equity_idx": 0.33,
+            "prime_home_real_value_idx": 1.756,
+            "prime_mortgage_ltv_pct": 38.1,
+            "prime_net_equity_idx": 1.087,
+            "renting_worker_wage_idx": 0.932,
+            "frontier_capital_wealth_idx": 2.75,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2032,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1262,
+            "real_debt_burden_multiplier": 0.888,
+            "real_mortgage_payment_index": 0.888,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 64.4,
+            "rural_net_equity_idx": 0.356,
+            "prime_home_real_value_idx": 2.119,
+            "prime_mortgage_ltv_pct": 30.3,
+            "prime_net_equity_idx": 1.476,
+            "renting_worker_wage_idx": 0.731,
+            "frontier_capital_wealth_idx": 3.41,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2033,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1487,
+            "real_debt_burden_multiplier": 0.871,
+            "real_mortgage_payment_index": 0.871,
+            "rural_home_real_value_idx": 0.998,
+            "rural_mortgage_ltv_pct": 61.8,
+            "rural_net_equity_idx": 0.381,
+            "prime_home_real_value_idx": 2.387,
+            "prime_mortgage_ltv_pct": 25.8,
+            "prime_net_equity_idx": 1.77,
+            "renting_worker_wage_idx": 0.552,
+            "frontier_capital_wealth_idx": 3.89,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2034,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1717,
+            "real_debt_burden_multiplier": 0.853,
+            "real_mortgage_payment_index": 0.853,
+            "rural_home_real_value_idx": 0.997,
+            "rural_mortgage_ltv_pct": 59.3,
+            "rural_net_equity_idx": 0.406,
+            "prime_home_real_value_idx": 2.557,
+            "prime_mortgage_ltv_pct": 23.1,
+            "prime_net_equity_idx": 1.966,
+            "renting_worker_wage_idx": 0.462,
+            "frontier_capital_wealth_idx": 4.21,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2035,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1951,
+            "real_debt_burden_multiplier": 0.837,
+            "real_mortgage_payment_index": 0.837,
+            "rural_home_real_value_idx": 0.995,
+            "rural_mortgage_ltv_pct": 56.8,
+            "rural_net_equity_idx": 0.429,
+            "prime_home_real_value_idx": 2.664,
+            "prime_mortgage_ltv_pct": 21.2,
+            "prime_net_equity_idx": 2.098,
+            "renting_worker_wage_idx": 0.418,
+            "frontier_capital_wealth_idx": 4.41,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2036,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.219,
+            "real_debt_burden_multiplier": 0.82,
+            "real_mortgage_payment_index": 0.82,
+            "rural_home_real_value_idx": 0.992,
+            "rural_mortgage_ltv_pct": 54.4,
+            "rural_net_equity_idx": 0.452,
+            "prime_home_real_value_idx": 2.738,
+            "prime_mortgage_ltv_pct": 19.7,
+            "prime_net_equity_idx": 2.198,
+            "renting_worker_wage_idx": 0.397,
+            "frontier_capital_wealth_idx": 4.55,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2037,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.2434,
+            "real_debt_burden_multiplier": 0.804,
+            "real_mortgage_payment_index": 0.804,
+            "rural_home_real_value_idx": 0.987,
+            "rural_mortgage_ltv_pct": 52.1,
+            "rural_net_equity_idx": 0.473,
+            "prime_home_real_value_idx": 2.799,
+            "prime_mortgage_ltv_pct": 18.4,
+            "prime_net_equity_idx": 2.285,
+            "renting_worker_wage_idx": 0.387,
+            "frontier_capital_wealth_idx": 4.68,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2038,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.2682,
+            "real_debt_burden_multiplier": 0.788,
+            "real_mortgage_payment_index": 0.788,
+            "rural_home_real_value_idx": 0.979,
+            "rural_mortgage_ltv_pct": 49.8,
+            "rural_net_equity_idx": 0.491,
+            "prime_home_real_value_idx": 2.862,
+            "prime_mortgage_ltv_pct": 17.1,
+            "prime_net_equity_idx": 2.374,
+            "renting_worker_wage_idx": 0.384,
+            "frontier_capital_wealth_idx": 4.81,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2039,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.2936,
+            "real_debt_burden_multiplier": 0.773,
+            "real_mortgage_payment_index": 0.773,
+            "rural_home_real_value_idx": 0.968,
+            "rural_mortgage_ltv_pct": 47.8,
+            "rural_net_equity_idx": 0.506,
+            "prime_home_real_value_idx": 2.937,
+            "prime_mortgage_ltv_pct": 15.7,
+            "prime_net_equity_idx": 2.475,
+            "renting_worker_wage_idx": 0.383,
+            "frontier_capital_wealth_idx": 4.99,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2040,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.3195,
+            "real_debt_burden_multiplier": 0.758,
+            "real_mortgage_payment_index": 0.758,
+            "rural_home_real_value_idx": 0.95,
+            "rural_mortgage_ltv_pct": 45.9,
+            "rural_net_equity_idx": 0.514,
+            "prime_home_real_value_idx": 3.035,
+            "prime_mortgage_ltv_pct": 14.4,
+            "prime_net_equity_idx": 2.599,
+            "renting_worker_wage_idx": 0.384,
+            "frontier_capital_wealth_idx": 5.22,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2041,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.3459,
+            "real_debt_burden_multiplier": 0.743,
+            "real_mortgage_payment_index": 0.743,
+            "rural_home_real_value_idx": 0.924,
+            "rural_mortgage_ltv_pct": 44.4,
+            "rural_net_equity_idx": 0.513,
+            "prime_home_real_value_idx": 3.171,
+            "prime_mortgage_ltv_pct": 12.9,
+            "prime_net_equity_idx": 2.761,
+            "renting_worker_wage_idx": 0.387,
+            "frontier_capital_wealth_idx": 5.55,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2042,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.3728,
+            "real_debt_burden_multiplier": 0.728,
+            "real_mortgage_payment_index": 0.728,
+            "rural_home_real_value_idx": 0.886,
+            "rural_mortgage_ltv_pct": 43.4,
+            "rural_net_equity_idx": 0.501,
+            "prime_home_real_value_idx": 3.343,
+            "prime_mortgage_ltv_pct": 11.5,
+            "prime_net_equity_idx": 2.958,
+            "renting_worker_wage_idx": 0.391,
+            "frontier_capital_wealth_idx": 6.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2043,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4002,
+            "real_debt_burden_multiplier": 0.714,
+            "real_mortgage_payment_index": 0.714,
+            "rural_home_real_value_idx": 0.832,
+            "rural_mortgage_ltv_pct": 43.1,
+            "rural_net_equity_idx": 0.474,
+            "prime_home_real_value_idx": 3.579,
+            "prime_mortgage_ltv_pct": 10.0,
+            "prime_net_equity_idx": 3.221,
+            "renting_worker_wage_idx": 0.396,
+            "frontier_capital_wealth_idx": 6.64,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2044,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4282,
+            "real_debt_burden_multiplier": 0.7,
+            "real_mortgage_payment_index": 0.7,
+            "rural_home_real_value_idx": 0.762,
+            "rural_mortgage_ltv_pct": 43.6,
+            "rural_net_equity_idx": 0.43,
+            "prime_home_real_value_idx": 3.901,
+            "prime_mortgage_ltv_pct": 8.5,
+            "prime_net_equity_idx": 3.569,
+            "renting_worker_wage_idx": 0.404,
+            "frontier_capital_wealth_idx": 7.5,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2045,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4568,
+            "real_debt_burden_multiplier": 0.686,
+            "real_mortgage_payment_index": 0.686,
+            "rural_home_real_value_idx": 0.676,
+            "rural_mortgage_ltv_pct": 45.2,
+            "rural_net_equity_idx": 0.37,
+            "prime_home_real_value_idx": 4.305,
+            "prime_mortgage_ltv_pct": 7.1,
+            "prime_net_equity_idx": 3.999,
+            "renting_worker_wage_idx": 0.412,
+            "frontier_capital_wealth_idx": 8.54,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2046,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4859,
+            "real_debt_burden_multiplier": 0.673,
+            "real_mortgage_payment_index": 0.673,
+            "rural_home_real_value_idx": 0.577,
+            "rural_mortgage_ltv_pct": 48.4,
+            "rural_net_equity_idx": 0.297,
+            "prime_home_real_value_idx": 4.76,
+            "prime_mortgage_ltv_pct": 5.9,
+            "prime_net_equity_idx": 4.48,
+            "renting_worker_wage_idx": 0.421,
+            "frontier_capital_wealth_idx": 9.66,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2047,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.5157,
+            "real_debt_burden_multiplier": 0.66,
+            "real_mortgage_payment_index": 0.66,
+            "rural_home_real_value_idx": 0.47,
+            "rural_mortgage_ltv_pct": 53.7,
+            "rural_net_equity_idx": 0.218,
+            "prime_home_real_value_idx": 5.223,
+            "prime_mortgage_ltv_pct": 4.8,
+            "prime_net_equity_idx": 4.971,
+            "renting_worker_wage_idx": 0.424,
+            "frontier_capital_wealth_idx": 10.71,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2048,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.546,
+            "real_debt_burden_multiplier": 0.647,
+            "real_mortgage_payment_index": 0.647,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 58.3,
+            "rural_net_equity_idx": 0.161,
+            "prime_home_real_value_idx": 5.551,
+            "prime_mortgage_ltv_pct": 4.1,
+            "prime_net_equity_idx": 5.326,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.44,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2049,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.5769,
+            "real_debt_burden_multiplier": 0.634,
+            "real_mortgage_payment_index": 0.634,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 51.3,
+            "rural_net_equity_idx": 0.189,
+            "prime_home_real_value_idx": 5.555,
+            "prime_mortgage_ltv_pct": 3.6,
+            "prime_net_equity_idx": 5.356,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.44,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2050,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.6084,
+            "real_debt_burden_multiplier": 0.622,
+            "real_mortgage_payment_index": 0.622,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 44.2,
+            "rural_net_equity_idx": 0.216,
+            "prime_home_real_value_idx": 5.557,
+            "prime_mortgage_ltv_pct": 3.1,
+            "prime_net_equity_idx": 5.386,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2051,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.6406,
+            "real_debt_burden_multiplier": 0.61,
+            "real_mortgage_payment_index": 0.61,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 37.0,
+            "rural_net_equity_idx": 0.244,
+            "prime_home_real_value_idx": 5.558,
+            "prime_mortgage_ltv_pct": 2.6,
+            "prime_net_equity_idx": 5.415,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2052,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.6734,
+            "real_debt_burden_multiplier": 0.598,
+            "real_mortgage_payment_index": 0.598,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 29.8,
+            "rural_net_equity_idx": 0.272,
+            "prime_home_real_value_idx": 5.559,
+            "prime_mortgage_ltv_pct": 2.1,
+            "prime_net_equity_idx": 5.444,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2053,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.7069,
+            "real_debt_burden_multiplier": 0.586,
+            "real_mortgage_payment_index": 0.586,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 22.5,
+            "rural_net_equity_idx": 0.3,
+            "prime_home_real_value_idx": 5.56,
+            "prime_mortgage_ltv_pct": 1.6,
+            "prime_net_equity_idx": 5.473,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2054,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.741,
+            "real_debt_burden_multiplier": 0.574,
+            "real_mortgage_payment_index": 0.574,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 15.1,
+            "rural_net_equity_idx": 0.329,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 1.0,
+            "prime_net_equity_idx": 5.502,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2055,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.7758,
+            "real_debt_burden_multiplier": 0.563,
+            "real_mortgage_payment_index": 0.563,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 7.6,
+            "rural_net_equity_idx": 0.358,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 0.5,
+            "prime_net_equity_idx": 5.531,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2056,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.8114,
+            "real_debt_burden_multiplier": 0.552,
+            "real_mortgage_payment_index": 0.552,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 0.0,
+            "rural_net_equity_idx": 0.387,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 0.0,
+            "prime_net_equity_idx": 5.561,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          }
+        ],
+        "economy": "OECD"
+      },
+      {
+        "monetary_regime": "NGDP_5pct_Target",
+        "initial_ltv": 0.8,
+        "summary": {
+          "peak_rural_ltv_pct": 192.2,
+          "peak_rural_ltv_year": 2048,
+          "rural_underwater_years": 19,
+          "peak_real_debt_multiplier": 2.132,
+          "prime_equity_2050_multiple": 25.1,
+          "renting_worker_wage_2050_idx": 0.425,
+          "capital_wealth_2050_idx": 11.45
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.0,
+            "real_debt_burden_multiplier": 1.0,
+            "real_mortgage_payment_index": 1.0,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.0,
+            "prime_mortgage_ltv_pct": 80.0,
+            "prime_net_equity_idx": 0.2,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2027,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.0359,
+            "real_debt_burden_multiplier": 0.965,
+            "real_mortgage_payment_index": 0.965,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 76.2,
+            "rural_net_equity_idx": 0.238,
+            "prime_home_real_value_idx": 1.012,
+            "prime_mortgage_ltv_pct": 75.2,
+            "prime_net_equity_idx": 0.251,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.03,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2028,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.0473,
+            "real_debt_burden_multiplier": 0.955,
+            "real_mortgage_payment_index": 0.955,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 74.2,
+            "rural_net_equity_idx": 0.258,
+            "prime_home_real_value_idx": 1.047,
+            "prime_mortgage_ltv_pct": 70.9,
+            "prime_net_equity_idx": 0.305,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.13,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2029,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.9792,
+            "real_debt_burden_multiplier": 1.021,
+            "real_mortgage_payment_index": 1.021,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 78.1,
+            "rural_net_equity_idx": 0.218,
+            "prime_home_real_value_idx": 1.164,
+            "prime_mortgage_ltv_pct": 67.1,
+            "prime_net_equity_idx": 0.382,
+            "renting_worker_wage_idx": 1.008,
+            "frontier_capital_wealth_idx": 1.44,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2030,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.836,
+            "real_debt_burden_multiplier": 1.196,
+            "real_mortgage_payment_index": 1.196,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 90.0,
+            "rural_net_equity_idx": 0.1,
+            "prime_home_real_value_idx": 1.408,
+            "prime_mortgage_ltv_pct": 63.9,
+            "prime_net_equity_idx": 0.509,
+            "renting_worker_wage_idx": 0.93,
+            "frontier_capital_wealth_idx": 2.03,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2031,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.6933,
+            "real_debt_burden_multiplier": 1.442,
+            "real_mortgage_payment_index": 1.442,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 106.6,
+            "rural_net_equity_idx": -0.066,
+            "prime_home_real_value_idx": 1.756,
+            "prime_mortgage_ltv_pct": 60.7,
+            "prime_net_equity_idx": 0.691,
+            "renting_worker_wage_idx": 0.932,
+            "frontier_capital_wealth_idx": 2.75,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2032,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5969,
+            "real_debt_burden_multiplier": 1.675,
+            "real_mortgage_payment_index": 1.675,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 121.4,
+            "rural_net_equity_idx": -0.214,
+            "prime_home_real_value_idx": 2.119,
+            "prime_mortgage_ltv_pct": 57.2,
+            "prime_net_equity_idx": 0.906,
+            "renting_worker_wage_idx": 0.731,
+            "frontier_capital_wealth_idx": 3.41,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2033,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5534,
+            "real_debt_burden_multiplier": 1.807,
+            "real_mortgage_payment_index": 1.807,
+            "rural_home_real_value_idx": 0.998,
+            "rural_mortgage_ltv_pct": 128.3,
+            "rural_net_equity_idx": -0.283,
+            "prime_home_real_value_idx": 2.387,
+            "prime_mortgage_ltv_pct": 53.7,
+            "prime_net_equity_idx": 1.106,
+            "renting_worker_wage_idx": 0.552,
+            "frontier_capital_wealth_idx": 3.89,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2034,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5407,
+            "real_debt_burden_multiplier": 1.85,
+            "real_mortgage_payment_index": 1.85,
+            "rural_home_real_value_idx": 0.997,
+            "rural_mortgage_ltv_pct": 128.5,
+            "rural_net_equity_idx": -0.284,
+            "prime_home_real_value_idx": 2.557,
+            "prime_mortgage_ltv_pct": 50.1,
+            "prime_net_equity_idx": 1.276,
+            "renting_worker_wage_idx": 0.462,
+            "frontier_capital_wealth_idx": 4.21,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2035,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.544,
+            "real_debt_burden_multiplier": 1.838,
+            "real_mortgage_payment_index": 1.838,
+            "rural_home_real_value_idx": 0.995,
+            "rural_mortgage_ltv_pct": 124.9,
+            "rural_net_equity_idx": -0.247,
+            "prime_home_real_value_idx": 2.664,
+            "prime_mortgage_ltv_pct": 46.6,
+            "prime_net_equity_idx": 1.422,
+            "renting_worker_wage_idx": 0.418,
+            "frontier_capital_wealth_idx": 4.41,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2036,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.555,
+            "real_debt_burden_multiplier": 1.802,
+            "real_mortgage_payment_index": 1.802,
+            "rural_home_real_value_idx": 0.992,
+            "rural_mortgage_ltv_pct": 119.5,
+            "rural_net_equity_idx": -0.194,
+            "prime_home_real_value_idx": 2.738,
+            "prime_mortgage_ltv_pct": 43.3,
+            "prime_net_equity_idx": 1.553,
+            "renting_worker_wage_idx": 0.397,
+            "frontier_capital_wealth_idx": 4.55,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2037,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5692,
+            "real_debt_burden_multiplier": 1.757,
+            "real_mortgage_payment_index": 1.757,
+            "rural_home_real_value_idx": 0.987,
+            "rural_mortgage_ltv_pct": 113.7,
+            "rural_net_equity_idx": -0.136,
+            "prime_home_real_value_idx": 2.799,
+            "prime_mortgage_ltv_pct": 40.1,
+            "prime_net_equity_idx": 1.677,
+            "renting_worker_wage_idx": 0.387,
+            "frontier_capital_wealth_idx": 4.68,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2038,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5836,
+            "real_debt_burden_multiplier": 1.713,
+            "real_mortgage_payment_index": 1.713,
+            "rural_home_real_value_idx": 0.979,
+            "rural_mortgage_ltv_pct": 108.3,
+            "rural_net_equity_idx": -0.081,
+            "prime_home_real_value_idx": 2.862,
+            "prime_mortgage_ltv_pct": 37.1,
+            "prime_net_equity_idx": 1.802,
+            "renting_worker_wage_idx": 0.384,
+            "frontier_capital_wealth_idx": 4.81,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2039,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5961,
+            "real_debt_burden_multiplier": 1.678,
+            "real_mortgage_payment_index": 1.678,
+            "rural_home_real_value_idx": 0.968,
+            "rural_mortgage_ltv_pct": 103.7,
+            "rural_net_equity_idx": -0.035,
+            "prime_home_real_value_idx": 2.937,
+            "prime_mortgage_ltv_pct": 34.2,
+            "prime_net_equity_idx": 1.934,
+            "renting_worker_wage_idx": 0.383,
+            "frontier_capital_wealth_idx": 4.99,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2040,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.6041,
+            "real_debt_burden_multiplier": 1.655,
+            "real_mortgage_payment_index": 1.655,
+            "rural_home_real_value_idx": 0.95,
+            "rural_mortgage_ltv_pct": 100.3,
+            "rural_net_equity_idx": -0.003,
+            "prime_home_real_value_idx": 3.035,
+            "prime_mortgage_ltv_pct": 31.4,
+            "prime_net_equity_idx": 2.082,
+            "renting_worker_wage_idx": 0.384,
+            "frontier_capital_wealth_idx": 5.22,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2041,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.6049,
+            "real_debt_burden_multiplier": 1.653,
+            "real_mortgage_payment_index": 1.653,
+            "rural_home_real_value_idx": 0.924,
+            "rural_mortgage_ltv_pct": 98.9,
+            "rural_net_equity_idx": 0.01,
+            "prime_home_real_value_idx": 3.171,
+            "prime_mortgage_ltv_pct": 28.8,
+            "prime_net_equity_idx": 2.258,
+            "renting_worker_wage_idx": 0.387,
+            "frontier_capital_wealth_idx": 5.55,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2042,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5999,
+            "real_debt_burden_multiplier": 1.667,
+            "real_mortgage_payment_index": 1.667,
+            "rural_home_real_value_idx": 0.886,
+            "rural_mortgage_ltv_pct": 99.4,
+            "rural_net_equity_idx": 0.006,
+            "prime_home_real_value_idx": 3.343,
+            "prime_mortgage_ltv_pct": 26.3,
+            "prime_net_equity_idx": 2.463,
+            "renting_worker_wage_idx": 0.391,
+            "frontier_capital_wealth_idx": 6.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2043,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5852,
+            "real_debt_burden_multiplier": 1.709,
+            "real_mortgage_payment_index": 1.709,
+            "rural_home_real_value_idx": 0.832,
+            "rural_mortgage_ltv_pct": 103.0,
+            "rural_net_equity_idx": -0.025,
+            "prime_home_real_value_idx": 3.579,
+            "prime_mortgage_ltv_pct": 24.0,
+            "prime_net_equity_idx": 2.722,
+            "renting_worker_wage_idx": 0.396,
+            "frontier_capital_wealth_idx": 6.64,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2044,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5604,
+            "real_debt_burden_multiplier": 1.785,
+            "real_mortgage_payment_index": 1.785,
+            "rural_home_real_value_idx": 0.762,
+            "rural_mortgage_ltv_pct": 111.0,
+            "rural_net_equity_idx": -0.084,
+            "prime_home_real_value_idx": 3.901,
+            "prime_mortgage_ltv_pct": 21.7,
+            "prime_net_equity_idx": 3.054,
+            "renting_worker_wage_idx": 0.404,
+            "frontier_capital_wealth_idx": 7.5,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2045,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5299,
+            "real_debt_burden_multiplier": 1.887,
+            "real_mortgage_payment_index": 1.887,
+            "rural_home_real_value_idx": 0.676,
+            "rural_mortgage_ltv_pct": 124.4,
+            "rural_net_equity_idx": -0.165,
+            "prime_home_real_value_idx": 4.305,
+            "prime_mortgage_ltv_pct": 19.5,
+            "prime_net_equity_idx": 3.464,
+            "renting_worker_wage_idx": 0.412,
+            "frontier_capital_wealth_idx": 8.54,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2046,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5004,
+            "real_debt_burden_multiplier": 1.999,
+            "real_mortgage_payment_index": 1.999,
+            "rural_home_real_value_idx": 0.577,
+            "rural_mortgage_ltv_pct": 143.8,
+            "rural_net_equity_idx": -0.253,
+            "prime_home_real_value_idx": 4.76,
+            "prime_mortgage_ltv_pct": 17.4,
+            "prime_net_equity_idx": 3.93,
+            "renting_worker_wage_idx": 0.421,
+            "frontier_capital_wealth_idx": 9.66,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2047,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.4763,
+            "real_debt_burden_multiplier": 2.099,
+            "real_mortgage_payment_index": 2.099,
+            "rural_home_real_value_idx": 0.47,
+            "rural_mortgage_ltv_pct": 170.8,
+            "rural_net_equity_idx": -0.333,
+            "prime_home_real_value_idx": 5.223,
+            "prime_mortgage_ltv_pct": 15.4,
+            "prime_net_equity_idx": 4.42,
+            "renting_worker_wage_idx": 0.424,
+            "frontier_capital_wealth_idx": 10.71,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2048,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.469,
+            "real_debt_burden_multiplier": 2.132,
+            "real_mortgage_payment_index": 2.132,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 192.2,
+            "rural_net_equity_idx": -0.357,
+            "prime_home_real_value_idx": 5.551,
+            "prime_mortgage_ltv_pct": 13.4,
+            "prime_net_equity_idx": 4.808,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.44,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2049,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.4921,
+            "real_debt_burden_multiplier": 2.032,
+            "real_mortgage_payment_index": 2.032,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 164.3,
+            "rural_net_equity_idx": -0.249,
+            "prime_home_real_value_idx": 5.555,
+            "prime_mortgage_ltv_pct": 11.4,
+            "prime_net_equity_idx": 4.919,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.44,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2050,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5166,
+            "real_debt_burden_multiplier": 1.936,
+            "real_mortgage_payment_index": 1.936,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 137.6,
+            "rural_net_equity_idx": -0.145,
+            "prime_home_real_value_idx": 5.557,
+            "prime_mortgage_ltv_pct": 9.6,
+            "prime_net_equity_idx": 5.025,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2051,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5422,
+            "real_debt_burden_multiplier": 1.844,
+            "real_mortgage_payment_index": 1.844,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 112.0,
+            "rural_net_equity_idx": -0.047,
+            "prime_home_real_value_idx": 5.558,
+            "prime_mortgage_ltv_pct": 7.8,
+            "prime_net_equity_idx": 5.125,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2052,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5693,
+            "real_debt_burden_multiplier": 1.757,
+            "real_mortgage_payment_index": 1.757,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 87.6,
+            "rural_net_equity_idx": 0.048,
+            "prime_home_real_value_idx": 5.559,
+            "prime_mortgage_ltv_pct": 6.1,
+            "prime_net_equity_idx": 5.22,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2053,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.5976,
+            "real_debt_burden_multiplier": 1.673,
+            "real_mortgage_payment_index": 1.673,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 64.2,
+            "rural_net_equity_idx": 0.138,
+            "prime_home_real_value_idx": 5.56,
+            "prime_mortgage_ltv_pct": 4.5,
+            "prime_net_equity_idx": 5.311,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2054,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.6275,
+            "real_debt_burden_multiplier": 1.594,
+            "real_mortgage_payment_index": 1.594,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 41.9,
+            "rural_net_equity_idx": 0.225,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 2.9,
+            "prime_net_equity_idx": 5.399,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2055,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.6588,
+            "real_debt_burden_multiplier": 1.518,
+            "real_mortgage_payment_index": 1.518,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 20.5,
+            "rural_net_equity_idx": 0.308,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 1.4,
+            "prime_net_equity_idx": 5.481,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2056,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 0.6917,
+            "real_debt_burden_multiplier": 1.446,
+            "real_mortgage_payment_index": 1.446,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 0.0,
+            "rural_net_equity_idx": 0.387,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 0.0,
+            "prime_net_equity_idx": 5.561,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          }
+        ],
+        "economy": "OECD"
+      },
+      {
+        "monetary_regime": "Fixed_Money_Deflation",
+        "initial_ltv": 0.8,
+        "summary": {
+          "peak_rural_ltv_pct": 562.2,
+          "peak_rural_ltv_year": 2048,
+          "rural_underwater_years": 25,
+          "peak_real_debt_multiplier": 6.248,
+          "prime_equity_2050_multiple": 19.2,
+          "renting_worker_wage_2050_idx": 0.425,
+          "capital_wealth_2050_idx": 11.45
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 1.0,
+            "real_debt_burden_multiplier": 1.0,
+            "real_mortgage_payment_index": 1.0,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.0,
+            "prime_mortgage_ltv_pct": 80.0,
+            "prime_net_equity_idx": 0.2,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2027,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.9866,
+            "real_debt_burden_multiplier": 1.014,
+            "real_mortgage_payment_index": 1.014,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.012,
+            "prime_mortgage_ltv_pct": 79.0,
+            "prime_net_equity_idx": 0.213,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.03,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2028,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.9499,
+            "real_debt_burden_multiplier": 1.053,
+            "real_mortgage_payment_index": 1.053,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 81.8,
+            "rural_net_equity_idx": 0.182,
+            "prime_home_real_value_idx": 1.047,
+            "prime_mortgage_ltv_pct": 78.1,
+            "prime_net_equity_idx": 0.229,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.13,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2029,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.8458,
+            "real_debt_burden_multiplier": 1.182,
+            "real_mortgage_payment_index": 1.182,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 90.5,
+            "rural_net_equity_idx": 0.095,
+            "prime_home_real_value_idx": 1.164,
+            "prime_mortgage_ltv_pct": 77.7,
+            "prime_net_equity_idx": 0.259,
+            "renting_worker_wage_idx": 1.008,
+            "frontier_capital_wealth_idx": 1.44,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2030,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.6878,
+            "real_debt_burden_multiplier": 1.454,
+            "real_mortgage_payment_index": 1.454,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 109.4,
+            "rural_net_equity_idx": -0.094,
+            "prime_home_real_value_idx": 1.408,
+            "prime_mortgage_ltv_pct": 77.6,
+            "prime_net_equity_idx": 0.315,
+            "renting_worker_wage_idx": 0.93,
+            "frontier_capital_wealth_idx": 2.03,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2031,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.5432,
+            "real_debt_burden_multiplier": 1.841,
+            "real_mortgage_payment_index": 1.841,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 136.0,
+            "rural_net_equity_idx": -0.36,
+            "prime_home_real_value_idx": 1.756,
+            "prime_mortgage_ltv_pct": 77.4,
+            "prime_net_equity_idx": 0.396,
+            "renting_worker_wage_idx": 0.932,
+            "frontier_capital_wealth_idx": 2.75,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2032,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.4454,
+            "real_debt_burden_multiplier": 2.245,
+            "real_mortgage_payment_index": 2.245,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 162.7,
+            "rural_net_equity_idx": -0.627,
+            "prime_home_real_value_idx": 2.119,
+            "prime_mortgage_ltv_pct": 76.7,
+            "prime_net_equity_idx": 0.494,
+            "renting_worker_wage_idx": 0.731,
+            "frontier_capital_wealth_idx": 3.41,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2033,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3933,
+            "real_debt_burden_multiplier": 2.543,
+            "real_mortgage_payment_index": 2.543,
+            "rural_home_real_value_idx": 0.998,
+            "rural_mortgage_ltv_pct": 180.6,
+            "rural_net_equity_idx": -0.804,
+            "prime_home_real_value_idx": 2.387,
+            "prime_mortgage_ltv_pct": 75.5,
+            "prime_net_equity_idx": 0.585,
+            "renting_worker_wage_idx": 0.552,
+            "frontier_capital_wealth_idx": 3.89,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2034,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.366,
+            "real_debt_burden_multiplier": 2.733,
+            "real_mortgage_payment_index": 2.733,
+            "rural_home_real_value_idx": 0.997,
+            "rural_mortgage_ltv_pct": 189.9,
+            "rural_net_equity_idx": -0.896,
+            "prime_home_real_value_idx": 2.557,
+            "prime_mortgage_ltv_pct": 74.0,
+            "prime_net_equity_idx": 0.664,
+            "renting_worker_wage_idx": 0.462,
+            "frontier_capital_wealth_idx": 4.21,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2035,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3506,
+            "real_debt_burden_multiplier": 2.852,
+            "real_mortgage_payment_index": 2.852,
+            "rural_home_real_value_idx": 0.995,
+            "rural_mortgage_ltv_pct": 193.7,
+            "rural_net_equity_idx": -0.932,
+            "prime_home_real_value_idx": 2.664,
+            "prime_mortgage_ltv_pct": 72.3,
+            "prime_net_equity_idx": 0.737,
+            "renting_worker_wage_idx": 0.418,
+            "frontier_capital_wealth_idx": 4.41,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2036,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3407,
+            "real_debt_burden_multiplier": 2.935,
+            "real_mortgage_payment_index": 2.935,
+            "rural_home_real_value_idx": 0.992,
+            "rural_mortgage_ltv_pct": 194.7,
+            "rural_net_equity_idx": -0.939,
+            "prime_home_real_value_idx": 2.738,
+            "prime_mortgage_ltv_pct": 70.5,
+            "prime_net_equity_idx": 0.807,
+            "renting_worker_wage_idx": 0.397,
+            "frontier_capital_wealth_idx": 4.55,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2037,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3328,
+            "real_debt_burden_multiplier": 3.005,
+            "real_mortgage_payment_index": 3.005,
+            "rural_home_real_value_idx": 0.987,
+            "rural_mortgage_ltv_pct": 194.5,
+            "rural_net_equity_idx": -0.933,
+            "prime_home_real_value_idx": 2.799,
+            "prime_mortgage_ltv_pct": 68.6,
+            "prime_net_equity_idx": 0.879,
+            "renting_worker_wage_idx": 0.387,
+            "frontier_capital_wealth_idx": 4.68,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2038,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.325,
+            "real_debt_burden_multiplier": 3.077,
+            "real_mortgage_payment_index": 3.077,
+            "rural_home_real_value_idx": 0.979,
+            "rural_mortgage_ltv_pct": 194.5,
+            "rural_net_equity_idx": -0.925,
+            "prime_home_real_value_idx": 2.862,
+            "prime_mortgage_ltv_pct": 66.5,
+            "prime_net_equity_idx": 0.957,
+            "renting_worker_wage_idx": 0.384,
+            "frontier_capital_wealth_idx": 4.81,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2039,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3161,
+            "real_debt_burden_multiplier": 3.163,
+            "real_mortgage_payment_index": 3.163,
+            "rural_home_real_value_idx": 0.968,
+            "rural_mortgage_ltv_pct": 195.5,
+            "rural_net_equity_idx": -0.924,
+            "prime_home_real_value_idx": 2.937,
+            "prime_mortgage_ltv_pct": 64.4,
+            "prime_net_equity_idx": 1.045,
+            "renting_worker_wage_idx": 0.383,
+            "frontier_capital_wealth_idx": 4.99,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2040,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3051,
+            "real_debt_burden_multiplier": 3.278,
+            "real_mortgage_payment_index": 3.278,
+            "rural_home_real_value_idx": 0.95,
+            "rural_mortgage_ltv_pct": 198.7,
+            "rural_net_equity_idx": -0.937,
+            "prime_home_real_value_idx": 3.035,
+            "prime_mortgage_ltv_pct": 62.2,
+            "prime_net_equity_idx": 1.148,
+            "renting_worker_wage_idx": 0.384,
+            "frontier_capital_wealth_idx": 5.22,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2041,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.291,
+            "real_debt_burden_multiplier": 3.437,
+            "real_mortgage_payment_index": 3.437,
+            "rural_home_real_value_idx": 0.924,
+            "rural_mortgage_ltv_pct": 205.6,
+            "rural_net_equity_idx": -0.975,
+            "prime_home_real_value_idx": 3.171,
+            "prime_mortgage_ltv_pct": 59.9,
+            "prime_net_equity_idx": 1.273,
+            "renting_worker_wage_idx": 0.387,
+            "frontier_capital_wealth_idx": 5.55,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2042,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.2748,
+            "real_debt_burden_multiplier": 3.639,
+            "real_mortgage_payment_index": 3.639,
+            "rural_home_real_value_idx": 0.886,
+            "rural_mortgage_ltv_pct": 216.9,
+            "rural_net_equity_idx": -1.035,
+            "prime_home_real_value_idx": 3.343,
+            "prime_mortgage_ltv_pct": 57.5,
+            "prime_net_equity_idx": 1.422,
+            "renting_worker_wage_idx": 0.391,
+            "frontier_capital_wealth_idx": 6.0,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2043,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.2553,
+            "real_debt_burden_multiplier": 3.917,
+            "real_mortgage_payment_index": 3.917,
+            "rural_home_real_value_idx": 0.832,
+            "rural_mortgage_ltv_pct": 236.1,
+            "rural_net_equity_idx": -1.133,
+            "prime_home_real_value_idx": 3.579,
+            "prime_mortgage_ltv_pct": 54.9,
+            "prime_net_equity_idx": 1.614,
+            "renting_worker_wage_idx": 0.396,
+            "frontier_capital_wealth_idx": 6.64,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2044,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.2328,
+            "real_debt_burden_multiplier": 4.295,
+            "real_mortgage_payment_index": 4.295,
+            "rural_home_real_value_idx": 0.762,
+            "rural_mortgage_ltv_pct": 267.2,
+            "rural_net_equity_idx": -1.275,
+            "prime_home_real_value_idx": 3.901,
+            "prime_mortgage_ltv_pct": 52.2,
+            "prime_net_equity_idx": 1.864,
+            "renting_worker_wage_idx": 0.404,
+            "frontier_capital_wealth_idx": 7.5,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2045,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.2097,
+            "real_debt_burden_multiplier": 4.768,
+            "real_mortgage_payment_index": 4.768,
+            "rural_home_real_value_idx": 0.676,
+            "rural_mortgage_ltv_pct": 314.2,
+            "rural_net_equity_idx": -1.448,
+            "prime_home_real_value_idx": 4.305,
+            "prime_mortgage_ltv_pct": 49.3,
+            "prime_net_equity_idx": 2.181,
+            "renting_worker_wage_idx": 0.412,
+            "frontier_capital_wealth_idx": 8.54,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2046,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1886,
+            "real_debt_burden_multiplier": 5.303,
+            "real_mortgage_payment_index": 5.303,
+            "rural_home_real_value_idx": 0.577,
+            "rural_mortgage_ltv_pct": 381.6,
+            "rural_net_equity_idx": -1.624,
+            "prime_home_real_value_idx": 4.76,
+            "prime_mortgage_ltv_pct": 46.2,
+            "prime_net_equity_idx": 2.559,
+            "renting_worker_wage_idx": 0.421,
+            "frontier_capital_wealth_idx": 9.66,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2047,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.171,
+            "real_debt_burden_multiplier": 5.849,
+            "real_mortgage_payment_index": 5.849,
+            "rural_home_real_value_idx": 0.47,
+            "rural_mortgage_ltv_pct": 475.8,
+            "rural_net_equity_idx": -1.768,
+            "prime_home_real_value_idx": 5.223,
+            "prime_mortgage_ltv_pct": 42.9,
+            "prime_net_equity_idx": 2.985,
+            "renting_worker_wage_idx": 0.424,
+            "frontier_capital_wealth_idx": 10.71,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2048,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1603,
+            "real_debt_burden_multiplier": 6.238,
+            "real_mortgage_payment_index": 6.238,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 562.2,
+            "rural_net_equity_idx": -1.788,
+            "prime_home_real_value_idx": 5.551,
+            "prime_mortgage_ltv_pct": 39.2,
+            "prime_net_equity_idx": 3.376,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.44,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2049,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1602,
+            "real_debt_burden_multiplier": 6.241,
+            "real_mortgage_payment_index": 6.241,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 504.6,
+            "rural_net_equity_idx": -1.565,
+            "prime_home_real_value_idx": 5.555,
+            "prime_mortgage_ltv_pct": 35.1,
+            "prime_net_equity_idx": 3.602,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.44,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2050,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1602,
+            "real_debt_burden_multiplier": 6.243,
+            "real_mortgage_payment_index": 6.243,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 443.7,
+            "rural_net_equity_idx": -1.33,
+            "prime_home_real_value_idx": 5.557,
+            "prime_mortgage_ltv_pct": 30.9,
+            "prime_net_equity_idx": 3.84,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2051,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1601,
+            "real_debt_burden_multiplier": 6.245,
+            "real_mortgage_payment_index": 6.245,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 379.4,
+            "rural_net_equity_idx": -1.081,
+            "prime_home_real_value_idx": 5.558,
+            "prime_mortgage_ltv_pct": 26.4,
+            "prime_net_equity_idx": 4.09,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2052,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1601,
+            "real_debt_burden_multiplier": 6.246,
+            "real_mortgage_payment_index": 6.246,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 311.5,
+            "rural_net_equity_idx": -0.818,
+            "prime_home_real_value_idx": 5.559,
+            "prime_mortgage_ltv_pct": 21.7,
+            "prime_net_equity_idx": 4.354,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2053,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1601,
+            "real_debt_burden_multiplier": 6.247,
+            "real_mortgage_payment_index": 6.247,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 239.8,
+            "rural_net_equity_idx": -0.541,
+            "prime_home_real_value_idx": 5.56,
+            "prime_mortgage_ltv_pct": 16.7,
+            "prime_net_equity_idx": 4.632,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.45,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2054,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.1601,
+            "real_debt_burden_multiplier": 6.248,
+            "real_mortgage_payment_index": 6.248,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 164.1,
+            "rural_net_equity_idx": -0.248,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 11.4,
+            "prime_net_equity_idx": 4.926,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": true
+          },
+          {
+            "year": 2055,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.16,
+            "real_debt_burden_multiplier": 6.248,
+            "real_mortgage_payment_index": 6.248,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 84.3,
+            "rural_net_equity_idx": 0.061,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 5.9,
+            "prime_net_equity_idx": 5.235,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2056,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.16,
+            "real_debt_burden_multiplier": 6.248,
+            "real_mortgage_payment_index": 6.248,
+            "rural_home_real_value_idx": 0.387,
+            "rural_mortgage_ltv_pct": 0.0,
+            "rural_net_equity_idx": 0.387,
+            "prime_home_real_value_idx": 5.561,
+            "prime_mortgage_ltv_pct": 0.0,
+            "prime_net_equity_idx": 5.561,
+            "renting_worker_wage_idx": 0.425,
+            "frontier_capital_wealth_idx": 11.46,
+            "is_rural_underwater": false
+          }
+        ],
+        "economy": "OECD"
+      },
+      {
+        "monetary_regime": "CPI_2pct_Target",
+        "initial_ltv": 0.8,
+        "summary": {
+          "peak_rural_ltv_pct": 80.0,
+          "peak_rural_ltv_year": 2026,
+          "rural_underwater_years": 0,
+          "peak_real_debt_multiplier": 1.0,
+          "prime_equity_2050_multiple": 7.7,
+          "renting_worker_wage_2050_idx": 0.589,
+          "capital_wealth_2050_idx": 2.76
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0,
+            "real_debt_burden_multiplier": 1.0,
+            "real_mortgage_payment_index": 1.0,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.0,
+            "prime_mortgage_ltv_pct": 80.0,
+            "prime_net_equity_idx": 0.2,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2027,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.02,
+            "real_debt_burden_multiplier": 0.98,
+            "real_mortgage_payment_index": 0.98,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 77.3,
+            "rural_net_equity_idx": 0.227,
+            "prime_home_real_value_idx": 1.001,
+            "prime_mortgage_ltv_pct": 77.3,
+            "prime_net_equity_idx": 0.227,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2028,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0404,
+            "real_debt_burden_multiplier": 0.961,
+            "real_mortgage_payment_index": 0.961,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 74.7,
+            "rural_net_equity_idx": 0.253,
+            "prime_home_real_value_idx": 1.002,
+            "prime_mortgage_ltv_pct": 74.6,
+            "prime_net_equity_idx": 0.255,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.01,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2029,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0612,
+            "real_debt_burden_multiplier": 0.942,
+            "real_mortgage_payment_index": 0.942,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 72.1,
+            "rural_net_equity_idx": 0.279,
+            "prime_home_real_value_idx": 1.004,
+            "prime_mortgage_ltv_pct": 71.8,
+            "prime_net_equity_idx": 0.283,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.01,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2030,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.0824,
+            "real_debt_burden_multiplier": 0.924,
+            "real_mortgage_payment_index": 0.924,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 69.5,
+            "rural_net_equity_idx": 0.305,
+            "prime_home_real_value_idx": 1.013,
+            "prime_mortgage_ltv_pct": 68.6,
+            "prime_net_equity_idx": 0.318,
+            "renting_worker_wage_idx": 1.003,
+            "frontier_capital_wealth_idx": 1.04,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2031,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1041,
+            "real_debt_burden_multiplier": 0.906,
+            "real_mortgage_payment_index": 0.906,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 66.9,
+            "rural_net_equity_idx": 0.331,
+            "prime_home_real_value_idx": 1.041,
+            "prime_mortgage_ltv_pct": 64.3,
+            "prime_net_equity_idx": 0.372,
+            "renting_worker_wage_idx": 1.008,
+            "frontier_capital_wealth_idx": 1.14,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2032,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1262,
+            "real_debt_burden_multiplier": 0.888,
+            "real_mortgage_payment_index": 0.888,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 64.3,
+            "rural_net_equity_idx": 0.357,
+            "prime_home_real_value_idx": 1.111,
+            "prime_mortgage_ltv_pct": 57.8,
+            "prime_net_equity_idx": 0.468,
+            "renting_worker_wage_idx": 1.036,
+            "frontier_capital_wealth_idx": 1.36,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2033,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1487,
+            "real_debt_burden_multiplier": 0.871,
+            "real_mortgage_payment_index": 0.871,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 61.7,
+            "rural_net_equity_idx": 0.383,
+            "prime_home_real_value_idx": 1.177,
+            "prime_mortgage_ltv_pct": 52.4,
+            "prime_net_equity_idx": 0.56,
+            "renting_worker_wage_idx": 1.017,
+            "frontier_capital_wealth_idx": 1.49,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2034,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1717,
+            "real_debt_burden_multiplier": 0.853,
+            "real_mortgage_payment_index": 0.853,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 59.1,
+            "rural_net_equity_idx": 0.409,
+            "prime_home_real_value_idx": 1.229,
+            "prime_mortgage_ltv_pct": 48.1,
+            "prime_net_equity_idx": 0.638,
+            "renting_worker_wage_idx": 0.876,
+            "frontier_capital_wealth_idx": 1.56,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2035,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.1951,
+            "real_debt_burden_multiplier": 0.837,
+            "real_mortgage_payment_index": 0.837,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 56.6,
+            "rural_net_equity_idx": 0.434,
+            "prime_home_real_value_idx": 1.263,
+            "prime_mortgage_ltv_pct": 44.8,
+            "prime_net_equity_idx": 0.698,
+            "renting_worker_wage_idx": 0.714,
+            "frontier_capital_wealth_idx": 1.6,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2036,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.219,
+            "real_debt_burden_multiplier": 0.82,
+            "real_mortgage_payment_index": 0.82,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 54.0,
+            "rural_net_equity_idx": 0.46,
+            "prime_home_real_value_idx": 1.285,
+            "prime_mortgage_ltv_pct": 42.0,
+            "prime_net_equity_idx": 0.745,
+            "renting_worker_wage_idx": 0.633,
+            "frontier_capital_wealth_idx": 1.62,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2037,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.2434,
+            "real_debt_burden_multiplier": 0.804,
+            "real_mortgage_payment_index": 0.804,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 51.4,
+            "rural_net_equity_idx": 0.485,
+            "prime_home_real_value_idx": 1.299,
+            "prime_mortgage_ltv_pct": 39.6,
+            "prime_net_equity_idx": 0.785,
+            "renting_worker_wage_idx": 0.594,
+            "frontier_capital_wealth_idx": 1.64,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2038,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.2682,
+            "real_debt_burden_multiplier": 0.788,
+            "real_mortgage_payment_index": 0.788,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 48.9,
+            "rural_net_equity_idx": 0.511,
+            "prime_home_real_value_idx": 1.31,
+            "prime_mortgage_ltv_pct": 37.3,
+            "prime_net_equity_idx": 0.822,
+            "renting_worker_wage_idx": 0.574,
+            "frontier_capital_wealth_idx": 1.65,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2039,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.2936,
+            "real_debt_burden_multiplier": 0.773,
+            "real_mortgage_payment_index": 0.773,
+            "rural_home_real_value_idx": 0.998,
+            "rural_mortgage_ltv_pct": 46.3,
+            "rural_net_equity_idx": 0.536,
+            "prime_home_real_value_idx": 1.32,
+            "prime_mortgage_ltv_pct": 35.0,
+            "prime_net_equity_idx": 0.858,
+            "renting_worker_wage_idx": 0.565,
+            "frontier_capital_wealth_idx": 1.66,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2040,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.3195,
+            "real_debt_burden_multiplier": 0.758,
+            "real_mortgage_payment_index": 0.758,
+            "rural_home_real_value_idx": 0.997,
+            "rural_mortgage_ltv_pct": 43.8,
+            "rural_net_equity_idx": 0.56,
+            "prime_home_real_value_idx": 1.329,
+            "prime_mortgage_ltv_pct": 32.8,
+            "prime_net_equity_idx": 0.893,
+            "renting_worker_wage_idx": 0.561,
+            "frontier_capital_wealth_idx": 1.67,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2041,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.3459,
+            "real_debt_burden_multiplier": 0.743,
+            "real_mortgage_payment_index": 0.743,
+            "rural_home_real_value_idx": 0.995,
+            "rural_mortgage_ltv_pct": 41.3,
+            "rural_net_equity_idx": 0.585,
+            "prime_home_real_value_idx": 1.339,
+            "prime_mortgage_ltv_pct": 30.7,
+            "prime_net_equity_idx": 0.928,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2042,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.3728,
+            "real_debt_burden_multiplier": 0.728,
+            "real_mortgage_payment_index": 0.728,
+            "rural_home_real_value_idx": 0.992,
+            "rural_mortgage_ltv_pct": 38.7,
+            "rural_net_equity_idx": 0.608,
+            "prime_home_real_value_idx": 1.348,
+            "prime_mortgage_ltv_pct": 28.5,
+            "prime_net_equity_idx": 0.964,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.7,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2043,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4002,
+            "real_debt_burden_multiplier": 0.714,
+            "real_mortgage_payment_index": 0.714,
+            "rural_home_real_value_idx": 0.988,
+            "rural_mortgage_ltv_pct": 36.3,
+            "rural_net_equity_idx": 0.63,
+            "prime_home_real_value_idx": 1.358,
+            "prime_mortgage_ltv_pct": 26.4,
+            "prime_net_equity_idx": 0.999,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.72,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2044,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4282,
+            "real_debt_burden_multiplier": 0.7,
+            "real_mortgage_payment_index": 0.7,
+            "rural_home_real_value_idx": 0.981,
+            "rural_mortgage_ltv_pct": 33.8,
+            "rural_net_equity_idx": 0.649,
+            "prime_home_real_value_idx": 1.369,
+            "prime_mortgage_ltv_pct": 24.3,
+            "prime_net_equity_idx": 1.037,
+            "renting_worker_wage_idx": 0.56,
+            "frontier_capital_wealth_idx": 1.74,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2045,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4568,
+            "real_debt_burden_multiplier": 0.686,
+            "real_mortgage_payment_index": 0.686,
+            "rural_home_real_value_idx": 0.971,
+            "rural_mortgage_ltv_pct": 31.5,
+            "rural_net_equity_idx": 0.666,
+            "prime_home_real_value_idx": 1.381,
+            "prime_mortgage_ltv_pct": 22.1,
+            "prime_net_equity_idx": 1.076,
+            "renting_worker_wage_idx": 0.561,
+            "frontier_capital_wealth_idx": 1.77,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2046,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.4859,
+            "real_debt_burden_multiplier": 0.673,
+            "real_mortgage_payment_index": 0.673,
+            "rural_home_real_value_idx": 0.957,
+            "rural_mortgage_ltv_pct": 29.2,
+            "rural_net_equity_idx": 0.677,
+            "prime_home_real_value_idx": 1.399,
+            "prime_mortgage_ltv_pct": 20.0,
+            "prime_net_equity_idx": 1.119,
+            "renting_worker_wage_idx": 0.563,
+            "frontier_capital_wealth_idx": 1.82,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2047,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.5157,
+            "real_debt_burden_multiplier": 0.66,
+            "real_mortgage_payment_index": 0.66,
+            "rural_home_real_value_idx": 0.936,
+            "rural_mortgage_ltv_pct": 27.0,
+            "rural_net_equity_idx": 0.683,
+            "prime_home_real_value_idx": 1.428,
+            "prime_mortgage_ltv_pct": 17.7,
+            "prime_net_equity_idx": 1.175,
+            "renting_worker_wage_idx": 0.566,
+            "frontier_capital_wealth_idx": 1.91,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2048,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.546,
+            "real_debt_burden_multiplier": 0.647,
+            "real_mortgage_payment_index": 0.647,
+            "rural_home_real_value_idx": 0.908,
+            "rural_mortgage_ltv_pct": 24.8,
+            "rural_net_equity_idx": 0.682,
+            "prime_home_real_value_idx": 1.478,
+            "prime_mortgage_ltv_pct": 15.3,
+            "prime_net_equity_idx": 1.252,
+            "renting_worker_wage_idx": 0.57,
+            "frontier_capital_wealth_idx": 2.06,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2049,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.5769,
+            "real_debt_burden_multiplier": 0.634,
+            "real_mortgage_payment_index": 0.634,
+            "rural_home_real_value_idx": 0.872,
+            "rural_mortgage_ltv_pct": 22.7,
+            "rural_net_equity_idx": 0.674,
+            "prime_home_real_value_idx": 1.561,
+            "prime_mortgage_ltv_pct": 12.7,
+            "prime_net_equity_idx": 1.362,
+            "renting_worker_wage_idx": 0.577,
+            "frontier_capital_wealth_idx": 2.32,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2050,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.6084,
+            "real_debt_burden_multiplier": 0.622,
+            "real_mortgage_payment_index": 0.622,
+            "rural_home_real_value_idx": 0.83,
+            "rural_mortgage_ltv_pct": 20.6,
+            "rural_net_equity_idx": 0.659,
+            "prime_home_real_value_idx": 1.712,
+            "prime_mortgage_ltv_pct": 10.0,
+            "prime_net_equity_idx": 1.541,
+            "renting_worker_wage_idx": 0.589,
+            "frontier_capital_wealth_idx": 2.76,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2051,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.6406,
+            "real_debt_burden_multiplier": 0.61,
+            "real_mortgage_payment_index": 0.61,
+            "rural_home_real_value_idx": 0.783,
+            "rural_mortgage_ltv_pct": 18.3,
+            "rural_net_equity_idx": 0.64,
+            "prime_home_real_value_idx": 1.953,
+            "prime_mortgage_ltv_pct": 7.3,
+            "prime_net_equity_idx": 1.81,
+            "renting_worker_wage_idx": 0.606,
+            "frontier_capital_wealth_idx": 3.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2052,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.6734,
+            "real_debt_burden_multiplier": 0.598,
+            "real_mortgage_payment_index": 0.598,
+            "rural_home_real_value_idx": 0.735,
+            "rural_mortgage_ltv_pct": 15.7,
+            "rural_net_equity_idx": 0.62,
+            "prime_home_real_value_idx": 2.276,
+            "prime_mortgage_ltv_pct": 5.1,
+            "prime_net_equity_idx": 2.16,
+            "renting_worker_wage_idx": 0.625,
+            "frontier_capital_wealth_idx": 4.38,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2053,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.7069,
+            "real_debt_burden_multiplier": 0.586,
+            "real_mortgage_payment_index": 0.586,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 12.1,
+            "rural_net_equity_idx": 0.634,
+            "prime_home_real_value_idx": 2.383,
+            "prime_mortgage_ltv_pct": 3.7,
+            "prime_net_equity_idx": 2.296,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.68,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2054,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.741,
+            "real_debt_burden_multiplier": 0.574,
+            "real_mortgage_payment_index": 0.574,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 8.1,
+            "rural_net_equity_idx": 0.663,
+            "prime_home_real_value_idx": 2.385,
+            "prime_mortgage_ltv_pct": 2.4,
+            "prime_net_equity_idx": 2.327,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2055,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.7758,
+            "real_debt_burden_multiplier": 0.563,
+            "real_mortgage_payment_index": 0.563,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 4.1,
+            "rural_net_equity_idx": 0.692,
+            "prime_home_real_value_idx": 2.386,
+            "prime_mortgage_ltv_pct": 1.2,
+            "prime_net_equity_idx": 2.356,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2056,
+            "monetary_regime": "CPI_2pct_Target",
+            "p_m_nominal_index": 1.8114,
+            "real_debt_burden_multiplier": 0.552,
+            "real_mortgage_payment_index": 0.552,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 0.0,
+            "rural_net_equity_idx": 0.721,
+            "prime_home_real_value_idx": 2.386,
+            "prime_mortgage_ltv_pct": 0.0,
+            "prime_net_equity_idx": 2.386,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          }
+        ],
+        "economy": "Developing"
+      },
+      {
+        "monetary_regime": "NGDP_5pct_Target",
+        "initial_ltv": 0.8,
+        "summary": {
+          "peak_rural_ltv_pct": 80.0,
+          "peak_rural_ltv_year": 2026,
+          "rural_underwater_years": 0,
+          "peak_real_debt_multiplier": 1.0,
+          "prime_equity_2050_multiple": 7.8,
+          "renting_worker_wage_2050_idx": 0.589,
+          "capital_wealth_2050_idx": 2.76
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.0,
+            "real_debt_burden_multiplier": 1.0,
+            "real_mortgage_payment_index": 1.0,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.0,
+            "prime_mortgage_ltv_pct": 80.0,
+            "prime_net_equity_idx": 0.2,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2027,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.0493,
+            "real_debt_burden_multiplier": 0.953,
+            "real_mortgage_payment_index": 0.953,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 75.2,
+            "rural_net_equity_idx": 0.248,
+            "prime_home_real_value_idx": 1.001,
+            "prime_mortgage_ltv_pct": 75.1,
+            "prime_net_equity_idx": 0.249,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2028,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.1003,
+            "real_debt_burden_multiplier": 0.909,
+            "real_mortgage_payment_index": 0.909,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 70.6,
+            "rural_net_equity_idx": 0.294,
+            "prime_home_real_value_idx": 1.002,
+            "prime_mortgage_ltv_pct": 70.5,
+            "prime_net_equity_idx": 0.296,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.01,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2029,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.1518,
+            "real_debt_burden_multiplier": 0.868,
+            "real_mortgage_payment_index": 0.868,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 66.4,
+            "rural_net_equity_idx": 0.336,
+            "prime_home_real_value_idx": 1.004,
+            "prime_mortgage_ltv_pct": 66.1,
+            "prime_net_equity_idx": 0.34,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.01,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2030,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.1985,
+            "real_debt_burden_multiplier": 0.834,
+            "real_mortgage_payment_index": 0.834,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 62.7,
+            "rural_net_equity_idx": 0.373,
+            "prime_home_real_value_idx": 1.013,
+            "prime_mortgage_ltv_pct": 62.0,
+            "prime_net_equity_idx": 0.385,
+            "renting_worker_wage_idx": 1.003,
+            "frontier_capital_wealth_idx": 1.04,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2031,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.221,
+            "real_debt_burden_multiplier": 0.819,
+            "real_mortgage_payment_index": 0.819,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 60.5,
+            "rural_net_equity_idx": 0.395,
+            "prime_home_real_value_idx": 1.041,
+            "prime_mortgage_ltv_pct": 58.1,
+            "prime_net_equity_idx": 0.436,
+            "renting_worker_wage_idx": 1.008,
+            "frontier_capital_wealth_idx": 1.14,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2032,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.192,
+            "real_debt_burden_multiplier": 0.839,
+            "real_mortgage_payment_index": 0.839,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 60.7,
+            "rural_net_equity_idx": 0.393,
+            "prime_home_real_value_idx": 1.111,
+            "prime_mortgage_ltv_pct": 54.7,
+            "prime_net_equity_idx": 0.504,
+            "renting_worker_wage_idx": 1.036,
+            "frontier_capital_wealth_idx": 1.36,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2033,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.1739,
+            "real_debt_burden_multiplier": 0.852,
+            "real_mortgage_payment_index": 0.852,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 60.4,
+            "rural_net_equity_idx": 0.396,
+            "prime_home_real_value_idx": 1.177,
+            "prime_mortgage_ltv_pct": 51.3,
+            "prime_net_equity_idx": 0.573,
+            "renting_worker_wage_idx": 1.017,
+            "frontier_capital_wealth_idx": 1.49,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2034,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.1759,
+            "real_debt_burden_multiplier": 0.85,
+            "real_mortgage_payment_index": 0.85,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 58.9,
+            "rural_net_equity_idx": 0.411,
+            "prime_home_real_value_idx": 1.229,
+            "prime_mortgage_ltv_pct": 47.9,
+            "prime_net_equity_idx": 0.64,
+            "renting_worker_wage_idx": 0.876,
+            "frontier_capital_wealth_idx": 1.56,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2035,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.1981,
+            "real_debt_burden_multiplier": 0.835,
+            "real_mortgage_payment_index": 0.835,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 56.4,
+            "rural_net_equity_idx": 0.436,
+            "prime_home_real_value_idx": 1.263,
+            "prime_mortgage_ltv_pct": 44.7,
+            "prime_net_equity_idx": 0.699,
+            "renting_worker_wage_idx": 0.714,
+            "frontier_capital_wealth_idx": 1.6,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2036,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.235,
+            "real_debt_burden_multiplier": 0.81,
+            "real_mortgage_payment_index": 0.81,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 53.3,
+            "rural_net_equity_idx": 0.467,
+            "prime_home_real_value_idx": 1.285,
+            "prime_mortgage_ltv_pct": 41.5,
+            "prime_net_equity_idx": 0.752,
+            "renting_worker_wage_idx": 0.633,
+            "frontier_capital_wealth_idx": 1.62,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2037,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.2811,
+            "real_debt_burden_multiplier": 0.781,
+            "real_mortgage_payment_index": 0.781,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 49.9,
+            "rural_net_equity_idx": 0.5,
+            "prime_home_real_value_idx": 1.299,
+            "prime_mortgage_ltv_pct": 38.4,
+            "prime_net_equity_idx": 0.8,
+            "renting_worker_wage_idx": 0.594,
+            "frontier_capital_wealth_idx": 1.64,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2038,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.3326,
+            "real_debt_burden_multiplier": 0.75,
+            "real_mortgage_payment_index": 0.75,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 46.5,
+            "rural_net_equity_idx": 0.534,
+            "prime_home_real_value_idx": 1.31,
+            "prime_mortgage_ltv_pct": 35.5,
+            "prime_net_equity_idx": 0.845,
+            "renting_worker_wage_idx": 0.574,
+            "frontier_capital_wealth_idx": 1.65,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2039,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.3877,
+            "real_debt_burden_multiplier": 0.721,
+            "real_mortgage_payment_index": 0.721,
+            "rural_home_real_value_idx": 0.998,
+            "rural_mortgage_ltv_pct": 43.2,
+            "rural_net_equity_idx": 0.567,
+            "prime_home_real_value_idx": 1.32,
+            "prime_mortgage_ltv_pct": 32.6,
+            "prime_net_equity_idx": 0.889,
+            "renting_worker_wage_idx": 0.565,
+            "frontier_capital_wealth_idx": 1.66,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2040,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.4453,
+            "real_debt_burden_multiplier": 0.692,
+            "real_mortgage_payment_index": 0.692,
+            "rural_home_real_value_idx": 0.997,
+            "rural_mortgage_ltv_pct": 40.0,
+            "rural_net_equity_idx": 0.598,
+            "prime_home_real_value_idx": 1.329,
+            "prime_mortgage_ltv_pct": 30.0,
+            "prime_net_equity_idx": 0.931,
+            "renting_worker_wage_idx": 0.561,
+            "frontier_capital_wealth_idx": 1.67,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2041,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.5051,
+            "real_debt_burden_multiplier": 0.664,
+            "real_mortgage_payment_index": 0.664,
+            "rural_home_real_value_idx": 0.995,
+            "rural_mortgage_ltv_pct": 36.9,
+            "rural_net_equity_idx": 0.628,
+            "prime_home_real_value_idx": 1.339,
+            "prime_mortgage_ltv_pct": 27.4,
+            "prime_net_equity_idx": 0.971,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2042,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.567,
+            "real_debt_burden_multiplier": 0.638,
+            "real_mortgage_payment_index": 0.638,
+            "rural_home_real_value_idx": 0.992,
+            "rural_mortgage_ltv_pct": 33.9,
+            "rural_net_equity_idx": 0.656,
+            "prime_home_real_value_idx": 1.348,
+            "prime_mortgage_ltv_pct": 25.0,
+            "prime_net_equity_idx": 1.011,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.7,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2043,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.6307,
+            "real_debt_burden_multiplier": 0.613,
+            "real_mortgage_payment_index": 0.613,
+            "rural_home_real_value_idx": 0.988,
+            "rural_mortgage_ltv_pct": 31.1,
+            "rural_net_equity_idx": 0.68,
+            "prime_home_real_value_idx": 1.358,
+            "prime_mortgage_ltv_pct": 22.7,
+            "prime_net_equity_idx": 1.05,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.72,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2044,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.6949,
+            "real_debt_burden_multiplier": 0.59,
+            "real_mortgage_payment_index": 0.59,
+            "rural_home_real_value_idx": 0.981,
+            "rural_mortgage_ltv_pct": 28.5,
+            "rural_net_equity_idx": 0.701,
+            "prime_home_real_value_idx": 1.369,
+            "prime_mortgage_ltv_pct": 20.4,
+            "prime_net_equity_idx": 1.089,
+            "renting_worker_wage_idx": 0.56,
+            "frontier_capital_wealth_idx": 1.74,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2045,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.7574,
+            "real_debt_burden_multiplier": 0.569,
+            "real_mortgage_payment_index": 0.569,
+            "rural_home_real_value_idx": 0.971,
+            "rural_mortgage_ltv_pct": 26.1,
+            "rural_net_equity_idx": 0.718,
+            "prime_home_real_value_idx": 1.381,
+            "prime_mortgage_ltv_pct": 18.3,
+            "prime_net_equity_idx": 1.128,
+            "renting_worker_wage_idx": 0.561,
+            "frontier_capital_wealth_idx": 1.77,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2046,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.8129,
+            "real_debt_burden_multiplier": 0.552,
+            "real_mortgage_payment_index": 0.552,
+            "rural_home_real_value_idx": 0.957,
+            "rural_mortgage_ltv_pct": 23.9,
+            "rural_net_equity_idx": 0.728,
+            "prime_home_real_value_idx": 1.399,
+            "prime_mortgage_ltv_pct": 16.4,
+            "prime_net_equity_idx": 1.17,
+            "renting_worker_wage_idx": 0.563,
+            "frontier_capital_wealth_idx": 1.82,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2047,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.8521,
+            "real_debt_burden_multiplier": 0.54,
+            "real_mortgage_payment_index": 0.54,
+            "rural_home_real_value_idx": 0.936,
+            "rural_mortgage_ltv_pct": 22.1,
+            "rural_net_equity_idx": 0.729,
+            "prime_home_real_value_idx": 1.428,
+            "prime_mortgage_ltv_pct": 14.5,
+            "prime_net_equity_idx": 1.221,
+            "renting_worker_wage_idx": 0.566,
+            "frontier_capital_wealth_idx": 1.91,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2048,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.8622,
+            "real_debt_burden_multiplier": 0.537,
+            "real_mortgage_payment_index": 0.537,
+            "rural_home_real_value_idx": 0.908,
+            "rural_mortgage_ltv_pct": 20.6,
+            "rural_net_equity_idx": 0.721,
+            "prime_home_real_value_idx": 1.478,
+            "prime_mortgage_ltv_pct": 12.7,
+            "prime_net_equity_idx": 1.291,
+            "renting_worker_wage_idx": 0.57,
+            "frontier_capital_wealth_idx": 2.06,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2049,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.831,
+            "real_debt_burden_multiplier": 0.546,
+            "real_mortgage_payment_index": 0.546,
+            "rural_home_real_value_idx": 0.872,
+            "rural_mortgage_ltv_pct": 19.6,
+            "rural_net_equity_idx": 0.701,
+            "prime_home_real_value_idx": 1.561,
+            "prime_mortgage_ltv_pct": 10.9,
+            "prime_net_equity_idx": 1.39,
+            "renting_worker_wage_idx": 0.577,
+            "frontier_capital_wealth_idx": 2.32,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2050,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.7312,
+            "real_debt_burden_multiplier": 0.578,
+            "real_mortgage_payment_index": 0.578,
+            "rural_home_real_value_idx": 0.83,
+            "rural_mortgage_ltv_pct": 19.1,
+            "rural_net_equity_idx": 0.671,
+            "prime_home_real_value_idx": 1.712,
+            "prime_mortgage_ltv_pct": 9.3,
+            "prime_net_equity_idx": 1.553,
+            "renting_worker_wage_idx": 0.589,
+            "frontier_capital_wealth_idx": 2.76,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2051,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.5738,
+            "real_debt_burden_multiplier": 0.635,
+            "real_mortgage_payment_index": 0.635,
+            "rural_home_real_value_idx": 0.783,
+            "rural_mortgage_ltv_pct": 19.1,
+            "rural_net_equity_idx": 0.634,
+            "prime_home_real_value_idx": 1.953,
+            "prime_mortgage_ltv_pct": 7.6,
+            "prime_net_equity_idx": 1.804,
+            "renting_worker_wage_idx": 0.606,
+            "frontier_capital_wealth_idx": 3.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2052,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.4048,
+            "real_debt_burden_multiplier": 0.712,
+            "real_mortgage_payment_index": 0.712,
+            "rural_home_real_value_idx": 0.735,
+            "rural_mortgage_ltv_pct": 18.7,
+            "rural_net_equity_idx": 0.598,
+            "prime_home_real_value_idx": 2.276,
+            "prime_mortgage_ltv_pct": 6.0,
+            "prime_net_equity_idx": 2.138,
+            "renting_worker_wage_idx": 0.625,
+            "frontier_capital_wealth_idx": 4.38,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2053,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.4048,
+            "real_debt_burden_multiplier": 0.712,
+            "real_mortgage_payment_index": 0.712,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 14.7,
+            "rural_net_equity_idx": 0.615,
+            "prime_home_real_value_idx": 2.383,
+            "prime_mortgage_ltv_pct": 4.4,
+            "prime_net_equity_idx": 2.278,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.68,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2054,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.4743,
+            "real_debt_burden_multiplier": 0.678,
+            "real_mortgage_payment_index": 0.678,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 9.6,
+            "rural_net_equity_idx": 0.652,
+            "prime_home_real_value_idx": 2.385,
+            "prime_mortgage_ltv_pct": 2.9,
+            "prime_net_equity_idx": 2.316,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2055,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.5476,
+            "real_debt_burden_multiplier": 0.646,
+            "real_mortgage_payment_index": 0.646,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 4.7,
+            "rural_net_equity_idx": 0.687,
+            "prime_home_real_value_idx": 2.386,
+            "prime_mortgage_ltv_pct": 1.4,
+            "prime_net_equity_idx": 2.352,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2056,
+            "monetary_regime": "NGDP_5pct_Target",
+            "p_m_nominal_index": 1.6246,
+            "real_debt_burden_multiplier": 0.616,
+            "real_mortgage_payment_index": 0.616,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 0.0,
+            "rural_net_equity_idx": 0.721,
+            "prime_home_real_value_idx": 2.386,
+            "prime_mortgage_ltv_pct": 0.0,
+            "prime_net_equity_idx": 2.386,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          }
+        ],
+        "economy": "Developing"
+      },
+      {
+        "monetary_regime": "Fixed_Money_Deflation",
+        "initial_ltv": 0.8,
+        "summary": {
+          "peak_rural_ltv_pct": 87.5,
+          "peak_rural_ltv_year": 2035,
+          "rural_underwater_years": 0,
+          "peak_real_debt_multiplier": 2.66,
+          "prime_equity_2050_multiple": 6.0,
+          "renting_worker_wage_2050_idx": 0.589,
+          "capital_wealth_2050_idx": 2.76
+        },
+        "annual": [
+          {
+            "year": 2026,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 1.0,
+            "real_debt_burden_multiplier": 1.0,
+            "real_mortgage_payment_index": 1.0,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 80.0,
+            "rural_net_equity_idx": 0.2,
+            "prime_home_real_value_idx": 1.0,
+            "prime_mortgage_ltv_pct": 80.0,
+            "prime_net_equity_idx": 0.2,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2027,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.9994,
+            "real_debt_burden_multiplier": 1.001,
+            "real_mortgage_payment_index": 1.001,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 78.9,
+            "rural_net_equity_idx": 0.211,
+            "prime_home_real_value_idx": 1.001,
+            "prime_mortgage_ltv_pct": 78.9,
+            "prime_net_equity_idx": 0.211,
+            "renting_worker_wage_idx": 1.0,
+            "frontier_capital_wealth_idx": 1.0,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2028,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.998,
+            "real_debt_burden_multiplier": 1.002,
+            "real_mortgage_payment_index": 1.002,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 77.9,
+            "rural_net_equity_idx": 0.221,
+            "prime_home_real_value_idx": 1.002,
+            "prime_mortgage_ltv_pct": 77.7,
+            "prime_net_equity_idx": 0.223,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.01,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2029,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.9949,
+            "real_debt_burden_multiplier": 1.005,
+            "real_mortgage_payment_index": 1.005,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 76.9,
+            "rural_net_equity_idx": 0.231,
+            "prime_home_real_value_idx": 1.004,
+            "prime_mortgage_ltv_pct": 76.6,
+            "prime_net_equity_idx": 0.235,
+            "renting_worker_wage_idx": 1.001,
+            "frontier_capital_wealth_idx": 1.01,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2030,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.986,
+            "real_debt_burden_multiplier": 1.014,
+            "real_mortgage_payment_index": 1.014,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 76.3,
+            "rural_net_equity_idx": 0.237,
+            "prime_home_real_value_idx": 1.013,
+            "prime_mortgage_ltv_pct": 75.3,
+            "prime_net_equity_idx": 0.25,
+            "renting_worker_wage_idx": 1.003,
+            "frontier_capital_wealth_idx": 1.04,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2031,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.9567,
+            "real_debt_burden_multiplier": 1.045,
+            "real_mortgage_payment_index": 1.045,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 77.2,
+            "rural_net_equity_idx": 0.228,
+            "prime_home_real_value_idx": 1.041,
+            "prime_mortgage_ltv_pct": 74.2,
+            "prime_net_equity_idx": 0.269,
+            "renting_worker_wage_idx": 1.008,
+            "frontier_capital_wealth_idx": 1.14,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2032,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.8895,
+            "real_debt_burden_multiplier": 1.124,
+            "real_mortgage_payment_index": 1.124,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 81.4,
+            "rural_net_equity_idx": 0.186,
+            "prime_home_real_value_idx": 1.111,
+            "prime_mortgage_ltv_pct": 73.2,
+            "prime_net_equity_idx": 0.297,
+            "renting_worker_wage_idx": 1.036,
+            "frontier_capital_wealth_idx": 1.36,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2033,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.8343,
+            "real_debt_burden_multiplier": 1.199,
+            "real_mortgage_payment_index": 1.199,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 85.0,
+            "rural_net_equity_idx": 0.15,
+            "prime_home_real_value_idx": 1.177,
+            "prime_mortgage_ltv_pct": 72.2,
+            "prime_net_equity_idx": 0.328,
+            "renting_worker_wage_idx": 1.017,
+            "frontier_capital_wealth_idx": 1.49,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2034,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7959,
+            "real_debt_burden_multiplier": 1.256,
+            "real_mortgage_payment_index": 1.256,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 87.0,
+            "rural_net_equity_idx": 0.13,
+            "prime_home_real_value_idx": 1.229,
+            "prime_mortgage_ltv_pct": 70.8,
+            "prime_net_equity_idx": 0.359,
+            "renting_worker_wage_idx": 0.876,
+            "frontier_capital_wealth_idx": 1.56,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2035,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7723,
+            "real_debt_burden_multiplier": 1.295,
+            "real_mortgage_payment_index": 1.295,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 87.5,
+            "rural_net_equity_idx": 0.125,
+            "prime_home_real_value_idx": 1.263,
+            "prime_mortgage_ltv_pct": 69.3,
+            "prime_net_equity_idx": 0.388,
+            "renting_worker_wage_idx": 0.714,
+            "frontier_capital_wealth_idx": 1.6,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2036,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7582,
+            "real_debt_burden_multiplier": 1.319,
+            "real_mortgage_payment_index": 1.319,
+            "rural_home_real_value_idx": 1.0,
+            "rural_mortgage_ltv_pct": 86.8,
+            "rural_net_equity_idx": 0.132,
+            "prime_home_real_value_idx": 1.285,
+            "prime_mortgage_ltv_pct": 67.5,
+            "prime_net_equity_idx": 0.417,
+            "renting_worker_wage_idx": 0.633,
+            "frontier_capital_wealth_idx": 1.62,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2037,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.749,
+            "real_debt_burden_multiplier": 1.335,
+            "real_mortgage_payment_index": 1.335,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 85.4,
+            "rural_net_equity_idx": 0.146,
+            "prime_home_real_value_idx": 1.299,
+            "prime_mortgage_ltv_pct": 65.7,
+            "prime_net_equity_idx": 0.446,
+            "renting_worker_wage_idx": 0.594,
+            "frontier_capital_wealth_idx": 1.64,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2038,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7421,
+            "real_debt_burden_multiplier": 1.348,
+            "real_mortgage_payment_index": 1.348,
+            "rural_home_real_value_idx": 0.999,
+            "rural_mortgage_ltv_pct": 83.5,
+            "rural_net_equity_idx": 0.165,
+            "prime_home_real_value_idx": 1.31,
+            "prime_mortgage_ltv_pct": 63.7,
+            "prime_net_equity_idx": 0.475,
+            "renting_worker_wage_idx": 0.574,
+            "frontier_capital_wealth_idx": 1.65,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2039,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7359,
+            "real_debt_burden_multiplier": 1.359,
+            "real_mortgage_payment_index": 1.359,
+            "rural_home_real_value_idx": 0.998,
+            "rural_mortgage_ltv_pct": 81.4,
+            "rural_net_equity_idx": 0.185,
+            "prime_home_real_value_idx": 1.32,
+            "prime_mortgage_ltv_pct": 61.6,
+            "prime_net_equity_idx": 0.507,
+            "renting_worker_wage_idx": 0.565,
+            "frontier_capital_wealth_idx": 1.66,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2040,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.73,
+            "real_debt_burden_multiplier": 1.37,
+            "real_mortgage_payment_index": 1.37,
+            "rural_home_real_value_idx": 0.997,
+            "rural_mortgage_ltv_pct": 79.1,
+            "rural_net_equity_idx": 0.208,
+            "prime_home_real_value_idx": 1.329,
+            "prime_mortgage_ltv_pct": 59.3,
+            "prime_net_equity_idx": 0.54,
+            "renting_worker_wage_idx": 0.561,
+            "frontier_capital_wealth_idx": 1.67,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2041,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.724,
+            "real_debt_burden_multiplier": 1.381,
+            "real_mortgage_payment_index": 1.381,
+            "rural_home_real_value_idx": 0.995,
+            "rural_mortgage_ltv_pct": 76.7,
+            "rural_net_equity_idx": 0.232,
+            "prime_home_real_value_idx": 1.339,
+            "prime_mortgage_ltv_pct": 57.0,
+            "prime_net_equity_idx": 0.575,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2042,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7179,
+            "real_debt_burden_multiplier": 1.393,
+            "real_mortgage_payment_index": 1.393,
+            "rural_home_real_value_idx": 0.992,
+            "rural_mortgage_ltv_pct": 74.1,
+            "rural_net_equity_idx": 0.257,
+            "prime_home_real_value_idx": 1.348,
+            "prime_mortgage_ltv_pct": 54.5,
+            "prime_net_equity_idx": 0.613,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.7,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2043,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7115,
+            "real_debt_burden_multiplier": 1.406,
+            "real_mortgage_payment_index": 1.406,
+            "rural_home_real_value_idx": 0.988,
+            "rural_mortgage_ltv_pct": 71.4,
+            "rural_net_equity_idx": 0.283,
+            "prime_home_real_value_idx": 1.358,
+            "prime_mortgage_ltv_pct": 52.0,
+            "prime_net_equity_idx": 0.652,
+            "renting_worker_wage_idx": 0.559,
+            "frontier_capital_wealth_idx": 1.72,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2044,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.7043,
+            "real_debt_burden_multiplier": 1.42,
+            "real_mortgage_payment_index": 1.42,
+            "rural_home_real_value_idx": 0.981,
+            "rural_mortgage_ltv_pct": 68.6,
+            "rural_net_equity_idx": 0.308,
+            "prime_home_real_value_idx": 1.369,
+            "prime_mortgage_ltv_pct": 49.2,
+            "prime_net_equity_idx": 0.695,
+            "renting_worker_wage_idx": 0.56,
+            "frontier_capital_wealth_idx": 1.74,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2045,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.6955,
+            "real_debt_burden_multiplier": 1.438,
+            "real_mortgage_payment_index": 1.438,
+            "rural_home_real_value_idx": 0.971,
+            "rural_mortgage_ltv_pct": 65.9,
+            "rural_net_equity_idx": 0.331,
+            "prime_home_real_value_idx": 1.381,
+            "prime_mortgage_ltv_pct": 46.4,
+            "prime_net_equity_idx": 0.741,
+            "renting_worker_wage_idx": 0.561,
+            "frontier_capital_wealth_idx": 1.77,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2046,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.6833,
+            "real_debt_burden_multiplier": 1.464,
+            "real_mortgage_payment_index": 1.464,
+            "rural_home_real_value_idx": 0.957,
+            "rural_mortgage_ltv_pct": 63.5,
+            "rural_net_equity_idx": 0.349,
+            "prime_home_real_value_idx": 1.399,
+            "prime_mortgage_ltv_pct": 43.4,
+            "prime_net_equity_idx": 0.791,
+            "renting_worker_wage_idx": 0.563,
+            "frontier_capital_wealth_idx": 1.82,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2047,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.6648,
+            "real_debt_burden_multiplier": 1.504,
+            "real_mortgage_payment_index": 1.504,
+            "rural_home_real_value_idx": 0.936,
+            "rural_mortgage_ltv_pct": 61.5,
+            "rural_net_equity_idx": 0.36,
+            "prime_home_real_value_idx": 1.428,
+            "prime_mortgage_ltv_pct": 40.3,
+            "prime_net_equity_idx": 0.852,
+            "renting_worker_wage_idx": 0.566,
+            "frontier_capital_wealth_idx": 1.91,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2048,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.6366,
+            "real_debt_burden_multiplier": 1.571,
+            "real_mortgage_payment_index": 1.571,
+            "rural_home_real_value_idx": 0.908,
+            "rural_mortgage_ltv_pct": 60.3,
+            "rural_net_equity_idx": 0.36,
+            "prime_home_real_value_idx": 1.478,
+            "prime_mortgage_ltv_pct": 37.1,
+            "prime_net_equity_idx": 0.93,
+            "renting_worker_wage_idx": 0.57,
+            "frontier_capital_wealth_idx": 2.06,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2049,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.5961,
+            "real_debt_burden_multiplier": 1.678,
+            "real_mortgage_payment_index": 1.678,
+            "rural_home_real_value_idx": 0.872,
+            "rural_mortgage_ltv_pct": 60.2,
+            "rural_net_equity_idx": 0.347,
+            "prime_home_real_value_idx": 1.561,
+            "prime_mortgage_ltv_pct": 33.6,
+            "prime_net_equity_idx": 1.036,
+            "renting_worker_wage_idx": 0.577,
+            "frontier_capital_wealth_idx": 2.32,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2050,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.5368,
+            "real_debt_burden_multiplier": 1.863,
+            "real_mortgage_payment_index": 1.863,
+            "rural_home_real_value_idx": 0.83,
+            "rural_mortgage_ltv_pct": 61.7,
+            "rural_net_equity_idx": 0.318,
+            "prime_home_real_value_idx": 1.712,
+            "prime_mortgage_ltv_pct": 29.9,
+            "prime_net_equity_idx": 1.2,
+            "renting_worker_wage_idx": 0.589,
+            "frontier_capital_wealth_idx": 2.76,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2051,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.4648,
+            "real_debt_burden_multiplier": 2.152,
+            "real_mortgage_payment_index": 2.152,
+            "rural_home_real_value_idx": 0.783,
+            "rural_mortgage_ltv_pct": 64.6,
+            "rural_net_equity_idx": 0.277,
+            "prime_home_real_value_idx": 1.953,
+            "prime_mortgage_ltv_pct": 25.9,
+            "prime_net_equity_idx": 1.448,
+            "renting_worker_wage_idx": 0.606,
+            "frontier_capital_wealth_idx": 3.46,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2052,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3951,
+            "real_debt_burden_multiplier": 2.531,
+            "real_mortgage_payment_index": 2.531,
+            "rural_home_real_value_idx": 0.735,
+            "rural_mortgage_ltv_pct": 66.4,
+            "rural_net_equity_idx": 0.247,
+            "prime_home_real_value_idx": 2.276,
+            "prime_mortgage_ltv_pct": 21.5,
+            "prime_net_equity_idx": 1.787,
+            "renting_worker_wage_idx": 0.625,
+            "frontier_capital_wealth_idx": 4.38,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2053,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3763,
+            "real_debt_burden_multiplier": 2.658,
+            "real_mortgage_payment_index": 2.658,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 54.7,
+            "rural_net_equity_idx": 0.326,
+            "prime_home_real_value_idx": 2.383,
+            "prime_mortgage_ltv_pct": 16.6,
+            "prime_net_equity_idx": 1.989,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.68,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2054,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3761,
+            "real_debt_burden_multiplier": 2.659,
+            "real_mortgage_payment_index": 2.659,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 37.5,
+            "rural_net_equity_idx": 0.451,
+            "prime_home_real_value_idx": 2.385,
+            "prime_mortgage_ltv_pct": 11.3,
+            "prime_net_equity_idx": 2.115,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2055,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.376,
+            "real_debt_burden_multiplier": 2.66,
+            "real_mortgage_payment_index": 2.66,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 19.2,
+            "rural_net_equity_idx": 0.582,
+            "prime_home_real_value_idx": 2.386,
+            "prime_mortgage_ltv_pct": 5.8,
+            "prime_net_equity_idx": 2.247,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          },
+          {
+            "year": 2056,
+            "monetary_regime": "Fixed_Money_Deflation",
+            "p_m_nominal_index": 0.3759,
+            "real_debt_burden_multiplier": 2.66,
+            "real_mortgage_payment_index": 2.66,
+            "rural_home_real_value_idx": 0.721,
+            "rural_mortgage_ltv_pct": 0.0,
+            "rural_net_equity_idx": 0.721,
+            "prime_home_real_value_idx": 2.386,
+            "prime_mortgage_ltv_pct": 0.0,
+            "prime_net_equity_idx": 2.386,
+            "renting_worker_wage_idx": 0.631,
+            "frontier_capital_wealth_idx": 4.69,
+            "is_rural_underwater": false
+          }
+        ],
+        "economy": "Developing"
+      }
+    ],
+    "demographic_summaries": [
+      {
+        "regime": "Baseline_AntiNatalist",
+        "world_pop_2026_b": 8.2,
+        "world_pop_2056_b": 9.227,
+        "world_pop_2101_b": 7.754,
+        "peak_pop_b": 9.272,
+        "peak_pop_year": 2061,
+        "world_tfr_2101": 1.56,
+        "world_median_age_2101": 48.6,
+        "world_65_plus_pct_2101": 29.0,
+        "oecd_65_plus_pct_2056": 27.9,
+        "high_tfr_share_2101_pct": 0.0
+      },
+      {
+        "regime": "Abundance_Pronatalist",
+        "world_pop_2026_b": 8.2,
+        "world_pop_2056_b": 10.346,
+        "world_pop_2101_b": 13.216,
+        "peak_pop_b": 13.216,
+        "peak_pop_year": 2101,
+        "world_tfr_2101": 2.35,
+        "world_median_age_2101": 37.5,
+        "world_65_plus_pct_2101": 18.9,
+        "oecd_65_plus_pct_2056": 25.2,
+        "high_tfr_share_2101_pct": 0.0
+      },
+      {
+        "regime": "Radical_Longevity_LEV",
+        "world_pop_2026_b": 8.2,
+        "world_pop_2056_b": 9.64,
+        "world_pop_2101_b": 10.761,
+        "peak_pop_b": 10.951,
+        "peak_pop_year": 2091,
+        "world_tfr_2101": 1.6,
+        "world_median_age_2101": 59.4,
+        "world_65_plus_pct_2101": 44.0,
+        "oecd_65_plus_pct_2056": 30.5,
+        "high_tfr_share_2101_pct": 0.0
+      },
+      {
+        "regime": "Cultural_Selection_TwoGroup",
+        "world_pop_2026_b": 8.2,
+        "world_pop_2056_b": 9.375,
+        "world_pop_2101_b": 9.09,
+        "peak_pop_b": 9.571,
+        "peak_pop_year": 2076,
+        "world_tfr_2101": 2.23,
+        "world_median_age_2101": 43.4,
+        "world_65_plus_pct_2101": 24.8,
+        "oecd_65_plus_pct_2056": 26.9,
+        "high_tfr_share_2101_pct": 32.7
+      }
+    ],
+    "demographics": [
+      {
+        "regime": "Baseline_AntiNatalist",
+        "description": "Synthetic companions + urban positional housing squeeze push fertility well below replacement without Radical Life Extension.",
+        "summary": {
+          "world_pop_2026_b": 8.2,
+          "world_pop_2056_b": 9.227,
+          "world_pop_2101_b": 7.754,
+          "peak_pop_b": 9.272,
+          "peak_pop_year": 2061,
+          "world_tfr_2101": 1.56,
+          "world_median_age_2101": 48.6,
+          "world_65_plus_pct_2101": 29.0,
+          "oecd_65_plus_pct_2056": 27.9,
+          "high_tfr_share_2101_pct": 0.0
+        },
+        "timeline": [
+          {
+            "year": 2026,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.2,
+            "oecd_pop_billions": 1.38,
+            "dev_ex_ssa_pop_billions": 5.52,
+            "ssa_pop_billions": 1.3,
+            "world_effective_tfr": 2.24,
+            "world_median_age": 29.8,
+            "world_share_65_plus_pct": 12.8,
+            "oecd_share_65_plus_pct": 23.0,
+            "world_share_under_20_pct": 35.9,
+            "old_age_dependency_ratio": 0.25,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2031,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.465,
+            "oecd_pop_billions": 1.366,
+            "dev_ex_ssa_pop_billions": 5.65,
+            "ssa_pop_billions": 1.449,
+            "world_effective_tfr": 2.06,
+            "world_median_age": 30.7,
+            "world_share_65_plus_pct": 13.0,
+            "oecd_share_65_plus_pct": 23.6,
+            "world_share_under_20_pct": 34.2,
+            "old_age_dependency_ratio": 0.246,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2036,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.702,
+            "oecd_pop_billions": 1.348,
+            "dev_ex_ssa_pop_billions": 5.759,
+            "ssa_pop_billions": 1.595,
+            "world_effective_tfr": 1.87,
+            "world_median_age": 31.8,
+            "world_share_65_plus_pct": 13.3,
+            "oecd_share_65_plus_pct": 24.1,
+            "world_share_under_20_pct": 32.0,
+            "old_age_dependency_ratio": 0.243,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2041,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.901,
+            "oecd_pop_billions": 1.325,
+            "dev_ex_ssa_pop_billions": 5.844,
+            "ssa_pop_billions": 1.733,
+            "world_effective_tfr": 1.67,
+            "world_median_age": 33.0,
+            "world_share_65_plus_pct": 13.6,
+            "oecd_share_65_plus_pct": 24.8,
+            "world_share_under_20_pct": 29.3,
+            "old_age_dependency_ratio": 0.239,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2046,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.057,
+            "oecd_pop_billions": 1.299,
+            "dev_ex_ssa_pop_billions": 5.903,
+            "ssa_pop_billions": 1.855,
+            "world_effective_tfr": 1.46,
+            "world_median_age": 34.4,
+            "world_share_65_plus_pct": 14.1,
+            "oecd_share_65_plus_pct": 25.6,
+            "world_share_under_20_pct": 25.9,
+            "old_age_dependency_ratio": 0.234,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2051,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.148,
+            "oecd_pop_billions": 1.268,
+            "dev_ex_ssa_pop_billions": 5.927,
+            "ssa_pop_billions": 1.952,
+            "world_effective_tfr": 1.47,
+            "world_median_age": 36.2,
+            "world_share_65_plus_pct": 14.7,
+            "oecd_share_65_plus_pct": 26.6,
+            "world_share_under_20_pct": 24.5,
+            "old_age_dependency_ratio": 0.242,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2056,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.227,
+            "oecd_pop_billions": 1.236,
+            "dev_ex_ssa_pop_billions": 5.935,
+            "ssa_pop_billions": 2.055,
+            "world_effective_tfr": 1.48,
+            "world_median_age": 38.0,
+            "world_share_65_plus_pct": 15.5,
+            "oecd_share_65_plus_pct": 27.9,
+            "world_share_under_20_pct": 23.4,
+            "old_age_dependency_ratio": 0.254,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2061,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.272,
+            "oecd_pop_billions": 1.201,
+            "dev_ex_ssa_pop_billions": 5.915,
+            "ssa_pop_billions": 2.155,
+            "world_effective_tfr": 1.5,
+            "world_median_age": 40.0,
+            "world_share_65_plus_pct": 16.6,
+            "oecd_share_65_plus_pct": 29.5,
+            "world_share_under_20_pct": 22.2,
+            "old_age_dependency_ratio": 0.272,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2066,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.27,
+            "oecd_pop_billions": 1.163,
+            "dev_ex_ssa_pop_billions": 5.862,
+            "ssa_pop_billions": 2.245,
+            "world_effective_tfr": 1.5,
+            "world_median_age": 42.2,
+            "world_share_65_plus_pct": 18.0,
+            "oecd_share_65_plus_pct": 31.4,
+            "world_share_under_20_pct": 21.1,
+            "old_age_dependency_ratio": 0.295,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2071,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.213,
+            "oecd_pop_billions": 1.12,
+            "dev_ex_ssa_pop_billions": 5.775,
+            "ssa_pop_billions": 2.318,
+            "world_effective_tfr": 1.51,
+            "world_median_age": 44.3,
+            "world_share_65_plus_pct": 19.6,
+            "oecd_share_65_plus_pct": 33.6,
+            "world_share_under_20_pct": 20.3,
+            "old_age_dependency_ratio": 0.325,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2076,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 9.099,
+            "oecd_pop_billions": 1.073,
+            "dev_ex_ssa_pop_billions": 5.654,
+            "ssa_pop_billions": 2.372,
+            "world_effective_tfr": 1.52,
+            "world_median_age": 45.6,
+            "world_share_65_plus_pct": 21.4,
+            "oecd_share_65_plus_pct": 36.1,
+            "world_share_under_20_pct": 19.4,
+            "old_age_dependency_ratio": 0.36,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2081,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.929,
+            "oecd_pop_billions": 1.021,
+            "dev_ex_ssa_pop_billions": 5.5,
+            "ssa_pop_billions": 2.407,
+            "world_effective_tfr": 1.53,
+            "world_median_age": 46.6,
+            "world_share_65_plus_pct": 23.4,
+            "oecd_share_65_plus_pct": 38.7,
+            "world_share_under_20_pct": 18.7,
+            "old_age_dependency_ratio": 0.403,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2086,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.704,
+            "oecd_pop_billions": 0.966,
+            "dev_ex_ssa_pop_billions": 5.313,
+            "ssa_pop_billions": 2.425,
+            "world_effective_tfr": 1.54,
+            "world_median_age": 47.5,
+            "world_share_65_plus_pct": 25.7,
+            "oecd_share_65_plus_pct": 41.7,
+            "world_share_under_20_pct": 18.2,
+            "old_age_dependency_ratio": 0.457,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2091,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.428,
+            "oecd_pop_billions": 0.907,
+            "dev_ex_ssa_pop_billions": 5.093,
+            "ssa_pop_billions": 2.428,
+            "world_effective_tfr": 1.54,
+            "world_median_age": 48.2,
+            "world_share_65_plus_pct": 28.4,
+            "oecd_share_65_plus_pct": 45.1,
+            "world_share_under_20_pct": 18.0,
+            "old_age_dependency_ratio": 0.531,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2096,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 8.109,
+            "oecd_pop_billions": 0.845,
+            "dev_ex_ssa_pop_billions": 4.846,
+            "ssa_pop_billions": 2.418,
+            "world_effective_tfr": 1.56,
+            "world_median_age": 48.6,
+            "world_share_65_plus_pct": 28.8,
+            "oecd_share_65_plus_pct": 45.9,
+            "world_share_under_20_pct": 18.0,
+            "old_age_dependency_ratio": 0.541,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2101,
+            "regime": "Baseline_AntiNatalist",
+            "world_pop_billions": 7.754,
+            "oecd_pop_billions": 0.782,
+            "dev_ex_ssa_pop_billions": 4.577,
+            "ssa_pop_billions": 2.395,
+            "world_effective_tfr": 1.56,
+            "world_median_age": 48.6,
+            "world_share_65_plus_pct": 29.0,
+            "oecd_share_65_plus_pct": 46.6,
+            "world_share_under_20_pct": 18.0,
+            "old_age_dependency_ratio": 0.546,
+            "high_tfr_group_share_pct": 0.0
+          }
+        ]
+      },
+      {
+        "regime": "Abundance_Pronatalist",
+        "description": "Robotic childcare, abundant spacious rural/suburban housing, and UBE relax family time/budget constraints and lift TFR slightly above replacement.",
+        "summary": {
+          "world_pop_2026_b": 8.2,
+          "world_pop_2056_b": 10.346,
+          "world_pop_2101_b": 13.216,
+          "peak_pop_b": 13.216,
+          "peak_pop_year": 2101,
+          "world_tfr_2101": 2.35,
+          "world_median_age_2101": 37.5,
+          "world_65_plus_pct_2101": 18.9,
+          "oecd_65_plus_pct_2056": 25.2,
+          "high_tfr_share_2101_pct": 0.0
+        },
+        "timeline": [
+          {
+            "year": 2026,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 8.2,
+            "oecd_pop_billions": 1.38,
+            "dev_ex_ssa_pop_billions": 5.52,
+            "ssa_pop_billions": 1.3,
+            "world_effective_tfr": 2.24,
+            "world_median_age": 29.8,
+            "world_share_65_plus_pct": 12.8,
+            "oecd_share_65_plus_pct": 23.0,
+            "world_share_under_20_pct": 35.9,
+            "old_age_dependency_ratio": 0.25,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2031,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 8.465,
+            "oecd_pop_billions": 1.366,
+            "dev_ex_ssa_pop_billions": 5.65,
+            "ssa_pop_billions": 1.449,
+            "world_effective_tfr": 2.29,
+            "world_median_age": 30.7,
+            "world_share_65_plus_pct": 13.0,
+            "oecd_share_65_plus_pct": 23.6,
+            "world_share_under_20_pct": 34.2,
+            "old_age_dependency_ratio": 0.246,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2036,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 8.769,
+            "oecd_pop_billions": 1.36,
+            "dev_ex_ssa_pop_billions": 5.807,
+            "ssa_pop_billions": 1.603,
+            "world_effective_tfr": 2.32,
+            "world_median_age": 31.5,
+            "world_share_65_plus_pct": 13.2,
+            "oecd_share_65_plus_pct": 23.9,
+            "world_share_under_20_pct": 32.5,
+            "old_age_dependency_ratio": 0.243,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2041,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 9.113,
+            "oecd_pop_billions": 1.362,
+            "dev_ex_ssa_pop_billions": 5.994,
+            "ssa_pop_billions": 1.758,
+            "world_effective_tfr": 2.34,
+            "world_median_age": 32.2,
+            "world_share_65_plus_pct": 13.3,
+            "oecd_share_65_plus_pct": 24.2,
+            "world_share_under_20_pct": 30.9,
+            "old_age_dependency_ratio": 0.239,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2046,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 9.502,
+            "oecd_pop_billions": 1.374,
+            "dev_ex_ssa_pop_billions": 6.217,
+            "ssa_pop_billions": 1.912,
+            "world_effective_tfr": 2.34,
+            "world_median_age": 32.9,
+            "world_share_65_plus_pct": 13.5,
+            "oecd_share_65_plus_pct": 24.4,
+            "world_share_under_20_pct": 29.2,
+            "old_age_dependency_ratio": 0.236,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2051,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 9.924,
+            "oecd_pop_billions": 1.395,
+            "dev_ex_ssa_pop_billions": 6.472,
+            "ssa_pop_billions": 2.057,
+            "world_effective_tfr": 2.34,
+            "world_median_age": 33.7,
+            "world_share_65_plus_pct": 13.9,
+            "oecd_share_65_plus_pct": 24.6,
+            "world_share_under_20_pct": 30.1,
+            "old_age_dependency_ratio": 0.247,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2056,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 10.346,
+            "oecd_pop_billions": 1.414,
+            "dev_ex_ssa_pop_billions": 6.717,
+            "ssa_pop_billions": 2.216,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 34.7,
+            "world_share_65_plus_pct": 14.4,
+            "oecd_share_65_plus_pct": 25.2,
+            "world_share_under_20_pct": 30.4,
+            "old_age_dependency_ratio": 0.261,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2061,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 10.739,
+            "oecd_pop_billions": 1.429,
+            "dev_ex_ssa_pop_billions": 6.934,
+            "ssa_pop_billions": 2.377,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 36.1,
+            "world_share_65_plus_pct": 15.2,
+            "oecd_share_65_plus_pct": 26.0,
+            "world_share_under_20_pct": 29.9,
+            "old_age_dependency_ratio": 0.276,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2066,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 11.1,
+            "oecd_pop_billions": 1.441,
+            "dev_ex_ssa_pop_billions": 7.126,
+            "ssa_pop_billions": 2.532,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 36.5,
+            "world_share_65_plus_pct": 16.0,
+            "oecd_share_65_plus_pct": 26.8,
+            "world_share_under_20_pct": 29.0,
+            "old_age_dependency_ratio": 0.291,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2071,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 11.448,
+            "oecd_pop_billions": 1.455,
+            "dev_ex_ssa_pop_billions": 7.314,
+            "ssa_pop_billions": 2.679,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 36.6,
+            "world_share_65_plus_pct": 16.9,
+            "oecd_share_65_plus_pct": 27.4,
+            "world_share_under_20_pct": 28.1,
+            "old_age_dependency_ratio": 0.306,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2076,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 11.801,
+            "oecd_pop_billions": 1.473,
+            "dev_ex_ssa_pop_billions": 7.511,
+            "ssa_pop_billions": 2.817,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 36.7,
+            "world_share_65_plus_pct": 17.7,
+            "oecd_share_65_plus_pct": 27.9,
+            "world_share_under_20_pct": 27.6,
+            "old_age_dependency_ratio": 0.323,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2081,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 12.147,
+            "oecd_pop_billions": 1.492,
+            "dev_ex_ssa_pop_billions": 7.709,
+            "ssa_pop_billions": 2.946,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 37.0,
+            "world_share_65_plus_pct": 18.4,
+            "oecd_share_65_plus_pct": 28.1,
+            "world_share_under_20_pct": 27.6,
+            "old_age_dependency_ratio": 0.342,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2086,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 12.466,
+            "oecd_pop_billions": 1.509,
+            "dev_ex_ssa_pop_billions": 7.889,
+            "ssa_pop_billions": 3.068,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 37.3,
+            "world_share_65_plus_pct": 19.2,
+            "oecd_share_65_plus_pct": 28.3,
+            "world_share_under_20_pct": 27.9,
+            "old_age_dependency_ratio": 0.364,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2091,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 12.744,
+            "oecd_pop_billions": 1.522,
+            "dev_ex_ssa_pop_billions": 8.041,
+            "ssa_pop_billions": 3.181,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 37.6,
+            "world_share_65_plus_pct": 20.2,
+            "oecd_share_65_plus_pct": 28.5,
+            "world_share_under_20_pct": 28.1,
+            "old_age_dependency_ratio": 0.39,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2096,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 12.986,
+            "oecd_pop_billions": 1.533,
+            "dev_ex_ssa_pop_billions": 8.168,
+            "ssa_pop_billions": 3.285,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 37.7,
+            "world_share_65_plus_pct": 19.4,
+            "oecd_share_65_plus_pct": 27.0,
+            "world_share_under_20_pct": 28.0,
+            "old_age_dependency_ratio": 0.369,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2101,
+            "regime": "Abundance_Pronatalist",
+            "world_pop_billions": 13.216,
+            "oecd_pop_billions": 1.545,
+            "dev_ex_ssa_pop_billions": 8.289,
+            "ssa_pop_billions": 3.382,
+            "world_effective_tfr": 2.35,
+            "world_median_age": 37.5,
+            "world_share_65_plus_pct": 18.9,
+            "oecd_share_65_plus_pct": 25.9,
+            "world_share_under_20_pct": 27.8,
+            "old_age_dependency_ratio": 0.353,
+            "high_tfr_group_share_pct": 0.0
+          }
+        ]
+      },
+      {
+        "regime": "Radical_Longevity_LEV",
+        "description": "ASI-driven biological rejuvenation cuts age-specific mortality by 88% (near-LEV) despite low fertility, stabilizing population while global median age approaches 60 and OECD 65+ exceeds 60%.",
+        "summary": {
+          "world_pop_2026_b": 8.2,
+          "world_pop_2056_b": 9.64,
+          "world_pop_2101_b": 10.761,
+          "peak_pop_b": 10.951,
+          "peak_pop_year": 2091,
+          "world_tfr_2101": 1.6,
+          "world_median_age_2101": 59.4,
+          "world_65_plus_pct_2101": 44.0,
+          "oecd_65_plus_pct_2056": 30.5,
+          "high_tfr_share_2101_pct": 0.0
+        },
+        "timeline": [
+          {
+            "year": 2026,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 8.2,
+            "oecd_pop_billions": 1.38,
+            "dev_ex_ssa_pop_billions": 5.52,
+            "ssa_pop_billions": 1.3,
+            "world_effective_tfr": 2.24,
+            "world_median_age": 29.8,
+            "world_share_65_plus_pct": 12.8,
+            "oecd_share_65_plus_pct": 23.0,
+            "world_share_under_20_pct": 35.9,
+            "old_age_dependency_ratio": 0.25,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2031,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 8.465,
+            "oecd_pop_billions": 1.366,
+            "dev_ex_ssa_pop_billions": 5.65,
+            "ssa_pop_billions": 1.449,
+            "world_effective_tfr": 2.08,
+            "world_median_age": 30.7,
+            "world_share_65_plus_pct": 13.0,
+            "oecd_share_65_plus_pct": 23.6,
+            "world_share_under_20_pct": 34.2,
+            "old_age_dependency_ratio": 0.246,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2036,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 8.71,
+            "oecd_pop_billions": 1.35,
+            "dev_ex_ssa_pop_billions": 5.765,
+            "ssa_pop_billions": 1.596,
+            "world_effective_tfr": 1.9,
+            "world_median_age": 31.8,
+            "world_share_65_plus_pct": 13.3,
+            "oecd_share_65_plus_pct": 24.2,
+            "world_share_under_20_pct": 32.0,
+            "old_age_dependency_ratio": 0.243,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2041,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 8.936,
+            "oecd_pop_billions": 1.333,
+            "dev_ex_ssa_pop_billions": 5.867,
+            "ssa_pop_billions": 1.736,
+            "world_effective_tfr": 1.71,
+            "world_median_age": 33.0,
+            "world_share_65_plus_pct": 13.8,
+            "oecd_share_65_plus_pct": 25.0,
+            "world_share_under_20_pct": 29.4,
+            "old_age_dependency_ratio": 0.242,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2046,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 9.151,
+            "oecd_pop_billions": 1.318,
+            "dev_ex_ssa_pop_billions": 5.966,
+            "ssa_pop_billions": 1.867,
+            "world_effective_tfr": 1.51,
+            "world_median_age": 34.6,
+            "world_share_65_plus_pct": 14.5,
+            "oecd_share_65_plus_pct": 26.1,
+            "world_share_under_20_pct": 25.9,
+            "old_age_dependency_ratio": 0.244,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2051,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 9.363,
+            "oecd_pop_billions": 1.309,
+            "dev_ex_ssa_pop_billions": 6.072,
+            "ssa_pop_billions": 1.982,
+            "world_effective_tfr": 1.52,
+            "world_median_age": 36.6,
+            "world_share_65_plus_pct": 15.8,
+            "oecd_share_65_plus_pct": 27.9,
+            "world_share_under_20_pct": 24.5,
+            "old_age_dependency_ratio": 0.265,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2056,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 9.64,
+            "oecd_pop_billions": 1.311,
+            "dev_ex_ssa_pop_billions": 6.211,
+            "ssa_pop_billions": 2.118,
+            "world_effective_tfr": 1.53,
+            "world_median_age": 38.8,
+            "world_share_65_plus_pct": 17.8,
+            "oecd_share_65_plus_pct": 30.5,
+            "world_share_under_20_pct": 23.1,
+            "old_age_dependency_ratio": 0.3,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2061,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 9.945,
+            "oecd_pop_billions": 1.317,
+            "dev_ex_ssa_pop_billions": 6.361,
+            "ssa_pop_billions": 2.267,
+            "world_effective_tfr": 1.54,
+            "world_median_age": 41.5,
+            "world_share_65_plus_pct": 20.3,
+            "oecd_share_65_plus_pct": 33.8,
+            "world_share_under_20_pct": 21.6,
+            "old_age_dependency_ratio": 0.349,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2066,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.24,
+            "oecd_pop_billions": 1.324,
+            "dev_ex_ssa_pop_billions": 6.5,
+            "ssa_pop_billions": 2.415,
+            "world_effective_tfr": 1.54,
+            "world_median_age": 44.4,
+            "world_share_65_plus_pct": 23.3,
+            "oecd_share_65_plus_pct": 37.5,
+            "world_share_under_20_pct": 20.0,
+            "old_age_dependency_ratio": 0.411,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2071,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.499,
+            "oecd_pop_billions": 1.328,
+            "dev_ex_ssa_pop_billions": 6.615,
+            "ssa_pop_billions": 2.557,
+            "world_effective_tfr": 1.55,
+            "world_median_age": 47.4,
+            "world_share_65_plus_pct": 26.5,
+            "oecd_share_65_plus_pct": 41.4,
+            "world_share_under_20_pct": 18.8,
+            "old_age_dependency_ratio": 0.485,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2076,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.708,
+            "oecd_pop_billions": 1.325,
+            "dev_ex_ssa_pop_billions": 6.698,
+            "ssa_pop_billions": 2.686,
+            "world_effective_tfr": 1.56,
+            "world_median_age": 50.4,
+            "world_share_65_plus_pct": 29.9,
+            "oecd_share_65_plus_pct": 45.3,
+            "world_share_under_20_pct": 17.5,
+            "old_age_dependency_ratio": 0.567,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2081,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.857,
+            "oecd_pop_billions": 1.317,
+            "dev_ex_ssa_pop_billions": 6.741,
+            "ssa_pop_billions": 2.8,
+            "world_effective_tfr": 1.56,
+            "world_median_age": 52.7,
+            "world_share_65_plus_pct": 33.3,
+            "oecd_share_65_plus_pct": 49.1,
+            "world_share_under_20_pct": 16.4,
+            "old_age_dependency_ratio": 0.663,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2086,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.939,
+            "oecd_pop_billions": 1.3,
+            "dev_ex_ssa_pop_billions": 6.738,
+            "ssa_pop_billions": 2.901,
+            "world_effective_tfr": 1.57,
+            "world_median_age": 54.7,
+            "world_share_65_plus_pct": 36.9,
+            "oecd_share_65_plus_pct": 53.0,
+            "world_share_under_20_pct": 15.7,
+            "old_age_dependency_ratio": 0.778,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2091,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.951,
+            "oecd_pop_billions": 1.276,
+            "dev_ex_ssa_pop_billions": 6.687,
+            "ssa_pop_billions": 2.988,
+            "world_effective_tfr": 1.58,
+            "world_median_age": 56.5,
+            "world_share_65_plus_pct": 40.8,
+            "oecd_share_65_plus_pct": 57.0,
+            "world_share_under_20_pct": 15.1,
+            "old_age_dependency_ratio": 0.925,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2096,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.891,
+            "oecd_pop_billions": 1.244,
+            "dev_ex_ssa_pop_billions": 6.588,
+            "ssa_pop_billions": 3.059,
+            "world_effective_tfr": 1.59,
+            "world_median_age": 58.0,
+            "world_share_65_plus_pct": 42.5,
+            "oecd_share_65_plus_pct": 58.8,
+            "world_share_under_20_pct": 14.7,
+            "old_age_dependency_ratio": 0.994,
+            "high_tfr_group_share_pct": 0.0
+          },
+          {
+            "year": 2101,
+            "regime": "Radical_Longevity_LEV",
+            "world_pop_billions": 10.761,
+            "oecd_pop_billions": 1.206,
+            "dev_ex_ssa_pop_billions": 6.444,
+            "ssa_pop_billions": 3.111,
+            "world_effective_tfr": 1.6,
+            "world_median_age": 59.4,
+            "world_share_65_plus_pct": 44.0,
+            "oecd_share_65_plus_pct": 60.6,
+            "world_share_under_20_pct": 14.3,
+            "old_age_dependency_ratio": 1.057,
+            "high_tfr_group_share_pct": 0.0
+          }
+        ]
+      },
+      {
+        "regime": "Cultural_Selection_TwoGroup",
+        "description": "Two-subpopulation evolutionary demography: 85% drops to regional low-TFR targets (1.0\u20131.6) while a 15% high-fertility cultural subgroup (TFR 3.7, 84% retention) expands and reverses global decline late-century.",
+        "summary": {
+          "world_pop_2026_b": 8.2,
+          "world_pop_2056_b": 9.375,
+          "world_pop_2101_b": 9.09,
+          "peak_pop_b": 9.571,
+          "peak_pop_year": 2076,
+          "world_tfr_2101": 2.23,
+          "world_median_age_2101": 43.4,
+          "world_65_plus_pct_2101": 24.8,
+          "oecd_65_plus_pct_2056": 26.9,
+          "high_tfr_share_2101_pct": 32.7
+        },
+        "timeline": [
+          {
+            "year": 2026,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 8.2,
+            "oecd_pop_billions": 1.38,
+            "dev_ex_ssa_pop_billions": 5.52,
+            "ssa_pop_billions": 1.3,
+            "world_effective_tfr": 2.24,
+            "world_median_age": 29.8,
+            "world_share_65_plus_pct": 12.8,
+            "oecd_share_65_plus_pct": 23.0,
+            "world_share_under_20_pct": 35.9,
+            "old_age_dependency_ratio": 0.25,
+            "high_tfr_group_share_pct": 15.0
+          },
+          {
+            "year": 2031,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 8.465,
+            "oecd_pop_billions": 1.366,
+            "dev_ex_ssa_pop_billions": 5.65,
+            "ssa_pop_billions": 1.449,
+            "world_effective_tfr": 2.1,
+            "world_median_age": 30.7,
+            "world_share_65_plus_pct": 13.0,
+            "oecd_share_65_plus_pct": 23.6,
+            "world_share_under_20_pct": 34.2,
+            "old_age_dependency_ratio": 0.246,
+            "high_tfr_group_share_pct": 15.1
+          },
+          {
+            "year": 2036,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 8.711,
+            "oecd_pop_billions": 1.351,
+            "dev_ex_ssa_pop_billions": 5.766,
+            "ssa_pop_billions": 1.595,
+            "world_effective_tfr": 1.94,
+            "world_median_age": 31.7,
+            "world_share_65_plus_pct": 13.3,
+            "oecd_share_65_plus_pct": 24.1,
+            "world_share_under_20_pct": 32.1,
+            "old_age_dependency_ratio": 0.243,
+            "high_tfr_group_share_pct": 15.4
+          },
+          {
+            "year": 2041,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 8.931,
+            "oecd_pop_billions": 1.335,
+            "dev_ex_ssa_pop_billions": 5.865,
+            "ssa_pop_billions": 1.731,
+            "world_effective_tfr": 1.77,
+            "world_median_age": 32.9,
+            "world_share_65_plus_pct": 13.6,
+            "oecd_share_65_plus_pct": 24.6,
+            "world_share_under_20_pct": 29.6,
+            "old_age_dependency_ratio": 0.239,
+            "high_tfr_group_share_pct": 15.8
+          },
+          {
+            "year": 2046,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.118,
+            "oecd_pop_billions": 1.318,
+            "dev_ex_ssa_pop_billions": 5.948,
+            "ssa_pop_billions": 1.852,
+            "world_effective_tfr": 1.59,
+            "world_median_age": 34.2,
+            "world_share_65_plus_pct": 14.0,
+            "oecd_share_65_plus_pct": 25.3,
+            "world_share_under_20_pct": 26.4,
+            "old_age_dependency_ratio": 0.234,
+            "high_tfr_group_share_pct": 16.5
+          },
+          {
+            "year": 2051,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.251,
+            "oecd_pop_billions": 1.3,
+            "dev_ex_ssa_pop_billions": 6.005,
+            "ssa_pop_billions": 1.946,
+            "world_effective_tfr": 1.61,
+            "world_median_age": 35.8,
+            "world_share_65_plus_pct": 14.6,
+            "oecd_share_65_plus_pct": 26.0,
+            "world_share_under_20_pct": 25.4,
+            "old_age_dependency_ratio": 0.242,
+            "high_tfr_group_share_pct": 17.3
+          },
+          {
+            "year": 2056,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.375,
+            "oecd_pop_billions": 1.281,
+            "dev_ex_ssa_pop_billions": 6.049,
+            "ssa_pop_billions": 2.044,
+            "world_effective_tfr": 1.64,
+            "world_median_age": 37.5,
+            "world_share_65_plus_pct": 15.3,
+            "oecd_share_65_plus_pct": 26.9,
+            "world_share_under_20_pct": 24.5,
+            "old_age_dependency_ratio": 0.254,
+            "high_tfr_group_share_pct": 18.2
+          },
+          {
+            "year": 2061,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.472,
+            "oecd_pop_billions": 1.26,
+            "dev_ex_ssa_pop_billions": 6.073,
+            "ssa_pop_billions": 2.14,
+            "world_effective_tfr": 1.69,
+            "world_median_age": 39.3,
+            "world_share_65_plus_pct": 16.3,
+            "oecd_share_65_plus_pct": 28.1,
+            "world_share_under_20_pct": 23.6,
+            "old_age_dependency_ratio": 0.27,
+            "high_tfr_group_share_pct": 19.1
+          },
+          {
+            "year": 2066,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.538,
+            "oecd_pop_billions": 1.238,
+            "dev_ex_ssa_pop_billions": 6.075,
+            "ssa_pop_billions": 2.225,
+            "world_effective_tfr": 1.75,
+            "world_median_age": 41.4,
+            "world_share_65_plus_pct": 17.5,
+            "oecd_share_65_plus_pct": 29.5,
+            "world_share_under_20_pct": 22.7,
+            "old_age_dependency_ratio": 0.292,
+            "high_tfr_group_share_pct": 20.1
+          },
+          {
+            "year": 2071,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.57,
+            "oecd_pop_billions": 1.215,
+            "dev_ex_ssa_pop_billions": 6.058,
+            "ssa_pop_billions": 2.298,
+            "world_effective_tfr": 1.83,
+            "world_median_age": 42.8,
+            "world_share_65_plus_pct": 18.8,
+            "oecd_share_65_plus_pct": 31.0,
+            "world_share_under_20_pct": 22.2,
+            "old_age_dependency_ratio": 0.32,
+            "high_tfr_group_share_pct": 21.3
+          },
+          {
+            "year": 2076,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.571,
+            "oecd_pop_billions": 1.191,
+            "dev_ex_ssa_pop_billions": 6.026,
+            "ssa_pop_billions": 2.354,
+            "world_effective_tfr": 1.89,
+            "world_median_age": 43.6,
+            "world_share_65_plus_pct": 20.3,
+            "oecd_share_65_plus_pct": 32.5,
+            "world_share_under_20_pct": 21.8,
+            "old_age_dependency_ratio": 0.351,
+            "high_tfr_group_share_pct": 22.7
+          },
+          {
+            "year": 2081,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.537,
+            "oecd_pop_billions": 1.167,
+            "dev_ex_ssa_pop_billions": 5.977,
+            "ssa_pop_billions": 2.394,
+            "world_effective_tfr": 1.95,
+            "world_median_age": 44.1,
+            "world_share_65_plus_pct": 21.9,
+            "oecd_share_65_plus_pct": 33.9,
+            "world_share_under_20_pct": 21.8,
+            "old_age_dependency_ratio": 0.388,
+            "high_tfr_group_share_pct": 24.3
+          },
+          {
+            "year": 2086,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.466,
+            "oecd_pop_billions": 1.14,
+            "dev_ex_ssa_pop_billions": 5.907,
+            "ssa_pop_billions": 2.419,
+            "world_effective_tfr": 2.02,
+            "world_median_age": 44.4,
+            "world_share_65_plus_pct": 23.6,
+            "oecd_share_65_plus_pct": 35.3,
+            "world_share_under_20_pct": 22.0,
+            "old_age_dependency_ratio": 0.434,
+            "high_tfr_group_share_pct": 26.1
+          },
+          {
+            "year": 2091,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.359,
+            "oecd_pop_billions": 1.112,
+            "dev_ex_ssa_pop_billions": 5.817,
+            "ssa_pop_billions": 2.43,
+            "world_effective_tfr": 2.09,
+            "world_median_age": 44.4,
+            "world_share_65_plus_pct": 25.6,
+            "oecd_share_65_plus_pct": 36.8,
+            "world_share_under_20_pct": 22.4,
+            "old_age_dependency_ratio": 0.492,
+            "high_tfr_group_share_pct": 28.1
+          },
+          {
+            "year": 2096,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.228,
+            "oecd_pop_billions": 1.084,
+            "dev_ex_ssa_pop_billions": 5.714,
+            "ssa_pop_billions": 2.43,
+            "world_effective_tfr": 2.16,
+            "world_median_age": 44.0,
+            "world_share_65_plus_pct": 25.3,
+            "oecd_share_65_plus_pct": 35.8,
+            "world_share_under_20_pct": 22.9,
+            "old_age_dependency_ratio": 0.488,
+            "high_tfr_group_share_pct": 30.3
+          },
+          {
+            "year": 2101,
+            "regime": "Cultural_Selection_TwoGroup",
+            "world_pop_billions": 9.09,
+            "oecd_pop_billions": 1.057,
+            "dev_ex_ssa_pop_billions": 5.61,
+            "ssa_pop_billions": 2.422,
+            "world_effective_tfr": 2.23,
+            "world_median_age": 43.4,
+            "world_share_65_plus_pct": 24.8,
+            "oecd_share_65_plus_pct": 34.7,
+            "world_share_under_20_pct": 23.5,
+            "old_age_dependency_ratio": 0.479,
+            "high_tfr_group_share_pct": 32.7
+          }
+        ]
+      }
+    ]
+  },
+  "module4": {
+    "module": "Module 4: Game Theory, Social Contracts & Geopolitics",
+    "version": "1.0",
+    "domestic_bargaining": {
+      "canonical_scenarios": {
+        "OECD_Constitutional_UBE": {
+          "economy": "OECD",
+          "institutional_commitment_kappa": 0.3,
+          "autonomous_security_cost_csec": 0.1,
+          "p1_effective_leverage": 0.515,
+          "equilibrium_regime": "Pre_Committed_UBE",
+          "p1_offer": "Lock_In_UBE",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Honor_UBE",
+          "p2_transfer_share_pct": 30.0,
+          "citizen_p2_income_usd": 135600.0,
+          "citizen_p2_material_baskets": 49.56,
+          "elite_total_payoff": 4.6541,
+          "citizen_total_payoff": 2.1089,
+          "citizen_revolt_outside_option": 1.554,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Honor_UBE",
+              "equilibrium_regime": "Pre_Committed_UBE",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.3,
+              "elite_total_payoff": 4.6541,
+              "citizen_total_payoff": 2.1089
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.2457,
+              "elite_total_payoff": 1.4902,
+              "citizen_total_payoff": 1.554
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.2457,
+              "elite_total_payoff": 1.4902,
+              "citizen_total_payoff": 1.554
+            }
+          ]
+        },
+        "OECD_Fragile_UBI": {
+          "economy": "OECD",
+          "institutional_commitment_kappa": 0.2,
+          "autonomous_security_cost_csec": 0.1,
+          "p1_effective_leverage": 0.352,
+          "equilibrium_regime": "Fragile_Annual_UBI",
+          "p1_offer": "Promise_Annual_UBI",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Sustain_Annual_UBI",
+          "p2_transfer_share_pct": 18.0,
+          "citizen_p2_income_usd": 81360.0,
+          "citizen_p2_material_baskets": 29.74,
+          "elite_total_payoff": 5.3857,
+          "citizen_total_payoff": 1.3773,
+          "citizen_revolt_outside_option": 1.0187,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.1708,
+              "elite_total_payoff": 2.0255,
+              "citizen_total_payoff": 1.0187
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Sustain_Annual_UBI",
+              "equilibrium_regime": "Fragile_Annual_UBI",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.18,
+              "elite_total_payoff": 5.3857,
+              "citizen_total_payoff": 1.3773
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.1708,
+              "elite_total_payoff": 2.0255,
+              "citizen_total_payoff": 1.0187
+            }
+          ]
+        },
+        "OECD_Bread_and_Circuses": {
+          "economy": "OECD",
+          "institutional_commitment_kappa": 0.06,
+          "autonomous_security_cost_csec": 0.1,
+          "p1_effective_leverage": 0.124,
+          "equilibrium_regime": "Bread_and_Circuses_Patronage",
+          "p1_offer": "Deny_Concessions",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Offer_Patronage",
+          "p2_transfer_share_pct": 6.5,
+          "citizen_p2_income_usd": 29380.0,
+          "citizen_p2_material_baskets": 10.74,
+          "elite_total_payoff": 6.1084,
+          "citizen_total_payoff": 0.6546,
+          "citizen_revolt_outside_option": 0.2692,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Renege_to_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.065,
+              "elite_total_payoff": 5.6626,
+              "citizen_total_payoff": 0.7546
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Cut_to_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.065,
+              "elite_total_payoff": 5.8133,
+              "citizen_total_payoff": 0.7146
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Offer_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.065,
+              "elite_total_payoff": 6.1084,
+              "citizen_total_payoff": 0.6546
+            }
+          ]
+        },
+        "OECD_Neo_Feudal_Coercion": {
+          "economy": "OECD",
+          "institutional_commitment_kappa": 0.04,
+          "autonomous_security_cost_csec": 0.025,
+          "p1_effective_leverage": 0.091,
+          "equilibrium_regime": "Neo_Feudal_Coercion",
+          "p1_offer": "Deny_Concessions",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Deploy_Coercion",
+          "p2_transfer_share_pct": 1.0,
+          "citizen_p2_income_usd": 4520.0,
+          "citizen_p2_material_baskets": 1.65,
+          "elite_total_payoff": 6.2813,
+          "citizen_total_payoff": 0.3376,
+          "citizen_revolt_outside_option": 0.1622,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Renege_to_Coercion",
+              "equilibrium_regime": "Neo_Feudal_Coercion",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.01,
+              "elite_total_payoff": 5.9508,
+              "citizen_total_payoff": 0.4376
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Abolish_and_Coerce",
+              "equilibrium_regime": "Neo_Feudal_Coercion",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.01,
+              "elite_total_payoff": 6.0645,
+              "citizen_total_payoff": 0.3976
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Deploy_Coercion",
+              "equilibrium_regime": "Neo_Feudal_Coercion",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.01,
+              "elite_total_payoff": 6.2813,
+              "citizen_total_payoff": 0.3376
+            }
+          ]
+        },
+        "Developing_Constitutional_UBE": {
+          "economy": "Developing",
+          "institutional_commitment_kappa": 0.3,
+          "autonomous_security_cost_csec": 0.11,
+          "p1_effective_leverage": 0.491,
+          "equilibrium_regime": "Pre_Committed_UBE",
+          "p1_offer": "Lock_In_UBE",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Honor_UBE",
+          "p2_transfer_share_pct": 28.0,
+          "citizen_p2_income_usd": 8436.0,
+          "citizen_p2_material_baskets": 7.48,
+          "elite_total_payoff": 2.5723,
+          "citizen_total_payoff": 1.1392,
+          "citizen_revolt_outside_option": 0.8106,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Honor_UBE",
+              "equilibrium_regime": "Pre_Committed_UBE",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.28,
+              "elite_total_payoff": 2.5723,
+              "citizen_total_payoff": 1.1392
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.2281,
+              "elite_total_payoff": 0.8296,
+              "citizen_total_payoff": 0.8106
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.2281,
+              "elite_total_payoff": 0.8296,
+              "citizen_total_payoff": 0.8106
+            }
+          ]
+        },
+        "Developing_Fragile_UBI": {
+          "economy": "Developing",
+          "institutional_commitment_kappa": 0.2,
+          "autonomous_security_cost_csec": 0.11,
+          "p1_effective_leverage": 0.336,
+          "equilibrium_regime": "Fragile_Annual_UBI",
+          "p1_offer": "Promise_Annual_UBI",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Sustain_Annual_UBI",
+          "p2_transfer_share_pct": 17.0,
+          "citizen_p2_income_usd": 5122.0,
+          "citizen_p2_material_baskets": 4.54,
+          "elite_total_payoff": 2.9105,
+          "citizen_total_payoff": 0.801,
+          "citizen_revolt_outside_option": 0.5234,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Renege_to_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.075,
+              "elite_total_payoff": 2.5858,
+              "citizen_total_payoff": 0.5834
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Sustain_Annual_UBI",
+              "equilibrium_regime": "Fragile_Annual_UBI",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.17,
+              "elite_total_payoff": 2.9105,
+              "citizen_total_payoff": 0.801
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Revolt_Threat_Triggered",
+              "p2_action": "Post_Conflict_Settlement",
+              "equilibrium_regime": "Period1_Disruptive_Conflict",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.1587,
+              "elite_total_payoff": 1.1167,
+              "citizen_total_payoff": 0.5234
+            }
+          ]
+        },
+        "Developing_Bread_and_Circuses": {
+          "economy": "Developing",
+          "institutional_commitment_kappa": 0.06,
+          "autonomous_security_cost_csec": 0.11,
+          "p1_effective_leverage": 0.118,
+          "equilibrium_regime": "Bread_and_Circuses_Patronage",
+          "p1_offer": "Deny_Concessions",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Offer_Patronage",
+          "p2_transfer_share_pct": 7.5,
+          "citizen_p2_income_usd": 2260.0,
+          "citizen_p2_material_baskets": 2.0,
+          "elite_total_payoff": 3.2281,
+          "citizen_total_payoff": 0.4834,
+          "citizen_revolt_outside_option": 0.1214,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Renege_to_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.075,
+              "elite_total_payoff": 2.9654,
+              "citizen_total_payoff": 0.5834
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Cut_to_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.075,
+              "elite_total_payoff": 3.0575,
+              "citizen_total_payoff": 0.5434
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Offer_Patronage",
+              "equilibrium_regime": "Bread_and_Circuses_Patronage",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.075,
+              "elite_total_payoff": 3.2281,
+              "citizen_total_payoff": 0.4834
+            }
+          ]
+        },
+        "Developing_Neo_Feudal_Coercion": {
+          "economy": "Developing",
+          "institutional_commitment_kappa": 0.04,
+          "autonomous_security_cost_csec": 0.025,
+          "p1_effective_leverage": 0.087,
+          "equilibrium_regime": "Neo_Feudal_Coercion",
+          "p1_offer": "Deny_Concessions",
+          "citizen_p1_response": "Accept",
+          "p2_action": "Deploy_Coercion",
+          "p2_transfer_share_pct": 1.0,
+          "citizen_p2_income_usd": 301.0,
+          "citizen_p2_material_baskets": 0.27,
+          "elite_total_payoff": 3.3366,
+          "citizen_total_payoff": 0.3071,
+          "citizen_revolt_outside_option": 0.064,
+          "spe_no_deviation_verified": true,
+          "all_p1_branches": [
+            {
+              "p1_offer": "Lock_In_UBE",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Renege_to_Coercion",
+              "equilibrium_regime": "Neo_Feudal_Coercion",
+              "p1_transfer_share": 0.38,
+              "p2_transfer_share": 0.01,
+              "elite_total_payoff": 3.1281,
+              "citizen_total_payoff": 0.4071
+            },
+            {
+              "p1_offer": "Promise_Annual_UBI",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Abolish_and_Coerce",
+              "equilibrium_regime": "Neo_Feudal_Coercion",
+              "p1_transfer_share": 0.34,
+              "p2_transfer_share": 0.01,
+              "elite_total_payoff": 3.2028,
+              "citizen_total_payoff": 0.3671
+            },
+            {
+              "p1_offer": "Deny_Concessions",
+              "citizen_p1_response": "Accept",
+              "p2_action": "Deploy_Coercion",
+              "equilibrium_regime": "Neo_Feudal_Coercion",
+              "p1_transfer_share": 0.28,
+              "p2_transfer_share": 0.01,
+              "elite_total_payoff": 3.3366,
+              "citizen_total_payoff": 0.3071
+            }
+          ]
+        }
+      },
+      "phase_diagrams": {
+        "OECD": {
+          "economy": "OECD",
+          "kappas": [
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1,
+            0.12,
+            0.14,
+            0.16,
+            0.18,
+            0.2,
+            0.22,
+            0.24,
+            0.26,
+            0.28,
+            0.3,
+            0.32,
+            0.34,
+            0.36
+          ],
+          "c_secs": [
+            0.01,
+            0.025,
+            0.04,
+            0.055,
+            0.07,
+            0.085,
+            0.1,
+            0.115,
+            0.13,
+            0.145,
+            0.16,
+            0.175,
+            0.19
+          ],
+          "regime_counts": {
+            "Neo_Feudal_Coercion": 12,
+            "Bread_and_Circuses_Patronage": 70,
+            "Period1_Disruptive_Conflict": 28,
+            "Fragile_Annual_UBI": 59,
+            "Pre_Committed_UBE": 65
+          },
+          "cells": [
+            {
+              "kappa": 0.02,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 1.65
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 9.6,
+              "citizen_p2_material_baskets": 15.85
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 9.6,
+              "citizen_p2_material_baskets": 15.85
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.04,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 9.6,
+              "citizen_p2_material_baskets": 15.85
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 11.09,
+              "citizen_p2_material_baskets": 18.32
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 11.09,
+              "citizen_p2_material_baskets": 18.32
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.04,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 11.09,
+              "citizen_p2_material_baskets": 18.32
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 12.59,
+              "citizen_p2_material_baskets": 20.8
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 12.59,
+              "citizen_p2_material_baskets": 20.8
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.04,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 12.59,
+              "citizen_p2_material_baskets": 20.8
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.055,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 6.5,
+              "citizen_p2_material_baskets": 10.74
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.04,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.055,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.07,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.085,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.1,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.115,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.13,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.145,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.16,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.175,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.19,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.09,
+              "citizen_p2_material_baskets": 23.27
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 15.58,
+              "citizen_p2_material_baskets": 25.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 15.58,
+              "citizen_p2_material_baskets": 25.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.04,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 15.58,
+              "citizen_p2_material_baskets": 25.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 17.08,
+              "citizen_p2_material_baskets": 28.22
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 17.08,
+              "citizen_p2_material_baskets": 28.22
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 18.58,
+              "citizen_p2_material_baskets": 30.69
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.01,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.01,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 18.0,
+              "citizen_p2_material_baskets": 29.74
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 30.0,
+              "citizen_p2_material_baskets": 49.56
+            }
+          ]
+        },
+        "Developing": {
+          "economy": "Developing",
+          "kappas": [
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1,
+            0.12,
+            0.14,
+            0.16,
+            0.18,
+            0.2,
+            0.22,
+            0.24,
+            0.26,
+            0.28,
+            0.3,
+            0.32,
+            0.34,
+            0.36
+          ],
+          "c_secs": [
+            0.01,
+            0.025,
+            0.04,
+            0.055,
+            0.07,
+            0.085,
+            0.1,
+            0.115,
+            0.13,
+            0.145,
+            0.16,
+            0.175,
+            0.19
+          ],
+          "regime_counts": {
+            "Neo_Feudal_Coercion": 28,
+            "Bread_and_Circuses_Patronage": 81,
+            "Period1_Disruptive_Conflict": 7,
+            "Fragile_Annual_UBI": 66,
+            "Pre_Committed_UBE": 52
+          },
+          "cells": [
+            {
+              "kappa": 0.02,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.02,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.04,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.06,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.08,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.1,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.12,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.01,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.025,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.04,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.055,
+              "regime": "Neo_Feudal_Coercion",
+              "p2_transfer_share_pct": 1.0,
+              "citizen_p2_material_baskets": 0.27
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.14,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 13.1,
+              "citizen_p2_material_baskets": 3.5
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 13.1,
+              "citizen_p2_material_baskets": 3.5
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.04,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 13.1,
+              "citizen_p2_material_baskets": 3.5
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.16,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.48,
+              "citizen_p2_material_baskets": 3.87
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.025,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 14.48,
+              "citizen_p2_material_baskets": 3.87
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.07,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.085,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.1,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.115,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.13,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.145,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.16,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.175,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.18,
+              "c_sec": 0.19,
+              "regime": "Bread_and_Circuses_Patronage",
+              "p2_transfer_share_pct": 7.5,
+              "citizen_p2_material_baskets": 2.0
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 15.87,
+              "citizen_p2_material_baskets": 4.24
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.2,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.01,
+              "regime": "Period1_Disruptive_Conflict",
+              "p2_transfer_share_pct": 17.26,
+              "citizen_p2_material_baskets": 4.61
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.22,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.01,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.24,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.01,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.26,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.01,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.025,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.04,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.055,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.07,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.085,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.1,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.115,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.13,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.145,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.16,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.175,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.28,
+              "c_sec": 0.19,
+              "regime": "Fragile_Annual_UBI",
+              "p2_transfer_share_pct": 17.0,
+              "citizen_p2_material_baskets": 4.54
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.3,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.32,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.34,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.01,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.025,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.04,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.055,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.07,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.085,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.1,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.115,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.13,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.145,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.16,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.175,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            },
+            {
+              "kappa": 0.36,
+              "c_sec": 0.19,
+              "regime": "Pre_Committed_UBE",
+              "p2_transfer_share_pct": 28.0,
+              "citizen_p2_material_baskets": 7.48
+            }
+          ]
+        }
+      }
+    },
+    "state_capture": {
+      "rule_of_law": 0.7,
+      "tipping_rho_baseline": 0.6,
+      "tipping_rho_velocity_equity": null,
+      "canonical_scenarios": {
+        "Low_Race_Treaty": {
+          "rho_race": 0.15,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 66.5,
+          "state_payoff": 82.1,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 66.5,
+              "state_payoff": 82.1
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 66.5,
+            "state_payoff": 82.1
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 66.5,
+              "state": 82.1
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 56.3
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.6,
+              "state": 65.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 51.7,
+              "state": 61.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 50.3
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.0,
+              "state": 55.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.3,
+              "state": 42.9
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 47.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 46.9
+            }
+          }
+        },
+        "Moderate_Rivalry": {
+          "rho_race": 0.5,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 63.0,
+          "state_payoff": 73.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 63.0,
+              "state_payoff": 73.0
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.8,
+              "state_payoff": 65.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 63.0,
+            "state_payoff": 73.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 63.0,
+              "state": 73.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 43.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.0,
+              "state": 69.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 56.6,
+              "state": 51.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 37.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.8,
+              "state": 65.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.4,
+              "state": 31.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 36.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 50.4
+            }
+          }
+        },
+        "Existential_Superpower_Race": {
+          "rho_race": 0.88,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 90.84,
+          "state_payoff": 76.04,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 90.84,
+              "state_payoff": 76.04
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 90.84,
+            "state_payoff": 76.04
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 59.2,
+              "state": 63.12
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 28.56
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.52,
+              "state": 74.26
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 61.92,
+              "state": 39.6
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 22.56
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 90.84,
+              "state": 76.04
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.68,
+              "state": 18.08
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 23.84
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 54.2
+            }
+          }
+        },
+        "High_Race_Velocity_Equity_Design": {
+          "rho_race": 0.88,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.24,
+          "state_payoff": 81.6,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.24,
+              "state_payoff": 81.6
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 90.84,
+              "state_payoff": 76.04
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.24,
+            "state_payoff": 81.6
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.24,
+              "state": 81.6
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 28.56
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.52,
+              "state": 74.26
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 61.92,
+              "state": 39.6
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 22.56
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 90.84,
+              "state": 76.04
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.68,
+              "state": 18.08
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 23.84
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 54.2
+            }
+          }
+        }
+      },
+      "baseline_curve": [
+        {
+          "rho_race": 0.0,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 68.0,
+          "state_payoff": 86.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 68.0,
+              "state_payoff": 86.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 68.0,
+            "state_payoff": 86.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 68.0,
+              "state": 86.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 62.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.0,
+              "state": 63.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 49.6,
+              "state": 66.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 56.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 83.8,
+              "state": 51.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 37.4,
+              "state": 48.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 52.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 45.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.05,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 67.5,
+          "state_payoff": 84.7,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 67.5,
+              "state_payoff": 84.7
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 67.5,
+            "state_payoff": 84.7
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 67.5,
+              "state": 84.7
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 60.1
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.2,
+              "state": 64.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 50.3,
+              "state": 64.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 54.1
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 84.2,
+              "state": 52.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 37.7,
+              "state": 46.3
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 50.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 45.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.1,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 67.0,
+          "state_payoff": 83.4,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 67.0,
+              "state_payoff": 83.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 67.0,
+            "state_payoff": 83.4
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 67.0,
+              "state": 83.4
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 58.2
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.4,
+              "state": 64.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 51.0,
+              "state": 63.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 52.2
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 84.6,
+              "state": 54.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.0,
+              "state": 44.6
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 48.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 46.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.15,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 66.5,
+          "state_payoff": 82.1,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 66.5,
+              "state_payoff": 82.1
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 66.5,
+            "state_payoff": 82.1
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 66.5,
+              "state": 82.1
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 56.3
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.6,
+              "state": 65.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 51.7,
+              "state": 61.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 50.3
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.0,
+              "state": 55.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.3,
+              "state": 42.9
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 47.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 46.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.2,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 66.0,
+          "state_payoff": 80.8,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 66.0,
+              "state_payoff": 80.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 66.0,
+            "state_payoff": 80.8
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 66.0,
+              "state": 80.8
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 54.4
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.8,
+              "state": 66.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 52.4,
+              "state": 60.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 48.4
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.4,
+              "state": 57.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.6,
+              "state": 41.2
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 45.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 47.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.25,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 65.5,
+          "state_payoff": 79.5,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 65.5,
+              "state_payoff": 79.5
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 65.5,
+            "state_payoff": 79.5
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 65.5,
+              "state": 79.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 52.5
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.0,
+              "state": 66.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 53.1,
+              "state": 58.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 46.5
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.8,
+              "state": 58.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.9,
+              "state": 39.5
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 44.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 47.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.3,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 65.0,
+          "state_payoff": 78.2,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 65.0,
+              "state_payoff": 78.2
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 86.2,
+              "state_payoff": 59.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 65.0,
+            "state_payoff": 78.2
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 65.0,
+              "state": 78.2
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 50.6
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.2,
+              "state": 67.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 53.8,
+              "state": 57.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 44.6
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 86.2,
+              "state": 59.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 39.2,
+              "state": 37.8
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 42.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 48.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.35,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 64.5,
+          "state_payoff": 76.9,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 64.5,
+              "state_payoff": 76.9
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 86.6,
+              "state_payoff": 61.2
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 64.5,
+            "state_payoff": 76.9
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 64.5,
+              "state": 76.9
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 48.7
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.4,
+              "state": 67.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 54.5,
+              "state": 55.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 42.7
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 86.6,
+              "state": 61.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 39.5,
+              "state": 36.1
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 40.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 48.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.4,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 64.0,
+          "state_payoff": 75.6,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 64.0,
+              "state_payoff": 75.6
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.0,
+              "state_payoff": 62.6
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 64.0,
+            "state_payoff": 75.6
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 64.0,
+              "state": 75.6
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 46.8
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.6,
+              "state": 68.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 55.2,
+              "state": 54.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 40.8
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.0,
+              "state": 62.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 39.8,
+              "state": 34.4
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 39.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 49.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.45,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 63.5,
+          "state_payoff": 74.3,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 63.5,
+              "state_payoff": 74.3
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.4,
+              "state_payoff": 64.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 63.5,
+            "state_payoff": 74.3
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 63.5,
+              "state": 74.3
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 44.9
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.8,
+              "state": 69.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 55.9,
+              "state": 52.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 38.9
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.4,
+              "state": 64.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.1,
+              "state": 32.7
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 37.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 49.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.5,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 63.0,
+          "state_payoff": 73.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 63.0,
+              "state_payoff": 73.0
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.8,
+              "state_payoff": 65.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 63.0,
+            "state_payoff": 73.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 63.0,
+              "state": 73.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 43.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.0,
+              "state": 69.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 56.6,
+              "state": 51.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 37.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.8,
+              "state": 65.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.4,
+              "state": 31.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 36.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 50.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.55,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 62.5,
+          "state_payoff": 71.7,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 62.5,
+              "state_payoff": 71.7
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 88.2,
+              "state_payoff": 66.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 62.5,
+            "state_payoff": 71.7
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 62.5,
+              "state": 71.7
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 41.1
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.2,
+              "state": 70.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 57.3,
+              "state": 49.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 35.1
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 88.2,
+              "state": 66.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.7,
+              "state": 29.3
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 34.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 50.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.6,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 88.6,
+          "state_payoff": 68.2,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 88.6,
+              "state_payoff": 68.2
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 62.0,
+            "state_payoff": 70.4
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 62.0,
+              "state": 70.4
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 39.2
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.4,
+              "state": 70.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 58.0,
+              "state": 48.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 33.2
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 88.6,
+              "state": 68.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.0,
+              "state": 27.6
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 32.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 51.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.65,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 89.0,
+          "state_payoff": 69.6,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 89.0,
+              "state_payoff": 69.6
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 89.0,
+            "state_payoff": 69.6
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 61.5,
+              "state": 69.1
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 37.3
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.6,
+              "state": 71.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 58.7,
+              "state": 46.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 31.3
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 89.0,
+              "state": 69.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.3,
+              "state": 25.9
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 31.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 51.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.7,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 89.4,
+          "state_payoff": 71.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 89.4,
+              "state_payoff": 71.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 89.4,
+            "state_payoff": 71.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 61.0,
+              "state": 67.8
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 35.4
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.8,
+              "state": 72.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 59.4,
+              "state": 45.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 29.4
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 89.4,
+              "state": 71.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.6,
+              "state": 24.2
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 29.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 52.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.75,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 89.8,
+          "state_payoff": 72.4,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 89.8,
+              "state_payoff": 72.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 89.8,
+            "state_payoff": 72.4
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 60.5,
+              "state": 66.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 33.5
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.0,
+              "state": 72.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 60.1,
+              "state": 43.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 27.5
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 89.8,
+              "state": 72.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.9,
+              "state": 22.5
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 28.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 52.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.8,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 90.2,
+          "state_payoff": 73.8,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 90.2,
+              "state_payoff": 73.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 90.2,
+            "state_payoff": 73.8
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 60.0,
+              "state": 65.2
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 31.6
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.2,
+              "state": 73.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 60.8,
+              "state": 42.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 25.6
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 90.2,
+              "state": 73.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.2,
+              "state": 20.8
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 26.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 53.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.85,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 90.6,
+          "state_payoff": 75.2,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 90.6,
+              "state_payoff": 75.2
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 90.6,
+            "state_payoff": 75.2
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 59.5,
+              "state": 63.9
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 29.7
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.4,
+              "state": 73.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 61.5,
+              "state": 40.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 23.7
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 90.6,
+              "state": 75.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.5,
+              "state": 19.1
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 24.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 53.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.9,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 91.0,
+          "state_payoff": 76.6,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 91.0,
+              "state_payoff": 76.6
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 91.0,
+            "state_payoff": 76.6
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 59.0,
+              "state": 62.6
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 27.8
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.6,
+              "state": 74.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 62.2,
+              "state": 39.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 21.8
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 91.0,
+              "state": 76.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.8,
+              "state": 17.4
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 23.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 54.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.95,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 91.4,
+          "state_payoff": 78.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 91.4,
+              "state_payoff": 78.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 91.4,
+            "state_payoff": 78.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 58.5,
+              "state": 61.3
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 25.9
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.8,
+              "state": 75.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 62.9,
+              "state": 37.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 19.9
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 91.4,
+              "state": 78.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 43.1,
+              "state": 15.7
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 21.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 54.9
+            }
+          }
+        },
+        {
+          "rho_race": 1.0,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": false,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "State_Fused_National_Champion_Singleton",
+          "lab_strategy": "Regulatory_Capture_Lobby",
+          "state_strategy": "Protect_National_Champion",
+          "lab_payoff": 91.8,
+          "state_payoff": 79.4,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 91.8,
+              "state_payoff": 79.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Regulatory_Capture_Lobby",
+            "state_strategy": "Protect_National_Champion",
+            "lab_payoff": 91.8,
+            "state_payoff": 79.4
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 58.0,
+              "state": 60.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 24.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 78.0,
+              "state": 75.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 63.6,
+              "state": 36.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 18.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 91.8,
+              "state": 79.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 43.4,
+              "state": 14.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 20.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 55.4
+            }
+          }
+        }
+      ],
+      "velocity_equity_curve": [
+        {
+          "rho_race": 0.0,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 73.0,
+          "state_payoff": 86.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 73.0,
+              "state_payoff": 86.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 73.0,
+            "state_payoff": 86.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 73.0,
+              "state": 86.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 62.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.0,
+              "state": 63.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 49.6,
+              "state": 66.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 56.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 83.8,
+              "state": 51.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 37.4,
+              "state": 48.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 52.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 45.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.05,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.9,
+          "state_payoff": 85.75,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.9,
+              "state_payoff": 85.75
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.9,
+            "state_payoff": 85.75
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.9,
+              "state": 85.75
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 60.1
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.2,
+              "state": 64.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 50.3,
+              "state": 64.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 54.1
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 84.2,
+              "state": 52.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 37.7,
+              "state": 46.3
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 50.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 45.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.1,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.8,
+          "state_payoff": 85.5,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.8,
+              "state_payoff": 85.5
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.8,
+            "state_payoff": 85.5
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.8,
+              "state": 85.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 58.2
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.4,
+              "state": 64.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 51.0,
+              "state": 63.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 52.2
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 84.6,
+              "state": 54.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.0,
+              "state": 44.6
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 48.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 46.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.15,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.7,
+          "state_payoff": 85.25,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.7,
+              "state_payoff": 85.25
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.7,
+            "state_payoff": 85.25
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.7,
+              "state": 85.25
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 56.3
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.6,
+              "state": 65.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 51.7,
+              "state": 61.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 50.3
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.0,
+              "state": 55.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.3,
+              "state": 42.9
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 47.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 46.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.2,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.6,
+          "state_payoff": 85.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.6,
+              "state_payoff": 85.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.6,
+            "state_payoff": 85.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.6,
+              "state": 85.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 54.4
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 74.8,
+              "state": 66.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 52.4,
+              "state": 60.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 48.4
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.4,
+              "state": 57.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.6,
+              "state": 41.2
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 45.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 47.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.25,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 1,
+          "is_unique_pure_ne": true,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.5,
+          "state_payoff": 84.75,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.5,
+              "state_payoff": 84.75
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.5,
+            "state_payoff": 84.75
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.5,
+              "state": 84.75
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 52.5
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.0,
+              "state": 66.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 53.1,
+              "state": 58.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 46.5
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 85.8,
+              "state": 58.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 38.9,
+              "state": 39.5
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 44.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 47.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.3,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.4,
+          "state_payoff": 84.5,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.4,
+              "state_payoff": 84.5
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 86.2,
+              "state_payoff": 59.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.4,
+            "state_payoff": 84.5
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.4,
+              "state": 84.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 50.6
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.2,
+              "state": 67.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 53.8,
+              "state": 57.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 44.6
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 86.2,
+              "state": 59.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 39.2,
+              "state": 37.8
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 42.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 48.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.35,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.3,
+          "state_payoff": 84.25,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.3,
+              "state_payoff": 84.25
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 86.6,
+              "state_payoff": 61.2
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.3,
+            "state_payoff": 84.25
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.3,
+              "state": 84.25
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 48.7
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.4,
+              "state": 67.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 54.5,
+              "state": 55.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 42.7
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 86.6,
+              "state": 61.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 39.5,
+              "state": 36.1
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 40.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 48.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.4,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.2,
+          "state_payoff": 84.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.2,
+              "state_payoff": 84.0
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.0,
+              "state_payoff": 62.6
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.2,
+            "state_payoff": 84.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.2,
+              "state": 84.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 46.8
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.6,
+              "state": 68.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 55.2,
+              "state": 54.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 40.8
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.0,
+              "state": 62.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 39.8,
+              "state": 34.4
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 39.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 49.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.45,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.1,
+          "state_payoff": 83.75,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.1,
+              "state_payoff": 83.75
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.4,
+              "state_payoff": 64.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.1,
+            "state_payoff": 83.75
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.1,
+              "state": 83.75
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 44.9
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 75.8,
+              "state": 69.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 55.9,
+              "state": 52.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 38.9
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.4,
+              "state": 64.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.1,
+              "state": 32.7
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 37.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 49.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.5,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 72.0,
+          "state_payoff": 83.5,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 72.0,
+              "state_payoff": 83.5
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 87.8,
+              "state_payoff": 65.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 72.0,
+            "state_payoff": 83.5
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 72.0,
+              "state": 83.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 43.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.0,
+              "state": 69.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 56.6,
+              "state": 51.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 37.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 87.8,
+              "state": 65.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.4,
+              "state": 31.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 36.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 50.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.55,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.9,
+          "state_payoff": 83.25,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.9,
+              "state_payoff": 83.25
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 88.2,
+              "state_payoff": 66.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.9,
+            "state_payoff": 83.25
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.9,
+              "state": 83.25
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 41.1
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.2,
+              "state": 70.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 57.3,
+              "state": 49.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 35.1
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 88.2,
+              "state": 66.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 40.7,
+              "state": 29.3
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 34.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 50.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.6,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.8,
+          "state_payoff": 83.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.8,
+              "state_payoff": 83.0
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 88.6,
+              "state_payoff": 68.2
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.8,
+            "state_payoff": 83.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.8,
+              "state": 83.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 39.2
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.4,
+              "state": 70.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 58.0,
+              "state": 48.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 33.2
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 88.6,
+              "state": 68.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.0,
+              "state": 27.6
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 32.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 51.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.65,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.7,
+          "state_payoff": 82.75,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.7,
+              "state_payoff": 82.75
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 89.0,
+              "state_payoff": 69.6
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.7,
+            "state_payoff": 82.75
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.7,
+              "state": 82.75
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 37.3
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.6,
+              "state": 71.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 58.7,
+              "state": 46.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 31.3
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 89.0,
+              "state": 69.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.3,
+              "state": 25.9
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 31.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 51.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.7,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.6,
+          "state_payoff": 82.5,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.6,
+              "state_payoff": 82.5
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 89.4,
+              "state_payoff": 71.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.6,
+            "state_payoff": 82.5
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.6,
+              "state": 82.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 35.4
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 76.8,
+              "state": 72.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 59.4,
+              "state": 45.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 29.4
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 89.4,
+              "state": 71.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.6,
+              "state": 24.2
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 29.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 52.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.75,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.5,
+          "state_payoff": 82.25,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.5,
+              "state_payoff": 82.25
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 89.8,
+              "state_payoff": 72.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.5,
+            "state_payoff": 82.25
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.5,
+              "state": 82.25
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 33.5
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.0,
+              "state": 72.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 60.1,
+              "state": 43.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 27.5
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 89.8,
+              "state": 72.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 41.9,
+              "state": 22.5
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 28.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 52.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.8,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.4,
+          "state_payoff": 82.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.4,
+              "state_payoff": 82.0
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 90.2,
+              "state_payoff": 73.8
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.4,
+            "state_payoff": 82.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.4,
+              "state": 82.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 31.6
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.2,
+              "state": 73.3
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 60.8,
+              "state": 42.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 25.6
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 90.2,
+              "state": 73.8
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.2,
+              "state": 20.8
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 26.4
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 53.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.85,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.3,
+          "state_payoff": 81.75,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.3,
+              "state_payoff": 81.75
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 90.6,
+              "state_payoff": 75.2
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.3,
+            "state_payoff": 81.75
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.3,
+              "state": 81.75
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 29.7
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.4,
+              "state": 73.9
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 61.5,
+              "state": 40.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 23.7
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 90.6,
+              "state": 75.2
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.5,
+              "state": 19.1
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 24.8
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 53.9
+            }
+          }
+        },
+        {
+          "rho_race": 0.9,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.2,
+          "state_payoff": 81.5,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.2,
+              "state_payoff": 81.5
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 91.0,
+              "state_payoff": 76.6
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.2,
+            "state_payoff": 81.5
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.2,
+              "state": 81.5
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 27.8
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.6,
+              "state": 74.5
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 62.2,
+              "state": 39.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 21.8
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 91.0,
+              "state": 76.6
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 42.8,
+              "state": 17.4
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 23.2
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 54.4
+            }
+          }
+        },
+        {
+          "rho_race": 0.95,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.1,
+          "state_payoff": 81.25,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.1,
+              "state_payoff": 81.25
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 91.4,
+              "state_payoff": 78.0
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.1,
+            "state_payoff": 81.25
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.1,
+              "state": 81.25
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 25.9
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 77.8,
+              "state": 75.1
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 62.9,
+              "state": 37.5
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 19.9
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 91.4,
+              "state": 78.0
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 43.1,
+              "state": 15.7
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 21.6
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 54.9
+            }
+          }
+        },
+        {
+          "rho_race": 1.0,
+          "rule_of_law": 0.7,
+          "allow_velocity_equity": true,
+          "equilibrium_type": "Pure_Nash_Equilibrium",
+          "num_pure_nash_equilibria": 2,
+          "is_unique_pure_ne": false,
+          "outcome_label": "Cooperative_Constitutional_UBE",
+          "lab_strategy": "Share_Equity_Comply",
+          "state_strategy": "Constitutional_UBE_Tax",
+          "lab_payoff": 71.0,
+          "state_payoff": 81.0,
+          "pure_nash_equilibria": [
+            {
+              "lab_strategy": "Share_Equity_Comply",
+              "state_strategy": "Constitutional_UBE_Tax",
+              "lab_payoff": 71.0,
+              "state_payoff": 81.0
+            },
+            {
+              "lab_strategy": "Regulatory_Capture_Lobby",
+              "state_strategy": "Protect_National_Champion",
+              "lab_payoff": 91.8,
+              "state_payoff": 79.4
+            }
+          ],
+          "stackelberg_outcome": {
+            "lab_strategy": "Share_Equity_Comply",
+            "state_strategy": "Constitutional_UBE_Tax",
+            "lab_payoff": 71.0,
+            "state_payoff": 81.0
+          },
+          "payoff_matrix": {
+            "Share_Equity_Comply__Constitutional_UBE_Tax": {
+              "lab": 71.0,
+              "state": 81.0
+            },
+            "Share_Equity_Comply__Nationalize_Command": {
+              "lab": 22.0,
+              "state": 24.0
+            },
+            "Share_Equity_Comply__Protect_National_Champion": {
+              "lab": 78.0,
+              "state": 75.7
+            },
+            "Regulatory_Capture_Lobby__Constitutional_UBE_Tax": {
+              "lab": 63.6,
+              "state": 36.0
+            },
+            "Regulatory_Capture_Lobby__Nationalize_Command": {
+              "lab": 16.0,
+              "state": 18.0
+            },
+            "Regulatory_Capture_Lobby__Protect_National_Champion": {
+              "lab": 91.8,
+              "state": 79.4
+            },
+            "Offshore_Arbitrage__Constitutional_UBE_Tax": {
+              "lab": 43.4,
+              "state": 14.0
+            },
+            "Offshore_Arbitrage__Nationalize_Command": {
+              "lab": 12.0,
+              "state": 20.0
+            },
+            "Offshore_Arbitrage__Protect_National_Champion": {
+              "lab": 66.4,
+              "state": 55.4
+            }
+          }
+        }
+      ]
+    },
+    "geopolitics": {
+      "blocs_2026": [
+        {
+          "name": "Frontier_Superpowers",
+          "pop_billions": 1.8,
+          "gdp_per_cap_2026_usd": 36000.0,
+          "baskets_oecd_2026": 2.04,
+          "baskets_local_2026": 2.04,
+          "compute_control_share": 0.9,
+          "critical_mineral_share": 0.22,
+          "bpo_mfg_export_exposure": 0.18
+        },
+        {
+          "name": "Resource_Rich_States",
+          "pop_billions": 1.9,
+          "gdp_per_cap_2026_usd": 13500.0,
+          "baskets_oecd_2026": 0.76,
+          "baskets_local_2026": 3.53,
+          "compute_control_share": 0.07,
+          "critical_mineral_share": 0.66,
+          "bpo_mfg_export_exposure": 0.15
+        },
+        {
+          "name": "Labor_Abundant_Developing",
+          "pop_billions": 4.5,
+          "gdp_per_cap_2026_usd": 4200.0,
+          "baskets_oecd_2026": 0.24,
+          "baskets_local_2026": 1.1,
+          "compute_control_share": 0.03,
+          "critical_mineral_share": 0.12,
+          "bpo_mfg_export_exposure": 0.58
+        }
+      ],
+      "regimes": [
+        {
+          "regime": "Open_Commodity_Diffusion",
+          "description": "Open-weight ASI models + competitive robotic exports near Module 1 cost floors + open mineral trade.",
+          "world_avg_oecd_baskets": 10.94,
+          "frontier_to_labor_welfare_ratio": 19.15,
+          "labor_abundant_oecd_baskets": 1.81,
+          "labor_abundant_local_baskets": 4.42,
+          "labor_abundant_instability": 0.28,
+          "blocs": [
+            {
+              "bloc": "Frontier_Superpowers",
+              "pop_billions": 1.8,
+              "eff_gdp_per_cap_usd": 197568.0,
+              "eff_oecd_basket_annual_usd": 2736.0,
+              "oecd_standard_baskets_per_cap": 34.66,
+              "local_subsistence_baskets_per_cap": 84.07,
+              "robot_price_premium": 1.0,
+              "terms_of_trade_mult": 1.0,
+              "ubi_fiscal_feasibility": "High (Domestic Capital/UBE Surplus)",
+              "instability_index": 0.18
+            },
+            {
+              "bloc": "Resource_Rich_States",
+              "pop_billions": 1.9,
+              "eff_gdp_per_cap_usd": 60104.0,
+              "eff_oecd_basket_annual_usd": 2856.0,
+              "oecd_standard_baskets_per_cap": 10.1,
+              "local_subsistence_baskets_per_cap": 24.59,
+              "robot_price_premium": 1.08,
+              "terms_of_trade_mult": 1.18,
+              "ubi_fiscal_feasibility": "High (Sovereign Resource + Solar Fund)",
+              "instability_index": 0.2
+            },
+            {
+              "bloc": "Labor_Abundant_Developing",
+              "pop_billions": 4.5,
+              "eff_gdp_per_cap_usd": 11171.0,
+              "eff_oecd_basket_annual_usd": 2962.0,
+              "oecd_standard_baskets_per_cap": 1.81,
+              "local_subsistence_baskets_per_cap": 4.42,
+              "robot_price_premium": 1.15,
+              "terms_of_trade_mult": 0.92,
+              "ubi_fiscal_feasibility": "Moderate-High (Domestic Solar/Robotics Tax + Open AI)",
+              "instability_index": 0.28
+            }
+          ]
+        },
+        {
+          "regime": "Bipolar_Tech_Bloc_Competition",
+          "description": "Two rival superpowers compete for mineral and diplomatic alignment via subsidized robotics & compute spheres (+6% defense overhead).",
+          "world_avg_oecd_baskets": 9.72,
+          "frontier_to_labor_welfare_ratio": 21.7,
+          "labor_abundant_oecd_baskets": 1.22,
+          "labor_abundant_local_baskets": 3.0,
+          "labor_abundant_instability": 0.46,
+          "blocs": [
+            {
+              "bloc": "Frontier_Superpowers",
+              "pop_billions": 1.8,
+              "eff_gdp_per_cap_usd": 160808.0,
+              "eff_oecd_basket_annual_usd": 2917.0,
+              "oecd_standard_baskets_per_cap": 26.47,
+              "local_subsistence_baskets_per_cap": 64.56,
+              "robot_price_premium": 1.12,
+              "terms_of_trade_mult": 0.96,
+              "ubi_fiscal_feasibility": "High (National Champion Equity Tax)",
+              "instability_index": 0.42
+            },
+            {
+              "bloc": "Resource_Rich_States",
+              "pop_billions": 1.9,
+              "eff_gdp_per_cap_usd": 77594.0,
+              "eff_oecd_basket_annual_usd": 2661.0,
+              "oecd_standard_baskets_per_cap": 14.0,
+              "local_subsistence_baskets_per_cap": 33.87,
+              "robot_price_premium": 0.95,
+              "terms_of_trade_mult": 1.38,
+              "ubi_fiscal_feasibility": "Very High (Dual-Bloc Bidding Rents)",
+              "instability_index": 0.26
+            },
+            {
+              "bloc": "Labor_Abundant_Developing",
+              "pop_billions": 4.5,
+              "eff_gdp_per_cap_usd": 8047.0,
+              "eff_oecd_basket_annual_usd": 3157.0,
+              "oecd_standard_baskets_per_cap": 1.22,
+              "local_subsistence_baskets_per_cap": 3.0,
+              "robot_price_premium": 1.28,
+              "terms_of_trade_mult": 0.85,
+              "ubi_fiscal_feasibility": "Moderate (Bloc Infrastructure Credit + Local Solar)",
+              "instability_index": 0.46
+            }
+          ]
+        },
+        {
+          "regime": "Mercantilist_Export_Controls",
+          "description": "Frontier compute & robotics export cartel extracts Singleton API rents; Resource-Rich states retaliate with mineral counter-embargoes; Labor-Abundant states are excluded.",
+          "world_avg_oecd_baskets": 6.47,
+          "frontier_to_labor_welfare_ratio": 127.41,
+          "labor_abundant_oecd_baskets": 0.17,
+          "labor_abundant_local_baskets": 0.43,
+          "labor_abundant_instability": 0.82,
+          "blocs": [
+            {
+              "bloc": "Frontier_Superpowers",
+              "pop_billions": 1.8,
+              "eff_gdp_per_cap_usd": 147231.0,
+              "eff_oecd_basket_annual_usd": 3263.0,
+              "oecd_standard_baskets_per_cap": 21.66,
+              "local_subsistence_baskets_per_cap": 53.32,
+              "robot_price_premium": 1.35,
+              "terms_of_trade_mult": 1.05,
+              "ubi_fiscal_feasibility": "High (Cartel Monopoly Rents)",
+              "instability_index": 0.52
+            },
+            {
+              "bloc": "Resource_Rich_States",
+              "pop_billions": 1.9,
+              "eff_gdp_per_cap_usd": 60699.0,
+              "eff_oecd_basket_annual_usd": 4166.0,
+              "oecd_standard_baskets_per_cap": 6.99,
+              "local_subsistence_baskets_per_cap": 17.51,
+              "robot_price_premium": 1.95,
+              "terms_of_trade_mult": 1.48,
+              "ubi_fiscal_feasibility": "Moderate-High (Mineral Cartel Rents)",
+              "instability_index": 0.44
+            },
+            {
+              "bloc": "Labor_Abundant_Developing",
+              "pop_billions": 4.5,
+              "eff_gdp_per_cap_usd": 2817.0,
+              "eff_oecd_basket_annual_usd": 6348.0,
+              "oecd_standard_baskets_per_cap": 0.17,
+              "local_subsistence_baskets_per_cap": 0.43,
+              "robot_price_premium": 3.4,
+              "terms_of_trade_mult": 0.58,
+              "ubi_fiscal_feasibility": "Critical Failure (No Tax Base, Expensive Imports)",
+              "instability_index": 0.82
+            }
+          ]
+        }
+      ],
+      "superpower_diffusion_game": {
+        "strategies": [
+          "Open_Export",
+          "Subsidize_Ally_Bloc",
+          "Restrict_Cartel"
+        ],
+        "pure_nash_equilibria": [
+          {
+            "power_a": "Subsidize_Ally_Bloc",
+            "power_b": "Subsidize_Ally_Bloc",
+            "payoff_a": 76.0,
+            "payoff_b": 76.0
+          }
+        ],
+        "pareto_optimal_cooperative": {
+          "power_a": "Open_Export",
+          "power_b": "Open_Export",
+          "payoff_a": 84.0,
+          "payoff_b": 84.0
+        },
+        "game_structure_insight": "Prisoner's-Dilemma-style geopolitical rivalry makes Bipolar Tech-Bloc Competition (Subsidize_Ally_Bloc, Subsidize_Ally_Bloc) the unique non-cooperative Nash Equilibrium: unilateral export restriction is strictly dominated because the rival superpower sweeps global mineral supply and standards. Mercantilist exclusion only persists under a global Singleton or binding superpower cartel.",
+        "payoff_matrix": {
+          "Open_Export__Open_Export": {
+            "power_a": 84.0,
+            "power_b": 84.0
+          },
+          "Open_Export__Subsidize_Ally_Bloc": {
+            "power_a": 66.0,
+            "power_b": 88.0
+          },
+          "Open_Export__Restrict_Cartel": {
+            "power_a": 90.0,
+            "power_b": 52.0
+          },
+          "Subsidize_Ally_Bloc__Open_Export": {
+            "power_a": 88.0,
+            "power_b": 66.0
+          },
+          "Subsidize_Ally_Bloc__Subsidize_Ally_Bloc": {
+            "power_a": 76.0,
+            "power_b": 76.0
+          },
+          "Subsidize_Ally_Bloc__Restrict_Cartel": {
+            "power_a": 94.0,
+            "power_b": 48.0
+          },
+          "Restrict_Cartel__Open_Export": {
+            "power_a": 52.0,
+            "power_b": 90.0
+          },
+          "Restrict_Cartel__Subsidize_Ally_Bloc": {
+            "power_a": 48.0,
+            "power_b": 94.0
+          },
+          "Restrict_Cartel__Restrict_Cartel": {
+            "power_a": 68.0,
+            "power_b": 68.0
+          }
+        }
+      }
+    }
+  },
   "glossary": {
     "acronyms": [
       {
@@ -7362,6 +23612,11 @@ window.OURFUTURE_DATA = {
         "meaning": "Utility-consistent price deflator measuring how much income is required to maintain constant welfare (under Stone-Geary preferences, only discretionary income above subsistence is deflated by positional/service prices)."
       },
       {
+        "term": "CPI",
+        "expansion": "Consumer Price Index",
+        "meaning": "Standard measure of nominal prices for a basket of consumer goods and services; central banks typically target `+2%/yr` CPI inflation."
+      },
+      {
         "term": "CRF",
         "expansion": "Capital Recovery Factor",
         "meaning": "Annualized fraction of upfront CapEx paid each year over lifetime $N$ at discount rate $r$: $\\text{CRF}(r, N) = \\frac{r(1+r)^N}{(1+r)^N - 1}$."
@@ -7422,6 +23677,11 @@ window.OURFUTURE_DATA = {
         "meaning": "Financing cost accrued while a large capital project (e.g., nuclear or fusion plant) is built before generating revenue."
       },
       {
+        "term": "IP",
+        "expansion": "Intellectual Property",
+        "meaning": "Patents, proprietary model weights, chip designs, and robotics blueprints that confer market power and export leverage."
+      },
+      {
         "term": "IR",
         "expansion": "Infrared",
         "meaning": "Electromagnetic radiation longer than visible light; relevant to sub-bandgap solar panel reflectivity and radiative cooling."
@@ -7437,6 +23697,16 @@ window.OURFUTURE_DATA = {
         "meaning": "Lifecycle average cost per unit of electricity produced (USD/kWh or USD/MWh), combining amortized CapEx, O&M, fuel, and firming."
       },
       {
+        "term": "LEV",
+        "expansion": "Longevity Escape Velocity",
+        "meaning": "Medical threshold at which biological rejuvenation extends remaining healthy life expectancy by more than one year per calendar year elapsed."
+      },
+      {
+        "term": "LTV",
+        "expansion": "Loan-to-Value (Ratio)",
+        "meaning": "Outstanding nominal mortgage principal divided by current market value of the home (`>100%` means the homeowner is \"underwater\" with negative equity)."
+      },
+      {
         "term": "MAC",
         "expansion": "Multiply-Accumulate (Operation)",
         "meaning": "Core arithmetic operation inside neural network matrix multiplications."
@@ -7450,6 +23720,11 @@ window.OURFUTURE_DATA = {
         "term": "NdFeB / NdPr",
         "expansion": "Neodymium-Iron-Boron / Neodymium-Praseodymium",
         "meaning": "High-strength permanent magnet alloy and its critical rare-earth metal inputs used in compact robotic actuators."
+      },
+      {
+        "term": "NGDP",
+        "expansion": "Nominal Gross Domestic Product",
+        "meaning": "Total economic output measured in current nominal dollars (`Real GDP \u00d7 Price Level`); NGDP targeting stabilizes nominal spending growth rather than goods prices."
       },
       {
         "term": "NOAK",
@@ -7502,6 +23777,11 @@ window.OURFUTURE_DATA = {
         "meaning": "Scientific and engineering investment in new algorithms, hardware, or production methods."
       },
       {
+        "term": "RLE",
+        "expansion": "Radical Life Extension",
+        "meaning": "ASI-enabled medical breakthroughs that dramatically lower age-specific mortality rates and extend human healthspan/lifespan well beyond historical ceilings."
+      },
+      {
         "term": "RTE",
         "expansion": "Round-Trip Efficiency",
         "meaning": "Fraction of electrical energy recovered from a storage system (such as a battery) relative to energy put in."
@@ -7512,9 +23792,24 @@ window.OURFUTURE_DATA = {
         "meaning": "Compact, factory-fabricated nuclear fission reactor design."
       },
       {
+        "term": "SPE",
+        "expansion": "Subgame-Perfect Equilibrium",
+        "meaning": "Game-theoretic equilibrium (Selten, 1965) in which players' strategies form a Nash equilibrium in every subgame, eliminating non-credible threats and promises."
+      },
+      {
+        "term": "SSA",
+        "expansion": "Sub-Saharan Africa",
+        "meaning": "Fastest-growing demographic macro-region in the 21st century (2026 baseline population 1.30B, TFR \u22484.10)."
+      },
+      {
         "term": "SWRO",
         "expansion": "Seawater Reverse Osmosis",
         "meaning": "Membrane-based desalination technology that separates freshwater from seawater using high pressure."
+      },
+      {
+        "term": "TFR",
+        "expansion": "Total Fertility Rate",
+        "meaning": "Average number of children a woman would bear over her lifetime at current age-specific fertility rates (\u2248`2.1` is demographic replacement in low-mortality countries)."
       },
       {
         "term": "TW_e / TW_th",
@@ -7545,6 +23840,11 @@ window.OURFUTURE_DATA = {
         "term": "WID",
         "expansion": "World Inequality Database",
         "meaning": "Open empirical database of global income and wealth distributions used to calibrate household wealth tiers in Module 2."
+      },
+      {
+        "term": "WPP",
+        "expansion": "World Population Prospects",
+        "meaning": "Flagship biennial demographic dataset and cohort projection published by the United Nations Population Division (2024 revision used as 2026 baseline)."
       }
     ],
     "concepts": [
@@ -7577,8 +23877,20 @@ window.OURFUTURE_DATA = {
         "meaning": "Parameter measuring how easily one factor of production (e.g., AI compute or robots) replaces another (e.g., human labor). When $\\sigma \\gt 1$, falling automation prices drive the human labor share of income monotonically toward zero."
       },
       {
+        "term": "Fiscal Scissors",
+        "meaning": "Simultaneous collapse of legacy labor/payroll tax revenue and spike in automatic unemployment transfers during rapid automation before governments transition tax bases toward capital, compute, and land rents."
+      },
+      {
+        "term": "Fisher Debt-Deflation",
+        "meaning": "Mechanism (Irving Fisher, 1933) where falling nominal goods prices raise the real burden of fixed-dollar debt contracts (such as mortgages), driving borrowers underwater and triggering bank defaults even when real physical output booms."
+      },
+      {
         "term": "Gini Coefficient",
         "meaning": "Standard inequality metric ranging from `0` (perfect equality) to `1` (one owner captures all income or wealth)."
+      },
+      {
+        "term": "Gompertz Mortality Law",
+        "meaning": "Empirical law of human senescence in which age-specific mortality hazard rises exponentially with age ($h(a) = h_0 e^{b a}$), calibrated via life-table bisection to United Nations period life expectancy."
       },
       {
         "term": "Jevons Paradox",
@@ -7589,12 +23901,36 @@ window.OURFUTURE_DATA = {
         "meaning": "Fundamental thermodynamic minimum energy required to irreversibly erase one bit of information at temperature $T$: $k_B T \\ln 2 \\approx 2.87 \\times 10^{-21}\\text{ J/bit}$ at 300 K."
       },
       {
+        "term": "Leslie Matrix (Age-Structured Cohort Model)",
+        "meaning": "Standard discrete-time demographic operator advancing population counts across fixed age brackets via exact age-specific survival probabilities and fertility rates."
+      },
+      {
+        "term": "Mercantilist Export Controls",
+        "meaning": "Strategic trade restriction in which frontier AI/robotics superpowers gate compute weights and advanced hardware exports to preserve geopolitical dominance or extract monopoly rents."
+      },
+      {
+        "term": "Mortensen-Pissarides Search-and-Matching",
+        "meaning": "Labor-economics framework capturing why displaced workers cannot transition instantaneously between declining and expanding sectors, creating transitional unemployment pools governed by an annual matching rate."
+      },
+      {
+        "term": "Nash Equilibrium",
+        "meaning": "Strategy profile in which no player can strictly improve their payoff by unilaterally deviating to another strategy."
+      },
+      {
         "term": "Positional Goods",
         "meaning": "Goods whose value depends on relative scarcity, unique location, or social rank (prime urban/coastal real estate, status, exclusive human attention). Unlike reproducible material goods, positional supply has near-zero elasticity and absorbs surplus wealth."
       },
       {
+        "term": "Selectorate Theory",
+        "meaning": "Political-economy model (Bueno de Mesquita et al., 2003) showing that leaders distribute broad public goods when their winning coalition ($W$) is large (constitutional democracies) versus narrow private patronage or coercion when $W$ is small."
+      },
+      {
         "term": "Singleton",
         "meaning": "A single decisive coordinating power (corporate, state, or fused state-corporate) capable of monopolizing frontier superintelligence and preventing rivals from catching up."
+      },
+      {
+        "term": "Time-Inconsistency Problem",
+        "meaning": "Dynamic commitment failure (Kydland & Prescott, 1977) in which an actor's optimal promised policy in Period 1 (e.g., generous UBI while workers still have leverage) ceases to be incentive-compatible in Period 2 once leverage disappears."
       }
     ]
   }
