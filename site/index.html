@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <!-- Sticky Header & Reading Progress -->
@@ -40,16 +40,19 @@
     <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <div class="hero-inner">
       <div class="eyebrow">First-Principles Modeling • Physics • Economics • Game Theory</div>
-      <h1>What futures do physics and economics <em>actually</em> allow?</h1>
+      <h1>What could our future look like after the <em>singularity</em>?</h1>
       <p class="hero-lead">
-        An open, data-driven research project exploring how
+        An open, first-principles research project modeling what physics, economics, and game theory actually allow as
         <span class="gloss" data-term="ASI">Artificial Superintelligence (ASI)</span>,
         mass-scale robotics, and abundant energy reshape prices, wages, capital concentration, and global
-        inequality across both <span class="gloss" data-term="OECD">Organisation for Economic Co-operation and Development (OECD)</span> and developing economies.
+        inequality across both developed (<span class="gloss" data-term="OECD">OECD</span>) and developing economies.
         Every chart and simulator below is live-synced to our Python models in the open repository.
       </p>
+      <p class="hero-byline">
+        A collaboration between <strong>Pablo Carranza Velez</strong> and <strong>Gemini Neon</strong>
+      </p>
       <div class="scope-banner">
-        <strong>Scope &amp; Boundaries (D-002):</strong> This baseline assumes broadly controllable ASI and non-nuclear interstate competition to isolate physical, macroeconomic, demographic, and institutional dynamics. AI alignment failure (<em>p(doom)</em>) and kinetic superpower war are real exogenous tail risks outside the baseline model.
+        <strong>Scope &amp; Boundaries:</strong> This baseline assumes broadly controllable ASI and non-nuclear interstate competition to isolate physical, macroeconomic, demographic, and institutional dynamics. AI alignment failure (<em>p(doom)</em>) and kinetic superpower war are real exogenous tail risks outside the baseline model.
       </div>
       <div class="hero-cta-row">
         <a class="btn-primary" href="#act-1">Start Reading the Story ↓</a>
@@ -69,6 +72,7 @@
           <div class="act-kicker">Act I • Module 1 (v1.2)</div>
           <h2>The Physical "Speed of Light"</h2>
           <p class="act-subtitle">
+            Even if ASI improves almost every industry dramatically, eventually it hits hard physical limits—the "speed of light" equivalent for each sector.
             Before modeling wages, politics, or <span class="gloss" data-term="UBI">Universal Basic Income (UBI)</span>,
             we calculate from thermodynamics and engineering what can become radically cheap—and what stays stubbornly scarce forever.
           </p>
@@ -128,11 +132,13 @@
       <article class="chapter" id="ch-energy">
         <div class="chapter-head">
           <div class="chapter-num">Chapter 1.2 • Energy &amp; Thermodynamics</div>
-          <h3>Fusion isn't literally "free energy"—and Earth hits a waste-heat wall at ~239 TW of fusion electricity</h3>
+          <h3>Limits in energy production: even if ASI cracks fusion, power isn't literally free—and Earth hits a waste-heat wall</h3>
           <p>
-            Even when fuel costs drop to fractions of a penny, power stays <span class="gloss" data-term="CapEx">Capital Expenditure (CapEx)</span>-dominated.
-            Conventional <span class="gloss" data-term="D-T">Deuterium-Tritium (D-T)</span> fusion ties with <strong>sunbelt diurnal-firm solar+<span class="gloss" data-term="BESS">Battery Energy Storage System (BESS)</span> (14h)</strong>
-            on wholesale price (~$39–$40/MWh; temperate winter multi-day lulls and retail grid tariffs add above this floor), while winning by 66× on land density (up to ~140× for compact fusion). Meanwhile, every watt of non-solar thermal power warms the planet directly.
+            A natural first question is whether ASI cracks nuclear fusion and gives us nearly free energy. Even if it does, power stays
+            <span class="gloss" data-term="CapEx">CapEx</span>-dominated: conventional <span class="gloss" data-term="D-T">D-T</span> fusion ties with
+            <strong>sunbelt diurnal-firm solar+<span class="gloss" data-term="BESS">BESS</span> (14h)</strong>
+            on wholesale price (~$39–$40/MWh; temperate winter multi-day lulls and retail grid tariffs add above this floor), while winning by 66× on land density (up to ~140× for compact fusion).
+            Meanwhile, every watt of non-solar thermal power warms the planet directly—hitting a +1.0°C waste-heat ceiling around ~239 TW of fusion electricity.
           </p>
         </div>
 
@@ -288,8 +294,9 @@
           <div class="act-kicker">Act II • Module 2 (v1.2)</div>
           <h2>Who Gets Rich? Wages, Rents &amp; The Chess Economy</h2>
           <p class="act-subtitle">
-            Feeding Module 1's physical floors into a nested <span class="gloss" data-term="CES">Constant Elasticity of Substitution (CES)</span> general-equilibrium
-            economy reveals where rents actually go, how big the human-authenticity sector can grow, and why rich and developing nations diverge.
+            Feeding Module 1's physical floors into a nested <span class="gloss" data-term="CES">CES</span> general-equilibrium
+            economy reveals where rents actually go, why rich and developing nations diverge, and how big the
+            <strong><span class="gloss" data-term="Chess Economy">Chess Economy</span></strong> can grow—named after the fact that after Stockfish beat humans at chess, human chess didn't die, because people still pay to watch humans compete.
           </p>
         </div>
         <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module2-macro-distribution.md" target="_blank" rel="noopener">Full Technical Report ↗</a>
@@ -415,9 +422,8 @@
           <div class="chapter-num">Chapter 2.3 • Price Bifurcation &amp; The "Chess Economy"</div>
           <h3>Material costs plunge 88% while prime cities surge 10.1×—can human-only services rescue wages?</h3>
           <p>
-            After Stockfish beat humans at chess, human chess didn't die—people still pay to watch humans compete.
             In our 3-sector equilibrium, displaced white-collar workers migrate first into the
-            <span class="gloss" data-term="Chess Economy">Chess Economy</span> (sports, authentic art, companionship, care, governance).
+            <span class="gloss" data-term="Chess Economy">Chess Economy</span>—markets where human participation <em>is</em> the valued product (live sports, authentic art, companionship, care, governance).
             Drag the slider below to test how much humanity values authenticity (β_H).
           </p>
         </div>
@@ -1039,7 +1045,7 @@
         <div class="boundaries-box">
           <h4>Key Model Boundaries &amp; Open Questions</h4>
           <ul>
-            <li><strong>Controllable ASI &amp; Non-Nuclear Competition (D-002):</strong> Alignment failure (<em>p(doom)</em>) and kinetic superpower war are exogenous tail risks outside the baseline.</li>
+            <li><strong>Controllable ASI &amp; Non-Nuclear Competition:</strong> Alignment failure (<em>p(doom)</em>) and kinetic superpower war are exogenous tail risks outside the baseline.</li>
             <li><strong>Physical Input Floors ≠ Total Household Budgets:</strong> Module 1's $228/mo covers food, abundant-land shelter, wholesale power, and coastal water—excluding healthcare, transport, retail grid distribution, durables, and taxes.</li>
             <li><strong>Stylized Game Theory:</strong> Module 4 thresholds (ρ_race ≈ 0.59, c_sec ≈ 5.5%) map qualitative mechanisms rather than physical constants; if zero-coup autonomous coercion truly dropped &lt;1% of GDP, coercion would expand.</li>
             <li><strong>Unmodeled Buffers &amp; Accelerants:</strong> Vertical urban upzoning could soften fixed-land inflation (T = 1), while a 2026–2038 CapEx buildout hiring boom could partially buffer early Wave 1 unemployment.</li>
@@ -1107,7 +1113,7 @@
   <footer>
     <div class="footer-inner">
       <div>
-        <strong>ourfuture</strong> — Open MIT-licensed research project.
+        <strong>ourfuture</strong> — Open MIT-licensed research project by Pablo Carranza Velez &amp; Gemini Neon.
         <span id="build-timestamp"></span>
       </div>
       <div style="display:flex;gap:1rem;flex-wrap:wrap;">
@@ -1141,7 +1147,7 @@
   </div>
 
   <!-- Auto-synced data bundle (works offline via file:// and online via GitHub Pages) -->
-  <script src="data/research_data.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <script src="data/research_data.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

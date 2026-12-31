@@ -3,7 +3,7 @@ window.OURFUTURE_DATA = {
   "meta": {
     "project": "ourfuture",
     "repo_url": "https://github.com/pcarranzav/ourfuture",
-    "built_at_utc": "2026-12-31 13:14 UTC",
+    "built_at_utc": "2026-12-31 14:46 UTC",
     "modules": [
       {
         "id": "module1",
@@ -25246,7 +25246,7 @@ window.OURFUTURE_DATA = {
       {
         "term": "OECD",
         "expansion": "Organisation for Economic Co-operation and Development",
-        "meaning": "Group of 38 mostly high-income developed economies used as a reference for developed-world wages, energy use, and housing standards."
+        "meaning": "Developed economies \u2014 the 38 mostly high-income member countries used as our benchmark for developed-world wages, energy use, and housing standards."
       },
       {
         "term": "OpEx",

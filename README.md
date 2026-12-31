@@ -2,9 +2,11 @@
 
 **First-principles modeling and simulation of post-singularity economic, physical, demographic, and game-theoretic futures.**
 
+*A collaboration between Pablo Carranza Velez and Gemini Neon.*
+
 This open research project explores how Artificial Superintelligence (ASI), robotics, and energy breakthroughs could reshape prices, wages, capital concentration, demographics, social contracts, and international power across both developed (Organisation for Economic Co-operation and Development (OECD)) and developing economies over the next **20–30 years** (transition + early post-singularity) and beyond (**50–100+ years**).
 
-> **Scope & Boundaries (`D-002`):** This baseline assumes broadly controllable ASI and non-nuclear interstate competition so we can isolate physical, macroeconomic, demographic, and institutional game-theoretic dynamics. Alignment failure (`p(doom)`) and kinetic superpower war are real exogenous tail risks outside the baseline model.
+> **Scope & Boundaries:** This baseline assumes broadly controllable ASI and non-nuclear interstate competition so we can isolate physical, macroeconomic, demographic, and institutional game-theoretic dynamics. Alignment failure (`p(doom)`) and kinetic superpower war are real exogenous tail risks outside the baseline model.
 
 - **Interactive Research Website (Living Atlas):** Explore all four live modules—animated economy flows, global OECD & Developing material baskets, waste-heat gauge, robot cohort buildout, substitutability $\sigma = \infty$, live Lorenz curve & redistribution sandbox, two-wave transition curves, Fisher mortgage debt-deflation, 2101 Leslie demographics, interactive 2D social-contract phase diagram, state-capture tipping cliff, and 3-bloc geopolitics—in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
 - **Synthesis & Epilogue:** Six 10-year levers for the 2026–2036 window and reflections on human purpose beyond raw numbers in [docs/synthesis-and-epilogue.md](docs/synthesis-and-epilogue.md).

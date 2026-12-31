@@ -48,7 +48,7 @@ A plain-language reference for all acronyms, physical units, and economic/game-t
 | **NOAK** | Nth-of-a-Kind | Mature, standardized industrial plant built after first-of-a-kind engineering and learning-curve costs have been worked down. |
 | **O&M** | Operations and Maintenance | Ongoing non-fuel costs required to operate and repair physical capital. |
 | **ODE** | Ordinary Differential Equation | Continuous-time dynamical equation (used for stable robotic fleet buildout). |
-| **OECD** | Organisation for Economic Co-operation and Development | Group of 38 mostly high-income developed economies used as a reference for developed-world wages, energy use, and housing standards. |
+| **OECD** | Organisation for Economic Co-operation and Development | Developed economies — the 38 mostly high-income member countries used as our benchmark for developed-world wages, energy use, and housing standards. |
 | **OpEx** | Operating Expenditure | Recurring annual operating expenses (energy, maintenance, staffing, consumables). |
 | **PII** | Personally Identifiable Information | Sensitive personal details excluded from this public repository. |
 | **PPP** | Purchasing Power Parity | Exchange-rate adjustment accounting for lower local prices of non-tradable goods and services in developing economies. |
