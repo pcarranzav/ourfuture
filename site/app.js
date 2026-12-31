@@ -890,10 +890,10 @@
         <path d="M201,208 C310,208 320,140 410,138" fill="none" stroke="var(--coral)" stroke-width="${strokeW(sLand)}" opacity="0.82"/>
 
         <!-- Center Production Core -->
-        <rect x="410" y="68" width="175" height="104" rx="14" fill="var(--surface-subtle)" stroke="var(--ink)" stroke-width="1.6"/>
-        <text x="497" y="100" text-anchor="middle" class="svg-label">Nested CES Output</text>
-        <text x="497" y="128" text-anchor="middle" fill="var(--ink)" font-family="var(--font-mono)" font-size="22" font-weight="700">${row.real_output_y_m.toFixed(2)}×</text>
-        <text x="497" y="150" text-anchor="middle" class="svg-label">${fEcon} Material Y_M</text>
+        <rect x="405" y="66" width="185" height="108" rx="14" fill="var(--surface-subtle)" stroke="var(--ink)" stroke-width="1.6"/>
+        <text x="497" y="96" text-anchor="middle" class="svg-label">Real Material Output</text>
+        <text x="497" y="127" text-anchor="middle" fill="var(--ink)" font-family="var(--font-mono)" font-size="23" font-weight="700">${row.real_output_y_m.toFixed(2)}×</text>
+        <text x="497" y="151" text-anchor="middle" class="svg-label">vs. 2026 (1.00×)</text>
 
         <!-- Right Output Bifurcation (scaled to matching 3-sector expenditure shares) -->
         <path d="M585,95 C660,95 675,46 745,46" fill="none" stroke="var(--teal)" stroke-width="${outW(outM)}" opacity="0.65"/>
@@ -919,6 +919,15 @@
         <div class="kpi-tile"><div class="kpi-label">Cognitive Wage (w_c)</div><div class="kpi-num indigo">${fmtUSD(row.w_c_real_usd_hr, 2)}/hr</div><div class="kpi-sub">${(row.w_c_real_index * 100).toFixed(0)}% of 2026</div></div>
         <div class="kpi-tile"><div class="kpi-label">Physical Wage (w_p)</div><div class="kpi-num amber">${fmtUSD(row.w_p_real_usd_hr, 2)}/hr</div><div class="kpi-sub">${(row.w_p_real_index * 100).toFixed(0)}% of 2026</div></div>
       `;
+
+      const flowCallout = $("#flow-callout");
+      if (flowCallout) {
+        const regName = fReg.replace(/_/g, " ");
+        flowCallout.innerHTML =
+          fReg === "Baseline_2026"
+            ? `<strong>2026 Baseline (1.00×):</strong> Human cognitive and physical labor capture <strong>${(row.share_human_labor_total * 100).toFixed(1)}%</strong> of ${fEcon} Material income today. Toggle to <em>Transition</em>, <em>Abundant Solar</em>, or <em>Fusion</em> above to watch real economic output expand.`
+            : `<strong>Positive-Sum Growth (Not Zero-Sum):</strong> Under <em>${regName}</em>, real ${fEcon} Material output grows to <strong>${row.real_output_y_m.toFixed(2)}×</strong> its 2026 size—so even as human labor's percentage slice shrinks to <strong>${(row.share_human_labor_total * 100).toFixed(1)}%</strong>, there is vastly more reproducible wealth to go around (while fixed prime land stays 1× in supply and gets bid up to <strong>${tsMatch ? tsMatch.positional_price_index_vs_material.toFixed(1) + "×" : "higher"}</strong>).`;
+      }
     }
 
     $("#flow-econ-pills").querySelectorAll("button").forEach((b) =>
@@ -953,7 +962,7 @@
       const r = rows[parseInt(sSlider.value, 10)] || rows[4] || rows[0];
       $("#sigma-val-label").textContent = fmtSigmaLabel(r);
       $("#sigma-kpis").innerHTML = `
-        <div class="kpi-tile"><div class="kpi-label">Material Output Y_M</div><div class="kpi-num">${r.real_output_y_m.toFixed(2)}×</div><div class="kpi-sub">vs. 2026 baseline</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Real Material Output</div><div class="kpi-num">${r.real_output_y_m.toFixed(2)}×</div><div class="kpi-sub">vs. 2026 (1.00×)</div></div>
         <div class="kpi-tile"><div class="kpi-label">Human Labor Share</div><div class="kpi-num teal">${(r.share_human_labor_total * 100).toFixed(r.share_human_labor_total < 0.02 ? 2 : 1)}%</div><div class="kpi-sub">of Material income</div></div>
         <div class="kpi-tile"><div class="kpi-label">Cognitive Wage (w_c)</div><div class="kpi-num ${r.w_c_real_index >= 1 ? "teal" : "coral"}">${fmtUSD(r.w_c_real_usd_hr, 2)}/hr</div><div class="kpi-sub">${(r.w_c_real_index * 100).toFixed(1)}% of 2026</div></div>
         <div class="kpi-tile"><div class="kpi-label">Fixed Land Share</div><div class="kpi-num coral">${(r.share_land_resources * 100).toFixed(1)}%</div><div class="kpi-sub">Scarce-complement rent</div></div>
