@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from dataclasses import replace
 from pathlib import Path
 
@@ -63,10 +64,23 @@ def test_ces_comparative_statics_and_rent_shifting() -> None:
     assert r_sing["share_monopoly_rent"] > r_comm["share_monopoly_rent"]
     assert r_comm["share_land_resources"] > r_sing["share_land_resources"]
 
-    # Higher sigma_c lowers human labor share monotonically
+    # Exact perfect-substitute ASI limit (sigma_c = sigma_p = math.inf)
+    for econ in default_economy_specs().values():
+        e_inf = replace(econ, sigma_c=math.inf, sigma_p=math.inf)
+        r_base = solve_nested_ces_equilibrium(e_inf, FactorPriceShock("base", 1.0, 1.0, 1.0))
+        assert float(r_base["real_output_y_m"]) == pytest.approx(1.0, rel=1e-9)
+        assert float(r_base["euler_residual"]) < 1e-12
+        r_shock = solve_nested_ces_equilibrium(e_inf, FactorPriceShock("solar", 0.03, 0.06, 0.50, 1.1, 1.15))
+        assert float(r_shock["euler_residual"]) < 1e-12
+        assert float(r_shock["w_c_real_index"]) == pytest.approx(0.03 * 1.1, rel=1e-9)
+        assert float(r_shock["w_p_real_index"]) == pytest.approx(0.06 * 1.15, rel=1e-9)
+        assert float(r_shock["share_human_labor_total"]) < 0.02
+
+    # Higher sigma_c lowers human labor share monotonically (including sigma -> inf)
     r_low_sig = solve_nested_ces_equilibrium(replace(oecd, sigma_c=1.3, sigma_p=1.2), s_lo)
-    r_high_sig = solve_nested_ces_equilibrium(replace(oecd, sigma_c=4.0, sigma_p=3.0), s_lo)
-    assert r_high_sig["share_human_labor_total"] < r_low_sig["share_human_labor_total"]
+    r_high_sig = solve_nested_ces_equilibrium(replace(oecd, sigma_c=5.0, sigma_p=3.5), s_lo)
+    r_inf_sig = solve_nested_ces_equilibrium(replace(oecd, sigma_c=math.inf, sigma_p=math.inf), s_lo)
+    assert r_inf_sig["share_human_labor_total"] < r_high_sig["share_human_labor_total"] < r_low_sig["share_human_labor_total"]
 
 
 def test_three_sector_walras_law_and_chess_economy() -> None:
@@ -157,11 +171,13 @@ def test_gini_bounds_and_redistribution_monotonicity() -> None:
 def test_full_module2_scenarios_and_plots_smoke(tmp_path: Path) -> None:
     data = run_all_module2_scenarios()
     assert len(data["regime_progression_material_ces"]) == 8
+    assert len(data["sigma_sensitivity_abundant_solar"]) == 14
     assert len(data["market_structure_comparison"]) == 10
+    assert len(data["market_structure_sigma_grid"]) == 70
     assert len(data["distribution_matrix"]) > 30
 
-    # Material share decomposition sums identically to 1.0 across all 10 market-structure rows
-    for row in data["market_structure_comparison"]:
+    # Material share decomposition sums identically to 1.0 across all 70 market-sigma grid rows
+    for row in data["market_structure_sigma_grid"]:
         total_share = (
             row["share_frontier_balance_sheet"]
             + row["share_external_land"]
@@ -171,7 +187,7 @@ def test_full_module2_scenarios_and_plots_smoke(tmp_path: Path) -> None:
         assert total_share == pytest.approx(1.0, rel=1e-12)
 
     oecd_mc = {r["market_structure"]: r for r in data["market_structure_comparison"] if r["economy"] == "OECD"}
-    assert oecd_mc["Singleton_Vertical_Buyout"]["real_output_y_m"] > oecd_mc["Singleton_Monopoly"]["real_output_y_m"] * 2.0
+    assert oecd_mc["Singleton_Vertical_Buyout"]["real_output_y_m"] > oecd_mc["Singleton_Monopoly"]["real_output_y_m"] * 1.8
     assert (
         oecd_mc["Singleton_Vertical_Buyout"]["share_frontier_balance_sheet"]
         > oecd_mc["Oligopoly_Vertical_Conglomerates"]["share_frontier_balance_sheet"]

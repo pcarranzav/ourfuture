@@ -73,7 +73,8 @@ def plot_factor_shares_and_sigma(results: dict, out_path: Path) -> None:
     ax1.text(5.5, 104, "Developing (Global South)", ha="center", fontweight="bold", color=PALETTE["navy"], fontsize=9.5)
 
     for idx in range(len(labels)):
-        ax1.text(idx, labor[idx] / 2, f"{labor[idx]:.0f}%", ha="center", va="center", color="white", fontsize=8.2, fontweight="bold")
+        if labor[idx] >= 4:
+            ax1.text(idx, labor[idx] / 2, f"{labor[idx]:.0f}%", ha="center", va="center", color="white", fontsize=8.2, fontweight="bold")
         if land[idx] >= 16:
             ax1.text(idx, 100 - land[idx] / 2, f"{land[idx]:.0f}%", ha="center", va="center", color="white", fontsize=8.2, fontweight="bold")
 
@@ -88,22 +89,30 @@ def plot_factor_shares_and_sigma(results: dict, out_path: Path) -> None:
     sweep_oecd = [r for r in results["sigma_sensitivity_abundant_solar"] if r["economy"] == "OECD"]
     sweep_dev = [r for r in results["sigma_sensitivity_abundant_solar"] if r["economy"] == "Developing"]
 
-    sig_vals = [r["sigma_c"] for r in sweep_oecd]
+    x_sig = np.arange(len(sweep_oecd))
+    sig_ticks = [
+        "∞" if r.get("sigma_is_infinite") else f"{r['sigma_c']:.1f}"
+        for r in sweep_oecd
+    ]
     lab_oecd = [r["share_human_labor_total"] * 100 for r in sweep_oecd]
     lab_dev = [r["share_human_labor_total"] * 100 for r in sweep_dev]
     w_cog_oecd = [r["w_c_real_index"] * 100 for r in sweep_oecd]
 
-    ax2.plot(sig_vals, lab_oecd, "o-", color=PALETTE["navy"], linewidth=2.4, label="OECD Human Labor Share (% of Y_M)")
-    ax2.plot(sig_vals, lab_dev, "s-", color=PALETTE["emerald"], linewidth=2.4, label="Developing Human Labor Share (% of Y_M)")
-    ax2.plot(sig_vals, w_cog_oecd, "^--", color=PALETTE["coral"], linewidth=2.0, label="OECD Real Cognitive Wage (% of 2026)")
+    ax2.plot(x_sig, lab_oecd, "o-", color=PALETTE["navy"], linewidth=2.4, label="OECD Human Labor Share (% of Y_M)")
+    ax2.plot(x_sig, lab_dev, "s-", color=PALETTE["emerald"], linewidth=2.4, label="Developing Human Labor Share (% of Y_M)")
+    ax2.plot(x_sig, w_cog_oecd, "^--", color=PALETTE["coral"], linewidth=2.0, label="OECD Real Cognitive Wage (% of 2026)")
 
+    ax2.axvline(4, color=PALETTE["purple"], linestyle=":", linewidth=1.2, alpha=0.7)
+    ax2.text(4.08, 66, "ASI Baseline\n(5.0 / 3.5)", fontsize=7.6, color=PALETTE["purple"])
     ax2.axhline(100, color=PALETTE["slate"], linestyle=":", linewidth=1.1)
-    ax2.text(4.95, 102, "2026 Real Wage (=100%)", ha="right", fontsize=8.0, color=PALETTE["slate"])
+    ax2.text(len(x_sig) - 1, 102, "2026 Real Wage (=100%)", ha="right", fontsize=8.0, color=PALETTE["slate"])
+    ax2.set_xticks(x_sig)
+    ax2.set_xticklabels(sig_ticks)
     ax2.set_xlabel("Cognitive Elasticity of Substitution (σ_c; σ_p scaled alongside)")
     ax2.set_ylabel("Percentage (%)")
     ax2.set_ylim(0, max(115, max(w_cog_oecd) * 1.12))
-    ax2.set_title("B. Substitutability Sweep (Abundant Solar, Commoditized AI)")
-    ax2.legend(loc="upper right", fontsize=8.2)
+    ax2.set_title("B. Substitutability Sweep to σ = ∞ (Abundant Solar, Commoditized)")
+    ax2.legend(loc="upper right", fontsize=8.0)
 
     fig.tight_layout()
     fig.savefig(out_path, dpi=200, bbox_inches="tight")
@@ -299,14 +308,15 @@ def plot_inequality_and_redistribution(results: dict, out_path: Path) -> None:
     ax2.bar(x - w / 2, b_oecd, width=w, label="OECD Bottom 50% (OECD-Std Baskets)", color=PALETTE["teal"])
     ax2.bar(x + w / 2, b_dev, width=w, label="Developing Bottom 50% (OECD-Std Baskets)", color=PALETTE["amber"])
     ax2.axhline(1.0, color=PALETTE["coral"], linestyle="--", linewidth=1.3)
-    ax2.text(
-        1.55,
-        1.35,
+    ax2.annotate(
         "1.0× = Full OECD-Std Material Life",
+        xy=(1.7, 1.0),
+        xytext=(1.7, 3.4),
         ha="center",
         color=PALETTE["coral"],
-        fontsize=8.2,
-        bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.85, "pad": 1.5},
+        fontsize=8.0,
+        arrowprops={"arrowstyle": "->", "color": PALETTE["coral"], "lw": 1.0},
+        bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.9, "pad": 1.5},
     )
 
     for i in range(len(x)):
@@ -340,12 +350,12 @@ def build_module2_interactive_dashboard(results: dict, out_path: Path) -> None:
         horizontal_spacing=0.12,
     )
 
-    # 1. Sigma sweep
+    # 1. Sigma sweep (categorical labels so σ = ∞ renders cleanly)
     for econ, color in [("OECD", PALETTE["navy"]), ("Developing", PALETTE["emerald"])]:
         rows = [r for r in results["sigma_sensitivity_abundant_solar"] if r["economy"] == econ]
         fig.add_trace(
             go.Scatter(
-                x=[r["sigma_c"] for r in rows],
+                x=["∞" if r.get("sigma_is_infinite") else f"{r['sigma_c']:.1f}" for r in rows],
                 y=[r["share_human_labor_total"] * 100 for r in rows],
                 mode="lines+markers",
                 name=f"{econ} Labor Share (%)",

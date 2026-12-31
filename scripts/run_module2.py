@@ -20,7 +20,7 @@ def main() -> None:
     results = run_all_module2_scenarios()
 
     summary_json = results_dir / "summary.json"
-    summary_json.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+    summary_json.write_text(json.dumps(results, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
     # Export distribution matrix as CSV
     dist_rows = results["distribution_matrix"]

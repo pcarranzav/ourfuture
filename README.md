@@ -15,7 +15,7 @@ This open research project explores how Artificial Superintelligence (ASI), robo
 | Module | Topic | Status | Key Output |
 |---|---|---|---|
 | **Module 1** | **Physical Cost Floors ("Speed of Light" Ceilings)** — Energy & 24/7 Battery Energy Storage System (BESS) firming, Terawatts Electric (TW_e) waste heat & Photovoltaic (PV) albedo, compute, robotics cohort buildout & minerals, food photosynthesis vs. Direct Air Capture (DAC) fermentation, coastal Seawater Reverse Osmosis (SWRO) freshwater, shelter (OECD & Developing) vs. positional land | **Complete (v1.2)** | [Module 1 Report](docs/module1-physical-floors.md), [summary.json](results/module1/summary.json) |
-| **Module 2** | **Macroeconomic Production, Prices & Capital Concentration** — Nested Constant Elasticity of Substitution (CES) production, Singleton vs. Oligopoly vs. Commoditized Artificial Intelligence (AI), deflation of necessities vs. inflation of positional goods, "chess economy", OECD vs. Developing macro asymmetry | **Complete (v1.0)** | [Module 2 Report](docs/module2-macro-distribution.md), [summary.json](results/module2/summary.json) |
+| **Module 2** | **Macroeconomic Production, Prices & Capital Concentration** — Nested Constant Elasticity of Substitution (CES) production (near-perfect ASI substitutability baseline + $\sigma = \infty$ limit), Application Programming Interface (API)-Markup vs. Vertical Buyout across Singleton / Oligopoly / Commoditized Artificial Intelligence (AI), deflation of necessities vs. inflation of positional goods, "chess economy", OECD vs. Developing macro asymmetry | **Complete (v1.2)** | [Module 2 Report](docs/module2-macro-distribution.md), [summary.json](results/module2/summary.json) |
 | **Module 3** | **Transition Dynamics & Demographics** — 5–15 yr cognitive-vs-physical automation gap, capital buildout shocks, fertility & radical longevity | *Planned* | — |
 | **Module 4** | **Game Theory, Social Contracts & Geopolitics** — Universal Basic Income (UBI) vs. Universal Basic Equity (UBE) vs. patronage equilibria; Frontier vs. Resource-Rich vs. Labor-Abundant nations | *Planned* | — |
 
@@ -40,15 +40,15 @@ Read the full analysis and all five figures in [docs/module1-physical-floors.md]
 
 ---
 
-## Snapshot of Module 2 Findings (v1.0)
+## Snapshot of Module 2 Findings (v1.2 — Near-Perfect ASI Baseline, $\sigma_c = 5.0, \sigma_p = 3.5$)
 
 | Metric (`Abundant Solar`; market regime noted) | OECD (Developed) | Developing (Global South) |
 |---|---:|---:|
-| **Real Material Output ($Y_M$, Commoditized AI)** | 4.70× 2026 | 1.53× 2026 |
-| **Material-Sector Human Labor Share (Commoditized AI)** | 65.3% → 11.1% | 64.5% → 49.3% |
-| **Positional Price Inflation ($`P_P / P_M`$, Oligopoly)** | 4.09× (7.40× Fusion) | 1.47× (2.53× Fusion) |
-| **Pre-Tax Income Gini (Laissez-Faire → UBE, Oligopoly)** | 0.67 → 0.41 | 0.62 → 0.44 |
-| **Bottom 50% Material Welfare (Laissez-Faire → UBE, Oligopoly)** | 3.79× → 12.04× OECD baskets | 1.34× → 2.73× Local (0.59× OECD) |
+| **Real Material Output ($Y_M$, Commoditized AI)** | 6.78× 2026 (7.98× at $\sigma = \infty$) | 3.19× 2026 (5.65× at $\sigma = \infty$) |
+| **Material-Sector Human Labor Share (Commoditized AI)** | 65.3% → 2.2% (0.35% at $\sigma = \infty$) | 64.5% → 15.0% (1.45% at $\sigma = \infty$) |
+| **Positional Price Inflation ($`P_P / P_M`$, Oligopoly)** | 7.06× (10.11× Fusion) | 3.05× (6.42× Fusion) |
+| **Pre-Tax Income Gini (Laissez-Faire → UBE, Oligopoly)** | 0.68 → 0.41 (0.77 Buyout Singleton) | 0.72 → 0.46 (0.80 Buyout Singleton) |
+| **Bottom 50% Material Welfare (Laissez-Faire → UBE, Oligopoly)** | 5.43× → 20.43× OECD baskets | 1.55× → 5.34× Local (1.16× OECD) |
 
 ![Inequality and Redistribution Regimes](docs/figures/fig9_inequality_and_redistribution.png)
 

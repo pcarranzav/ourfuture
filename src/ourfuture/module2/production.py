@@ -1,8 +1,8 @@
 """Nested Constant Elasticity of Substitution (CES) production & factor-share equilibrium.
 
 Models reproducible material/service output Y_M with two inner automation nests:
-- Cognitive nest C(L_c, K_c) with substitution elasticity sigma_c (baseline 2.5)
-- Physical nest F(L_p, K_p) with substitution elasticity sigma_p (baseline 2.0)
+- Cognitive nest C(L_c, K_c) with substitution elasticity sigma_c (true-ASI baseline 5.0)
+- Physical nest F(L_p, K_p) with substitution elasticity sigma_p (true-ASI baseline 3.5)
 combined in an outer complementary nest Y_M(C, F, E, T) with elasticity sigma_out < 1
 (Baumol's cost disease: energy E and fixed land/resources T are complementary to C and F).
 
@@ -32,9 +32,9 @@ class EconomyProductionSpec:
     # Baseline 2026 human share inside each task nest (1 - share = baseline machine share)
     omega_c: float  # Baseline human share of cognitive nest (e.g., 0.92 OECD, 0.97 Developing)
     omega_p: float  # Baseline human share of physical nest (e.g., 0.92 OECD, 0.98 Developing)
-    # Elasticities of substitution
-    sigma_c: float = 2.5  # Cognitive human <-> AI compute (> 1: gross substitute)
-    sigma_p: float = 2.0  # Physical human <-> Robotics (> 1: gross substitute)
+    # Elasticities of substitution (true ASI baseline: near-perfect substitutes, A-016)
+    sigma_c: float = 5.0  # Cognitive human <-> ASI compute (near-perfect substitute)
+    sigma_p: float = 3.5  # Physical human <-> Dexterous robotics (near-perfect substitute)
     sigma_out: float = 0.6  # Outer nest C, F, E, T (< 1: complementary / Baumol)
     # Baseline 2026 reference wages (USD/hr) & GDP per capita (USD/yr, 2026 USD)
     baseline_cog_wage_usd_hr: float = 55.0
@@ -98,6 +98,11 @@ def solve_nested_ces_equilibrium(
         raise ValueError("Markups mu_c, mu_p must be >= 1.0")
     if shock.l_c_supply <= 0 or shock.l_p_supply <= 0 or shock.t_supply <= 0:
         raise ValueError("Endowment supplies must be strictly positive")
+    for s_name, s_val in (("sigma_c", econ.sigma_c), ("sigma_p", econ.sigma_p), ("sigma_out", econ.sigma_out)):
+        if math.isnan(s_val) or s_val <= 0.0:
+            raise ValueError(f"{s_name} must be strictly positive (or +inf for inner nests), got {s_val}")
+    if math.isinf(econ.sigma_out):
+        raise ValueError("sigma_out must be finite")
 
     p_c_eff = shock.p_c_phys * shock.mu_c
     p_p_eff = shock.p_p_phys * shock.mu_p
@@ -115,8 +120,23 @@ def solve_nested_ces_equilibrium(
         p_k_eff: float,
         l_endow: float,
     ) -> tuple[float, float]:
-        """Given r_T (hence Y_M), solve uniquely for human wage w_h and nest price P_nest."""
+        """Given r_T (hence Y_M), solve uniquely for human wage w_h and nest price P_nest.
+
+        Handles both finite CES (0 < sigma_in < inf) and the exact linear perfect-substitute
+        ASI limit (sigma_in = math.inf, where C = L + K and machines cap wages at w <= p_k_eff).
+        """
         y_m = (t_endow / econ.alpha_t) * (r_t**econ.sigma_out)
+
+        if sigma_in == math.inf:
+            # Linear perfect-substitute limit: unit cost P_nest = min(w, p_k_eff).
+            # If total nest demand at p_k_eff exceeds human endowment, machines are hired
+            # (K > 0) and pin the human wage ceiling at w_star = p_k_eff.
+            demand_at_pk = y_m * alpha_nest * (p_k_eff ** (-econ.sigma_out))
+            if demand_at_pk >= l_endow:
+                return p_k_eff, p_k_eff
+            # Otherwise humans alone satisfy nest demand below p_k_eff (K = 0)
+            w_star = (y_m * alpha_nest / l_endow) ** (1.0 / econ.sigma_out)
+            return w_star, w_star
 
         def residual(log_w: float) -> float:
             w = math.exp(log_w)
@@ -177,8 +197,16 @@ def solve_nested_ces_equilibrium(
     f_qty = y_m * econ.alpha_f * (p_f_nest ** (-econ.sigma_out))
     e_qty = y_m * econ.alpha_e * (shock.p_e ** (-econ.sigma_out))
 
-    k_c_qty = c_qty * (1.0 - econ.omega_c) * ((p_c_eff / p_c_nest) ** (-econ.sigma_c))
-    k_p_qty = f_qty * (1.0 - econ.omega_p) * ((p_p_eff / p_f_nest) ** (-econ.sigma_p))
+    k_c_qty = (
+        max(0.0, c_qty - l_c_endow)
+        if econ.sigma_c == math.inf
+        else c_qty * (1.0 - econ.omega_c) * ((p_c_eff / p_c_nest) ** (-econ.sigma_c))
+    )
+    k_p_qty = (
+        max(0.0, f_qty - l_p_endow)
+        if econ.sigma_p == math.inf
+        else f_qty * (1.0 - econ.omega_p) * ((p_p_eff / p_f_nest) ** (-econ.sigma_p))
+    )
 
     # Exact income payments (in real material output units; must sum identically to y_m!)
     pay_l_c = w_c * l_c_endow
@@ -252,8 +280,8 @@ def default_economy_specs() -> dict[str, EconomyProductionSpec]:
             alpha_t=0.18,
             omega_c=0.92,
             omega_p=0.92,
-            sigma_c=2.5,
-            sigma_p=2.0,
+            sigma_c=5.0,
+            sigma_p=3.5,
             sigma_out=0.60,
             baseline_cog_wage_usd_hr=55.0,
             baseline_phys_wage_usd_hr=28.0,
@@ -267,8 +295,8 @@ def default_economy_specs() -> dict[str, EconomyProductionSpec]:
             alpha_t=0.19,
             omega_c=0.97,
             omega_p=0.98,
-            sigma_c=2.5,
-            sigma_p=2.0,
+            sigma_c=5.0,
+            sigma_p=3.5,
             sigma_out=0.60,
             baseline_cog_wage_usd_hr=10.0,
             baseline_phys_wage_usd_hr=4.0,

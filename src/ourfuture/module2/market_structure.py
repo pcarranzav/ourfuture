@@ -76,7 +76,7 @@ def default_market_structures() -> list[MarketStructureSpec]:
             effective_competitors=1,
             mu_c=10.0,  # Flat API monopoly markup (90% gross margin, heavy deadweight loss)
             mu_p=3.00,  # Steep robotics licensing markup
-            description="Pure API-markup Singleton: charges 10x flat pricing, choking ~60% of OECD abundance while leaving land and capital owned externally.",
+            description="Pure API-markup Singleton: charges 10x flat pricing, choking ~50% of OECD abundance while leaving land and capital owned externally.",
             integration_mode="api_markup",
             capital_absorption_share=0.0,
             land_absorption_share=0.0,

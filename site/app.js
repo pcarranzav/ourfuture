@@ -937,18 +937,23 @@
     );
     renderFlow();
 
-    // Substitutability slider
+    // Substitutability slider (includes exact sigma = ∞ limit!)
     let sEcon = "OECD";
     const sSlider = $("#sigma-slider");
+    const fmtSigmaLabel = (r) =>
+      r.sigma_is_infinite
+        ? `σ_c = ∞, σ_p = ∞ (${r.sigma_regime})`
+        : `σ_c = ${Number(r.sigma_c).toFixed(1)}, σ_p = ${Number(r.sigma_p).toFixed(1)} (${r.sigma_regime})`;
+
     function renderSigma() {
       const rows = M2.sigma_sensitivity_abundant_solar.filter((r) => r.economy === sEcon);
       sSlider.max = String(Math.max(0, rows.length - 1));
-      const r = rows[parseInt(sSlider.value, 10)] || rows[3] || rows[0];
-      $("#sigma-val-label").textContent = `σ_c = ${r.sigma_c.toFixed(1)}, σ_p = ${r.sigma_p.toFixed(1)} (${r.sigma_regime})`;
+      const r = rows[parseInt(sSlider.value, 10)] || rows[4] || rows[0];
+      $("#sigma-val-label").textContent = fmtSigmaLabel(r);
       $("#sigma-kpis").innerHTML = `
         <div class="kpi-tile"><div class="kpi-label">Material Output Y_M</div><div class="kpi-num">${r.real_output_y_m.toFixed(2)}×</div><div class="kpi-sub">vs. 2026 baseline</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Human Labor Share</div><div class="kpi-num teal">${(r.share_human_labor_total * 100).toFixed(1)}%</div><div class="kpi-sub">of Material income</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Cognitive Wage (w_c)</div><div class="kpi-num ${r.w_c_real_index >= 1 ? "teal" : "coral"}">${fmtUSD(r.w_c_real_usd_hr, 2)}/hr</div><div class="kpi-sub">${(r.w_c_real_index * 100).toFixed(0)}% of 2026</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Human Labor Share</div><div class="kpi-num teal">${(r.share_human_labor_total * 100).toFixed(r.share_human_labor_total < 0.02 ? 2 : 1)}%</div><div class="kpi-sub">of Material income</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Cognitive Wage (w_c)</div><div class="kpi-num ${r.w_c_real_index >= 1 ? "teal" : "coral"}">${fmtUSD(r.w_c_real_usd_hr, 2)}/hr</div><div class="kpi-sub">${(r.w_c_real_index * 100).toFixed(1)}% of 2026</div></div>
         <div class="kpi-tile"><div class="kpi-label">Fixed Land Share</div><div class="kpi-num coral">${(r.share_land_resources * 100).toFixed(1)}%</div><div class="kpi-sub">Scarce-complement rent</div></div>
       `;
     }
@@ -970,12 +975,31 @@
   function initMarketStructure() {
     let mkt = "Commoditized_Multipolar";
     let econ = "OECD";
+    const mktSigSlider = $("#mkt-sigma-slider");
+    const grid = M2.market_structure_sigma_grid || M2.market_structure_comparison;
+    const maxSigIdx = Math.max(0, ...grid.map((x) => x.sigma_idx ?? 0));
+    if (mktSigSlider) mktSigSlider.max = String(maxSigIdx);
 
     function render() {
-      const r = M2.market_structure_comparison.find(
-        (x) => x.market_structure === mkt && x.economy === econ
-      );
+      const sigIdx = mktSigSlider ? parseInt(mktSigSlider.value, 10) : 4;
+      const r =
+        grid.find(
+          (x) =>
+            x.market_structure === mkt &&
+            x.economy === econ &&
+            (x.sigma_idx === undefined || x.sigma_idx === sigIdx)
+        ) ||
+        M2.market_structure_comparison.find(
+          (x) => x.market_structure === mkt && x.economy === econ
+        );
       if (!r) return;
+
+      if ($("#mkt-sigma-val")) {
+        $("#mkt-sigma-val").textContent = r.sigma_is_infinite
+          ? `σ_c = ∞, σ_p = ∞ (${r.sigma_regime})`
+          : `σ_c = ${Number(r.sigma_c).toFixed(1)}, σ_p = ${Number(r.sigma_p).toFixed(1)} (${r.sigma_regime})`;
+      }
+
       const sFront = (r.share_frontier_balance_sheet ?? r.share_monopoly_rent) * 100;
       const sLand = (r.share_external_land ?? r.share_land_resources) * 100;
       const sCap =
@@ -992,7 +1016,7 @@
       $("#mkt-kpis").innerHTML = `
         <div class="kpi-tile"><div class="kpi-label">Real Output Y_M</div><div class="kpi-num">${r.real_output_y_m.toFixed(2)}×</div><div class="kpi-sub">vs. 2026 (${econ})</div></div>
         <div class="kpi-tile"><div class="kpi-label">Frontier Balance Sheet</div><div class="kpi-num indigo">${sFront.toFixed(1)}%</div><div class="kpi-sub">${capAbs > 0 ? `μ_c ${r.mu_c}× / μ_p ${r.mu_p}× + buys ${capAbs}% cap / ${landAbs}% land` : `API markup μ_c = ${r.mu_c}×, μ_p = ${r.mu_p}×`}</div></div>
-        <div class="kpi-tile"><div class="kpi-label">External Land Rent</div><div class="kpi-num coral">${sLand.toFixed(1)}%</div><div class="kpi-sub">Human labor: ${sLab.toFixed(1)}%</div></div>
+        <div class="kpi-tile"><div class="kpi-label">External Land Rent</div><div class="kpi-num coral">${sLand.toFixed(1)}%</div><div class="kpi-sub">Human labor: ${sLab < 2 ? sLab.toFixed(2) : sLab.toFixed(1)}%</div></div>
         <div class="kpi-tile"><div class="kpi-label">Laissez-Faire Gini</div><div class="kpi-num ${giniLf >= 0.7 ? "coral" : "teal"}">${giniLf.toFixed(2)}</div><div class="kpi-sub">Top 1%: ${top1Lf.toFixed(1)}% • UBE: ${giniUbe.toFixed(2)}</div></div>
       `;
 
@@ -1009,18 +1033,22 @@
         )
         .join("");
 
-      const commRow = M2.market_structure_comparison.find(
-        (x) => x.market_structure === "Commoditized_Multipolar" && x.economy === econ
+      const commRow = grid.find(
+        (x) =>
+          x.market_structure === "Commoditized_Multipolar" &&
+          x.economy === econ &&
+          (x.sigma_idx === undefined || x.sigma_idx === sigIdx)
       );
       const chokePct = commRow
         ? Math.round((1 - r.real_output_y_m / commRow.real_output_y_m) * 100)
-        : 60;
+        : 50;
+      const sigTag = r.sigma_is_infinite ? "σ = ∞" : `σ_c = ${Number(r.sigma_c).toFixed(1)}`;
       const notes = {
-        Commoditized_Multipolar: `<strong>Rent-Shifting (No Lab Buyout):</strong> Open-weight competition keeps AI lab capture to just ${sFront.toFixed(1)}% and prevents any single lab from buying out the economy. Instead, <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance sends <strong>${sLand.toFixed(1)}%</strong> of Material income to broad fixed-land owners (Top 1% share: ${top1Lf.toFixed(1)}%).`,
-        Oligopoly_Frontier_Labs: `<strong>API-Only Oligopoly:</strong> 3–5 labs extract <strong>${sFront.toFixed(1)}%</strong> via 2.5× API markups, slowing output to ${r.real_output_y_m.toFixed(2)}× while external landowners still capture ${sLand.toFixed(1)}%.`,
-        Oligopoly_Vertical_Conglomerates: `<strong>Vertical Oligopoly (3–5 Hyperscale Conglomerates):</strong> Deploying ASI internally near marginal cost restores output to <strong>${r.real_output_y_m.toFixed(2)}×</strong> while conglomerates absorb ${capAbs}% of productive capital and ${landAbs}% of land (<strong>${sFront.toFixed(1)}%</strong> capture, Top 1% rises to <strong>${top1Lf.toFixed(1)}%</strong>)—yet rival competition caps full takeover.`,
-        Singleton_Monopoly: `<strong>API-Only Singleton (Deadweight Loss):</strong> Charging a flat 10× API markup extracts ${sFront.toFixed(1)}% of income while choking off <strong>${chokePct}%</strong> of ${econ} abundance (${r.real_output_y_m.toFixed(2)}×). Slower automation keeps Gini lower (${giniLf.toFixed(2)}), but leaves aggregate households dramatically poorer.`,
-        Singleton_Vertical_Buyout: `<strong>"Eats the Economy" Buyout Singleton:</strong> Deploying ASI internally at ${r.mu_c}× eliminates flat-markup deadweight loss (restoring <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance!) while outcompeting incumbents to absorb ${capAbs}% of capital and ${landAbs}% of land—capturing <strong>${sFront.toFixed(1)}% of Material GDP</strong>, pushing Top 1% share to <strong>${top1Lf.toFixed(1)}%</strong> and Laissez-Faire Gini to <strong>${giniLf.toFixed(2)}</strong> (dynamic buyout &amp; state-capture games continue in Modules 3–4).`,
+        Commoditized_Multipolar: `<strong>Rent-Shifting at ${sigTag} (No Lab Buyout):</strong> Open-weight competition holds AI lab capture to ${sFront.toFixed(1)}% and prevents any single lab from buying out the economy. Instead, <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance sends <strong>${sLand.toFixed(1)}%</strong> of Material income to broad fixed-land owners (human Material labor: ${sLab < 2 ? sLab.toFixed(2) : sLab.toFixed(1)}%, Top 1%: ${top1Lf.toFixed(1)}%).`,
+        Oligopoly_Frontier_Labs: `<strong>API-Only Oligopoly (${sigTag}):</strong> 3–5 labs extract <strong>${sFront.toFixed(1)}%</strong> via 2.5× API markups, slowing output to ${r.real_output_y_m.toFixed(2)}× while external landowners still capture ${sLand.toFixed(1)}%.`,
+        Oligopoly_Vertical_Conglomerates: `<strong>Vertical Oligopoly (${sigTag}):</strong> Deploying ASI internally near marginal cost restores output to <strong>${r.real_output_y_m.toFixed(2)}×</strong> while conglomerates absorb ${capAbs}% of productive capital and ${landAbs}% of land (<strong>${sFront.toFixed(1)}%</strong> capture, Top 1%: <strong>${top1Lf.toFixed(1)}%</strong>)—yet rival competition caps full takeover.`,
+        Singleton_Monopoly: `<strong>API-Only Singleton (${sigTag}, Deadweight Loss):</strong> Charging a flat 10× API markup extracts ${sFront.toFixed(1)}% of income while choking off <strong>${chokePct}%</strong> of ${econ} abundance (${r.real_output_y_m.toFixed(2)}×, human labor: ${sLab < 2 ? sLab.toFixed(2) : sLab.toFixed(1)}%).`,
+        Singleton_Vertical_Buyout: `<strong>"Eats the Economy" Buyout Singleton (${sigTag}):</strong> Deploying ASI internally at ${r.mu_c}× eliminates flat-markup deadweight loss (restoring <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance!) while outcompeting incumbents to absorb ${capAbs}% of capital and ${landAbs}% of land—capturing <strong>${sFront.toFixed(1)}% of Material income</strong>, pushing Top 1% share to <strong>${top1Lf.toFixed(1)}%</strong> and Laissez-Faire Gini to <strong>${giniLf.toFixed(2)}</strong> (UBE: ${giniUbe.toFixed(2)}).`,
       };
       $("#mkt-callout").innerHTML = notes[mkt];
     }
@@ -1039,6 +1067,7 @@
         render();
       })
     );
+    if (mktSigSlider) mktSigSlider.addEventListener("input", render);
     render();
   }
 
@@ -1051,7 +1080,7 @@
     const dev = M2.three_sector_progression.filter((r) => r.economy === "Developing");
     const svg = $("#scissors-svg");
     const x0 = 42, x1 = 432, y0 = 190, y1 = 24;
-    const maxY = 8.2;
+    const maxY = Math.max(11.4, Math.max(...oecd.map((r) => r.positional_price_index_vs_material)) * 1.15);
     const mx = (i) => x0 + (i / 3) * (x1 - x0);
     const my = (v) => y0 - (v / maxY) * (y0 - y1);
 
@@ -1062,7 +1091,7 @@
     svg.innerHTML = `
       <line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y0}" class="svg-axis"/>
       <line x1="${x0}" y1="${y1}" x2="${x0}" y2="${y0}" class="svg-axis"/>
-      ${[1, 3, 5, 7].map((v) => `<line x1="${x0}" y1="${my(v)}" x2="${x1}" y2="${my(v)}" class="svg-grid"/><text x="6" y="${my(v) + 4}" class="svg-label">${v}×</text>`).join("")}
+      ${[1, 4, 7, 10].map((v) => `<line x1="${x0}" y1="${my(v)}" x2="${x1}" y2="${my(v)}" class="svg-grid"/><text x="6" y="${my(v) + 4}" class="svg-label">${v}×</text>`).join("")}
       <path d="${path(oecd, (r) => r.positional_price_index_vs_material)}" fill="none" stroke="var(--coral)" stroke-width="2.8"/>
       <path d="${path(dev, (r) => r.positional_price_index_vs_material)}" fill="none" stroke="var(--amber)" stroke-width="2.4"/>
       <path d="${path(oecd, (r) => 1 / r.y_m_material_output)}" fill="none" stroke="var(--teal)" stroke-width="2.4" stroke-dasharray="6 4"/>
@@ -1080,6 +1109,11 @@
       <line x1="51" y1="62" x2="62" y2="62" stroke="var(--teal)" stroke-width="2.4" stroke-dasharray="4 2"/>
       <text x="65" y="66" class="svg-label">OECD Material Cost 1/Y_M</text>
     `;
+
+    const scCallout = $("#scissors-callout");
+    if (scCallout && oecd.length >= 4 && dev.length >= 4) {
+      scCallout.innerHTML = `<strong>Positional Inflation:</strong> As material abundance expands ${oecd[2].y_m_material_output.toFixed(0)}×–${oecd[3].y_m_material_output.toFixed(0)}×, fixed prime real estate &amp; status assets get bid up <strong>${oecd[2].positional_price_index_vs_material.toFixed(1)}×–${oecd[3].positional_price_index_vs_material.toFixed(1)}×</strong> in OECD economies (${dev[2].positional_price_index_vs_material.toFixed(1)}×–${dev[3].positional_price_index_vs_material.toFixed(1)}× in Developing)—splitting wealth into two divergent worlds.`;
+    }
 
     // Interactive Chess Economy Slider
     let cEcon = "OECD";

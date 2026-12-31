@@ -279,7 +279,7 @@
     <section class="act-section" id="act-2">
       <div class="act-header">
         <div>
-          <div class="act-kicker">Act II • Module 2 (v1.0)</div>
+          <div class="act-kicker">Act II • Module 2 (v1.2)</div>
           <h2>Who Gets Rich? Wages, Rents &amp; The Chess Economy</h2>
           <p class="act-subtitle">
             Feeding Module 1's physical floors into a nested <span class="gloss" data-term="CES">Constant Elasticity of Substitution (CES)</span> general-equilibrium
@@ -292,12 +292,12 @@
       <!-- Chapter 2.1: Animated Economy Flow & Substitutability Sandbox -->
       <article class="chapter" id="ch-macro-flow">
         <div class="chapter-head">
-          <div class="chapter-num">Chapter 2.1 • Factor Shares &amp; The Endogenous "Messy Middle"</div>
-          <h3>When Artificial Intelligence (AI) substitutes for desk work faster than robots replace trades, physical wages boom +40% before falling</h3>
+          <div class="chapter-num">Chapter 2.1 • Factor Shares, Near-Perfect ASI &amp; Substitutability</div>
+          <h3>Under true ASI substitutability, Material human labor collapses to 2.2% (and 0.35% at σ = ∞)—sending 64.5% of income to fixed land</h3>
           <p>
-            Explore how factor income shares flow through the economy across regimes and regions, then drag
-            <strong>Substitutability (σ)</strong> to see the exact knife-edge between "AI as a wage-boosting tool"
-            (<span class="gloss" data-term="Elasticity of Substitution">σ &lt; 1</span>) and "AI as a labor-displacing substitute" (σ ≥ 2.5).
+            Explore how factor income shares flow through the economy under our near-perfect ASI baseline (σ_c = 5.0, σ_p = 3.5), then drag
+            <strong>Substitutability (σ)</strong> all the way from "AI as a wage-boosting tool"
+            (<span class="gloss" data-term="Elasticity of Substitution">σ &lt; 1</span>) to the exact linear <strong>perfect-substitute limit (σ = ∞)</strong>.
           </p>
         </div>
 
@@ -323,7 +323,7 @@
           <div class="control-bar">
             <div>
               <h4 class="card-title">Interactive Substitutability Sandbox (Abundant Solar, Commoditized AI)</h4>
-              <p class="card-sub" style="margin-bottom:0;">Slide σ_c and σ_p jointly from Gross Complements (0.7) to Near-Perfect Automation Substitutes (5.0 / 3.5).</p>
+              <p class="card-sub" style="margin-bottom:0;">Slide σ_c and σ_p jointly from Gross Complements (0.7) through our ASI Baseline (5.0 / 3.5) to Exact Perfect Substitutes (σ = ∞).</p>
             </div>
             <div class="segmented" id="sigma-econ-pills">
               <button class="seg-btn active" data-secon="OECD">OECD</button>
@@ -333,9 +333,9 @@
           <div class="slider-group">
             <div class="slider-label">
               <label for="sigma-slider">Cognitive &amp; Physical Substitutability (σ_c, σ_p)</label>
-              <span class="slider-val" id="sigma-val-label">σ_c = 2.5, σ_p = 2.0 (Baseline Substitutes)</span>
+              <span class="slider-val" id="sigma-val-label">σ_c = 5.0, σ_p = 3.5 (Near-Perfect ASI Baseline)</span>
             </div>
-            <input type="range" id="sigma-slider" aria-label="Cognitive and physical elasticity of substitution" min="0" max="5" step="1" value="3" />
+            <input type="range" id="sigma-slider" aria-label="Cognitive and physical elasticity of substitution" min="0" max="6" step="1" value="4" />
           </div>
           <div class="grid-4" id="sigma-kpis"></div>
         </div>
@@ -345,11 +345,12 @@
       <article class="chapter" id="ch-market">
         <div class="chapter-head">
           <div class="chapter-num">Chapter 2.2 • Pricing Markups vs. "Eating the Economy"</div>
-          <h3>Commoditizing AI shifts 50% of Material income to landowners—while a vertically integrated Singleton restores abundance and captures 53% of Material Gross Domestic Product (GDP)</h3>
+          <h3>Commoditizing AI shifts 64.5% of Material income to landowners—while a Buyout Singleton captures 55% of Material Gross Domestic Product (GDP)</h3>
           <p>
             Markup pricing is only half the story. Compare pure <strong><span class="gloss" data-term="API">Application Programming Interface (API)</span>-markup</strong> regimes against
             <strong>vertically integrated buyout</strong> regimes—where a <span class="gloss" data-term="Singleton">Singleton</span>
             (or 3–5 hyperscale conglomerates) deploys ASI internally near marginal cost and buys up productive capital and land onto its own balance sheet (tested both pre-redistribution and under 35% <span class="gloss" data-term="UBE">Universal Basic Equity (UBE)</span>).
+            Drag the <strong>Substitutability (σ)</strong> slider inside the card to see how market structure interacts with Narrow AI vs. Perfect-Substitute ASI (σ = ∞).
           </p>
         </div>
 
@@ -368,11 +369,19 @@
             </div>
           </div>
 
+          <div class="slider-group" style="margin-bottom:1.1rem;">
+            <div class="slider-label">
+              <label for="mkt-sigma-slider">AI / Robotics Substitutability (σ_c, σ_p)</label>
+              <span class="slider-val" id="mkt-sigma-val">σ_c = 5.0, σ_p = 3.5 (Near-Perfect ASI Baseline)</span>
+            </div>
+            <input type="range" id="mkt-sigma-slider" aria-label="Market structure substitutability elasticity" min="0" max="6" step="1" value="4" />
+          </div>
+
           <div class="grid-4" id="mkt-kpis"></div>
           <div style="margin-top:1rem;">
             <div class="slider-label">
               <span>Where Material-Sector Income Goes (Abundant Solar Regime)</span>
-              <span class="slider-val" id="mkt-output-badge">4.70× 2026 Output</span>
+              <span class="slider-val" id="mkt-output-badge">6.78× 2026 Output</span>
             </div>
             <div class="stacked-bar" id="mkt-rent-bar"></div>
             <div class="legend-row">
@@ -390,7 +399,7 @@
       <article class="chapter" id="ch-chess">
         <div class="chapter-head">
           <div class="chapter-num">Chapter 2.3 • Price Bifurcation &amp; The "Chess Economy"</div>
-          <h3>Material costs plunge 83% while prime cities surge 7.4×—can human-only services rescue wages?</h3>
+          <h3>Material costs plunge 88% while prime cities surge 10.1×—can human-only services rescue wages?</h3>
           <p>
             After Stockfish beat humans at chess, human chess didn't die—people still pay to watch humans compete.
             In our 3-sector equilibrium, displaced white-collar workers migrate first into the
@@ -404,10 +413,7 @@
             <h4 class="card-title">The Great Price Scissors (Oligopoly, 3-Sector)</h4>
             <p class="card-sub">Fixed positional prices (P_P / P_M) rocket upward as reproducible material costs (1 / Y_M) collapse.</p>
             <svg class="viz-svg" id="scissors-svg" viewBox="0 0 460 225" aria-label="Price bifurcation scissors chart"></svg>
-            <div class="callout coral" style="margin-top:0.85rem;">
-              <strong>Positional Inflation:</strong> As material abundance expands 4×–7×, fixed prime real estate &amp; status assets
-              get bid up <strong>4.1×–7.4×</strong> in OECD economies (1.5×–2.5× in Developing)—splitting wealth into two divergent worlds.
-            </div>
+            <div class="callout coral" id="scissors-callout" style="margin-top:0.85rem;"></div>
           </div>
 
           <div class="card">
@@ -434,7 +440,7 @@
       <article class="chapter" id="dist-sandbox">
         <div class="chapter-head">
           <div class="chapter-num">Chapter 2.4 • Inequality, UBI vs. UBE &amp; The Global Chasm</div>
-          <h3>Without shared equity or redistribution, Gini spikes to 0.67—and domestic UBE alone still leaves a 20× global gap</h3>
+          <h3>Without shared equity, Gini spikes to 0.68–0.77—and UBE lifts Developing households past 1× OECD baskets while an 18× global gap remains</h3>
           <p>
             Use the live simulator below (running exact 5-tier <span class="gloss" data-term="WID">World Inequality Database (WID)</span> wealth cohorts and the
             Stone-Geary <span class="gloss" data-term="COLI">Cost-of-Living Index (COLI)</span>) to design your own fiscal or

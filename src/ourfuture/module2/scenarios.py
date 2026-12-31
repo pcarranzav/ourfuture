@@ -10,6 +10,7 @@ Runs both OECD and Developing economies across:
 
 from __future__ import annotations
 
+import math
 from dataclasses import asdict, replace
 
 from ourfuture.module1.scenarios import run_all_scenarios as run_module1_scenarios
@@ -139,6 +140,15 @@ def run_all_module2_scenarios() -> dict:
             regime_progression.append(res)
 
     # 2. Elasticity of substitution (sigma) sensitivity sweep on Abundant_Solar_No_Fusion (OECD & Developing)
+    sigma_points = [
+        (0.7, 0.7, "Gross Complements (σ < 1)", "0.7 / 0.7"),
+        (1.3, 1.2, "Weak Substitutes", "1.3 / 1.2"),
+        (1.8, 1.5, "Moderate Substitutes", "1.8 / 1.5"),
+        (2.5, 2.0, "Strong Substitutes (Narrow AI)", "2.5 / 2.0"),
+        (5.0, 3.5, "Near-Perfect ASI (Baseline)", "5.0 / 3.5"),
+        (8.0, 5.0, "Ultra-High ASI Substitutes", "8.0 / 5.0"),
+        (math.inf, math.inf, "Perfect Substitutes (σ = ∞)", "∞ / ∞"),
+    ]
     sigma_sweep: list[dict] = []
     for econ_name, econ in econs.items():
         base_shock = replace(
@@ -146,23 +156,20 @@ def run_all_module2_scenarios() -> dict:
             mu_c=commoditized.mu_c,
             mu_p=commoditized.mu_p,
         )
-        for sig_c, sig_p, label in [
-            (0.7, 0.7, "Gross Complements (σ < 1)"),
-            (1.3, 1.2, "Weak Substitutes (σ slightly > 1)"),
-            (1.8, 1.5, "Moderate Substitutes"),
-            (2.5, 2.0, "Baseline Substitutes"),
-            (3.5, 2.8, "Strong Substitutes"),
-            (5.0, 3.5, "Near-Perfect Automation Substitutes"),
-        ]:
+        for sig_idx, (sig_c, sig_p, label, sig_lbl) in enumerate(sigma_points):
             e_mod = replace(econ, sigma_c=sig_c, sigma_p=sig_p)
             res = solve_nested_ces_equilibrium(e_mod, base_shock)
+            res["sigma_idx"] = sig_idx
             res["sigma_regime"] = label
-            res["sigma_c"] = sig_c
-            res["sigma_p"] = sig_p
+            res["sigma_label"] = sig_lbl
+            res["sigma_is_infinite"] = math.isinf(sig_c)
+            res["sigma_c"] = None if math.isinf(sig_c) else sig_c
+            res["sigma_p"] = None if math.isinf(sig_p) else sig_p
             sigma_sweep.append(res)
 
-    # 3. Market Structure comparison (3 API-markup + 2 vertical-buyout regimes) on Abundant_Solar_No_Fusion
+    # 3. Market Structure comparison across ALL 7 sigma levels (5 markets x 2 economies x 7 sigmas)
     market_comparison: list[dict] = []
+    market_sigma_grid: list[dict] = []
     lf_redist = redists[0]
     ube_redist = redists[3]
     for econ_name, econ in econs.items():
@@ -172,57 +179,70 @@ def run_all_module2_scenarios() -> dict:
         ts_2026_ref = solve_three_sector_equilibrium(econ, shocks[econ_name]["Baseline_2026"], base_bif)
         base_gdp_m_ref = float(ts_2026_ref["total_gdp_in_material_units"])
 
-        for mkt in markets:
-            s = replace(base_shock, mu_c=mkt.mu_c, mu_p=mkt.mu_p)
-            res = solve_nested_ces_equilibrium(econ, s)
-            ts_mkt = solve_three_sector_equilibrium(econ, s, base_bif)
-            d_lf = compute_distribution_outcomes(
-                ts_mkt,
-                profile,
-                lf_redist,
-                base_gdp_m_ref,
-                capital_absorption_share=mkt.capital_absorption_share,
-                land_absorption_share=mkt.land_absorption_share,
-            )
-            d_ube = compute_distribution_outcomes(
-                ts_mkt,
-                profile,
-                ube_redist,
-                base_gdp_m_ref,
-                capital_absorption_share=mkt.capital_absorption_share,
-                land_absorption_share=mkt.land_absorption_share,
-            )
+        for sig_idx, (sig_c, sig_p, sig_regime, sig_lbl) in enumerate(sigma_points):
+            e_sig = replace(econ, sigma_c=sig_c, sigma_p=sig_p)
+            is_baseline_sig = (sig_c == econ.sigma_c and sig_p == econ.sigma_p)
 
-            cap_e_share = (
-                float(res["share_ai_compute_capex"])
-                + float(res["share_robot_capex"])
-                + float(res["share_energy_materials"])
-            )
-            land_share = float(res["share_land_resources"])
-            mon_share = float(res["share_monopoly_rent"])
+            for mkt in markets:
+                s = replace(base_shock, mu_c=mkt.mu_c, mu_p=mkt.mu_p)
+                res = solve_nested_ces_equilibrium(e_sig, s)
+                ts_mkt = solve_three_sector_equilibrium(e_sig, s, base_bif)
+                d_lf = compute_distribution_outcomes(
+                    ts_mkt,
+                    profile,
+                    lf_redist,
+                    base_gdp_m_ref,
+                    capital_absorption_share=mkt.capital_absorption_share,
+                    land_absorption_share=mkt.land_absorption_share,
+                )
+                d_ube = compute_distribution_outcomes(
+                    ts_mkt,
+                    profile,
+                    ube_redist,
+                    base_gdp_m_ref,
+                    capital_absorption_share=mkt.capital_absorption_share,
+                    land_absorption_share=mkt.land_absorption_share,
+                )
 
-            # Total Material income captured on frontier lab / conglomerate balance sheets
-            frontier_total_share = (
-                mon_share
-                + mkt.capital_absorption_share * cap_e_share
-                + mkt.land_absorption_share * land_share
-            )
+                cap_e_share = (
+                    float(res["share_ai_compute_capex"])
+                    + float(res["share_robot_capex"])
+                    + float(res["share_energy_materials"])
+                )
+                land_share = float(res["share_land_resources"])
+                mon_share = float(res["share_monopoly_rent"])
 
-            res["market_structure"] = mkt.name
-            res["integration_mode"] = mkt.integration_mode
-            res["mu_c"] = mkt.mu_c
-            res["mu_p"] = mkt.mu_p
-            res["capital_absorption_share"] = mkt.capital_absorption_share
-            res["land_absorption_share"] = mkt.land_absorption_share
-            res["share_frontier_balance_sheet"] = frontier_total_share
-            res["share_external_land"] = (1.0 - mkt.land_absorption_share) * land_share
-            res["share_external_cap_energy"] = (1.0 - mkt.capital_absorption_share) * cap_e_share
-            res["laissez_faire_gini"] = float(d_lf["gini"])
-            res["laissez_faire_top1_share"] = float(d_lf["top_1_income_share"])
-            res["laissez_faire_b50_material_usd_yr"] = float(d_lf["bottom_50_real_material_usd_yr"])
-            res["ube_35pct_gini"] = float(d_ube["gini"])
-            res["ube_35pct_b50_material_usd_yr"] = float(d_ube["bottom_50_real_material_usd_yr"])
-            market_comparison.append(res)
+                frontier_total_share = (
+                    mon_share
+                    + mkt.capital_absorption_share * cap_e_share
+                    + mkt.land_absorption_share * land_share
+                )
+
+                row_full = dict(res)
+                row_full["market_structure"] = mkt.name
+                row_full["integration_mode"] = mkt.integration_mode
+                row_full["mu_c"] = mkt.mu_c
+                row_full["mu_p"] = mkt.mu_p
+                row_full["sigma_idx"] = sig_idx
+                row_full["sigma_regime"] = sig_regime
+                row_full["sigma_label"] = sig_lbl
+                row_full["sigma_is_infinite"] = math.isinf(sig_c)
+                row_full["sigma_c"] = None if math.isinf(sig_c) else sig_c
+                row_full["sigma_p"] = None if math.isinf(sig_p) else sig_p
+                row_full["capital_absorption_share"] = mkt.capital_absorption_share
+                row_full["land_absorption_share"] = mkt.land_absorption_share
+                row_full["share_frontier_balance_sheet"] = frontier_total_share
+                row_full["share_external_land"] = (1.0 - mkt.land_absorption_share) * land_share
+                row_full["share_external_cap_energy"] = (1.0 - mkt.capital_absorption_share) * cap_e_share
+                row_full["laissez_faire_gini"] = float(d_lf["gini"])
+                row_full["laissez_faire_top1_share"] = float(d_lf["top_1_income_share"])
+                row_full["laissez_faire_b50_material_usd_yr"] = float(d_lf["bottom_50_real_material_usd_yr"])
+                row_full["ube_35pct_gini"] = float(d_ube["gini"])
+                row_full["ube_35pct_b50_material_usd_yr"] = float(d_ube["bottom_50_real_material_usd_yr"])
+
+                market_sigma_grid.append(row_full)
+                if is_baseline_sig:
+                    market_comparison.append(row_full)
 
     # 4. Three-sector Price Bifurcation & Chess Economy sweep (Abundant_Solar_No_Fusion, Commoditized)
     chess_sweep: list[dict] = []
@@ -319,6 +339,7 @@ def run_all_module2_scenarios() -> dict:
         "regime_progression_material_ces": regime_progression,
         "sigma_sensitivity_abundant_solar": sigma_sweep,
         "market_structure_comparison": market_comparison,
+        "market_structure_sigma_grid": market_sigma_grid,
         "chess_economy_sweep": chess_sweep,
         "three_sector_progression": three_sector_progression,
         "distribution_matrix": distribution_matrix,
