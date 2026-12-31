@@ -816,7 +816,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   font-size: 0.85rem;
 }
 
-.plain-compare-item strong {
+.plain-compare-item > strong:first-child {
   display: block;
   margin-bottom: 0.25rem;
   font-size: 0.88rem;
