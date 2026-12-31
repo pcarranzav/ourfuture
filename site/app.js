@@ -1351,59 +1351,98 @@
   function initModule3Transition() {
     if (!M3) return;
 
-    // 9a. Two-Wave Unemployment & Fiscal Scissors
+    // 9a. Two-Wave Unemployment (Full Absorption vs. Capped Permanent Post-Work) & Fiscal Scissors
     let m3Econ = "OECD";
     let m3Path = "Baseline_Messy_Middle";
+    let m3Abs = "full";
 
     function renderTransition() {
       const obj = M3.transitions.find((t) => t.economy === m3Econ && t.path === m3Path);
       if (!obj) return;
       const ann = obj.annual;
       const s = obj.summary;
+      const isCapped = m3Abs === "capped";
+      const capPct = obj.chess_absorption_cap_pct || (m3Econ === "OECD" ? 25 : 30);
 
-      $("#m3-trans-kpis").innerHTML = `
-        <div class="kpi-tile"><div class="kpi-label">Peak Total Unemployment</div><div class="kpi-num coral">${s.peak_unemployment_pct.toFixed(1)}%</div><div class="kpi-sub">in ${s.peak_unemployment_year} (${m3Econ})</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Wave 1 Cog. Peak</div><div class="kpi-num indigo">${s.peak_cog_hump_pct.toFixed(1)}%</div><div class="kpi-sub">in ${s.peak_cog_hump_year}</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Wave 2 Phys. Peak</div><div class="kpi-num amber">${s.peak_phys_hump_pct.toFixed(1)}%</div><div class="kpi-sub">${s.peak_phys_hump_year ? `in ${s.peak_phys_hump_year} (+${s.decoupling_gap_years}y gap)` : "Delayed past 2056"}</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Legacy Fiscal Crunch</div><div class="kpi-num ${s.peak_legacy_deficit_pct_gdp >= 3 ? "coral" : "amber"}">−${s.peak_legacy_deficit_pct_gdp.toFixed(1)}%</div><div class="kpi-sub">GDP (${s.peak_legacy_deficit_year}) • Reform: +${s.reformed_balance_2045_pct_gdp.toFixed(1)}%</div></div>
-      `;
+      const peakDef = isCapped ? s.peak_capped_legacy_deficit_pct_gdp : s.peak_legacy_deficit_pct_gdp;
+      const peakDefYr = isCapped ? s.peak_capped_legacy_deficit_year : s.peak_legacy_deficit_year;
+      const ref2045 = isCapped ? s.capped_reformed_balance_2045_pct_gdp : s.reformed_balance_2045_pct_gdp;
 
-      // Unemployment SVG
+      $("#m3-trans-kpis").innerHTML = isCapped
+        ? `
+          <div class="kpi-tile"><div class="kpi-label">2056 Permanent Post-Work</div><div class="kpi-num coral">${s.post_work_2056_pct.toFixed(1)}%</div><div class="kpi-sub">with ${capPct.toFixed(0)}% Chess-Economy cap</div></div>
+          <div class="kpi-tile"><div class="kpi-label">Material Jobs Remaining</div><div class="kpi-num teal">${s.material_employed_2056_pct.toFixed(1)}%</div><div class="kpi-sub">down from ${s.material_employed_2026_pct.toFixed(1)}% in 2026</div></div>
+          <div class="kpi-tile"><div class="kpi-label">Wave 1 → Wave 2 Gap</div><div class="kpi-num amber">${s.peak_phys_hump_year ? `+${s.decoupling_gap_years} yrs` : "Past 2056"}</div><div class="kpi-sub">Cog ${s.peak_cog_hump_year} → Phys ${s.peak_phys_hump_year || "2056+"}</div></div>
+          <div class="kpi-tile"><div class="kpi-label">Legacy Fiscal Crunch</div><div class="kpi-num coral">−${peakDef.toFixed(1)}%</div><div class="kpi-sub">GDP (${peakDefYr}) • Reform: +${ref2045.toFixed(1)}%</div></div>
+        `
+        : `
+          <div class="kpi-tile"><div class="kpi-label">Peak Frictional Unemp.</div><div class="kpi-num coral">${s.peak_unemployment_pct.toFixed(1)}%</div><div class="kpi-sub">in ${s.peak_unemployment_year} (${m3Econ})</div></div>
+          <div class="kpi-tile"><div class="kpi-label">Material Jobs Remaining</div><div class="kpi-num teal">${s.material_employed_2056_pct.toFixed(1)}%</div><div class="kpi-sub">down from ${s.material_employed_2026_pct.toFixed(1)}% in 2026</div></div>
+          <div class="kpi-tile"><div class="kpi-label">Wave 1 → Wave 2 Peaks</div><div class="kpi-num amber">${s.peak_cog_hump_pct.toFixed(1)}% / ${s.peak_phys_hump_pct.toFixed(1)}%</div><div class="kpi-sub">${s.peak_phys_hump_year ? `+${s.decoupling_gap_years}y gap (${s.peak_cog_hump_year}→${s.peak_phys_hump_year})` : `Cog ${s.peak_cog_hump_year}, Phys >2056`}</div></div>
+          <div class="kpi-tile"><div class="kpi-label">Legacy Fiscal Crunch</div><div class="kpi-num ${peakDef >= 3 ? "coral" : "amber"}">−${peakDef.toFixed(1)}%</div><div class="kpi-sub">GDP (${peakDefYr}) • Reform: +${ref2045.toFixed(1)}%</div></div>
+        `;
+
+      const uTitle = $("#m3-unemp-title");
+      const uSub = $("#m3-unemp-sub");
+      if (uTitle && uSub) {
+        uTitle.textContent = isCapped
+          ? "Permanent Post-Work Plateau vs. Material Jobs (2026–2056)"
+          : "Two-Wave Frictional Unemployment vs. Material Jobs (2026–2056)";
+        uSub.textContent = isCapped
+          ? `Non-employed / post-work share (coral) plateaus permanently when Chess Economy H is capped at ${capPct.toFixed(0)}%; Material jobs (dashed teal) collapse permanently`
+          : "Wave 1 cognitive (indigo) & Wave 2 physical (amber) search pools, total frictional rate (coral), and permanent drop in Material jobs (dashed teal)";
+      }
+
+      // Unemployment / Post-Work SVG
       const uSvg = $("#m3-unemp-svg");
       const x0 = 42, x1 = 448, y0 = 194, y1 = 20;
-      const maxU = Math.max(50, Math.ceil(s.peak_unemployment_pct / 10) * 10 + 5);
+      const maxU = 100;
       const mx = (yr) => x0 + ((yr - 2026) / 30) * (x1 - x0);
       const my = (v) => y0 - (v / maxU) * (y0 - y1);
 
       const linePath = (fn) => ann.map((r, i) => `${i === 0 ? "M" : "L"}${mx(r.year).toFixed(1)},${my(fn(r)).toFixed(1)}`).join(" ");
       const areaPath = (fn) => `${linePath(fn)} L${x1},${y0} L${x0},${y0} Z`;
 
-      const ticks = [0, 15, 30, 45, 60].filter((v) => v <= maxU);
+      const ticks = [0, 25, 50, 75, 100];
+      const mainCurve = isCapped
+        ? `
+          <path d="${areaPath((r) => r.post_work_non_employed_pct)}" fill="var(--coral-soft)"/>
+          <path d="${linePath((r) => r.unemployment_total_pct)}" fill="none" stroke="var(--ink-faint)" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <path d="${linePath((r) => r.post_work_non_employed_pct)}" fill="none" stroke="var(--coral)" stroke-width="2.8"/>
+          <circle cx="${mx(2056)}" cy="${my(s.post_work_2056_pct)}" r="4.5" fill="var(--coral)"/>
+          <text x="${x1 - 8}" y="${Math.max(y1 + 12, my(s.post_work_2056_pct) - 9)}" text-anchor="end" class="svg-val" fill="var(--coral)">2056 Post-Work: ${s.post_work_2056_pct.toFixed(1)}%</text>
+        `
+        : `
+          <path d="${areaPath((r) => r.unemployment_cog_hump_pct)}" fill="var(--indigo-soft)"/>
+          <path d="${areaPath((r) => r.unemployment_phys_hump_pct)}" fill="var(--amber-soft)"/>
+          <path d="${linePath((r) => r.unemployment_cog_hump_pct)}" fill="none" stroke="var(--indigo)" stroke-width="1.8"/>
+          <path d="${linePath((r) => r.unemployment_phys_hump_pct)}" fill="none" stroke="var(--amber)" stroke-width="1.8"/>
+          <path d="${linePath((r) => r.unemployment_total_pct)}" fill="none" stroke="var(--coral)" stroke-width="2.6"/>
+          <circle cx="${mx(s.peak_unemployment_year)}" cy="${my(s.peak_unemployment_pct)}" r="4.5" fill="var(--coral)"/>
+          <text x="${Math.min(x1 - 56, Math.max(x0 + 56, mx(s.peak_unemployment_year)))}" y="${Math.max(y1 + 12, my(s.peak_unemployment_pct) - 9)}" text-anchor="middle" class="svg-val" fill="var(--coral)">Peak ${s.peak_unemployment_pct.toFixed(1)}% (${s.peak_unemployment_year})</text>
+        `;
+
       uSvg.innerHTML = `
         <line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y0}" class="svg-axis"/>
         <line x1="${x0}" y1="${y1}" x2="${x0}" y2="${y0}" class="svg-axis"/>
-        ${ticks.map((v) => `<line x1="${x0}" y1="${my(v)}" x2="${x1}" y2="${my(v)}" class="svg-grid"/><text x="6" y="${my(v) + 4}" class="svg-label">${v}%</text>`).join("")}
+        ${ticks.map((v) => `<line x1="${x0}" y1="${my(v)}" x2="${x1}" y2="${my(v)}" class="svg-grid"/><text x="4" y="${my(v) + 4}" class="svg-label">${v}%</text>`).join("")}
         ${[2026, 2032, 2038, 2044, 2050, 2056].map((yr) => `<text x="${mx(yr)}" y="214" text-anchor="middle" class="svg-label">${yr}</text>`).join("")}
-        <path d="${areaPath((r) => r.unemployment_cog_hump_pct)}" fill="var(--indigo-soft)"/>
-        <path d="${areaPath((r) => r.unemployment_phys_hump_pct)}" fill="var(--amber-soft)"/>
-        <path d="${linePath((r) => r.unemployment_cog_hump_pct)}" fill="none" stroke="var(--indigo)" stroke-width="1.8"/>
-        <path d="${linePath((r) => r.unemployment_phys_hump_pct)}" fill="none" stroke="var(--amber)" stroke-width="1.8"/>
-        <path d="${linePath((r) => r.unemployment_total_pct)}" fill="none" stroke="var(--coral)" stroke-width="2.6"/>
-        <circle cx="${mx(s.peak_unemployment_year)}" cy="${my(s.peak_unemployment_pct)}" r="4.5" fill="var(--coral)"/>
-        <text x="${Math.min(x1 - 56, Math.max(x0 + 56, mx(s.peak_unemployment_year)))}" y="${Math.max(y1 + 12, my(s.peak_unemployment_pct) - 9)}" text-anchor="middle" class="svg-val" fill="var(--coral)">Peak ${s.peak_unemployment_pct.toFixed(1)}% (${s.peak_unemployment_year})</text>
+        ${mainCurve}
+        <path d="${linePath((r) => r.material_employed_pct)}" fill="none" stroke="var(--teal)" stroke-width="2.0" stroke-dasharray="6 3"/>
+        <text x="${x0 + 6}" y="${Math.max(y1 + 12, my(s.material_employed_2026_pct) - 6)}" class="svg-label" fill="var(--teal)">Material jobs: ${s.material_employed_2026_pct.toFixed(0)}% → ${s.material_employed_2056_pct.toFixed(0)}%</text>
       `;
 
       // Fiscal Scissors SVG
       const fSvg = $("#m3-fiscal-svg");
-      const legVals = ann.map((r) => -r.legacy_fiscal_deficit_pct_gdp);
-      const refVals = ann.map((r) => r.reformed_fiscal_surplus_pct_gdp);
+      const legVals = ann.map((r) => -(isCapped ? r.capped_legacy_fiscal_deficit_pct_gdp : r.legacy_fiscal_deficit_pct_gdp));
+      const refVals = ann.map((r) => (isCapped ? r.capped_reformed_fiscal_surplus_pct_gdp : r.reformed_fiscal_surplus_pct_gdp));
       const minF = Math.min(-6, Math.floor(Math.min(...legVals) - 1));
       const maxF = Math.max(12, Math.ceil(Math.max(...refVals) + 1));
       const fy = (v) => y0 - ((v - minF) / (maxF - minF)) * (y0 - y1);
       const fLine = (vals) => ann.map((r, i) => `${i === 0 ? "M" : "L"}${mx(r.year).toFixed(1)},${fy(vals[i]).toFixed(1)}`).join(" ");
       const defArea = `${fLine(legVals)} L${x1},${fy(0).toFixed(1)} L${x0},${fy(0).toFixed(1)} Z`;
 
-      const fTicks = [-5, 0, 5, 10, 15].filter((v) => v >= minF && v <= maxF);
+      const fTicks = [-10, -5, 0, 5, 10, 15].filter((v) => v >= minF && v <= maxF);
       fSvg.innerHTML = `
         <line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y0}" class="svg-axis"/>
         <line x1="${x0}" y1="${y1}" x2="${x0}" y2="${y0}" class="svg-axis"/>
@@ -1418,13 +1457,22 @@
         <text x="${x1 - 6}" y="${Math.min(y0 - 6, fy(legVals[legVals.length - 1]) + 14)}" text-anchor="end" class="svg-val" fill="var(--coral)">Legacy Payroll System (${legVals[legVals.length - 1].toFixed(1)}%)</text>
       `;
 
-      $("#m3-trans-callout").innerHTML = `<strong>${m3Econ} • ${m3Path.replace(/_/g, " ")}:</strong> Total legacy tax revenue drops from <strong>${s.tax_rev_2026_pct_gdp.toFixed(1)}%</strong> to <strong>${s.min_legacy_tax_rev_pct_gdp.toFixed(1)}% of GDP</strong> as human labor share erodes, opening a <strong>${s.peak_legacy_deficit_pct_gdp.toFixed(1)}% of GDP</strong> deficit by ${s.peak_legacy_deficit_year}. Shifting taxation onto automated capital and positional land rents swings the budget to a <strong>+${s.reformed_balance_2045_pct_gdp.toFixed(1)}% of GDP surplus</strong> by 2045.`;
+      $("#m3-trans-callout").innerHTML = isCapped
+        ? `<strong>${m3Econ} • Permanent Post-Work Mode (${capPct.toFixed(0)}% Chess-Economy Cap):</strong> Material-sector jobs drop permanently from <strong>${s.material_employed_2026_pct.toFixed(1)}%</strong> to <strong>${s.material_employed_2056_pct.toFixed(1)}%</strong> of the workforce, leaving <strong>${s.post_work_2056_pct.toFixed(1)}%</strong> permanently outside paid work by 2056. Legacy payroll taxes crack sharply (−${peakDef.toFixed(1)}% GDP deficit in ${peakDefYr}), yet capital/rent tax modernization still produces a <strong>+${ref2045.toFixed(1)}% of GDP surplus</strong> by 2045.`
+        : `<strong>${m3Econ} • ${m3Path.replace(/_/g, " ")} (Full Chess Absorption):</strong> Traditional Material jobs fall permanently from <strong>${s.material_employed_2026_pct.toFixed(1)}%</strong> to <strong>${s.material_employed_2056_pct.toFixed(1)}%</strong>, while workers gradually reallocate into flexible human services. Legacy tax revenue drops from <strong>${s.tax_rev_2026_pct_gdp.toFixed(1)}%</strong> to <strong>${s.min_legacy_tax_rev_pct_gdp.toFixed(1)}% of GDP</strong> (−${peakDef.toFixed(1)}% deficit in ${peakDefYr}), whereas capital/rent reform yields a <strong>+${ref2045.toFixed(1)}% surplus</strong> by 2045.`;
     }
 
     $("#m3-econ-pills").querySelectorAll("button").forEach((b) =>
       b.addEventListener("click", () => {
         setSegmentedActive($("#m3-econ-pills"), b);
         m3Econ = b.dataset.m3econ;
+        renderTransition();
+      })
+    );
+    $("#m3-abs-pills").querySelectorAll("button").forEach((b) =>
+      b.addEventListener("click", () => {
+        setSegmentedActive($("#m3-abs-pills"), b);
+        m3Abs = b.dataset.m3abs;
         renderTransition();
       })
     );

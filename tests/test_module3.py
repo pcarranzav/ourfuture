@@ -56,12 +56,22 @@ def test_labor_and_fiscal_transition_mechanics() -> None:
     assert base["summary"]["peak_cog_hump_year"] < base["summary"]["peak_phys_hump_year"]
     # Legacy payroll-tax revenue erodes substantially as labor share falls
     assert base["summary"]["min_legacy_tax_rev_pct_gdp"] < base["summary"]["tax_rev_2026_pct_gdp"] - 5.0
-    # Proactive capital-tax reform moves budget into surplus by 2045
+    # Proactive capital-tax reform moves budget into surplus by 2045 (both full-absorption & capped post-work)
     assert base["summary"]["reformed_balance_2045_pct_gdp"] > 0.0
+    assert base["summary"]["capped_reformed_balance_2045_pct_gdp"] > 0.0
 
-    # Unemployment always bounded in [0, 65%] and exact fiscal accounting identity holds
+    # Under Capped Superstar / Post-Work mode, traditional Material employment collapses permanently
+    # and 2056 structural non-employment stays far above the frictional tail
+    assert base["summary"]["material_employed_2056_pct"] < 25.0
+    assert base["summary"]["post_work_2056_pct"] > 50.0
+    assert base["summary"]["post_work_2056_pct"] > base["annual"][-1]["unemployment_total_pct"] + 30.0
+    assert base["summary"]["peak_capped_legacy_deficit_pct_gdp"] >= base["summary"]["peak_legacy_deficit_pct_gdp"]
+
+    # Unemployment always bounded in [0, 65%] (and post-work in [0, 90%]) & exact fiscal accounting identity holds
     for row in base["annual"]:
         assert 0.0 <= float(row["unemployment_total_pct"]) <= 65.0
+        assert 0.0 <= float(row["post_work_non_employed_pct"]) <= 90.0
+        assert 0.0 <= float(row["material_employed_pct"]) <= 100.0
         expected_def = (
             float(row["public_core_spend_pct_gdp"])
             + float(row["transfer_spend_pct_gdp"])

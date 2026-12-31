@@ -31,7 +31,8 @@ class LaborAndFiscalSpec:
     legacy_capital_tax_rate: float  # Effective tax on capital, land, and monopoly rents
     baseline_non_transfer_spend_gdp_share: float  # Core public services (health, defense, infra)
     unemployment_transfer_usd_yr: float  # Automatic stabilizer benefit per unemployed worker (2026 USD)
-    reformed_capital_tax_rate: float  # Proactive capital/land/UBE fiscal reform rate (e.g., 30%)
+    reformed_capital_tax_rate: float  # Proactive capital/land/UBE fiscal reform rate (e.g., 32%)
+    chess_absorption_cap: float = 0.25  # Max viable paid Chess-Economy workforce share under Superstar/Post-Work cap
 
 
 def default_labor_fiscal_specs() -> dict[str, LaborAndFiscalSpec]:
@@ -46,6 +47,7 @@ def default_labor_fiscal_specs() -> dict[str, LaborAndFiscalSpec]:
             baseline_non_transfer_spend_gdp_share=0.25,  # Balanced near 2026 baseline (~25% GDP)
             unemployment_transfer_usd_yr=18_000.0,
             reformed_capital_tax_rate=0.32,  # Capital/land/monopoly tax funding transition & UBI/UBE
+            chess_absorption_cap=0.25,  # Superstar/winner-take-all & reservation-wage cap on viable H jobs
         ),
         "Developing": LaborAndFiscalSpec(
             economy="Developing",
@@ -56,6 +58,7 @@ def default_labor_fiscal_specs() -> dict[str, LaborAndFiscalSpec]:
             baseline_non_transfer_spend_gdp_share=0.13,
             unemployment_transfer_usd_yr=2_400.0,
             reformed_capital_tax_rate=0.25,
+            chess_absorption_cap=0.30,  # Slightly larger informal/local human-service absorption cap
         ),
     }
 
@@ -97,6 +100,9 @@ def simulate_labor_and_fiscal_transition(
     u_phys_pool = 0.0  # Displaced physical workers currently searching/retraining (fraction of total LF)
     emp_cog = base_cog_share
     emp_phys = base_phys_share
+    # Capped Superstar / Post-Work regime: tracks actual paid Chess-Economy H stock capped at `chess_absorption_cap`
+    base_h_share = max(0.0, 1.0 - base_cog_share - base_phys_share)
+    emp_h_capped = min(spec.chess_absorption_cap, base_h_share)
 
     # Real baseline public non-transfer spend per capita in 2026 USD (scales partially with real GDP)
     base_public_spend_usd = spec.baseline_non_transfer_spend_gdp_share * profile.baseline_gdp_per_capita_usd
@@ -120,6 +126,7 @@ def simulate_labor_and_fiscal_transition(
             u_phys_pool = 0.0
             emp_cog = req_cog
             emp_phys = req_phys
+            emp_h_capped = min(spec.chess_absorption_cap, base_h_share)
         else:
             # 1. Existing search pools match into Chess Economy H at rate `reallocation_speed_yr`
             u_cog_pool *= 1.0 - spec.reallocation_speed_yr
@@ -150,9 +157,21 @@ def simulate_labor_and_fiscal_transition(
             u_cog_pool = max(0.0, u_cog_pool)
             u_phys_pool = max(0.0, u_phys_pool)
 
-        # Total unemployment rate = natural frictional floor + cognitive & physical transition humps (capped <= 0.65)
+            # 4. Capped Superstar / Permanent Post-Work Chess-Economy absorption:
+            #    Displaced workers can only fill H gradually up to `chess_absorption_cap`; the remainder
+            #    plateau permanently in structural non-employment / post-work (or voluntary UBI exit).
+            target_h_capped = min(spec.chess_absorption_cap, max(base_h_share, 1.0 - emp_cog - emp_phys))
+            emp_h_capped += spec.reallocation_speed_yr * (target_h_capped - emp_h_capped)
+            emp_h_capped = min(spec.chess_absorption_cap, max(0.0, emp_h_capped))
+
+        # Total frictional unemployment under Full Chess Absorption (capped <= 0.65)
         u_trans_total = u_cog_pool + u_phys_pool
         u_total = min(0.65, spec.natural_unemployment_rate + u_trans_total)
+
+        # Total structural non-employment / post-work under Capped Superstar Chess Economy
+        mat_emp_share = min(1.0, max(0.0, emp_cog + emp_phys))
+        non_emp_structural = max(0.0, 1.0 - mat_emp_share - emp_h_capped)
+        u_capped_total = min(0.90, spec.natural_unemployment_rate + non_emp_structural)
 
         # Real 3-sector GDP per capita (constant 2026 Material-good USD)
         gdp_m = float(ts["total_gdp_in_material_units"])
@@ -170,15 +189,19 @@ def simulate_labor_and_fiscal_transition(
         public_core_spend_usd = base_public_spend_usd * ((gdp_usd / profile.baseline_gdp_per_capita_usd) ** 0.88)
         # Automatic stabilizer transfers scale with unemployment & real GDP per capita (0.50 LF-to-pop ratio)
         lf_ratio = 0.50
-        transfer_spend_usd = lf_ratio * u_total * spec.unemployment_transfer_usd_yr * (
-            (gdp_usd / profile.baseline_gdp_per_capita_usd) ** 0.40
-        )
+        gdp_scale_trans = (gdp_usd / profile.baseline_gdp_per_capita_usd) ** 0.40
+        transfer_spend_usd = lf_ratio * u_total * spec.unemployment_transfer_usd_yr * gdp_scale_trans
         total_legacy_spend_usd = public_core_spend_usd + transfer_spend_usd
+
+        # Capped Post-Work fiscal burden (higher permanent transfer rolls under structural non-employment)
+        transfer_spend_capped_usd = lf_ratio * u_capped_total * spec.unemployment_transfer_usd_yr * gdp_scale_trans
+        total_capped_spend_usd = public_core_spend_usd + transfer_spend_capped_usd
 
         # Exact fiscal balance identity: deficit_usd = total_spend - total_revenue (positive = deficit!)
         legacy_deficit_usd = total_legacy_spend_usd - rev_legacy_total_usd
         legacy_deficit_pct_gdp = (legacy_deficit_usd / gdp_usd) * 100.0
         legacy_rev_pct_gdp = (rev_legacy_total_usd / gdp_usd) * 100.0
+        capped_legacy_deficit_pct_gdp = ((total_capped_spend_usd - rev_legacy_total_usd) / gdp_usd) * 100.0
 
         # Proactive fiscal reform (shifts revenue onto capital, land & monopoly rents smoothly 2028–2035)
         reform_weight = 0.0 if yr <= 2027 else min(1.0, (yr - 2027) / 8.0)
@@ -190,6 +213,7 @@ def simulate_labor_and_fiscal_transition(
             + eff_cap_tax * capital_land_mon_share_gdp * gdp_usd
         )
         reformed_balance_pct_gdp = ((rev_reformed_usd - total_legacy_spend_usd) / gdp_usd) * 100.0
+        capped_reformed_balance_pct_gdp = ((rev_reformed_usd - total_capped_spend_usd) / gdp_usd) * 100.0
 
         annual_rows.append(
             {
@@ -208,7 +232,10 @@ def simulate_labor_and_fiscal_transition(
                 "total_human_labor_share_pct": round(labor_share_gdp * 100.0, 2),
                 "material_labor_share_pct": round(float(ts["material_labor_share_gdp"]) * 100.0, 2),
                 "chess_labor_share_pct": round(float(ts["chess_labor_share_gdp"]) * 100.0, 2),
+                "material_employed_pct": round(mat_emp_share * 100.0, 2),
+                "chess_employed_capped_pct": round(emp_h_capped * 100.0, 2),
                 "unemployment_total_pct": round(u_total * 100.0, 2),
+                "post_work_non_employed_pct": round(u_capped_total * 100.0, 2),
                 "unemployment_cog_hump_pct": round(u_cog_pool * 100.0, 2),
                 "unemployment_phys_hump_pct": round(u_phys_pool * 100.0, 2),
                 "public_core_spend_pct_gdp": round((public_core_spend_usd / gdp_usd) * 100.0, 2),
@@ -216,6 +243,8 @@ def simulate_labor_and_fiscal_transition(
                 "legacy_tax_rev_pct_gdp": round(legacy_rev_pct_gdp, 2),
                 "legacy_fiscal_deficit_pct_gdp": round(legacy_deficit_pct_gdp, 2),
                 "reformed_fiscal_surplus_pct_gdp": round(reformed_balance_pct_gdp, 2),
+                "capped_legacy_fiscal_deficit_pct_gdp": round(capped_legacy_deficit_pct_gdp, 2),
+                "capped_reformed_fiscal_surplus_pct_gdp": round(capped_reformed_balance_pct_gdp, 2),
             }
         )
 
@@ -223,14 +252,19 @@ def simulate_labor_and_fiscal_transition(
     peak_cog_row = max(annual_rows, key=lambda r: float(r["unemployment_cog_hump_pct"]))
     peak_phys_row = max(annual_rows, key=lambda r: float(r["unemployment_phys_hump_pct"]))
     peak_def_row = max(annual_rows, key=lambda r: float(r["legacy_fiscal_deficit_pct_gdp"]))
+    peak_cap_def_row = max(annual_rows, key=lambda r: float(r["capped_legacy_fiscal_deficit_pct_gdp"]))
     min_rev_row = min(annual_rows, key=lambda r: float(r["legacy_tax_rev_pct_gdp"]))
 
     return {
         "economy": economy,
         "path": path.name,
+        "chess_absorption_cap_pct": round(spec.chess_absorption_cap * 100.0, 1),
         "summary": {
             "peak_unemployment_pct": peak_u_row["unemployment_total_pct"],
             "peak_unemployment_year": peak_u_row["year"],
+            "post_work_2056_pct": annual_rows[-1]["post_work_non_employed_pct"],
+            "material_employed_2026_pct": annual_rows[0]["material_employed_pct"],
+            "material_employed_2056_pct": annual_rows[-1]["material_employed_pct"],
             "peak_cog_hump_pct": peak_cog_row["unemployment_cog_hump_pct"],
             "peak_cog_hump_year": peak_cog_row["year"],
             "peak_phys_hump_pct": peak_phys_row["unemployment_phys_hump_pct"],
@@ -242,10 +276,15 @@ def simulate_labor_and_fiscal_transition(
             ),
             "peak_legacy_deficit_pct_gdp": peak_def_row["legacy_fiscal_deficit_pct_gdp"],
             "peak_legacy_deficit_year": peak_def_row["year"],
+            "peak_capped_legacy_deficit_pct_gdp": peak_cap_def_row["capped_legacy_fiscal_deficit_pct_gdp"],
+            "peak_capped_legacy_deficit_year": peak_cap_def_row["year"],
             "min_legacy_tax_rev_pct_gdp": min_rev_row["legacy_tax_rev_pct_gdp"],
             "tax_rev_2026_pct_gdp": annual_rows[0]["legacy_tax_rev_pct_gdp"],
             "reformed_balance_2045_pct_gdp": next(
                 r["reformed_fiscal_surplus_pct_gdp"] for r in annual_rows if r["year"] == 2045
+            ),
+            "capped_reformed_balance_2045_pct_gdp": next(
+                r["capped_reformed_fiscal_surplus_pct_gdp"] for r in annual_rows if r["year"] == 2045
             ),
         },
         "annual": annual_rows,

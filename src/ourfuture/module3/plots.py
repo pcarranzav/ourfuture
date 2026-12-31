@@ -53,26 +53,37 @@ def plot_messy_middle_unemployment(results: dict, out_path: Path) -> None:
     u_tot = [r["unemployment_total_pct"] for r in base_oecd]
     u_cog = [r["unemployment_cog_hump_pct"] for r in base_oecd]
     u_phys = [r["unemployment_phys_hump_pct"] for r in base_oecd]
+    u_post = [r["post_work_non_employed_pct"] for r in base_oecd]
 
-    ax1.fill_between(yrs, 0, u_cog, color=PALETTE["purple"], alpha=0.28, label="Wave 1: Cognitive Displacement Pool (%)")
-    ax1.fill_between(yrs, u_cog, [c + p for c, p in zip(u_cog, u_phys)], color=PALETTE["amber"], alpha=0.35, label="Wave 2: Physical Robot Displacement Pool (%)")
-    ax1.plot(yrs, u_tot, color=PALETTE["coral"], linewidth=2.6, label="Total Unemployment Rate (incl. 4.5% natural)")
+    ax1.fill_between(yrs, 0, u_cog, color=PALETTE["purple"], alpha=0.26, label="Wave 1: Cognitive Displacement Pool (%)")
+    ax1.fill_between(yrs, u_cog, [c + p for c, p in zip(u_cog, u_phys)], color=PALETTE["amber"], alpha=0.32, label="Wave 2: Physical Robot Displacement Pool (%)")
+    ax1.plot(yrs, u_tot, color=PALETTE["coral"], linewidth=2.5, label="Full Chess-Economy Absorption (frictional hump)")
+    ax1.plot(yrs, u_post, color=PALETTE["navy"], linewidth=2.4, linestyle="--", label="Capped Chess Economy (25% cap → permanent post-work)")
 
     pk_idx = int(np.argmax(u_tot))
     ax1.annotate(
-        f"Peak {u_tot[pk_idx]:.1f}% ({yrs[pk_idx]})",
+        f"Frictional Peak {u_tot[pk_idx]:.1f}% ({yrs[pk_idx]})",
         xy=(yrs[pk_idx], u_tot[pk_idx]),
-        xytext=(yrs[pk_idx] + 3.5, u_tot[pk_idx] + 1.5),
-        fontsize=8.5,
+        xytext=(yrs[pk_idx] - 11.5, u_tot[pk_idx] + 8.5),
+        fontsize=8.2,
         fontweight="bold",
         color=PALETTE["coral"],
         arrowprops={"arrowstyle": "->", "color": PALETTE["coral"], "lw": 1.1},
     )
+    ax1.annotate(
+        f"Permanent Post-Work: {u_post[-1]:.1f}%",
+        xy=(yrs[-1], u_post[-1]),
+        xytext=(yrs[-1] - 10.2, u_post[-1] + 6.5),
+        fontsize=8.2,
+        fontweight="bold",
+        color=PALETTE["navy"],
+        arrowprops={"arrowstyle": "->", "color": PALETTE["navy"], "lw": 1.1},
+    )
     ax1.set_xlabel("Year")
     ax1.set_ylabel("Share of Labor Force (%)")
-    ax1.set_ylim(0, max(u_tot) * 1.25)
-    ax1.set_title("A. OECD Messy Middle: Two-Wave Frictional Unemployment")
-    ax1.legend(loc="upper right", fontsize=8.0)
+    ax1.set_ylim(0, max(max(u_tot), max(u_post)) * 1.24)
+    ax1.set_title("A. OECD Messy Middle: Frictional Hump vs. Permanent Post-Work")
+    ax1.legend(loc="upper left", fontsize=7.6)
 
     # Panel B: Compare all 3 speeds (OECD vs Developing Baseline)
     style_map = [
