@@ -767,6 +767,97 @@ input[type="range"]::-webkit-slider-thumb:hover {
   border-left-color: var(--indigo);
 }
 
+/* Plain-English Explainer Callouts & Regime Guides */
+.plain-english {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--amber);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.2rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  box-shadow: var(--shadow-sm);
+}
+
+.plain-english strong {
+  color: var(--ink);
+}
+
+.plain-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--amber);
+  background: var(--amber-soft);
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.plain-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.55rem;
+}
+
+.plain-compare-item {
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.plain-compare-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.88rem;
+}
+
+.regime-guide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 1.2rem;
+}
+
+.regime-guide.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.regime-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--teal);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  font-size: 0.83rem;
+  color: var(--ink-muted);
+}
+
+.regime-card strong {
+  color: var(--ink);
+}
+
+.regime-card > strong:first-child {
+  display: block;
+  font-size: 0.88rem;
+  margin-bottom: 0.2rem;
+}
+
+.regime-card .regime-nick {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--ink-faint);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
 /* Deep-Dive Details Accordion */
 details.deep-dive {
   margin-top: 1.25rem;
@@ -1062,7 +1153,10 @@ footer {
   .module-strip,
   .grid-2,
   .grid-4,
-  .roadmap-grid {
+  .roadmap-grid,
+  .plain-compare,
+  .regime-guide,
+  .regime-guide.cols-3 {
     grid-template-columns: 1fr;
   }
   .grid-3 {
