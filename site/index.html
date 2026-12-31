@@ -24,7 +24,6 @@
         <a class="nav-pill" href="#act-1">I. Physical Floors</a>
         <a class="nav-pill" href="#act-2">II. Macro &amp; Capital</a>
         <a class="nav-pill" href="#act-3">III. Roadmap</a>
-        <a class="nav-pill" href="#registry">Assumptions Log</a>
       </nav>
       <div class="topbar-actions">
         <button class="icon-btn" id="open-glossary-btn" type="button">Glossary</button>
@@ -45,12 +44,11 @@
         <span class="gloss" data-term="ASI">Artificial Superintelligence (ASI)</span>,
         mass-scale robotics, and abundant energy reshape prices, wages, capital concentration, and global
         inequality across both <span class="gloss" data-term="OECD">Organisation for Economic Co-operation and Development (OECD)</span> and developing economies.
-        Every chart and simulator below is live-synced to our Python models and transparent assumptions log.
+        Every chart and simulator below is live-synced to our Python models in the open repository.
       </p>
       <div class="hero-cta-row">
         <a class="btn-primary" href="#act-1">Start Reading the Story ↓</a>
         <a class="btn-secondary" href="#dist-sandbox">Jump to Redistribution Sandbox</a>
-        <a class="btn-secondary" href="#registry">Inspect All Assumptions</a>
       </div>
       <div class="module-strip" id="module-strip"></div>
     </div>
@@ -73,30 +71,38 @@
         <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module1-physical-floors.md" target="_blank" rel="noopener">Full Technical Report ↗</a>
       </div>
 
-      <!-- Chapter 1.0: The Global Material Basket -->
+      <!-- Chapter 1.1: The Global Material Basket -->
       <article class="chapter" id="ch-basket">
         <div class="chapter-head">
           <div class="chapter-num">Chapter 1.1 • Material Abundance &amp; Global Convergence</div>
-          <h3>An OECD-standard material life can deflate 68–78%—converging toward today's developing-world price floor</h3>
+          <h3>Material costs fall 68–78% in OECD economies and 39–55% for developing-world subsistence—while leveling up to OECD standards drops 45–62%</h3>
           <p>
-            Select a physical regime below to see how the monthly per-person cost of food, shelter, electricity, and clean water transforms.
-            Notice the global asymmetry: robotics slashes expensive OECD construction labor, while in developing economies it brings
-            <em>OECD-quality</em> modern living down to roughly today's local subsistence cost.
+            Compare all four physical regimes across three tracks below: <strong>OECD Standard</strong> (40 m²/person),
+            <strong>Developing Local Subsistence</strong> (20 m²/person, +2% <span class="gloss" data-term="WACC">Weighted Average Cost of Capital (WACC)</span> risk premium),
+            and <strong>Developing Upgraded to OECD Standard</strong> (40 m²/person modern build at developing land &amp; WACC).
           </p>
         </div>
 
         <div class="card">
+          <div class="control-bar" style="margin-bottom:0.75rem;">
+            <div class="segmented" id="basket-track-pills">
+              <button class="seg-btn active" data-btrack="oecd" aria-pressed="true">OECD Standard (40 m²)</button>
+              <button class="seg-btn" data-btrack="dev_local" aria-pressed="false">Developing Subsistence (20 m²)</button>
+              <button class="seg-btn" data-btrack="dev_upgraded" aria-pressed="false">Developing → OECD Std. (40 m²)</button>
+            </div>
+            <span class="badge badge-live" id="basket-delta-badge">68% below 2026</span>
+          </div>
           <div class="control-bar">
             <div class="segmented" id="basket-scenario-pills"></div>
-            <span class="badge badge-live" id="basket-delta-badge">Baseline</span>
+            <span style="font-family:var(--font-mono);font-size:0.76rem;color:var(--ink-faint);" id="basket-wacc-tag">WACC: 5%</span>
           </div>
 
           <div class="grid-4" id="basket-kpis"></div>
 
           <div style="margin-top: 1.15rem;">
             <div class="slider-label">
-              <span>Monthly Per-Person Material Basket Breakdown (constant 2026 USD)</span>
-              <span class="slider-val" id="basket-total-label">$707/mo</span>
+              <span id="basket-bar-title">Monthly Per-Person Material Basket Breakdown (constant 2026 USD)</span>
+              <span class="slider-val" id="basket-total-label">$228/person/mo</span>
             </div>
             <div class="stacked-bar" id="basket-bar"></div>
             <div class="legend-row">
@@ -108,6 +114,7 @@
           </div>
 
           <div class="callout" id="basket-callout"></div>
+          <div class="grid-3" id="basket-compare-strip" style="margin-top:0.9rem;"></div>
         </div>
       </article>
 
@@ -246,7 +253,7 @@
         </div>
 
         <details class="deep-dive">
-          <summary>Dive into Module 1 Physics, Sensitivity Bands &amp; Logged Assumptions (A-001–A-015)</summary>
+          <summary>Dive into Module 1 Physics, Sensitivity Bands &amp; Documentation</summary>
           <div class="deep-dive-body">
             <p id="m1-sens-summary">
               Every physical floor is computed from first-principles conservation and engineering equations with explicit
@@ -256,7 +263,11 @@
               LCOE = (CapEx · CRF(r, N) + FOM) / (CF · 8760) + VOM + Fuel + Firming &nbsp;|&nbsp;
               ΔT_waste ≈ λ · (P_electric / η_th) / A_Earth, &nbsp; λ = 0.81 K/(W/m²)
             </div>
-            <div class="tag-row" id="m1-assump-tags"></div>
+            <p style="margin:0.6rem 0 0;">
+              Full derivations and logged assumptions (<code>A-001</code>–<code>A-015</code>):
+              <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module1-physical-floors.md" target="_blank" rel="noopener">Module 1 Technical Report ↗</a> ·
+              <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/decisions-and-assumptions.md" target="_blank" rel="noopener">Decisions &amp; Assumptions Log ↗</a>
+            </p>
           </div>
         </details>
       </article>
@@ -474,7 +485,7 @@
         </div>
 
         <details class="deep-dive">
-          <summary>Dive into Module 2 Equations, Calibrations &amp; Logged Assumptions (A-016–A-020)</summary>
+          <summary>Dive into Module 2 Equations, Calibrations &amp; Documentation</summary>
           <div class="deep-dive-body">
             <p>
               Nested <span class="gloss" data-term="CRS">Constant Returns to Scale (CRS)</span> CES production clears fixed human cognitive/physical endowments and land
@@ -486,7 +497,11 @@
               P_P·Q_P = (β_P / β_M)·(Y_M − m̄) &nbsp;|&nbsp;
               I_composite = m̄ + (I − m̄) / (P_P^β_P · (w_H/w_H0)^β_H)
             </div>
-            <div class="tag-row" id="m2-assump-tags"></div>
+            <p style="margin:0.6rem 0 0;">
+              Full derivations and logged assumptions (<code>A-016</code>–<code>A-020</code>):
+              <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module2-macro-distribution.md" target="_blank" rel="noopener">Module 2 Technical Report ↗</a> ·
+              <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/decisions-and-assumptions.md" target="_blank" rel="noopener">Decisions &amp; Assumptions Log ↗</a>
+            </p>
           </div>
         </details>
       </article>
@@ -533,36 +548,6 @@
         </div>
       </div>
     </section>
-
-    <!-- ================================================================ -->
-    <!-- LIVING APPENDIX: ASSUMPTIONS & DECISIONS REGISTRY                -->
-    <!-- ================================================================ -->
-    <section class="act-section" id="registry">
-      <div class="act-header">
-        <div>
-          <div class="act-kicker">Transparency &amp; Attribution</div>
-          <h2>Living Decisions &amp; Assumptions Log</h2>
-          <p class="act-subtitle">
-            Auto-synced from <code>docs/decisions-and-assumptions.md</code>. Every structural decision (<code>D-xxx</code>) and
-            modeling assumption (<code>A-xxx</code>) is attributed to <strong>Human</strong>, <strong>Agent</strong>, or <strong>Joint</strong>.
-          </p>
-        </div>
-        <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/decisions-and-assumptions.md" target="_blank" rel="noopener">View Source Log ↗</a>
-      </div>
-
-      <div class="control-bar">
-        <div class="segmented" id="reg-owner-pills">
-          <button class="seg-btn active" data-rowner="All">All Owners</button>
-          <button class="seg-btn" data-rowner="Human">Human</button>
-          <button class="seg-btn" data-rowner="Joint">Joint</button>
-          <button class="seg-btn" data-rowner="Agent">Agent</button>
-        </div>
-        <div class="segmented" id="reg-mod-pills"></div>
-        <input class="search-input" id="reg-search" aria-label="Filter decisions and assumptions" type="search" placeholder="Filter by ID, keyword, parameter..." />
-      </div>
-
-      <div class="registry-list" id="registry-list"></div>
-    </section>
   </main>
 
   <footer>
@@ -573,6 +558,7 @@
       </div>
       <div style="display:flex;gap:1rem;flex-wrap:wrap;">
         <a href="https://github.com/pcarranzav/ourfuture" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/decisions-and-assumptions.md" target="_blank" rel="noopener">Decisions &amp; Assumptions Log</a>
         <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/glossary.md" target="_blank" rel="noopener">Glossary</a>
         <a href="https://github.com/pcarranzav/ourfuture/blob/main/AGENTS.md" target="_blank" rel="noopener">Methodology &amp; Rules</a>
         <a href="data/research_data.json" target="_blank" rel="noopener">Raw JSON Data</a>

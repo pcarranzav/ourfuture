@@ -469,6 +469,239 @@ def compute_sensitivity_bands() -> dict[str, dict[str, float]]:
     }
 
 
+def build_developing_integrated_scenarios() -> list[dict[str, float | str]]:
+    """Run all four Module 1 physical regimes for Developing / Global South economies.
+
+    Tracks BOTH:
+      1. Local Subsistence Standard (20 m^2/person basic dwelling, 80 kWh/mo, 100 L/day)
+      2. Upgraded OECD-Standard Living (40 m^2/person modern dwelling, 300 kWh/mo, 200 L/day)
+
+    Models realistic developing-world structural differences:
+      - Higher real financing cost (+2% WACC risk premium over OECD: 9% -> 8% -> 7% -> 6%).
+      - Already-inexpensive local construction labor ($200/m^2 in 2026 vs. $1,200/m^2 in OECD),
+        so early transition robotics yield smaller percentage shelter drops than in OECD.
+      - Strong sunbelt solar capacity factor (0.29 vs. OECD 0.26) partially offsetting higher WACC.
+      - Lower abundant-land cost ($8k per 100 m^2 plot vs. $25k in OECD).
+    """
+    # Developing raw PV LCOE at 7% WACC & 29% sunbelt CF (passed into firming calc!)
+    dev_raw_pv_lcoe = float(
+        compute_lcoe(
+            EnergySourceSpec(
+                "Developing Raw Sunbelt PV", 320, 0.07, 30, 0.29, 6, 0.001, 0.0, 0.0, 14.0, 0.25
+            )
+        )["total_usd_per_kwh"]
+    )
+    # Developing sunbelt solar+BESS firming at 7% WACC (vs. OECD 5% WACC)
+    dev_firm_solar = compute_solar_bess_firming_usd_per_kwh(
+        storage_hours_per_avg_kw=14.0,
+        bess_capex_usd_per_kwh=65.0,
+        wacc=0.07,
+        pv_overbuild_factor=1.40,
+        raw_pv_lcoe_usd_per_kwh=dev_raw_pv_lcoe,
+        transmission_usd_per_kwh=0.010,
+    )["total_firming_usd_per_kwh"]
+    desert_albedo_heat = solar_albedo_waste_heat_ratio(0.35, 0.10, 0.25)
+
+    dev_co_solar = compute_lcoe(
+        EnergySourceSpec(
+            "Developing Sunbelt Solar+BESS Co-located",
+            320,
+            0.07,
+            30,
+            0.29,
+            6,
+            0.001,
+            0.0,
+            0.010,
+            14.0,
+            0.25,
+            net_waste_heat_per_electric_w=desert_albedo_heat,
+        )
+    )
+    dev_firm_solar_lcoe = compute_lcoe(
+        EnergySourceSpec(
+            "Developing Sunbelt Solar+BESS 24/7 Firm",
+            320,
+            0.07,
+            30,
+            0.29,
+            6,
+            0.001,
+            0.0,
+            dev_firm_solar,
+            14.0 * 1.40,
+            0.25,
+            net_waste_heat_per_electric_w=desert_albedo_heat,
+        )
+    )
+    dev_trans_lcoe = compute_lcoe(
+        EnergySourceSpec(
+            "Developing Constrained Grid",
+            1250,
+            0.08,
+            30,
+            0.46,
+            26,
+            0.003,
+            0.009,
+            0.018,
+            10.0,
+            0.42,
+        )
+    )
+    dev_fusion_lcoe = compute_lcoe(
+        EnergySourceSpec(
+            "Developing Compact Fusion",
+            1050,
+            0.06,
+            40,
+            0.90,
+            21,
+            0.002,
+            0.0003,
+            0.006,
+            0.5,
+            0.60,
+        )
+    )
+
+    configs = [
+        dict(
+            scenario="Baseline_2026",
+            wacc=0.09,
+            grid_price=0.090,
+            flex_price=0.090,
+            food_day=1.30,
+            local_water_m3=0.50,
+            upgraded_water_spec=WaterSystemSpec(
+                "Dev 2026 Upgraded", 0.090, 3.2, 50.0, 20.0, plant_capex_usd_per_m3_day=1250.0, wacc=0.09, om_chem_membrane_usd_per_m3=0.16
+            ),
+            local_shelter=default_shelter_archetypes()[0],  # Exact match to 2026 reference ($61k, 9% WACC)
+            upgraded_shelter=ShelterArchetypeSpec(
+                "Dev Modern 2026", "Developing Rural", "2026 Developing", 100.0, 420.0, 350.0, 12_000.0, 8_000.0, wacc=0.09
+            ),
+        ),
+        dict(
+            scenario="Constrained_Transition",
+            wacc=0.08,
+            grid_price=float(dev_trans_lcoe["total_usd_per_kwh"]),
+            flex_price=float(dev_trans_lcoe["total_usd_per_kwh"]),
+            food_day=1.15,
+            local_water_m3=0.46,
+            upgraded_water_spec=WaterSystemSpec(
+                "Dev Trans Upgraded",
+                float(dev_trans_lcoe["total_usd_per_kwh"]),
+                2.7,
+                150.0,
+                100.0,
+                plant_capex_usd_per_m3_day=980.0,
+                wacc=0.08,
+                om_chem_membrane_usd_per_m3=0.13,
+            ),
+            local_shelter=ShelterArchetypeSpec(
+                "Dev Local Trans", "Developing Rural", "Trans", 100.0, 260.0, 185.0, 4_800.0, 8_000.0, 75.0, wacc=0.08
+            ),
+            upgraded_shelter=ShelterArchetypeSpec(
+                "Dev Modern Trans", "Developing Rural", "Trans", 100.0, 360.0, 280.0, 10_000.0, 8_000.0, wacc=0.08
+            ),
+        ),
+        dict(
+            scenario="Abundant_Solar_No_Fusion",
+            wacc=0.07,
+            grid_price=float(dev_firm_solar_lcoe["total_usd_per_kwh"]),
+            flex_price=float(dev_co_solar["total_usd_per_kwh"]),
+            food_day=0.90,
+            local_water_m3=None,  # Uses co-located sunbelt solar SWRO
+            upgraded_water_spec=WaterSystemSpec(
+                "Dev Solar SWRO",
+                float(dev_co_solar["total_usd_per_kwh"]),
+                2.3,
+                50.0,
+                20.0,
+                plant_capex_usd_per_m3_day=700.0,
+                wacc=0.07,
+                om_chem_membrane_usd_per_m3=0.10,
+            ),
+            local_shelter=default_shelter_archetypes()[4],  # Developing Rural / Peri-Urban (Robotic) ($44k, 7% WACC)
+            upgraded_shelter=ShelterArchetypeSpec(
+                "Dev Modern Solar", "Developing Rural", "Solar", 100.0, 300.0, 180.0, 8_000.0, 8_000.0, wacc=0.07
+            ),
+        ),
+        dict(
+            scenario="Fusion_Post_Scarcity",
+            wacc=0.06,
+            grid_price=float(dev_fusion_lcoe["total_usd_per_kwh"]),
+            flex_price=float(dev_fusion_lcoe["total_usd_per_kwh"]),
+            # Developing staple food path ($1.30 -> $1.15 -> $0.90 -> $0.72/day): reflects
+            # lower rural land & tropical multi-crop non-energy costs vs. temperate OECD crops,
+            # dropping further under automated bio-optimized farming & cheap fertilizer/energy.
+            food_day=0.72,
+            local_water_m3=None,  # Uses fusion SWRO
+            upgraded_water_spec=WaterSystemSpec(
+                "Dev Fusion SWRO",
+                float(dev_fusion_lcoe["total_usd_per_kwh"]),
+                2.1,
+                50.0,
+                20.0,
+                plant_capex_usd_per_m3_day=550.0,
+                wacc=0.06,
+                om_chem_membrane_usd_per_m3=0.08,
+            ),
+            local_shelter=ShelterArchetypeSpec(
+                "Dev Local Fusion", "Developing Rural", "Fusion", 100.0, 170.0, 80.0, 3_500.0, 8_000.0, 75.0, wacc=0.06
+            ),
+            upgraded_shelter=ShelterArchetypeSpec(
+                "Dev Modern Fusion", "Developing Rural", "Fusion", 100.0, 240.0, 110.0, 6_000.0, 8_000.0, wacc=0.06
+            ),
+        ),
+    ]
+
+    rows: list[dict[str, float | str]] = []
+    for cfg in configs:
+        sh_loc = compute_shelter_economics(cfg["local_shelter"])
+        sh_upg = compute_shelter_economics(cfg["upgraded_shelter"])
+        w_upg = compute_water_economics(cfg["upgraded_water_spec"])
+        w_loc_m3 = float(cfg["local_water_m3"]) if cfg["local_water_m3"] is not None else float(w_upg["total_usd_per_m3"])
+
+        # Local subsistence basket (20 m^2/person, 80 kWh/mo, 100 L/day = 36.5 m^3/yr)
+        loc_shelter_mo = float(sh_loc["monthly_amortized_usd"]) / 5.0
+        loc_food_mo = float(cfg["food_day"]) * DAYS_PER_MONTH
+        loc_elec_mo = 80.0 * float(cfg["grid_price"])
+        loc_water_mo = (36.5 / 12.0) * w_loc_m3
+        loc_total_mo = loc_shelter_mo + loc_food_mo + loc_elec_mo + loc_water_mo
+
+        # Upgraded OECD-standard basket in developing country (40 m^2/person, 300 kWh/mo, 200 L/day)
+        upg_shelter_mo = float(sh_upg["monthly_amortized_usd"]) / HOUSEHOLD_SIZE_PERSONS
+        upg_food_mo = float(cfg["food_day"]) * DAYS_PER_MONTH
+        upg_elec_mo = PERSONAL_ELECTRICITY_KWH_MONTH * float(cfg["grid_price"])
+        upg_water_mo = float(w_upg["monthly_municipal_usd_per_person"])
+        upg_total_mo = upg_shelter_mo + upg_food_mo + upg_elec_mo + upg_water_mo
+
+        rows.append(
+            {
+                "scenario": cfg["scenario"],
+                "wacc": cfg["wacc"],
+                "energy_usd_per_kwh": round(float(cfg["grid_price"]), 4),
+                "flex_energy_usd_per_kwh": round(float(cfg["flex_price"]), 4),
+                "food_usd_per_person_day": round(float(cfg["food_day"]), 2),
+                "water_local_usd_per_m3": round(w_loc_m3, 2),
+                "water_swro_usd_per_m3": round(float(w_upg["total_usd_per_m3"]), 2),
+                "local_shelter_100m2_upfront_usd": round(float(sh_loc["total_upfront_usd"]), 0),
+                "local_shelter_per_person_usd_month": round(loc_shelter_mo, 1),
+                "local_food_usd_per_person_month": round(loc_food_mo, 1),
+                "local_electricity_usd_per_person_month": round(loc_elec_mo, 1),
+                "local_water_usd_per_person_month": round(loc_water_mo, 1),
+                "local_subsistence_basket_usd_month": round(loc_total_mo, 1),
+                "upgraded_shelter_100m2_upfront_usd": round(float(sh_upg["total_upfront_usd"]), 0),
+                "upgraded_shelter_per_person_usd_month": round(upg_shelter_mo, 1),
+                "upgraded_electricity_usd_per_person_month": round(upg_elec_mo, 1),
+                "upgraded_water_usd_per_person_month": round(upg_water_mo, 1),
+                "upgraded_oecd_standard_basket_usd_month": round(upg_total_mo, 1),
+            }
+        )
+    return rows
+
+
 def compute_developing_world_2026_reference() -> dict[str, float | str]:
     """2026 Developing-World / Global-South subsistence benchmark (not US/OECD prices or standards).
 
@@ -527,6 +760,7 @@ def run_all_scenarios() -> dict:
         "water_systems": [compute_water_economics(w) for w in default_water_systems()],
         "shelter_archetypes": [compute_shelter_economics(s) for s in default_shelter_archetypes()],
         "developing_world_2026_reference": compute_developing_world_2026_reference(),
+        "developing_integrated_scenarios": build_developing_integrated_scenarios(),
         "integrated_scenarios": build_integrated_scenarios(),
         "sensitivity_bands_2040s": compute_sensitivity_bands(),
     }

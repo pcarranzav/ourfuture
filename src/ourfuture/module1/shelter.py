@@ -125,6 +125,18 @@ def default_shelter_archetypes() -> list[ShelterArchetypeSpec]:
         # Robotic Abundance (holding positional land constant in real 2026 USD;
         # Module 2 models wealth-driven bidding UP of prime urban land!)
         ShelterArchetypeSpec(
+            name="Developing Rural / Peri-Urban (Robotic)",
+            location_tier="Developing Rural",
+            regime="Robotic Abundance",
+            floor_area_m2=100.0,
+            materials_usd_per_m2=210.0,
+            labor_and_soft_usd_per_m2=110.0,
+            site_utilities_usd=4_000.0,
+            land_and_location_usd=8_000.0,
+            embodied_energy_mwh_th=75.0,
+            wacc=0.07,  # +2% developing financing risk premium above OECD 5%
+        ),
+        ShelterArchetypeSpec(
             name="Abundant-Land Modern Home (Robotic)",
             location_tier="OECD Rural",
             regime="Robotic Abundance",

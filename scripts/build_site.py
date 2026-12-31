@@ -1,16 +1,18 @@
-"""Compile all research outputs, assumptions, and glossary into the live site data bundle.
+"""Compile all research outputs and glossary into the live site data bundle.
 
 Reads:
   - results/module1/summary.json
   - results/module2/summary.json
-  - docs/decisions-and-assumptions.md
   - docs/glossary.md
 
 Writes:
   - site/data/research_data.json (pure JSON for fetch/API consumers)
   - site/data/research_data.js   (window.OURFUTURE_DATA bundle so site works offline via file:// too)
 
-Run this script whenever any module model, assumption, or glossary entry is updated:
+Note: The full Decisions & Assumptions Log lives in docs/decisions-and-assumptions.md
+in the GitHub repository (linked from the website) rather than as an on-site section.
+
+Run this script whenever any module model or glossary entry is updated:
     uv run python scripts/build_site.py
 """
 
@@ -33,51 +35,6 @@ def _split_md_row(line: str) -> list[str]:
     if stripped.endswith("|") and not stripped.endswith(r"\|"):
         stripped = stripped[:-1]
     return [c.replace(r"\|", "|").strip() for c in re.split(r"(?<!\\)\|", stripped)]
-
-
-def parse_decisions_and_assumptions(md_path: Path) -> dict[str, list[dict[str, str]]]:
-    """Parse D-xxx and A-xxx tables from docs/decisions-and-assumptions.md."""
-    text = md_path.read_text(encoding="utf-8")
-    decisions: list[dict[str, str]] = []
-    assumptions: list[dict[str, str]] = []
-    current_section = "General"
-
-    for line in text.splitlines():
-        if line.startswith("## "):
-            current_section = line[3:].strip()
-            continue
-        if not line.startswith("| `"):
-            continue
-        cells = _split_md_row(line)
-        if len(cells) == 6 and cells[0].startswith("`D-"):
-            decisions.append(
-                {
-                    "id": cells[0].strip("`"),
-                    "date": cells[1],
-                    "owner": cells[2],
-                    "status": cells[3],
-                    "text": cells[4],
-                    "rationale": cells[5],
-                    "section": "Scope & Process",
-                }
-            )
-        elif len(cells) == 7 and cells[0].startswith("`A-"):
-            mod_match = re.match(r"^(Module \d+)", current_section)
-            module_tag = mod_match.group(1) if mod_match else current_section
-            assumptions.append(
-                {
-                    "id": cells[0].strip("`"),
-                    "date": cells[1],
-                    "owner": cells[2],
-                    "status": cells[3],
-                    "sensitivity": cells[4],
-                    "text": cells[5],
-                    "rationale": cells[6],
-                    "module": module_tag,
-                }
-            )
-
-    return {"decisions": decisions, "assumptions": assumptions}
 
 
 def parse_glossary(md_path: Path) -> dict[str, list[dict[str, str]]]:
@@ -109,12 +66,10 @@ def parse_glossary(md_path: Path) -> dict[str, list[dict[str, str]]]:
 def build_site_data(out_dir: Path | None = None) -> Path:
     m1_path = REPO_ROOT / "results" / "module1" / "summary.json"
     m2_path = REPO_ROOT / "results" / "module2" / "summary.json"
-    da_path = REPO_ROOT / "docs" / "decisions-and-assumptions.md"
     gl_path = REPO_ROOT / "docs" / "glossary.md"
 
     m1 = json.loads(m1_path.read_text(encoding="utf-8"))
     m2 = json.loads(m2_path.read_text(encoding="utf-8"))
-    da = parse_decisions_and_assumptions(da_path)
     gl = parse_glossary(gl_path)
 
     payload = {
@@ -163,8 +118,6 @@ def build_site_data(out_dir: Path | None = None) -> Path:
         },
         "module1": m1,
         "module2": m2,
-        "decisions": da["decisions"],
-        "assumptions": da["assumptions"],
         "glossary": gl,
     }
 
@@ -185,11 +138,9 @@ def build_site_data(out_dir: Path | None = None) -> Path:
     rel_json = json_path.relative_to(REPO_ROOT) if json_path.is_relative_to(REPO_ROOT) else json_path
     rel_js = js_path.relative_to(REPO_ROOT) if js_path.is_relative_to(REPO_ROOT) else js_path
     print("Site data bundle built successfully:")
-    print(f"  JSON:        {rel_json} ({json_path.stat().st_size:,} bytes)")
-    print(f"  JS bundle:   {rel_js} ({js_path.stat().st_size:,} bytes)")
-    print(f"  Decisions:   {len(da['decisions'])}")
-    print(f"  Assumptions: {len(da['assumptions'])}")
-    print(f"  Glossary:    {len(gl['acronyms'])} acronyms, {len(gl['concepts'])} concepts")
+    print(f"  JSON:      {rel_json} ({json_path.stat().st_size:,} bytes)")
+    print(f"  JS bundle: {rel_js} ({js_path.stat().st_size:,} bytes)")
+    print(f"  Glossary:  {len(gl['acronyms'])} acronyms, {len(gl['concepts'])} concepts")
     return json_path
 
 

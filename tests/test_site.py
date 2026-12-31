@@ -33,20 +33,18 @@ def test_build_site_and_committed_bundle_in_sync(tmp_path: Path) -> None:
     payload = json.loads(fresh_json.read_text(encoding="utf-8"))
     assert "meta" in payload
     assert "module1" in payload and payload["module1"]
+    assert len(payload["module1"]["developing_integrated_scenarios"]) == 4
     assert "module2" in payload and payload["module2"]
     assert "wealth_profiles" in payload["module2"]
     assert "redistribution_regimes" in payload["module2"]
 
-    # Decisions, assumptions, and glossary parsed cleanly
-    assert len(payload["decisions"]) >= 9
-    assert len(payload["assumptions"]) >= 20
+    # Decisions/Assumptions log lives in the GitHub repo rather than on-site
+    assert "decisions" not in payload
+    assert "assumptions" not in payload
+
+    # Glossary parsed cleanly
     assert len(payload["glossary"]["acronyms"]) >= 40
     assert len(payload["glossary"]["concepts"]) >= 10
-
-    for item in payload["decisions"] + payload["assumptions"]:
-        assert item["id"]
-        assert item["owner"] in {"Human", "Agent", "Joint"}
-        assert item["text"]
 
     # JS bundle must wrap the exact JSON object cleanly
     js_text = fresh_js.read_text(encoding="utf-8")
@@ -76,6 +74,7 @@ def test_site_glossary_terms_resolve_and_no_local_paths() -> None:
         valid_terms.add(c["term"].split("(")[0].strip().lower())
 
     html = (SITE_DIR / "index.html").read_text(encoding="utf-8")
+    assert 'id="registry"' not in html
     terms = re.findall(r'class="gloss"[^>]*data-term="([^"]+)"', html)
     assert len(terms) >= 10
     missing = [t for t in terms if t.lower() not in valid_terms]

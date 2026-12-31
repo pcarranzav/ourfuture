@@ -178,6 +178,10 @@ def test_shelter_non_depreciating_land_carry() -> None:
     assert archetypes["Global Prime Urban Core (Robotic)"]["positional_land_share_pct"] > 90.0
     assert archetypes["Abundant-Land Modern Home (Robotic)"]["total_upfront_usd"] < 100_000.0
     assert archetypes["Developing Rural / Peri-Urban (2026)"]["total_upfront_usd"] < 75_000.0
+    assert (
+        archetypes["Developing Rural / Peri-Urban (Robotic)"]["total_upfront_usd"]
+        < archetypes["Developing Rural / Peri-Urban (2026)"]["total_upfront_usd"]
+    )
 
 
 def test_water_thermodynamic_floor_and_gravity_penalty() -> None:
@@ -215,6 +219,34 @@ def test_integrated_scenarios_sensitivity_and_plot_smoke(tmp_path: Path) -> None
     dev_ref = data["developing_world_2026_reference"]
     assert 80.0 < dev_ref["basic_basket_per_person_usd_month"] < 200.0
     assert dev_ref["basic_basket_per_person_usd_month"] < by_name["Baseline_2026"]["basic_basket_per_person_usd_month"] * 0.30
+
+    # Developing-world 4-scenario trajectories (both Local Subsistence and Upgraded OECD Standard)
+    dev_by_name = {row["scenario"]: row for row in data["developing_integrated_scenarios"]}
+    assert dev_by_name["Baseline_2026"]["local_subsistence_basket_usd_month"] == pytest.approx(
+        dev_ref["basic_basket_per_person_usd_month"], abs=0.2
+    )
+    assert (
+        dev_by_name["Fusion_Post_Scarcity"]["local_subsistence_basket_usd_month"]
+        < dev_by_name["Abundant_Solar_No_Fusion"]["local_subsistence_basket_usd_month"]
+        < dev_by_name["Constrained_Transition"]["local_subsistence_basket_usd_month"]
+        < dev_by_name["Baseline_2026"]["local_subsistence_basket_usd_month"]
+    )
+    assert (
+        dev_by_name["Fusion_Post_Scarcity"]["upgraded_oecd_standard_basket_usd_month"]
+        < dev_by_name["Abundant_Solar_No_Fusion"]["upgraded_oecd_standard_basket_usd_month"]
+        < dev_by_name["Constrained_Transition"]["upgraded_oecd_standard_basket_usd_month"]
+        < dev_by_name["Baseline_2026"]["upgraded_oecd_standard_basket_usd_month"]
+    )
+    # Early transition percentage drop is smaller in Developing local subsistence than OECD
+    oecd_trans_drop = 1.0 - (
+        by_name["Constrained_Transition"]["basic_basket_per_person_usd_month"]
+        / by_name["Baseline_2026"]["basic_basket_per_person_usd_month"]
+    )
+    dev_trans_drop = 1.0 - (
+        dev_by_name["Constrained_Transition"]["local_subsistence_basket_usd_month"]
+        / dev_by_name["Baseline_2026"]["local_subsistence_basket_usd_month"]
+    )
+    assert dev_trans_drop < oecd_trans_drop
 
     bands = compute_sensitivity_bands()
     for metric, vals in bands.items():

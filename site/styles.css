@@ -823,29 +823,6 @@ details.deep-dive[open] summary::after {
   color: var(--ink);
 }
 
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.75rem;
-}
-
-.assump-tag {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  padding: 0.18rem 0.5rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface-subtle);
-  color: var(--ink);
-  cursor: pointer;
-}
-
-.assump-tag:hover {
-  border-color: var(--teal);
-  color: var(--teal);
-}
-
 /* SVG Visualizations */
 .viz-svg {
   width: 100%;
@@ -913,7 +890,7 @@ details.deep-dive[open] summary::after {
   margin-bottom: 0.25rem;
 }
 
-/* Assumptions & Decisions Table Explorer */
+/* Search Input */
 .search-input {
   width: 100%;
   max-width: 320px;
@@ -926,56 +903,40 @@ details.deep-dive[open] summary::after {
   font-size: 0.84rem;
 }
 
-.registry-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem;
-  margin-top: 1rem;
-}
-
-.registry-item {
-  background: var(--surface);
+.compare-mini {
+  background: var(--surface-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 0.95rem 1.05rem;
+  padding: 0.7rem 0.9rem;
   display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: border-color 0.16s ease;
 }
 
-.registry-meta {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.4rem;
+.compare-mini:hover {
+  border-color: var(--border-strong);
+}
+
+.compare-mini.active {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+}
+
+.compare-mini-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.compare-mini-val {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-}
-
-.pill-id {
+  font-size: 0.88rem;
   font-weight: 700;
-  color: var(--ink);
-  background: var(--surface-subtle);
-  padding: 0.12rem 0.45rem;
-  border-radius: 4px;
-}
-
-.pill-owner-Human { background: var(--coral-soft); color: var(--coral); padding: 0.12rem 0.45rem; border-radius: 999px; }
-.pill-owner-Agent { background: var(--indigo-soft); color: var(--indigo); padding: 0.12rem 0.45rem; border-radius: 999px; }
-.pill-owner-Joint { background: var(--teal-soft); color: var(--teal); padding: 0.12rem 0.45rem; border-radius: 999px; }
-.pill-sens-High { color: var(--coral); font-weight: 600; }
-.pill-sens-Medium { color: var(--amber); font-weight: 600; }
-
-.registry-text {
-  font-size: 0.84rem;
-  color: var(--ink);
-  margin: 0;
-}
-
-.registry-rationale {
-  font-size: 0.79rem;
-  color: var(--ink-muted);
-  margin: 0;
+  color: var(--teal);
+  white-space: nowrap;
 }
 
 /* Glossary Drawer Modal */
@@ -1101,7 +1062,6 @@ footer {
   .module-strip,
   .grid-2,
   .grid-4,
-  .registry-list,
   .roadmap-grid {
     grid-template-columns: 1fr;
   }

@@ -289,7 +289,7 @@ def plot_food_and_shelter(results: dict, out_path: Path) -> None:
     totals = mats + labor + land
     for idx, tot in enumerate(totals):
         land_pct = shelter[idx]["positional_land_share_pct"]
-        ax2.text(idx, tot + 25, f"${tot:,.0f}k\n({land_pct:.1f}% land)", ha="center", fontsize=7.9)
+        ax2.text(idx, tot + 25, f"${tot:,.0f}k\n({land_pct:.1f}% land)", ha="center", fontsize=7.0)
 
     ax2.set_xticks(x)
     ax2.set_xticklabels(s_labels, fontsize=7.6)

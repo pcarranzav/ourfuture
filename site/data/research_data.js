@@ -3,7 +3,7 @@ window.OURFUTURE_DATA = {
   "meta": {
     "project": "ourfuture",
     "repo_url": "https://github.com/pcarranzav/ourfuture",
-    "built_at_utc": "2026-12-31 02:02 UTC",
+    "built_at_utc": "2026-12-31 02:34 UTC",
     "modules": [
       {
         "id": "module1",
@@ -1053,6 +1053,22 @@ window.OURFUTURE_DATA = {
         "embodied_energy_mwh_th": 110.0
       },
       {
+        "name": "Developing Rural / Peri-Urban (Robotic)",
+        "location_tier": "Developing Rural",
+        "regime": "Robotic Abundance",
+        "materials_usd": 21000.0,
+        "labor_soft_usd": 11000.0,
+        "site_utilities_usd": 4000.0,
+        "structure_usd": 36000.0,
+        "land_positional_usd": 8000.0,
+        "total_upfront_usd": 44000.0,
+        "monthly_structure_usd": 261.02741662083093,
+        "monthly_land_carry_usd": 46.666666666666664,
+        "monthly_amortized_usd": 307.69408328749756,
+        "positional_land_share_pct": 18.181818181818183,
+        "embodied_energy_mwh_th": 75.0
+      },
+      {
         "name": "Abundant-Land Modern Home (Robotic)",
         "location_tier": "OECD Rural",
         "regime": "Robotic Abundance",
@@ -1113,6 +1129,88 @@ window.OURFUTURE_DATA = {
       "water_usd_per_person_month": 1.5,
       "basic_basket_per_person_usd_month": 153.0
     },
+    "developing_integrated_scenarios": [
+      {
+        "scenario": "Baseline_2026",
+        "wacc": 0.09,
+        "energy_usd_per_kwh": 0.09,
+        "flex_energy_usd_per_kwh": 0.09,
+        "food_usd_per_person_day": 1.3,
+        "water_local_usd_per_m3": 0.5,
+        "water_swro_usd_per_m3": 0.89,
+        "local_shelter_100m2_upfront_usd": 61000.0,
+        "local_shelter_per_person_usd_month": 104.7,
+        "local_food_usd_per_person_month": 39.5,
+        "local_electricity_usd_per_person_month": 7.2,
+        "local_water_usd_per_person_month": 1.5,
+        "local_subsistence_basket_usd_month": 153.0,
+        "upgraded_shelter_100m2_upfront_usd": 97000.0,
+        "upgraded_shelter_per_person_usd_month": 335.4,
+        "upgraded_electricity_usd_per_person_month": 27.0,
+        "upgraded_water_usd_per_person_month": 5.4,
+        "upgraded_oecd_standard_basket_usd_month": 407.3
+      },
+      {
+        "scenario": "Constrained_Transition",
+        "wacc": 0.08,
+        "energy_usd_per_kwh": 0.064,
+        "flex_energy_usd_per_kwh": 0.064,
+        "food_usd_per_person_day": 1.15,
+        "water_local_usd_per_m3": 0.46,
+        "water_swro_usd_per_m3": 0.78,
+        "local_shelter_100m2_upfront_usd": 57300.0,
+        "local_shelter_per_person_usd_month": 89.4,
+        "local_food_usd_per_person_month": 35.0,
+        "local_electricity_usd_per_person_month": 5.1,
+        "local_water_usd_per_person_month": 1.4,
+        "local_subsistence_basket_usd_month": 130.9,
+        "upgraded_shelter_100m2_upfront_usd": 82000.0,
+        "upgraded_shelter_per_person_usd_month": 257.8,
+        "upgraded_electricity_usd_per_person_month": 19.2,
+        "upgraded_water_usd_per_person_month": 4.7,
+        "upgraded_oecd_standard_basket_usd_month": 316.7
+      },
+      {
+        "scenario": "Abundant_Solar_No_Fusion",
+        "wacc": 0.07,
+        "energy_usd_per_kwh": 0.0448,
+        "flex_energy_usd_per_kwh": 0.0235,
+        "food_usd_per_person_day": 0.9,
+        "water_local_usd_per_m3": 0.37,
+        "water_swro_usd_per_m3": 0.37,
+        "local_shelter_100m2_upfront_usd": 44000.0,
+        "local_shelter_per_person_usd_month": 61.5,
+        "local_food_usd_per_person_month": 27.4,
+        "local_electricity_usd_per_person_month": 3.6,
+        "local_water_usd_per_person_month": 1.1,
+        "local_subsistence_basket_usd_month": 93.6,
+        "upgraded_shelter_100m2_upfront_usd": 64000.0,
+        "upgraded_shelter_per_person_usd_month": 181.1,
+        "upgraded_electricity_usd_per_person_month": 13.4,
+        "upgraded_water_usd_per_person_month": 2.2,
+        "upgraded_oecd_standard_basket_usd_month": 224.1
+      },
+      {
+        "scenario": "Fusion_Post_Scarcity",
+        "wacc": 0.06,
+        "energy_usd_per_kwh": 0.0198,
+        "flex_energy_usd_per_kwh": 0.0198,
+        "food_usd_per_person_day": 0.72,
+        "water_local_usd_per_m3": 0.28,
+        "water_swro_usd_per_m3": 0.28,
+        "local_shelter_100m2_upfront_usd": 36500.0,
+        "local_shelter_per_person_usd_month": 45.3,
+        "local_food_usd_per_person_month": 21.9,
+        "local_electricity_usd_per_person_month": 1.6,
+        "local_water_usd_per_person_month": 0.9,
+        "local_subsistence_basket_usd_month": 69.6,
+        "upgraded_shelter_100m2_upfront_usd": 49000.0,
+        "upgraded_shelter_per_person_usd_month": 123.2,
+        "upgraded_electricity_usd_per_person_month": 5.9,
+        "upgraded_water_usd_per_person_month": 1.7,
+        "upgraded_oecd_standard_basket_usd_month": 152.8
+      }
+    ],
     "integrated_scenarios": [
       {
         "scenario": "Baseline_2026",
@@ -3393,291 +3491,6 @@ window.OURFUTURE_DATA = {
       }
     ]
   },
-  "decisions": [
-    {
-      "id": "D-001",
-      "date": "2026-12-30",
-      "owner": "Human",
-      "status": "Active",
-      "text": "Start by modeling the **near-to-medium term (next \u224820\u201330 years: transition + early post-singularity)**, then extend toward the **long-term (50\u2013100+ years)** over time.",
-      "rationale": "Grounding the messy transition first avoids jumping straight to abstract steady-state sci-fi while keeping long-run ceilings in view.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-002",
-      "date": "2026-12-30",
-      "owner": "Human",
-      "status": "Active",
-      "text": "Assume **Artificial Superintelligence (ASI)** is broadly aligned/controllable by human principals for baseline modeling; exclude $p(\\text{doom})=1$ / adversarial takeover scenarios for now.",
-      "rationale": "Isolates the economic, physical, and human game-theoretic dynamics. \"AI as independent strategic actor\" may be added later as a separate branch.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-003",
-      "date": "2026-12-30",
-      "owner": "Joint",
-      "status": "Active",
-      "text": "Use a **4-module layered modeling architecture**: (1) Physical Cost Floors, (2) Macro Production & Distribution, (3) Transition Dynamics & Demographics, (4) Game Theory & Geopolitics.",
-      "rationale": "Allows progressive layering of 1st-, 2nd-, and higher-order effects while validating each layer independently.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-004",
-      "date": "2026-12-30",
-      "owner": "Human",
-      "status": "Active",
-      "text": "Publish as an open, MIT-licensed repository with public planning in `docs/plans/`, evergreen docs in `docs/`, private handover notes in gitignored `context.md`, and strict Personally Identifiable Information (PII) / secret hygiene.",
-      "rationale": "Encourages clear writing, reproducible science, and future interactive/visual communication.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-005",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Active",
-      "text": "Implement models in modular Python (`src/ourfuture/`) managed with `uv`, exporting machine-readable JSON/CSV results, static publication plots, and interactive HTML charts, verified by `pytest`.",
-      "rationale": "Ensures reproducibility, dimensional discipline, and easy reuse in future web/blog visualizations.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-006",
-      "date": "2026-12-30",
-      "owner": "Human",
-      "status": "Active",
-      "text": "Require **independent subagent review** (scientific/code rigor + Markdown rendering) and automated live GitHub Flavored Markdown (GFM) verification (`scripts/check_markdown.py`) before finalizing any module or major doc update.",
-      "rationale": "Catches physics/modeling bugs, parameter drift, and GitHub GFM/MathJax rendering defects before downstream modules build on them.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-007",
-      "date": "2026-12-31",
-      "owner": "Human",
-      "status": "Active",
-      "text": "Maintain **global scope** (not US-only) across all modules: distinguish Organisation for Economic Co-operation and Development (OECD) / developed benchmarks from Developing / Global South benchmarks and global medians.",
-      "rationale": "Prevents treating US construction labor or OECD living standards as universal global baselines and exposes rich-vs-developing economic asymmetries.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-008",
-      "date": "2026-12-31",
-      "owner": "Human",
-      "status": "Active",
-      "text": "Expand every technical/economic acronym on first mention in each document and maintain a dedicated evergreen [glossary.md](glossary.md).",
-      "rationale": "Makes research reports accessible to readers outside specialized physics or economics domains.",
-      "section": "Scope & Process"
-    },
-    {
-      "id": "D-009",
-      "date": "2026-12-31",
-      "owner": "Joint",
-      "status": "Active",
-      "text": "Publish a single data-driven **Living Research Atlas** website (`site/`, deployed via GitHub Pages) built with static HyperText Markup Language (HTML) / Cascading Style Sheets (CSS) / JavaScript (JS) / Scalable Vector Graphics (SVG) and auto-synced from `results/module*/summary.json`, `docs/decisions-and-assumptions.md`, and `docs/glossary.md` via `scripts/build_site.py`.",
-      "rationale": "Communicates results through scrollytelling, animations, and interactive simulators with progressive disclosure\u2014while guaranteeing zero manual copy-paste drift as modules, scenarios, and assumptions evolve.",
-      "section": "Scope & Process"
-    }
-  ],
-  "assumptions": [
-    {
-      "id": "A-001",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Energy remains Capital Expenditure (CapEx)-dominated even under fusion.** We model Levelized Cost of Electricity (LCOE) via Capital Recovery Factor (CRF, including Interest During Construction (IDC) in CapEx) + fixed/variable Operations and Maintenance (O&M, including periodic fusion first-wall replacement) + fuel + explicit 24/7 Battery Energy Storage System (BESS)/overbuild/transmission firming, rather than setting fusion electricity to $0/kWh.",
-      "rationale": "Zero/negligible fuel cost does not eliminate capital, land, magnets/materials, storage, transmission, or thermal rejection costs.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-002",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Six reference energy sources** (`energy.py`) feed four integrated scenarios (`Baseline_2026`, `Constrained_Transition`, `Abundant_Solar_No_Fusion`, `Fusion_Post_Scarcity`): `2026 Firm Industrial Grid` ($0.078/kWh), `Mature Solar + BESS Co-located 92%` ($0.022/kWh), `Mature Solar + BESS 24/7 Firm Grid` ($0.040/kWh, modeled bottom-up with 14h BESS at $65/kWh, 1.45\u00d7 Photovoltaic (PV) overbuild, and $0.008/kWh High-Voltage Direct Current (HVDC)), `Nth-of-a-Kind (NOAK) Modular Fission Small Modular Reactor (SMR)` ($0.057/kWh), `Mature Fusion Conventional CapEx` ($0.039/kWh), and `Breakthrough Compact Fusion` ($0.016/kWh).",
-      "rationale": "Separates cheap flexible/co-located solar from true 24/7 delivered firm power, and separates conventional Deuterium-Tritium (D-T) fusion from breakthrough compact fusion.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-003",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "Medium",
-      "text": "**Planetary waste-heat ceiling** uses first-order radiative forcing ($`\\Delta F = P_{\\text{waste}} / A_{\\text{Earth}}`$, climate sensitivity $\\lambda = 0.81\\text{ K}/(\\text{W/m}^2)$, i.e., \u22483.0\u00b0C per 3.7 W/m\u00b2), giving a +1.0\u00b0C thermal ceiling at **\u2248630 Terawatts Thermal (TW_th)** (\u224832\u00d7 current 19.5 TW_th primary power).",
-      "rationale": "Establishes Earth's surface thermodynamic wall; regional continental warming (+0.5\u20131.5\u00b0C) binds even earlier than the global mean.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-004",
-      "date": "2026-12-30",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Two-tier compute economics:** Baseline human-equivalent cognition (50,000 output+reasoning tokens/hr, plus a 10\u00d7 heavy agentic verification band at 500,000 tokens/hr) falls toward marginal energy + silicon cost, while *frontier* Research and Development (R&D) training and superintelligent search remain demand-elastic (Jevons absorption; markups modeled in Module 2).",
-      "rationale": "Separates cheap commodity automation of existing desk work from scarce frontier compute that concentrates strategic power.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-005",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Compute hardware cost floor:** Modeled bottom-up from Information Technology (IT) energy (2.0 \u2192 0.005 J/token, reflecting both \u224815\u00d7 hardware J/bit-op gains and \u224825\u00d7 algorithmic sparsity from `3e12` \u2192 `1.2e11` bit-ops/token), electricity price, cluster CapEx ($45/W \u2192 $6/W, bounded below by Datacenter (DC) shell + Mechanical, Electrical, and Plumbing (MEP) + cooling), 4\u20136% annual non-energy Operating Expenditure (OpEx), utilization (60\u201385%), Power Usage Effectiveness (PUE, 1.05\u20131.20), and 4\u20135 yr depreciation; anchored against the 300 K Landauer limit ($`k_B T \\ln 2 \\approx 2.87 \\times 10^{-21}\\,\\text{J/bit}`$).",
-      "rationale": "Keeps near-floor Complementary Metal-Oxide-Semiconductor (CMOS)/photonic hardware physically realistic (\u22481.5 \u00d7 10\u2077\u00d7 above Landauer) and avoids unrealistic datacenter OpEx inflation.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-006",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**General-purpose robot Bill of Materials (BOM) & cost floor:** \u224860 kg mass; raw material floor \u2248$1,050 (Al/steel, 6 kg Cu, 0.6 kg Neodymium-Praseodymium (NdPr) magnets, 2.5 kWh Li-ion pack at 0.25 kg Li metal \u22480.10 kg/kWh, gears/bearings, silicon/sensors); manufactured unit CapEx modeled from $75k (2026 early) \u2192 $18k (2035 auto-scale) \u2192 $12k (abundant solar) \u2192 $5k (bare self-mfg hardware floor), amortized over 15,000\u201330,000 operating hours.",
-      "rationale": "Grounds physical labor floors in real material mass and automotive manufacturing curves; explicitly distinguishes bare hardware floors from all-in deployed costs (covered in sensitivity bands).",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-007",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Robotic buildout lag & mineral budgets:** Modeled via an exact continuous-time logistic production Ordinary Differential Equation (ODE, strictly monotonic for any doubling time `T_double > 0`, capped at 300M units/yr) with exact 5-year cohort retirement. Mineral bottlenecks distinguish virgin ramp-up demand (200M/yr) from 80\u201390% closed-loop recycled steady state, and track cross-pillar Copper demand (\u224838.7 Mt/yr across baseline + grid/solar + AI + robotics).",
-      "rationale": "Eliminates discrete-map instability and premature year-1 attrition; clarifies that NdPr (160% virgin ramp) and joint Copper (\u22481.7\u00d7 supply) force substitution/scaling delays rather than permanent cost walls.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-008",
-      "date": "2026-12-30",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "Medium",
-      "text": "**Open-field agriculture remains the baseline human diet for staples & produce, approaching its photosynthetic \"speed of light\":** Modeled from 1,600 kWh/m\u00b2/yr temperate arable insolation, 45\u201350% growing-season canopy capture, Zhu/Long/Ort limits (4.6% C3 / 6.0% C4), and 0.50\u20130.55 harvest index. Automated open-field crops with bioengineering (`\u2248109 ppl/ha`, `$1.05/day`) beat synthetic staples on both cost and consumer preference in the no-fusion regime.",
-      "rationale": "Formalizes why temperate open-field crops top out near \u2248207 people/ha (\u22485\u00d7 commercial corn), while also capturing human preference: people will not abandon traditional cereals, produce, or meat for pricier microbial substitutes when automated farming is cheaper and Earth has 1.5B ha of cropland.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-009",
-      "date": "2026-12-30",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Electro-fermentation + Direct Air Capture (DAC) $\\text{CO}_2$ modeled as a physical famine backstop & animal-protein/feed disrupter (not a forced staple diet switch):** Uses co-located flexible solar (18.57 W_e/m\u00b2, `$0.022/kWh`) or fusion (1,800 W_e/m\u00b2, `$0.016/kWh`) plus 2 m\u00b2/person bioreactor area and 600\u2013700 kWh/person/yr DAC $\\text{CO}_2$ overhead. Solar+DAC (`$1.26/day`, 349 ppl/ha) enters first via invisible drop-in ingredients (livestock/fish feed, dairy proteins, fats) or arid/land-scarce regions; Fusion+DAC (`$0.76/day`, 4,484 ppl/ha) undercuts traditional costs outright.",
-      "rationale": "Prevents unrealistic \"Soylent substitution\" while preserving the physical proof that cheap energy caps basic nutrition and decouples protein/feed from agricultural land.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-010",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Shelter decomposed into depreciating structure/utilities vs. non-depreciating positional land:** Structure + site utilities ($15k\u2013$20k baseline, $6k\u2013$10k robotic; \u2248110 MWh_th embodied energy per 100 m\u00b2 dwelling) amortize via CRF(`wacc`, 40 yr) + 1.2%/yr physical maintenance; non-depreciating positional land carries pure opportunity cost `land \u00d7 wacc` (property tax excluded as a fiscal transfer).",
-      "rationale": "Prevents overstating urban housing costs by falsely depreciating land to $0; highlights that urban land inelasticity mixes pure physical location with zoning / Floor Area Ratio (FAR) limits.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-011",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "Medium",
-      "text": "**All monetary figures are expressed in constant 2026 USD**, ignoring monetary inflation/deflation mechanics until Modules 2 and 3.",
-      "rationale": "Keeps Module 1 focused strictly on real physical resource and cost ratios.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-012",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Open",
-      "sensitivity": "Medium",
-      "text": "**Space-based compute, orbital solar, and asteroid mining** are noted as boundary conditions when Earth limits are hit, but excluded from the baseline 20\u201330 year cost floors.",
-      "rationale": "Consistent with `D-001` (focus on 20\u201330 yr transition first; unlock off-world scaling in the 50\u2013100+ yr extension).",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-013",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Thermal-vs-electric waste heat & desert Solar PV albedo warming:** Thermal plants at efficiency $\\eta_{\\text{th}}$ emit $1/\\eta_{\\text{th}}$ W_th per delivered W_e (so +1\u00b0C at 630 TW_th permits only \u2248239 Terawatts Electric (TW_e) of 38%-efficient D-T fusion, or \u2248378 TW_e of 60%-efficient direct fusion). Desert Solar PV ($\\alpha_{\\text{desert}} = 0.35$, $\\alpha_{\\text{PV}} = 0.10$, $\\eta_{\\text{PV}} = 0.25$) still adds $`(\\alpha_{\\text{desert}} - \\alpha_{\\text{PV}})/\\eta_{\\text{PV}} = 1.0`$ W_th per W_e (\u2248630 TW_e ceiling over bright desert; near-zero only over dark surfaces).",
-      "rationale": "Prevents overstating Earth's electrical power ceiling by 2.6\u00d7 and corrects the common misconception that desert solar PV has zero planetary heat footprint.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-014",
-      "date": "2026-12-30",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "Medium",
-      "text": "**Freshwater & desalination ceiling (`water.py`):** Modeled bottom-up from Seawater Reverse Osmosis (SWRO) thermodynamic minimum (1.06 kWh/m\u00b3, practical 2.1\u20133.2 kWh/m\u00b3) plus inland gravitational lift ($2.724/\\eta_{\\text{pump}} \\approx 3.63\\text{ kWh/m}^3$ per 1,000 m elevation) and pipeline conveyance CapEx/friction (0.5 kWh/m\u00b3 per 100 km), evaluated for 200 L/person/day municipal supply (73 m\u00b3/person/yr).",
-      "rationale": "Quantifies why freshwater becomes ultra-cheap on coasts ($0.24\u2013$0.33/m\u00b3) while remaining energy- and pipeline-constrained in high-elevation continental interiors ($0.69\u2013$0.93/m\u00b3).",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-015",
-      "date": "2026-12-31",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "Medium",
-      "text": "**OECD-Standard Material Basket vs. Developing-World 2026 Subsistence Benchmark:** Our primary basket tracks an **OECD-standard** material life (30.42 days \u00d7 3,000 kcal/day, 40 m\u00b2 share of a 100 m\u00b2 modern abundant-land home, 300 kWh/mo electricity, 6.1 m\u00b3/mo water), contrasted explicitly against a **2026 Developing-World subsistence benchmark** (20 m\u00b2/person local-labor dwelling at $480/m\u00b2 build + $5k utilities + $8k land at 9% Weighted Average Cost of Capital (WACC), $1.30/day local staples, 80 kWh/mo power, 100 L/day water). In `Abundant_Solar_No_Fusion`, flexible industrial loads draw co-located solar (`$0.022/kWh`) while residential grid loads pay 24/7 firm power (`$0.040/kWh`).",
-      "rationale": "Makes rich-vs-developing price and living-standard asymmetries explicit: robotics deflates OECD living costs by \u224868%, whereas in developing countries it converges *OECD-standard* material quality down toward today's developing-world price range.",
-      "module": "Module 1"
-    },
-    {
-      "id": "A-016",
-      "date": "2026-12-31",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Two-level nested Constant Elasticity of Substitution (CES) production (`production.py`):** Inner cognitive ($\\sigma_c = 2.5$, swept from gross complements `0.7` to `5.0`) and physical ($\\sigma_p = 2.0$, swept `0.7\u20133.5`) task nests are elastic substitutes ($\\sigma \\gt 1$ baseline), while outer aggregation with energy ($E$) and fixed land/resources ($T$) is complementary ($\\sigma_{\\text{out}} = 0.6 \\lt 1$). Calibrated separately to OECD (65.3% baseline human labor share, $55/$28/hr wages, $60k Gross Domestic Product (GDP)/capita) and Developing (64.5% human labor share, $10/$4/hr wages, $8.5k GDP/capita) economies.",
-      "rationale": "Captures both task-level automation substitution (Acemoglu & Restrepo) and Baumol's cost disease in fixed physical complements (Nordhaus); calibrated endowments guarantee exact baseline normalization ($Y_M = 1$) and Euler adding-up.",
-      "module": "Module 2"
-    },
-    {
-      "id": "A-017",
-      "date": "2026-12-31",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Three market-structure regimes (`market_structure.py`):** `Commoditized_Multipolar` ($\\mu_c = 1.10\\times$, $\\mu_p = 1.15\\times$), `Oligopoly_Frontier_Labs` ($\\mu_c = 2.50\\times$, $\\mu_p = 1.50\\times$), and `Singleton_Monopoly` ($\\mu_c = 10.0\\times$, $\\mu_p = 3.00\\times$), applied to Module 1's physical cost floors plus decaying integration/reliability overhead (scaled regionally so developing physical automation lags OECD realistically).",
-      "rationale": "Formalizes the core market-structure fork and demonstrates the Rent-Shifting Theorem (commoditized AI expands output 2.5\u00d7 over a Singleton while shifting rents to fixed land and scarce complements).",
-      "module": "Module 2"
-    },
-    {
-      "id": "A-018",
-      "date": "2026-12-31",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Three-sector Price Bifurcation & \"Chess Economy\" (`bifurcation.py`):** Non-homothetic Stone-Geary preferences over reproducible Material goods ($M$, exact M-unit subsistence $\\bar{m} = 0.221$ OECD / $0.295$ Developing calibrated to Module 1's annual baskets), fixed Positional goods ($P$, $\\beta_P = 0.30$ OECD / $0.24$ Developing), and exclusively human Authenticity / Chess-Economy services ($H$, baseline $\\beta_H = 0.12$ OECD / $0.10$ Developing, swept over `3%\u201330%` with fixed 2026 baseline workforce hours and independent cognitive/physical wage arbitrage up to 92% reallocation).",
-      "rationale": "Satisfies Walras's Law identically, keeps total human labor endowment strictly invariant during preference sweeps, normalizes 2026 baseline to `1.00\u00d7`, and lets displaced cognitive workers shift to $H$ ahead of booming physical trades.",
-      "module": "Module 2"
-    },
-    {
-      "id": "A-019",
-      "date": "2026-12-31",
-      "owner": "Agent",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Five-tier household wealth distribution (`distribution.py`):** Cohorts (`Bottom 50%`, `Middle 40%`, `Next 9%`, `Top 0.9%`, `Top 0.1%`) calibrated to World Inequality Database (WID) benchmarks (Bottom 50% owns 2% of OECD / 1% of Developing financial capital and 4\u20135% of positional land; Top 1% owns 36\u201348% of financial capital and 75\u201385% of frontier monopoly equity).",
-      "rationale": "Grounds Gini (pre-tax market income lower bound across 5 cohorts) and Top 1% dynamics in real empirical asset concentration rather than symmetric representative-agent averages.",
-      "module": "Module 2"
-    },
-    {
-      "id": "A-020",
-      "date": "2026-12-31",
-      "owner": "Joint",
-      "status": "Provisional",
-      "sensitivity": "High",
-      "text": "**Four redistribution regimes (`distribution.py`):** `Laissez_Faire` (0% transfer), `Patronage_Minimal_Transfer` (5\u20138% rent tax), `Tax_Funded_UBI` (30% capital/land tax + 45% monopoly tax distributed per capita as Universal Basic Income (UBI)), and Universal Basic Equity (UBE, `Universal_Basic_Equity_UBE`: 35% citizen equity stake in productive capital/rents + 10\u201320% fiscal top-up). All real incomes are normalized in constant 2026 Material-good USD (no double-counting of deflation), with exact Stone-Geary Composite welfare deflating only discretionary spending above subsistence.",
-      "rationale": "Cleanly separates physical abundance from distributional institutions and exposes the Material-vs.-Composite welfare paradox and OECD-vs.-Developing chasm.",
-      "module": "Module 2"
-    }
-  ],
   "glossary": {
     "acronyms": [
       {
