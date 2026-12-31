@@ -115,6 +115,12 @@ def check_github_gfm_render(md_path: Path, text: str) -> list[str]:
     for m in re.finditer(r"<del>(.*?)</del>", html, flags=re.DOTALL):
         issues.append(f"GFM rendered accidental strikethrough: <del>{m.group(1)[:80]}</del>")
 
+    # 1b. Unrendered <pre lang="math"> blocks (e.g. indented ```math inside lists)
+    for m in re.finditer(r'<pre[^>]*lang="math"[^>]*>(.*?)</pre>', html, flags=re.DOTALL):
+        issues.append(
+            f"GFM rendered fenced math as raw <pre lang='math'> (move out of indented list): {m.group(1)[:70]}"
+        )
+
     # 2. Check math-renderer blocks for known breakage
     for m in re.finditer(r"<math-renderer([^>]*)>(.*?)</math-renderer>", html, flags=re.DOTALL):
         attrs, inner = m.groups()

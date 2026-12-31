@@ -38,7 +38,7 @@ def main() -> None:
     for p in plots:
         print(f"  Plot: {p.relative_to(repo_root)}")
 
-    print("\nIntegrated Scenario Summary (v1.1):")
+    print("\nIntegrated Scenario Summary (v1.2):")
     for row in scenarios:
         print(
             f"  {row['scenario']:26s} | "

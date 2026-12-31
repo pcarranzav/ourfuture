@@ -1,4 +1,4 @@
-"""Publication-quality static figures and interactive HTML explorer for Module 1 (v1.1)."""
+"""Publication-quality static figures and interactive HTML explorer for Module 1 (v1.2)."""
 
 from __future__ import annotations
 
@@ -268,8 +268,9 @@ def plot_food_and_shelter(results: dict, out_path: Path) -> None:
 
     shelter = results["shelter_archetypes"]
     short_tier = {
-        "Rural / New City": "Rural",
-        "Suburban Metro": "Suburban",
+        "Developing Rural": "Dev. Rural",
+        "OECD Rural": "OECD Rural",
+        "OECD Suburban": "Suburban",
         "Prime Urban Core": "Prime Urban",
     }
     s_labels = [
@@ -291,7 +292,7 @@ def plot_food_and_shelter(results: dict, out_path: Path) -> None:
         ax2.text(idx, tot + 25, f"${tot:,.0f}k\n({land_pct:.1f}% land)", ha="center", fontsize=7.9)
 
     ax2.set_xticks(x)
-    ax2.set_xticklabels(s_labels, fontsize=8.5)
+    ax2.set_xticklabels(s_labels, fontsize=7.6)
     ax2.set_ylim(0, max(totals) * 1.30)
     ax2.set_ylabel("Upfront Cost per 100 m² Dwelling ($ Thousands, 2026 USD)")
     ax2.set_title("B. Shelter: Robotics Deflates Structure, Not Prime Land")
@@ -335,9 +336,10 @@ def plot_water_and_sensitivity(results: dict, out_path: Path) -> None:
     bands = results["sensitivity_bands_2040s"]
     scens = {r["scenario"]: r for r in results["integrated_scenarios"]}
     baseline_2026_basket = scens["Baseline_2026"]["basic_basket_per_person_usd_month"]
+    dev_2026_basket = results["developing_world_2026_reference"]["basic_basket_per_person_usd_month"]
 
     labels = [
-        "Basic Basket\n($/person/mo)",
+        "OECD-Std Basket\n($/person/mo)",
         "Solar+BESS Power\n($/MWh)",
         "Robot Labor\n($/100 hrs)",
         "Food Supply\n($/person/mo)",
@@ -378,7 +380,9 @@ def plot_water_and_sensitivity(results: dict, out_path: Path) -> None:
         )
 
     ax2.axvline(baseline_2026_basket, color=PALETTE["coral"], linestyle="--", linewidth=1.2)
-    ax2.text(baseline_2026_basket - 15, 2.7, f"2026 Basic Basket\n(${baseline_2026_basket:.0f}/person/mo)", ha="right", color=PALETTE["coral"], fontsize=8.2)
+    ax2.text(baseline_2026_basket - 14, 2.55, f"2026 OECD-Std\n(${baseline_2026_basket:.0f}/mo)", ha="right", color=PALETTE["coral"], fontsize=8.0)
+    ax2.axvline(dev_2026_basket, color=PALETTE["purple"], linestyle=":", linewidth=1.4)
+    ax2.text(dev_2026_basket + 12, 1.38, f"2026 Dev. World\nSubsistence (${dev_2026_basket:.0f}/mo)", ha="left", color=PALETTE["purple"], fontsize=7.9)
     ax2.set_yticks(y2)
     ax2.set_yticklabels(labels, fontsize=8.8)
     ax2.invert_yaxis()
@@ -508,7 +512,7 @@ def build_interactive_dashboard(results: dict, out_path: Path) -> None:
     )
 
     fig.update_layout(
-        title_text="ourfuture — Module 1 (v1.1): Physical Cost Floors & Speed-of-Light Ceilings",
+        title_text="ourfuture — Module 1 (v1.2): Physical Cost Floors & Speed-of-Light Ceilings",
         barmode="group",
         height=880,
         template="plotly_white",

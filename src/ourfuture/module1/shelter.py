@@ -72,31 +72,47 @@ def compute_shelter_economics(spec: ShelterArchetypeSpec) -> dict[str, float | s
 
 
 def default_shelter_archetypes() -> list[ShelterArchetypeSpec]:
-    """Compare 2026 baseline vs. robotic construction across three location tiers."""
+    """Compare 2026 OECD & Developing-World baselines vs. robotic construction across location tiers."""
     return [
-        # 2026 Baseline (100 m^2 unit)
+        # 2026 Developing-World reference (100 m^2 basic masonry/concrete home with local labor;
+        # typical occupancy ~5 persons = 20 m^2/person vs. OECD ~2.5 persons = 40 m^2/person)
         ShelterArchetypeSpec(
-            name="Rural / Abundant Land (2026)",
-            location_tier="Rural / New City",
+            name="Developing Rural / Peri-Urban (2026)",
+            location_tier="Developing Rural",
+            regime="2026 Developing",
+            floor_area_m2=100.0,
+            materials_usd_per_m2=280.0,
+            labor_and_soft_usd_per_m2=200.0,
+            site_utilities_usd=5_000.0,
+            land_and_location_usd=8_000.0,
+            embodied_energy_mwh_th=75.0,
+            wacc=0.09,  # Higher real financing cost in developing economies
+        ),
+        # 2026 OECD / Developed Baseline (100 m^2 modern insulated unit)
+        ShelterArchetypeSpec(
+            name="OECD Rural / Abundant Land (2026)",
+            location_tier="OECD Rural",
             regime="2026 Baseline",
             floor_area_m2=100.0,
             materials_usd_per_m2=550.0,
             labor_and_soft_usd_per_m2=1200.0,
             site_utilities_usd=20_000.0,
             land_and_location_usd=25_000.0,
+            wacc=0.07,
         ),
         ShelterArchetypeSpec(
-            name="Suburban Metro (2026)",
-            location_tier="Suburban Metro",
+            name="OECD Suburban Metro (2026)",
+            location_tier="OECD Suburban",
             regime="2026 Baseline",
             floor_area_m2=100.0,
             materials_usd_per_m2=600.0,
             labor_and_soft_usd_per_m2=1500.0,
             site_utilities_usd=15_000.0,
             land_and_location_usd=250_000.0,
+            wacc=0.07,
         ),
         ShelterArchetypeSpec(
-            name="Prime Urban Core (2026)",
+            name="Global Prime Urban Core (2026)",
             location_tier="Prime Urban Core",
             regime="2026 Baseline",
             floor_area_m2=100.0,
@@ -104,31 +120,34 @@ def default_shelter_archetypes() -> list[ShelterArchetypeSpec]:
             labor_and_soft_usd_per_m2=2100.0,
             site_utilities_usd=15_000.0,
             land_and_location_usd=1_000_000.0,
+            wacc=0.07,
         ),
         # Robotic Abundance (holding positional land constant in real 2026 USD;
         # Module 2 models wealth-driven bidding UP of prime urban land!)
         ShelterArchetypeSpec(
-            name="Rural / Abundant Land (Robotic)",
-            location_tier="Rural / New City",
+            name="Abundant-Land Modern Home (Robotic)",
+            location_tier="OECD Rural",
             regime="Robotic Abundance",
             floor_area_m2=100.0,
             materials_usd_per_m2=300.0,
             labor_and_soft_usd_per_m2=200.0,
             site_utilities_usd=10_000.0,
             land_and_location_usd=25_000.0,
+            wacc=0.05,
         ),
         ShelterArchetypeSpec(
-            name="Suburban Metro (Robotic)",
-            location_tier="Suburban Metro",
+            name="OECD Suburban Metro (Robotic)",
+            location_tier="OECD Suburban",
             regime="Robotic Abundance",
             floor_area_m2=100.0,
             materials_usd_per_m2=320.0,
             labor_and_soft_usd_per_m2=240.0,
             site_utilities_usd=8_000.0,
             land_and_location_usd=250_000.0,
+            wacc=0.05,
         ),
         ShelterArchetypeSpec(
-            name="Prime Urban Core (Robotic)",
+            name="Global Prime Urban Core (Robotic)",
             location_tier="Prime Urban Core",
             regime="Robotic Abundance",
             floor_area_m2=100.0,
@@ -136,5 +155,6 @@ def default_shelter_archetypes() -> list[ShelterArchetypeSpec]:
             labor_and_soft_usd_per_m2=320.0,
             site_utilities_usd=8_000.0,
             land_and_location_usd=1_000_000.0,
+            wacc=0.05,
         ),
     ]

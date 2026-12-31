@@ -469,6 +469,33 @@ def compute_sensitivity_bands() -> dict[str, dict[str, float]]:
     }
 
 
+def compute_developing_world_2026_reference() -> dict[str, float | str]:
+    """2026 Developing-World / Global-South subsistence benchmark (not US/OECD prices or standards).
+
+    Models local-labor basic shelter (20 m^2/person = 100 m^2 / 5 persons, $480/m^2 build + $5k
+    utilities + $8k land at 9% real WACC), local staple diet ($1.30/day), 80 kWh/person/mo
+    residential electricity ($0.09/kWh), and 100 L/person/day water ($0.50/m^3).
+    """
+    dev_shelter = compute_shelter_economics(default_shelter_archetypes()[0])
+    shelter_per_person_mo = float(dev_shelter["monthly_amortized_usd"]) / 5.0  # 20 m^2/person
+    food_mo = 1.30 * DAYS_PER_MONTH
+    elec_mo = 80.0 * 0.09
+    water_mo = (36.5 / 12.0) * 0.50  # 100 L/person/day = 36.5 m^3/yr
+    total_mo = shelter_per_person_mo + food_mo + elec_mo + water_mo
+    return {
+        "benchmark": "Developing_World_2026_Subsistence",
+        "living_space_m2_per_person": 20.0,
+        "electricity_kwh_per_person_month": 80.0,
+        "shelter_100m2_upfront_usd": round(float(dev_shelter["total_upfront_usd"]), 0),
+        "shelter_per_person_usd_month": round(shelter_per_person_mo, 1),
+        "food_usd_per_person_day": 1.30,
+        "food_usd_per_person_month": round(food_mo, 1),
+        "electricity_usd_per_person_month": round(elec_mo, 1),
+        "water_usd_per_person_month": round(water_mo, 1),
+        "basic_basket_per_person_usd_month": round(total_mo, 1),
+    }
+
+
 def run_all_scenarios() -> dict:
     """Run all Module 1 sub-models and return a complete serializable dictionary."""
     tw_th_1k = max_power_tw_for_warming(1.0)
@@ -499,6 +526,7 @@ def run_all_scenarios() -> dict:
         "food_systems": [compute_food_economics(f) for f in default_food_systems()],
         "water_systems": [compute_water_economics(w) for w in default_water_systems()],
         "shelter_archetypes": [compute_shelter_economics(s) for s in default_shelter_archetypes()],
+        "developing_world_2026_reference": compute_developing_world_2026_reference(),
         "integrated_scenarios": build_integrated_scenarios(),
         "sensitivity_bands_2040s": compute_sensitivity_bands(),
     }

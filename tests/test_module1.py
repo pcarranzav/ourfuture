@@ -175,8 +175,9 @@ def test_shelter_non_depreciating_land_carry() -> None:
     )
 
     archetypes = {s["name"]: s for s in [compute_shelter_economics(a) for a in default_shelter_archetypes()]}
-    assert archetypes["Prime Urban Core (Robotic)"]["positional_land_share_pct"] > 90.0
-    assert archetypes["Rural / Abundant Land (Robotic)"]["total_upfront_usd"] < 100_000.0
+    assert archetypes["Global Prime Urban Core (Robotic)"]["positional_land_share_pct"] > 90.0
+    assert archetypes["Abundant-Land Modern Home (Robotic)"]["total_upfront_usd"] < 100_000.0
+    assert archetypes["Developing Rural / Peri-Urban (2026)"]["total_upfront_usd"] < 75_000.0
 
 
 def test_water_thermodynamic_floor_and_gravity_penalty() -> None:
@@ -209,6 +210,11 @@ def test_integrated_scenarios_sensitivity_and_plot_smoke(tmp_path: Path) -> None
         < by_name["Constrained_Transition"]["food_usd_per_person_day"]
         < by_name["Baseline_2026"]["food_usd_per_person_day"]
     )
+
+    # Developing-world 2026 subsistence basket is dramatically below OECD-standard 2026 basket
+    dev_ref = data["developing_world_2026_reference"]
+    assert 80.0 < dev_ref["basic_basket_per_person_usd_month"] < 200.0
+    assert dev_ref["basic_basket_per_person_usd_month"] < by_name["Baseline_2026"]["basic_basket_per_person_usd_month"] * 0.30
 
     bands = compute_sensitivity_bands()
     for metric, vals in bands.items():
