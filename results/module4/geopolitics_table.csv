@@ -1,0 +1,10 @@
+regime,bloc,pop_billions,eff_gdp_per_cap_usd,eff_oecd_basket_annual_usd,oecd_standard_baskets_per_cap,local_subsistence_baskets_per_cap,robot_price_premium,terms_of_trade_mult,instability_index,ubi_fiscal_feasibility
+Open_Commodity_Diffusion,Frontier_Superpowers,1.8,197568.0,2736.0,34.66,84.07,1.0,1.0,0.18,High (Domestic Capital/UBE Surplus)
+Open_Commodity_Diffusion,Resource_Rich_States,1.9,60104.0,2856.0,10.1,24.59,1.08,1.18,0.2,High (Sovereign Resource + Solar Fund)
+Open_Commodity_Diffusion,Labor_Abundant_Developing,4.5,11171.0,2962.0,1.81,4.42,1.15,0.92,0.28,Moderate-High (Domestic Solar/Robotics Tax + Open AI)
+Bipolar_Tech_Bloc_Competition,Frontier_Superpowers,1.8,160808.0,2917.0,26.47,64.56,1.12,0.96,0.42,High (National Champion Equity Tax)
+Bipolar_Tech_Bloc_Competition,Resource_Rich_States,1.9,77594.0,2661.0,14.0,33.87,0.95,1.38,0.26,Very High (Dual-Bloc Bidding Rents)
+Bipolar_Tech_Bloc_Competition,Labor_Abundant_Developing,4.5,8047.0,3157.0,1.22,3.0,1.28,0.85,0.46,Moderate (Bloc Infrastructure Credit + Local Solar)
+Mercantilist_Export_Controls,Frontier_Superpowers,1.8,147231.0,3263.0,21.66,53.32,1.35,1.05,0.52,High (Cartel Monopoly Rents)
+Mercantilist_Export_Controls,Resource_Rich_States,1.9,60699.0,4166.0,6.99,17.51,1.95,1.48,0.44,Moderate-High (Mineral Cartel Rents)
+Mercantilist_Export_Controls,Labor_Abundant_Developing,4.5,2817.0,6348.0,0.17,0.43,3.4,0.58,0.82,"Critical Failure (No Tax Base, Expensive Imports)"
