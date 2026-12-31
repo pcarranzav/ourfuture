@@ -17,20 +17,20 @@
 | **Freshwater** (coastal Seawater Reverse Osmosis (SWRO)) | $0.77/m³ | $0.67/m³ | $0.33/m³* | $0.24/m³ | Inland gravity lift (3.6 kWh/m³/km) & pipelines |
 | **Shelter — OECD Rural 100 m²** (non-depr. land) | $1,560/mo (11.4% land) | $890/mo (17.6% land) | $456/mo (29.4% land) | $307/mo (36.8% land) | Embodied energy (≈110 MWh_th), site utilities |
 | **Shelter — Global Prime Urban 100 m²** | $7,972/mo (77.2% land) | $6,138/mo (85.2% land) | $4,624/mo (92.8% land) | $3,625/mo (94.7% land) | **Irreducible positional land** & zoning caps |
-| **OECD-Standard Material Basket**† | **$707/mo** | **$419/mo** | **$228/mo** | **$152/mo** | Location, status, and authentic human attention |
-| **Developing Local Subsistence**‡ | **$153/mo** | **$131/mo** | **$94/mo** | **$70/mo** | Higher Weighted Average Cost of Capital (WACC, +2% risk premium), local infrastructure |
-| **Developing Upgraded (OECD Std.)**‡ | **$407/mo** | **$317/mo** | **$224/mo** | **$153/mo** | Capital-goods diffusion, grid/financing convergence |
+| **Core 4-Commodity Physical Floor (OECD Std.)**† | **$707/mo** | **$419/mo** | **$228/mo** | **$152/mo** | Location, status, healthcare, retail/grid, human attention |
+| **Developing Local Subsistence Floor**‡ | **$153/mo** | **$131/mo** | **$94/mo** | **$70/mo** | Higher Weighted Average Cost of Capital (WACC, +2% risk premium), local infrastructure |
+| **Developing Upgraded Physical Floor (OECD Std.)**‡ | **$407/mo** | **$317/mo** | **$224/mo** | **$153/mo** | Capital-goods diffusion, grid/financing convergence |
 
-*\*In `Abundant_Solar_No_Fusion`, general grid loads pay 24/7 firm power ($0.040/kWh, 13 W/m²), while flexible industrial loads (coastal SWRO desalination and optional electro-fermentation) draw from co-located sunbelt solar ($0.022/kWh, 19 W/m²). Staple food stays on automated bio-optimized open-field crops ($1.05/day) rather than pricier solar electro-fermentation ($1.26/day, 349 ppl/ha), which serves as a physical famine backstop and animal-feed/protein disrupter.*  
-*†OECD-Standard Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² modern abundant-land home (2.5-person OECD household) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (constant 2026 USD).*  
+*\*In `Abundant_Solar_No_Fusion`, general grid loads pay sunbelt diurnal-firm 24/7 power ($0.040/kWh, 13 W/m²; high-latitude winter multi-day droughts still require nuclear/gas/seasonal backup), while flexible industrial loads (coastal SWRO desalination and optional electro-fermentation) draw from co-located sunbelt solar ($0.022/kWh, 19 W/m²). Staple food stays on automated bio-optimized open-field crops ($1.05/day) rather than pricier solar electro-fermentation ($1.26/day, 349 ppl/ha), which serves as a physical famine backstop and animal-feed/protein disrupter.*  
+*†Core 4-Commodity Physical Input Floor (OECD-Standard) = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² modern abundant-land home (2.5-person OECD household) + 300 kWh/mo wholesale firm electricity + 6.1 m³/mo coastal desalinated water (constant 2026 USD). This measures the **upstream physical input floor** of core necessities—not full household living expenses (it excludes healthcare, transport, residential distribution tariffs, consumer durables, childcare, and taxes).*  
 *‡Developing-World trajectories model a +2% real WACC risk premium above OECD (9% → 8% → 7% → 6%), $8k abundant-land plots, and strong sunbelt solar (29% Capacity Factor (CF)): **Local Subsistence** tracks 20 m²/person basic shelter, 80 kWh/mo, 100 L/day, and local staples ($1.30 → $0.72/day); **Upgraded (OECD Std.)** tracks 40 m²/person modern insulated shelter, 300 kWh/mo, and 200 L/day SWRO in a developing country.*
 
-> **Global Scope Check (OECD vs. Developing World Across Regimes):** Because developing construction labor is already inexpensive today ($200/m² vs. $1,200/m² in OECD), `Constrained Transition` deflates OECD baskets by **−41%** ($707 → $419/mo) while Developing Local Subsistence drops only **−14%** ($153 → $131/mo). By `Abundant Solar` and `Fusion`, sunbelt solar, automated agriculture, prefab materials, and deeper capital markets cut Developing Local Subsistence by **−39% to −55%** ($94 → $70/mo) and pull an **Upgraded OECD-standard life** in a developing country down from **$407 → $224 → $153/mo**—meaning today's subsistence price floor eventually buys a full OECD-quality modern life.
+> **Global Scope Check (OECD vs. Developing World Across Regimes):** Because developing construction labor is already inexpensive today ($200/m² vs. $1,200/m² in OECD), `Constrained Transition` deflates OECD physical input floors by **−41%** ($707 → $419/mo) while Developing Local Subsistence drops only **−14%** ($153 → $131/mo). By `Abundant Solar` and `Fusion`, sunbelt solar, automated agriculture, prefab materials, and deeper capital markets cut Developing Local Subsistence by **−39% to −55%** ($94 → $70/mo) and pull an **Upgraded OECD-standard physical input floor** in a developing country down from **$407 → $224 → $153/mo**—meaning today's local subsistence outlay eventually buys the physical inputs of an OECD-standard home, diet, power, and water supply.
 
 **Three headline insights for Module 2 (Macroeconomics):**
 
-1. **An OECD-standard material life can deflate ≈68% without fusion** ($707/mo → $228/mo; 2040s sensitivity band **$157–$503/person/mo**), and **≈78% with compact fusion** ($152/mo)—converging globally toward today's developing-world subsistence price floor ($153/mo).
-2. **Cognitive and physical automation decouple in time by 5–15 years.** Marginal cognitive inference is *already* 650× cheaper than US wages (140× cheaper than global median cognitive wages) at 50k tokens/hr, whereas cohort scaling of physical robots to ≈900M units takes until **2042–2048** under aggressive-to-baseline doubling.
+1. **The OECD-standard 4-commodity physical input floor can deflate ≈68% without fusion** ($707/mo → $228/mo; 2040s sensitivity band **$157–$512/person/mo**), and **≈78% with compact fusion** ($152/mo)—converging globally toward today's developing-world subsistence floor ($153/mo).
+2. **Cognitive and physical automation decouple in time by 5–15 years.** Raw marginal cognitive inference tokens are *already* ≈650× cheaper than US wages (≈140× cheaper than global median cognitive wages) at 50k tokens/hr—even before upstream reliability, verification, and R&D markups—whereas cohort scaling of physical robots to ≈900M units takes until **2042–2048** under aggressive-to-baseline doubling.
 3. **Abundance does not eliminate scarcity—it concentrates it.** As reproducible goods (tokens, calories, coastal water, manufactured structures) deflate toward physical/CapEx floors, **positional goods** (prime urban/coastal land, status, authentic human attention) absorb an overwhelming share of total expenditure.
 
 ---
@@ -47,7 +47,7 @@ Electricity Levelized Cost of Electricity (LCOE) is modeled bottom-up using the 
 \text{LCOE} = \frac{\text{CapEx} \cdot \text{CRF}(r, N) + \text{FOM}}{\text{CF} \cdot 8760} + \text{VOM} + \text{Fuel} + \text{Firming + Grid}
 ```
 
-- **24/7 firm Solar + Battery Energy Storage System (BESS) vs. flexible solar:** Co-located flexible sunbelt Solar+BESS (≈92% uptime, 6h storage) hits **$22/MWh ($0.022/kWh)**. Delivering true **24/7 firm grid power** (bottom-up 14h BESS at $65/kWh over 15 yrs, 85% Round-Trip Efficiency (RTE), 1.45× Photovoltaic (PV) overbuild, and $8/MWh High-Voltage Direct Current (HVDC) transmission) lifts the floor to **$40/MWh ($0.040/kWh)**.
+- **Sunbelt Diurnal-Firm Solar + Battery Energy Storage System (BESS) vs. flexible solar:** Co-located flexible sunbelt Solar+BESS (≈92% uptime, 6h storage) hits **$22/MWh ($0.022/kWh)**. Delivering **sunbelt diurnal-firm 24/7 wholesale power** (bottom-up 14h BESS at $65/kWh over 15 yrs, 85% Round-Trip Efficiency (RTE), 1.45× Photovoltaic (PV) overbuild, and $8/MWh High-Voltage Direct Current (HVDC) transmission) lifts the floor to **$40/MWh ($0.040/kWh)**. *Climate & retail boundary:* 14h BESS solves diurnal cycling in sunbelt latitudes; high-latitude temperate winters (*Dunkelflaute* multi-day wind/solar lulls) still require SMR nuclear, long-distance HVDC, or seasonal backup (captured in our `$0.057–$0.093/kWh` conservative band), and residential retail distribution tariffs sit above wholesale generation.
 - **Why fusion is not literally "free energy":** Even with negligible fuel ($0.0003–$0.0005/kWh), conventional-CapEx Deuterium-Tritium (D-T) fusion ($2,800/kW including Interest During Construction (IDC) and periodic first-wall replacement) lands at **$39/MWh**—virtually tied with 24/7 firm Solar+BESS (and below Nth-of-a-Kind (NOAK) Small Modular Reactor (SMR) fission at **$57/MWh**). Only breakthrough compact fusion ($1,000/kW) drops to **$16/MWh**.
 - **Fusion's real superpower is land power density:** Compact fusion delivers **1,800 W_e/m²** vs. **13–19 W_e/m²** for sunbelt solar PV (≈100× less land)—decisive for dense cities, shipping, heavy industry, and off-world expansion.
 - **Earth's waste-heat ceiling is 2.6× tighter in delivered electricity (TW_e) than Terawatts Thermal (TW_th):** Because a thermal plant at efficiency $\eta_{\text{th}}$ injects $1/\eta_{\text{th}}$ watts of total heat (cooling towers plus end-use dissipation) per delivered electric watt, equilibrium warming follows:
@@ -73,7 +73,7 @@ Modeling marginal inference cost from Information Technology (IT) energy/token, 
 - **2026 Frontier Cluster** (2.0 J/token, `3e12` bit-ops/token, $45/W, 60% util, $0.078/kWh): **$1.69 / 1M tokens** marginal cost (**$0.085/hr** at 50k tokens/hr, or **$0.85/hr** under 10× heavier 500k tokens/hr agentic verification)—already **649× cheaper** than a $55/hr US knowledge worker and **142× cheaper** than a $12/hr global median cognitive worker. Hardware CapEx & datacenter OpEx account for **96.9%** of marginal cost today, not electricity.
 - **Abundant Solar + Mature Silicon** (0.05 J/token, `3e11` bit-ops/token, $10/W, 80% util): **$0.0057 / 1M tokens** (**$0.00029/hr** baseline; **$0.0029/hr** heavy agentic)—nearly **200,000× cheaper** than US cognitive labor and **42,000× cheaper** than global median cognitive labor.
 - **Thermodynamic headroom:** Even our near-floor photonic / Complementary Metal-Oxide-Semiconductor (CMOS) regime (0.005 J/token across `1.2e11` bit-ops/token = $4.2 \times 10^{-14}\text{ J/bit-op}$, requiring both ≈15× hardware and ≈25× algorithmic sparsity gains) sits about $1.5 \times 10^7$ times above the 300 K **Landauer limit** ($k_B T \ln 2 \approx 2.87 \times 10^{-21}\text{ J/bit}$).
-- **Important scope boundary:** These figures measure *marginal inference* cost; upstream frontier training R&D amortization and market markups (Singleton vs. Oligopoly vs. Commodity) are modeled in **Module 2**.
+- **Important scope boundary:** These figures measure *raw marginal inference tokens*—not end-to-end deployed AI reliability. Multi-step verification overhead (modeled via our 10× agentic band), workflow integration, liability, upstream frontier training R&D amortization, and market markups (Singleton vs. Oligopoly vs. Commodity) are modeled in **Module 2**.
 
 ### Physical Labor (`robotics.py`, `A-006`)
 
@@ -147,13 +147,13 @@ Rather than feeding brittle point estimates into Module 2, we bracket the 2040s 
 
 | Metric (2040s No-Fusion Band) | Optimistic | Baseline | Conservative | 2026 OECD Baseline | 2026 Developing Ref. |
 |---|---:|---:|---:|---:|---:|
-| **Electricity (Solar+BESS in 2040s)** | $0.022/kWh | $0.040/kWh | $0.082/kWh | $0.078/kWh | $0.090/kWh |
-| **Cognitive Labor (human-equiv-hr)** | $0.000076/hr | $0.00030/hr | $0.0133/hr | $0.085/hr | — |
+| **Electricity (Sunbelt Solar+BESS in 2040s)** | $0.022/kWh | $0.040/kWh | $0.093/kWh | $0.078/kWh | $0.090/kWh |
+| **Cognitive Labor (raw marginal inference)** | $0.000076/hr | $0.00030/hr | $0.0135/hr | $0.085/hr | — |
 | **Physical Robot Labor (human-equiv-hr)** | $0.18/hr | $0.68/hr | $2.38/hr | $19.08/hr | — |
-| **Food Supply (3,000 kcal/day)** | $0.85/day | $1.05/day | $2.80/day | $1.80/day | $1.30/day |
-| **Per-Person Material Basket** | **$157/mo** | **$228/mo** | **$503/mo** | **$707/mo** *(OECD)* | **$153/mo** *(Subsist.)* |
+| **Food Supply (3,000 kcal/day)** | $0.85/day | $1.05/day | $2.97/day | $1.80/day | $1.30/day |
+| **Core 4-Commodity Physical Floor** | **$157/mo** | **$228/mo** | **$512/mo** | **$707/mo** *(OECD)* | **$153/mo** *(Subsist.)* |
 
-Even under the **Conservative** no-fusion stress test, cognitive labor drops 6×–64×, physical robot labor undercuts OECD wages by >10×, and an OECD-standard material basket falls ≈29% below 2026 OECD costs.
+Even under the **Conservative** no-fusion stress test, raw marginal cognitive tokens drop 6×–63×, physical robot labor undercuts OECD wages by >10×, and the OECD-standard core 4-commodity physical input floor falls ≈28% below 2026 OECD costs.
 
 ---
 

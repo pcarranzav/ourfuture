@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <!-- Sticky Header & Reading Progress -->
@@ -48,6 +48,9 @@
         inequality across both <span class="gloss" data-term="OECD">Organisation for Economic Co-operation and Development (OECD)</span> and developing economies.
         Every chart and simulator below is live-synced to our Python models in the open repository.
       </p>
+      <div class="scope-banner">
+        <strong>Scope &amp; Boundaries (D-002):</strong> This baseline assumes broadly controllable ASI and non-nuclear interstate competition to isolate physical, macroeconomic, demographic, and institutional dynamics. AI alignment failure (<em>p(doom)</em>) and kinetic superpower war are real exogenous tail risks outside the baseline model.
+      </div>
       <div class="hero-cta-row">
         <a class="btn-primary" href="#act-1">Start Reading the Story ↓</a>
         <a class="btn-secondary" href="#dist-sandbox">Jump to Redistribution Sandbox</a>
@@ -76,12 +79,13 @@
       <!-- Chapter 1.1: The Global Material Basket -->
       <article class="chapter" id="ch-basket">
         <div class="chapter-head">
-          <div class="chapter-num">Chapter 1.1 • Material Abundance &amp; Global Convergence</div>
-          <h3>Material costs fall 68–78% in OECD economies and 39–55% for developing-world subsistence—while leveling up to OECD standards drops 45–62%</h3>
+          <div class="chapter-num">Chapter 1.1 • Core 4-Commodity Physical Input Floor &amp; Global Convergence</div>
+          <h3>Core physical input floors fall 68–78% in OECD economies and 39–55% for developing-world subsistence—while OECD-standard inputs in developing nations drop 45–62%</h3>
           <p>
             Compare all four physical regimes across three tracks below: <strong>OECD Standard</strong> (40 m²/person),
             <strong>Developing Local Subsistence</strong> (20 m²/person, +2% <span class="gloss" data-term="WACC">Weighted Average Cost of Capital (WACC)</span> risk premium),
             and <strong>Developing Upgraded to OECD Standard</strong> (40 m²/person modern build at developing land &amp; WACC).
+            <em>Scope note:</em> this tracks the <strong>upstream 4-commodity physical input floor</strong> (abundant-land shelter, 3,000 kcal/day food, wholesale power, coastal water)—not total household expenditure (it excludes healthcare, transport, retail grid distribution tariffs, durables, and taxes).
           </p>
         </div>
 
@@ -127,8 +131,8 @@
           <h3>Fusion isn't literally "free energy"—and Earth hits a waste-heat wall at ~239 TW of fusion electricity</h3>
           <p>
             Even when fuel costs drop to fractions of a penny, power stays <span class="gloss" data-term="CapEx">Capital Expenditure (CapEx)</span>-dominated.
-            Conventional <span class="gloss" data-term="D-T">Deuterium-Tritium (D-T)</span> fusion ties with 24/7 firm solar+<span class="gloss" data-term="BESS">Battery Energy Storage System (BESS)</span>
-            on price (~$39–$40/MWh), while winning by 66× on land density (up to ~140× for compact fusion). Meanwhile, every watt of non-solar thermal power warms the planet directly.
+            Conventional <span class="gloss" data-term="D-T">Deuterium-Tritium (D-T)</span> fusion ties with <strong>sunbelt diurnal-firm solar+<span class="gloss" data-term="BESS">Battery Energy Storage System (BESS)</span> (14h)</strong>
+            on wholesale price (~$39–$40/MWh; temperate winter multi-day lulls and retail grid tariffs add above this floor), while winning by 66× on land density (up to ~140× for compact fusion). Meanwhile, every watt of non-solar thermal power warms the planet directly.
           </p>
         </div>
 
@@ -170,9 +174,9 @@
       <article class="chapter" id="ch-robots">
         <div class="chapter-head">
           <div class="chapter-num">Chapter 1.3 • Bits vs. Atoms</div>
-          <h3>Cognitive labor is already 650× cheaper than OECD wages—but scaling physical robots takes 5–15 years</h3>
+          <h3>Raw marginal inference tokens are already 650× cheaper than OECD wages—but scaling physical robots takes 5–15 years</h3>
           <p>
-            Software copies at the speed of light; humanoid robots need factories, copper, batteries, and magnets.
+            Software copies at the speed of light (even after adding multi-step verification, reliability engineering, and frontier R&amp;D markups in Act II); humanoid robots need factories, copper, batteries, and magnets.
             Even once a 60 kg robot's amortized cost converges to <strong>$0.18–$0.68/hr</strong>, physical buildout lag creates a
             multi-year "messy middle" where white-collar work automates long before physical trades.
           </p>
@@ -307,7 +311,7 @@
           <span class="plain-tag">In Plain English • What is Substitutability (σ)?</span>
           <div>
             <strong>σ &lt; 1 (Tools that help humans):</strong> AI acts like a calculator or power drill—making human workers more productive and pushing wages <em>up</em>.
-            <strong>σ &gt; 1 → ∞ (True ASI replacement):</strong> AI and robots can perform the task outright, so as machines get cheap, the share of income going to human paychecks shrinks toward zero—and the surplus flows to whoever owns the things machines cannot copy (especially prime land).
+            <strong>σ &gt; 1 → ∞ (True ASI replacement):</strong> AI and robots can perform the task outright, so as machines get cheap, the share of income going to human paychecks shrinks toward zero—and the surplus flows to whoever owns the things machines cannot copy (especially prime land, though aggressive vertical upzoning and remote work can partially soften land fixedness).
           </div>
         </div>
 
@@ -359,7 +363,7 @@
           <p>
             Markup pricing is only half the story. Compare pure <strong><span class="gloss" data-term="API">Application Programming Interface (API)</span>-markup</strong> regimes against
             <strong>vertically integrated buyout</strong> regimes—where a <span class="gloss" data-term="Singleton">Singleton</span>
-            (or 3–5 hyperscale conglomerates) deploys ASI internally near marginal cost and buys up productive capital and land onto its own balance sheet (tested both pre-redistribution and under 35% <span class="gloss" data-term="UBE">Universal Basic Equity (UBE)</span>).
+            (or 3–5 hyperscale conglomerates) deploys ASI internally near marginal cost and buys up productive capital and land onto its own balance sheet (an exogenous stress scenario capturing 75% capital / 45% land, tested both pre-redistribution and under 35% <span class="gloss" data-term="UBE">Universal Basic Equity (UBE)</span>, rather than an endogenous M&amp;A equilibrium).
             Drag the <strong>Substitutability (σ)</strong> slider inside the card to see how market structure interacts with Narrow AI vs. Perfect-Substitute ASI (σ = ∞).
           </p>
         </div>
@@ -624,7 +628,7 @@
         <div class="plain-english">
           <span class="plain-tag">In Plain English • Wait—Isn't Everything Getting Cheaper Good?</span>
           <div>
-            Usually yes! The catch is <strong>fixed-dollar mortgages</strong>. If robots make brand-new suburban homes 60%+ cheaper to build, existing houses fall in value while your mortgage stays frozen at its old dollar amount—leaving homeowners <strong>"underwater"</strong> (owing more than the house is worth) unless the central bank expands money to keep overall goods prices steady (CPI +2%).
+            Usually yes! The catch is <strong>fixed-dollar mortgages</strong>. If robots make brand-new suburban homes 60%+ cheaper to build, existing houses lose real replacement value while a fixed 5.5% mortgage stays frozen at its old dollar amount—driving a rigid contract deeply <strong>"underwater"</strong> (our 562% LTV figure is a fixed-contract stress bound before refinancing or non-recourse default shifts losses onto banks). Expanding money to hold <em>Material</em> CPI at +2% prevents nominal debt deflation—at the trade-off of higher <em>headline</em> CPI because surging urban land lifts city rents.
           </div>
         </div>
 
@@ -741,6 +745,10 @@
         <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module4-game-theory-geopolitics.md" target="_blank" rel="noopener">Full Technical Report ↗</a>
       </div>
 
+      <div class="epistemic-note">
+        <strong>Epistemic Note:</strong> Unlike Act I's physical floors, Act IV models <strong>stylized strategic games</strong> (Acemoglu–Robinson, Selectorate Theory, and 3-bloc trade). Treat exact thresholds (ρ_race ≈ 0.59, c_sec ≈ 5.5%) as <em>illustrative structural sensitivities</em> showing which forces drive divergence—not physical constants.
+      </div>
+
       <!-- Chapter 4.1: Domestic Social-Contract Bargaining Game -->
       <article class="chapter" id="ch-domestic-game">
         <div class="chapter-head">
@@ -771,8 +779,8 @@
           </div>
           <div class="regime-card" style="border-top-color:#b91c1c;">
             <strong>Neo-Feudal Coercion</strong>
-            <span class="regime-nick">"Autonomous Police State" (~1% residual)</span>
-            Only emerges in the extreme corner where <em>both</em> institutions collapse <em>and</em> robotic policing becomes cheaper than keeping people fed and entertained (&lt;4–5.5% of GDP). <em>(Grey wedge: citizens push back early via strikes/conflict before losing leverage.)</em>
+            <span class="regime-nick">"Autonomous Police State" (~1% residual, &lt;1× floor)</span>
+            Only emerges where <em>both</em> institutions collapse <em>and</em> all-in coercion + elite coup-proofing becomes cheaper than feeding and entertaining people (&lt;4–5.5% of GDP; if zero-coup autonomous security truly dropped &lt;1%, coercion would expand). <em>(Grey wedge: citizens push back early via strikes/conflict before losing leverage.)</em>
           </div>
         </div>
 
@@ -812,10 +820,10 @@
 
             <div class="slider-group">
               <div class="slider-label">
-                <label for="m4-csec-slider">Autonomous Security / Coercion Cost (c_sec, % of Y₂)</label>
+                <label for="m4-csec-slider">All-In Coercion &amp; Coup-Proofing Cost (c_sec, % of Y₂)</label>
                 <span class="slider-val" id="m4-csec-val">10.0%</span>
               </div>
-              <input type="range" id="m4-csec-slider" aria-label="Autonomous security and coercion cost as percentage of post-ASI GDP" min="0" max="12" step="1" value="6" />
+              <input type="range" id="m4-csec-slider" aria-label="All-in coercion and elite coup-proofing cost as percentage of post-ASI GDP" min="0" max="12" step="1" value="6" />
             </div>
 
             <div class="grid-2" id="m4-spe-kpis" style="gap:0.75rem;margin-top:0.5rem;"></div>
@@ -841,8 +849,8 @@
         <div class="plain-english">
           <span class="plain-tag">In Plain English • How Do Countries Without Frontier AI Labs Survive &amp; Fund UBI/UBE?</span>
           <div>
-            <strong>Food, homes, electricity, and water are produced locally—not imported from California or Beijing.</strong> A developing country doesn't need to invent the #1 AI model; it needs <strong>open-weight AI</strong>, local sunlight, and competitively priced robots. Once those diffuse, domestic automated farms, grids, and factories generate wealth <em>inside</em> that country's borders, which its own government can tax or share as UBE.
-            That is why <strong>open-weight models</strong> are the single strongest anti-poverty insurance policy for the developing world—though even without a global treaty, superpower rivalry provides a surprising cushion:
+            <strong>Food, homes, electricity, and water are produced locally—not imported from California or Beijing.</strong> In steady state, a developing country doesn't need to invent the #1 AI model; it needs <strong>open-weight AI</strong>, local sunlight, and competitively priced robots so domestic farms, grids, and factories generate taxable wealth <em>inside</em> its borders.
+            <strong>The key transition hurdle (2026–2040):</strong> importing that initial seed fleet of solar panels, chips, and robots while traditional BPO and manufacturing exports shrink creates a <strong>Foreign-Exchange (FX) &amp; capital-goods financing bridge</strong>—making concessional green/robotics credit and open-hardware local assembly essential complements to open-weight AI:
           </div>
         </div>
 
@@ -850,17 +858,17 @@
           <div class="regime-card" style="border-top-color:var(--teal);">
             <strong>Open Commodity Diffusion</strong>
             <span class="regime-nick">"The Smartphone World" (Best for Everyone)</span>
-            Open-weight AI spreads freely and exporters compete to sell cheap robots and solar gear. Even labor-abundant developing nations reach <strong>4.4× local subsistence</strong> (1.8× OECD baskets).
+            Open-weight AI spreads freely and exporters compete to sell cheap robots and solar gear. Even labor-abundant developing nations climb from 1.1× (2026) to <strong>2.7× local subsistence</strong> (0.58× OECD baskets).
           </div>
           <div class="regime-card" style="border-top-color:var(--amber);">
             <strong>Bipolar Tech-Bloc Competition</strong>
             <span class="regime-nick">"Competing Spheres" (Default Nash Equilibrium)</span>
-            Two rival superpowers subsidize robots and infrastructure to win neutral allies—rescuing developing nations (<strong>3.0× local</strong>) and making mineral-rich nations big winners (<strong>14.0× OECD</strong>), at the cost of higher defense drag and tension.
+            Two rival superpowers subsidize robots and infrastructure credit to win neutral allies—rescuing developing nations (<strong>1.9× local</strong>) and making mineral-rich nations big winners (<strong>4.5× OECD</strong>), at the cost of higher defense drag and tension.
           </div>
           <div class="regime-card" style="border-top-color:var(--coral);">
             <strong>Mercantilist Export Controls</strong>
             <span class="regime-nick">"Walled Garden Cartel" (Bifurcation Trap)</span>
-            Frontier powers ban AI and robot exports; mineral nations retaliate; labor-abundant countries lose old jobs <em>and</em> get locked out of new tools—collapsing to <strong>0.43× local subsistence</strong> (127× global gap).
+            Frontier powers ban AI and robot exports; mineral nations retaliate; labor-abundant countries lose old jobs <em>and</em> get locked out of new tools—collapsing to <strong>0.27× local subsistence</strong> (140× global gap).
           </div>
         </div>
 
@@ -960,11 +968,11 @@
               <span class="lever-badge"><span class="lever-idx">01</span><span class="lever-num">Highest Global Impact</span></span>
               <span class="lever-mod">Modules 2 &amp; 4</span>
             </div>
-            <h4>Defend &amp; Fund Open-Weight AI Models + Multipolar Robotics</h4>
+            <h4>Defend Open-Weight AI, Multipolar Robotics &amp; Developing FX Finance</h4>
             <p>
-              Open-weight AI is the single strongest anti-monopoly and global anti-poverty insurance policy. Even models 1–2 years behind the frontier are superhuman at local farming, construction, medicine, and robotics—breaking closed API cartels inside OECD nations and letting developing nations produce abundance locally with sunbelt solar.
+              Open-weight AI is the strongest anti-monopoly and global anti-poverty insurance policy: even models 1–2 years behind the frontier are superhuman at local farming, construction, and robotics. Pairing open weights with concessional green/robotics credit bridges the 2026–2040 foreign-exchange gap while traditional BPO exports shrink.
             </p>
-            <div class="lever-delta"><strong>Model Impact:</strong> Lifts Labor-Abundant nations from 0.43× (Cartel) → 4.42× local baskets (Open); avoids 50% Singleton output choke.</div>
+            <div class="lever-delta"><strong>Model Impact:</strong> Lifts Labor-Abundant nations from 0.27× (Cartel) → 2.72× local baskets (Open); avoids 50% Singleton output choke.</div>
           </div>
 
           <div class="lever-card">
@@ -972,11 +980,11 @@
               <span class="lever-badge"><span class="lever-idx">02</span><span class="lever-num">Beat Time-Inconsistency</span></span>
               <span class="lever-mod">Modules 2 &amp; 4</span>
             </div>
-            <h4>Lock In Citizen Shareholding (UBE) via Velocity-Preserving Equity</h4>
+            <h4>Lock In Citizen Shareholding (UBE) via a Broad Sovereign Wealth Fund</h4>
             <p>
-              Annual tax-funded UBI is vulnerable to being cut once labor leverage vanishes, while slow red-tape regulation breaks down whenever superpower AI race pressure crosses ρ_race ≈ 0.59. Minting passive, non-voting sovereign wealth equity stakes early secures permanent citizen dividends without slowing R&amp;D velocity.
+              Annual UBI is vulnerable once labor leverage vanishes, and slow regulation breaks past ρ_race ≈ 0.59. Because commoditized AI shifts rents to land while a Singleton captures labs, an independently governed fund (Norway/Alaska fiduciary model) combining passive frontier equity + land/grid-permitting value capture secures citizen dividends under <em>both</em> regimes without slowing R&amp;D.
             </p>
-            <div class="lever-delta"><strong>Model Impact:</strong> Keeps cooperation Nash-stable at ρ_race = 1.0; lowers OECD Gini from 0.68–0.77 → 0.41–0.47.</div>
+            <div class="lever-delta"><strong>Model Impact:</strong> Keeps Cooperative UBE State-dominant at ρ_race = 1.0; lowers OECD Gini from 0.68–0.77 → 0.41–0.47.</div>
           </div>
 
           <div class="lever-card">
@@ -988,7 +996,7 @@
             <p>
               Payroll-tax states crack in Wave 1 (2029–2031)—a full decade before robotic abundance matures. Modernizing taxation early toward inelastic positional land rents (which absorb up to 64.5% of Material income under commoditized ASI) and automated capital turns deficits into UBI/UBE surpluses without punishing human work.
             </p>
-            <div class="lever-delta"><strong>Model Impact:</strong> Turns −4.8% to −6.0% GDP legacy deficits into +8.3% to +9.7% GDP surpluses by 2045.</div>
+            <div class="lever-delta"><strong>Model Impact:</strong> Turns −4.8% to −5.7% GDP legacy deficits into +8.5% to +9.7% GDP surpluses by 2045 (even at 67% Post-Work).</div>
           </div>
 
           <div class="lever-card">
@@ -998,7 +1006,7 @@
             </div>
             <h4>Anchor Monetary Policy to Material CPI (+2%) During Deflationary Booms</h4>
             <p>
-              Robotic housing and goods deflation is a real physical miracle—unless fixed-dollar debt contracts stay rigid. Allowing nominal material prices to fall pushes mortgaged suburban/rural homeowners deeply underwater and triggers banking crises during an abundance boom.
+              Robotic housing deflation is a physical miracle—unless rigid debt contracts stay frozen. Allowing nominal material prices to fall pushes fixed-contract rural mortgages deeply underwater (a stress bound before refinancing/default), though holding <em>Material</em> CPI at +2% brings a real trade-off: higher <em>headline</em> CPI as prime urban rents surge.
             </p>
             <div class="lever-delta"><strong>Model Impact:</strong> Cuts peak OECD rural mortgage LTV from 562% (25 underwater yrs) → 80% (0 underwater yrs).</div>
           </div>
@@ -1010,9 +1018,9 @@
             </div>
             <h4>Unblock Clean Energy, Grid Permitting &amp; Sunbelt Solar + Storage</h4>
             <p>
-              Grid and permitting delays stretch the messy middle by a decade, while ultra-cheap solar + batteries ($40/MWh firm 24/7) give developing countries energy independence without waiting on fusion. Long-term, clean solar and thermal efficiency also respect Earth's ~630 Terawatts Thermal (TW_th) waste-heat ceiling.
+              Grid and permitting delays stretch the messy middle by a decade, while sunbelt diurnal-firm solar + batteries ($40/MWh wholesale) give developing countries energy independence without waiting on fusion. Long-term, clean solar and thermal efficiency also respect Earth's ~630 Terawatts Thermal (TW_th) waste-heat ceiling.
             </p>
-            <div class="lever-delta"><strong>Model Impact:</strong> Cuts OECD-standard material basket 68% ($707 → $228/mo) &amp; Developing subsistence 39% ($153 → $94/mo).</div>
+            <div class="lever-delta"><strong>Model Impact:</strong> Cuts OECD 4-commodity physical floor 68% ($707 → $228/mo) &amp; Developing subsistence 39% ($153 → $94/mo).</div>
           </div>
 
           <div class="lever-card">
@@ -1024,8 +1032,18 @@
             <p>
               In our game-theory phase diagram, institutional commitment depth (κ) is literally the boundary between Citizen Shareholding (UBE) and gilded Bread-and-Circuses patronage—or pre-emptive conflict. Building transparent digital governance, civic oversight, and transition retraining now widens the peaceful corridor.
             </p>
-            <div class="lever-delta"><strong>Model Impact:</strong> Crossing κ ≥ 0.28–0.30 locks in 49.6× OECD / 7.5× Developing citizen material baskets with political voice.</div>
+            <div class="lever-delta"><strong>Model Impact:</strong> Crossing κ ≥ 0.28–0.30 locks in 16.0× OECD material (7.6× composite) / 4.6× Dev local baskets with political voice.</div>
           </div>
+        </div>
+
+        <div class="boundaries-box">
+          <h4>Key Model Boundaries &amp; Open Questions</h4>
+          <ul>
+            <li><strong>Controllable ASI &amp; Non-Nuclear Competition (D-002):</strong> Alignment failure (<em>p(doom)</em>) and kinetic superpower war are exogenous tail risks outside the baseline.</li>
+            <li><strong>Physical Input Floors ≠ Total Household Budgets:</strong> Module 1's $228/mo covers food, abundant-land shelter, wholesale power, and coastal water—excluding healthcare, transport, retail grid distribution, durables, and taxes.</li>
+            <li><strong>Stylized Game Theory:</strong> Module 4 thresholds (ρ_race ≈ 0.59, c_sec ≈ 5.5%) map qualitative mechanisms rather than physical constants; if zero-coup autonomous coercion truly dropped &lt;1% of GDP, coercion would expand.</li>
+            <li><strong>Unmodeled Buffers &amp; Accelerants:</strong> Vertical urban upzoning could soften fixed-land inflation (T = 1), while a 2026–2038 CapEx buildout hiring boom could partially buffer early Wave 1 unemployment.</li>
+          </ul>
         </div>
       </article>
 
@@ -1123,7 +1141,7 @@
   </div>
 
   <!-- Auto-synced data bundle (works offline via file:// and online via GitHub Pages) -->
-  <script src="data/research_data.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="data/research_data.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

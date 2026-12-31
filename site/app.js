@@ -285,7 +285,7 @@
     const sens = M1.sensitivity_bands_2040s || {};
     const bOpt = sens.basic_basket_per_person_usd_month?.optimistic ?? 157;
     const bBase = sens.basic_basket_per_person_usd_month?.baseline ?? byName.Abundant_Solar_No_Fusion.basic_basket_per_person_usd_month;
-    const bCons = sens.basic_basket_per_person_usd_month?.conservative ?? 503;
+    const bCons = sens.basic_basket_per_person_usd_month?.conservative ?? 512;
     const rOpt = sens.robot_usd_per_human_hr?.optimistic ?? 0.18;
     const rBase = sens.robot_usd_per_human_hr?.baseline ?? byName.Abundant_Solar_No_Fusion.robot_usd_per_human_hr;
     const rCons = sens.robot_usd_per_human_hr?.conservative ?? 2.38;
@@ -316,7 +316,7 @@
           Baseline_2026: `<strong>OECD Baseline (${fmtUSD(total)}/mo):</strong> ${Math.round((sh / total) * 100)}% of this cost is shelter (driven by $1,200/m² OECD construction labor and 40 m²/person modern living-space standards at ${(o.wacc * 100).toFixed(0)}% WACC).`,
           Constrained_Transition: `<strong>OECD Constrained Transition (${fmtUSD(total)}/mo, −${drop}%):</strong> Even under slow permitting and $25k robots, undercutting expensive OECD construction labor cuts the basket sharply.`,
           Abundant_Solar_No_Fusion: `<strong>OECD Abundant Solar (${fmtUSD(total)}/mo, −${drop}%):</strong> Achieved without fusion via robotic prefab, automated open-field crops (${fmtUSD(o.food_usd_per_person_day, 2)}/day), and co-located solar SWRO (${fmtUSD(o.water_usd_per_m3, 2)}/m³). 2040s sensitivity band: <strong>${fmtUSD(bOpt)}–${fmtUSD(bCons)}/mo</strong>.`,
-          Fusion_Post_Scarcity: `<strong>OECD Fusion (${fmtUSD(total)}/mo, −${drop}%):</strong> A full <em>OECD-quality</em> modern material life converges right down to today's Developing-World subsistence price floor (${fmtUSD(devByName.Baseline_2026.local_subsistence_basket_usd_month)}/mo).`,
+          Fusion_Post_Scarcity: `<strong>OECD Fusion (${fmtUSD(total)}/mo, −${drop}%):</strong> The 4-commodity <em>OECD-standard physical input floor</em> converges right down to today's Developing-World subsistence floor (${fmtUSD(devByName.Baseline_2026.local_subsistence_basket_usd_month)}/mo).`,
         };
         return {
           trackName: "OECD Standard",
@@ -368,7 +368,7 @@
         Baseline_2026: `<strong>Upgrading to OECD Living Today (${fmtUSD(total)}/mo):</strong> Building a modern insulated 40 m²/person home ($97k upfront) with 300 kWh/mo and 200 L/day in a developing country costs ${fmtUSD(total)}/mo—42% below OECD thanks to lower labor/land ($8k), yet still 2.7× local subsistence due to ${(d.wacc * 100).toFixed(0)}% WACC.`,
         Constrained_Transition: `<strong>Transition Upgrade Path (${fmtUSD(total)}/mo, −${drop}%):</strong> Cheaper energy (${fmtUSD(d.energy_usd_per_kwh, 3)}/kWh), prefab materials, and easing WACC (${(d.wacc * 100).toFixed(0)}%) narrow the gap to modern living standards.`,
         Abundant_Solar_No_Fusion: `<strong>Global Material Convergence (${fmtUSD(total)}/mo, −${drop}%):</strong> An OECD-standard life in a developing country (${fmtUSD(total)}/mo) converges right alongside OECD (${fmtUSD(o.basic_basket_per_person_usd_month)}/mo)—cheaper abundant land ($8k vs. $25k) offsets the +2% developing WACC risk premium.`,
-        Fusion_Post_Scarcity: `<strong>Modern Abundance at Today's Subsistence Price (${fmtUSD(total)}/mo, −${drop}%):</strong> Assuming capital-goods diffusion, a full 40 m²/person, 300 kWh/mo OECD-standard life in a developing country drops to <strong>${fmtUSD(total)}/mo</strong>—virtually identical to today's ${fmtUSD(devByName.Baseline_2026.local_subsistence_basket_usd_month)}/mo local subsistence cost.`,
+        Fusion_Post_Scarcity: `<strong>OECD-Standard Physical Inputs at Today's Subsistence Price (${fmtUSD(total)}/mo, −${drop}%):</strong> Assuming capital-goods diffusion, the core 40 m²/person, 300 kWh/mo physical input floor in a developing country drops to <strong>${fmtUSD(total)}/mo</strong>—virtually identical to today's ${fmtUSD(devByName.Baseline_2026.local_subsistence_basket_usd_month)}/mo local subsistence cost.`,
       };
       return {
         trackName: "Developing → OECD Std.",
@@ -631,7 +631,7 @@
       const rSolar = M1.robot_regimes.find((r) => r.name.includes("Solar")) || M1.robot_regimes[2];
       $("#labor-callout").innerHTML =
         tab === "cog"
-          ? `<strong>Log-scale collapse:</strong> Marginal inference is already <strong>${fmtUSD(c0.usd_per_human_cog_hour, 3)}/hr</strong> (${cUsRatio}× cheaper than US wages; ${cGlobRatio}× cheaper than global median)—and ${(c0.hardware_share_pct ?? 96.9).toFixed(1)}% of that cost is chip depreciation, not electricity.`
+          ? `<strong>Raw marginal tokens (before reliability &amp; R&amp;D markups):</strong> Marginal inference is already <strong>${fmtUSD(c0.usd_per_human_cog_hour, 3)}/hr</strong> (${cUsRatio}× cheaper than US wages; ${cGlobRatio}× cheaper than global median)—and ${(c0.hardware_share_pct ?? 96.9).toFixed(1)}% of that cost is chip depreciation, not electricity.`
           : `<strong>Physical convergence:</strong> A ~60 kg robot has a raw material BOM floor of <strong>$1,050</strong>. At automotive scale it hits <strong>${fmtUSD(rSolar.usd_per_human_equiv_hr, 2)}–${fmtUSD(rScale.usd_per_human_equiv_hr, 2)}/hr</strong>, undercutting OECD wages first and developing-world wages ($2–$5/hr) years later.`;
     }
 
@@ -1555,13 +1555,13 @@
 
       let debtNote;
       if (dMon === "CPI_2pct_Target") {
-        debtNote = `<strong>Stable CPI prevents banking collapse (0 underwater years), not wealth stratification:</strong> Even with zero mortgage defaults in ${dEcon}, Prime Urban equity climbs <strong>${s.prime_equity_2050_multiple.toFixed(1)}×</strong> and Capital wealth <strong>${s.capital_wealth_2050_idx.toFixed(2)}×</strong> by 2050 while a Renting Knowledge Worker's market wage falls to <strong>${s.renting_worker_wage_2050_idx.toFixed(2)}×</strong>.`;
+        debtNote = `<strong>Stable Material CPI prevents nominal mortgage collapse (0 underwater years), not wealth stratification:</strong> Holding <em>Material</em> CPI at +2%/yr prevents deflationary defaults in ${dEcon} (at the trade-off of higher <em>headline</em> CPI via booming urban rents), yet Prime Urban equity still climbs <strong>${s.prime_equity_2050_multiple.toFixed(1)}×</strong> and Capital wealth <strong>${s.capital_wealth_2050_idx.toFixed(2)}×</strong> by 2050 while a Renting Knowledge Worker's market wage falls to <strong>${s.renting_worker_wage_2050_idx.toFixed(2)}×</strong>.`;
       } else if (s.peak_real_debt_multiplier <= 1.001) {
         debtNote = `<strong>No Fisher Deflation Shock (${dMon.replace(/_/g, " ")} in ${dEcon}):</strong> Because ${dEcon} real output growth stays below the +5%/yr nominal target, prices drift modestly upward—keeping rural LTV capped at <strong>${s.peak_rural_ltv_pct.toFixed(1)}%</strong> (0 underwater years) while Prime Urban equity still jumps <strong>${s.prime_equity_2050_multiple.toFixed(1)}×</strong>.`;
       } else if (s.rural_underwater_years === 0) {
         debtNote = `<strong>Moderate Real-Debt Rise Without Mortgage Default (${dMon.replace(/_/g, " ")} in ${dEcon}):</strong> Falling nominal prices lift real debt burdens <strong>${s.peak_real_debt_multiplier.toFixed(2)}×</strong>, but because local structure deflation is milder (−32.1% vs. −69.2% in OECD), rural LTV peaks at <strong>${s.peak_rural_ltv_pct.toFixed(1)}%</strong> (0 underwater years).`;
       } else {
-        debtNote = `<strong>Fisher Debt-Deflation Shock (${dMon.replace(/_/g, " ")}):</strong> Falling nominal prices inflate fixed-dollar debt burdens <strong>${s.peak_real_debt_multiplier.toFixed(2)}×</strong> in ${dEcon}, driving abundant-land rural mortgages to <strong>${s.peak_rural_ltv_pct.toFixed(1)}% LTV</strong> (${s.rural_underwater_years} underwater years).`;
+        debtNote = `<strong>Fisher Debt-Deflation Stress Bound (${dMon.replace(/_/g, " ")}):</strong> Holding a rigid 5.5% fixed contract (without refinancing or non-recourse default), falling nominal prices inflate real debt burdens <strong>${s.peak_real_debt_multiplier.toFixed(2)}×</strong> in ${dEcon}, driving abundant-land rural mortgages to <strong>${s.peak_rural_ltv_pct.toFixed(1)}% LTV</strong> (${s.rural_underwater_years} underwater years)—transferring severe credit losses onto mortgage lenders.`;
       }
       $("#m3-debt-callout").innerHTML = debtNote;
     }
@@ -1715,18 +1715,26 @@
         : "5.0";
 
       const unitName = gEcon === "OECD" ? "OECD baskets" : "Local baskets";
+      const coliDefl = gEcon === "OECD" ? 2.28 : 1.56;
+      const matB = cell.citizen_p2_material_baskets;
+      const compB =
+        cell.citizen_p2_composite_baskets !== undefined
+          ? cell.citizen_p2_composite_baskets
+          : matB > 1.0
+          ? 1.0 + (matB - 1.0) / coliDefl
+          : matB;
       $("#m4-spe-kpis").innerHTML = `
         <div class="kpi-tile"><div class="kpi-label">SPE Regime</div><div class="kpi-num" style="font-size:1.0rem;color:${REG_COL[cell.regime]};">${escapeHtml(lbl)}</div><div class="kpi-sub">Exact backward induction</div></div>
         <div class="kpi-tile"><div class="kpi-label">P2 Citizen Share</div><div class="kpi-num teal">${cell.p2_transfer_share_pct.toFixed(1)}%</div><div class="kpi-sub">of post-ASI GDP (Y₂)</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Material Welfare</div><div class="kpi-num indigo">${cell.citizen_p2_material_baskets.toFixed(1)}×</div><div class="kpi-sub">${unitName} / citizen</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Parameters</div><div class="kpi-num" style="font-size:1.05rem;">κ=${kVal.toFixed(2)}</div><div class="kpi-sub">c_sec = ${(cVal * 100).toFixed(1)}% Y₂</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Material / Composite</div><div class="kpi-num indigo">${matB.toFixed(1)}× <span style="font-size:0.86rem;color:var(--ink-muted);">(${compB.toFixed(1)}×)</span></div><div class="kpi-sub">${unitName} (after land COLI)</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Parameters</div><div class="kpi-num" style="font-size:1.05rem;">κ=${kVal.toFixed(2)}</div><div class="kpi-sub">All-in c_sec = ${(cVal * 100).toFixed(1)}% Y₂</div></div>
       `;
 
       const notes = {
-        Pre_Committed_UBE: `<strong>Constitutional Equity Lock-In:</strong> Institutional commitment (κ = ${kVal.toFixed(2)}) exceeds the elite temptation to renege in Period 2, keeping broad citizen UBE dividends (${cell.p2_transfer_share_pct.toFixed(1)}% GDP, ${cell.citizen_p2_material_baskets.toFixed(1)}× ${unitName}) strictly self-enforcing.`,
-        Fragile_Annual_UBI: `<strong>Moderate Commitment Equilibrium:</strong> Democratic norms sustain an annual ${cell.p2_transfer_share_pct.toFixed(1)}% GDP UBI (${cell.citizen_p2_material_baskets.toFixed(1)}× ${unitName}), but full constitutional equity lock-in is not yet credible—leaving redistribution vulnerable if institutional norms erode.`,
-        Bread_and_Circuses_Patronage: `<strong>Gilded Pacification Beats Coercion:</strong> Because Module 1 makes material comfort cheap relative to post-ASI output, elites find it strictly cheaper to pay ${cell.p2_transfer_share_pct.toFixed(1)}% GDP (${cell.citizen_p2_material_baskets.toFixed(1)}× ${unitName}) than to pay ${(cVal * 100).toFixed(1)}% GDP for violent repression—delivering material comfort with zero political power.`,
-        Neo_Feudal_Coercion: `<strong>Extreme Coercion Corner:</strong> Only when BOTH institutional constraints collapse (κ = ${kVal.toFixed(2)}) AND autonomous policing falls to ≤ ${maxCoeCsecPct}% of GDP in ${gEcon} (c_sec = ${(cVal * 100).toFixed(1)}%) does pure coercion beat cheap patronage.`,
+        Pre_Committed_UBE: `<strong>Constitutional Equity Lock-In:</strong> Institutional commitment (κ = ${kVal.toFixed(2)}) exceeds the elite temptation to renege in Period 2, keeping broad citizen UBE dividends (${cell.p2_transfer_share_pct.toFixed(1)}% GDP, ${matB.toFixed(1)}× ${unitName} / <strong>${compB.toFixed(1)}× Stone-Geary composite</strong> after land inflation) strictly self-enforcing.`,
+        Fragile_Annual_UBI: `<strong>Moderate Commitment Equilibrium:</strong> Democratic norms sustain an annual ${cell.p2_transfer_share_pct.toFixed(1)}% GDP UBI (${matB.toFixed(1)}× ${unitName} / ${compB.toFixed(1)}× composite), but full constitutional equity lock-in is not yet credible—leaving redistribution vulnerable if institutional norms erode.`,
+        Bread_and_Circuses_Patronage: `<strong>Gilded Pacification Beats Coercion:</strong> Because Module 1 makes material comfort cheap relative to post-ASI output, elites find it strictly cheaper to pay ${cell.p2_transfer_share_pct.toFixed(1)}% GDP (${matB.toFixed(1)}× ${unitName} / ${compB.toFixed(1)}× composite) than to pay ${(cVal * 100).toFixed(1)}% GDP for all-in coercion &amp; coup-proofing—delivering material comfort with zero political power.`,
+        Neo_Feudal_Coercion: `<strong>Extreme Coercion Corner (Below 1.0× Floor!):</strong> Only when BOTH institutional constraints collapse (κ = ${kVal.toFixed(2)}) AND all-in policing + coup-proofing falls to ≤ ${maxCoeCsecPct}% of GDP in ${gEcon} (c_sec = ${(cVal * 100).toFixed(1)}%) does coercion beat cheap patronage—pushing citizens to <strong>${matB.toFixed(2)}×</strong> ${unitName}.`,
         Period1_Disruptive_Conflict: `<strong>Pre-Emptive Resistance Wedge:</strong> Anticipating cheap Period-2 coercion under weak institutions, rational citizens reject low Period-1 offers before their pre-automation leverage vanishes.`,
       };
       $("#m4-spe-callout").innerHTML = notes[cell.regime] || "";
@@ -1757,7 +1765,7 @@
         <line x1="${x0}" y1="${cy.toFixed(1)}" x2="${x0 + w}" y2="${cy.toFixed(1)}" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="3 3" pointer-events="none"/>
         <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" pointer-events="none"/>
         <text x="${x0 + w / 2}" y="246" text-anchor="middle" class="svg-label">Institutional Commitment κ (${kappas[0].toFixed(2)} → ${kappas[kappas.length - 1].toFixed(2)})</text>
-        <text x="14" y="${y0 - h / 2}" text-anchor="middle" transform="rotate(-90 14 ${y0 - h / 2})" class="svg-label">Coercion Cost c_sec</text>
+        <text x="14" y="${y0 - h / 2}" text-anchor="middle" transform="rotate(-90 14 ${y0 - h / 2})" class="svg-label">All-In Coercion c_sec</text>
         ${kTicks.map((i) => `<text x="${(x0 + (i + 0.5) * cw).toFixed(1)}" y="232" text-anchor="middle" class="svg-label">${kappas[i].toFixed(2)}</text>`).join("")}
         ${cTicks.map((j) => `<text x="40" y="${(y0 - (j + 0.5) * ch + 4).toFixed(1)}" text-anchor="end" class="svg-label">${(csecs[j] * 100).toFixed(0)}%</text>`).join("")}
       `;
@@ -1822,8 +1830,8 @@
       `;
 
       $("#m4-cap-callout").innerHTML = isCoop
-        ? `<strong>Cooperative Nash Equilibrium (ρ = ${pt.rho_race.toFixed(2)}):</strong> Lab selects <code>${escapeHtml(pt.lab_strategy)}</code> (${pt.lab_payoff.toFixed(1)}) and Host State selects <code>${escapeHtml(pt.state_strategy)}</code> (<strong>${pt.state_payoff.toFixed(1)}</strong>).${capMode === "velocity_equity" ? " Passive sovereign equity captures UBE dividends with zero Research and Development (R&amp;D) velocity drag." : ""}`
-        : `<strong>Capture Tipping Point Crossed (ρ = ${pt.rho_race.toFixed(2)}):</strong> Fear of losing the international ASI race forces the State to switch to <code>Protect_National_Champion</code> (${pt.state_payoff.toFixed(1)}) while the Lab extracts Singleton rents (<strong>${pt.lab_payoff.toFixed(1)}</strong>). Switch to <em>Velocity-Preserving Equity</em> above to see capture vanish.`;
+        ? `<strong>Cooperative Nash Equilibrium (ρ = ${pt.rho_race.toFixed(2)}):</strong> Lab selects <code>${escapeHtml(pt.lab_strategy)}</code> (${pt.lab_payoff.toFixed(1)}) and Host State selects <code>${escapeHtml(pt.state_strategy)}</code> (<strong>${pt.state_payoff.toFixed(1)}</strong>).${capMode === "velocity_equity" ? " Passive sovereign equity keeps Cooperative UBE State-dominant with minimal R&amp;D drag (though lobbying capture remains a competing risk requiring democratic oversight)." : ""}`
+        : `<strong>Capture Tipping Point Crossed (ρ = ${pt.rho_race.toFixed(2)}):</strong> Fear of losing the international ASI race forces the State to switch to <code>Protect_National_Champion</code> (${pt.state_payoff.toFixed(1)}) while the Lab extracts Singleton rents (<strong>${pt.lab_payoff.toFixed(1)}</strong>). Switch to <em>Velocity-Preserving Equity</em> above to restore Cooperative UBE as the State-dominant Nash equilibrium (though lobbying capture remains a competing risk).`;
     }
 
     $("#m4-cap-mode-pills").querySelectorAll("button").forEach((b) =>
@@ -1858,7 +1866,7 @@
         <div class="kpi-tile"><div class="kpi-label">Global Gap</div><div class="kpi-num ${reg.frontier_to_labor_welfare_ratio > 50 ? "coral" : "indigo"}">${reg.frontier_to_labor_welfare_ratio.toFixed(1)}×</div><div class="kpi-sub">Frontier / Labor ratio</div></div>
       `;
 
-      const maxB = 36;
+      const maxB = 12;
       $("#m4-geo-bars").innerHTML = reg.blocs
         .map((b) => {
           const meta = BLOC_META[b.bloc] || { label: b.bloc, color: "var(--teal)" };
@@ -1879,7 +1887,7 @@
         })
         .join("");
 
-      const resRichVal = resRichRow ? resRichRow.oecd_standard_baskets_per_cap.toFixed(1) : "14.0";
+      const resRichVal = resRichRow ? resRichRow.oecd_standard_baskets_per_cap.toFixed(1) : "4.5";
       const geoNotes = {
         Open_Commodity_Diffusion: `<strong>Pareto-Optimal Global Abundance:</strong> Open-weight AI + competitive robotic exports lift all ${(blocPopMap.Labor_Abundant_Developing || 4.5).toFixed(1)}B residents of Labor-Abundant nations to <strong>${reg.labor_abundant_oecd_baskets.toFixed(2)}× OECD baskets (${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence)</strong>—proving non-compute nations can fund UBI/UBE domestically via solar + imported robots.`,
         Bipolar_Tech_Bloc_Competition: `<strong>Unique Non-Cooperative Nash Equilibrium:</strong> Rival superpowers bid down robotics prices and subsidize infrastructure to win non-aligned allies—making <strong>Resource-Rich States (${resRichVal}× OECD baskets)</strong> the biggest relative winner while cushioning Labor-Abundant nations to <strong>${reg.labor_abundant_local_baskets.toFixed(2)}× local subsistence</strong>.`,

@@ -47,8 +47,12 @@ def test_domestic_bargaining_spe_and_phase_boundaries() -> None:
         assert coe["spe_no_deviation_verified"] is True
         assert coe["equilibrium_regime"] == "Neo_Feudal_Coercion"
 
-        # Strict welfare ordering across contracts
+        # Strict welfare ordering across contracts & exact no-double-count Stone-Geary check
         assert ube["citizen_p2_material_baskets"] > ubi["citizen_p2_material_baskets"] > pat["citizen_p2_material_baskets"] > coe["citizen_p2_material_baskets"]
+        assert ube["citizen_p2_composite_baskets"] < ube["citizen_p2_material_baskets"]
+        if econ == "OECD":
+            assert ube["citizen_p2_material_baskets"] == pytest.approx(15.98, abs=0.05)
+            assert coe["citizen_p2_material_baskets"] < 1.0  # Coercion drops below basic physical floor!
 
         # Independent Period-1 unilateral-deviation check on canonical SPEs
         for res in (ube, ubi, pat, coe):

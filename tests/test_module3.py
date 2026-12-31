@@ -67,11 +67,16 @@ def test_labor_and_fiscal_transition_mechanics() -> None:
     assert base["summary"]["post_work_2056_pct"] > base["annual"][-1]["unemployment_total_pct"] + 30.0
     assert base["summary"]["peak_capped_legacy_deficit_pct_gdp"] >= base["summary"]["peak_legacy_deficit_pct_gdp"]
 
-    # Unemployment always bounded in [0, 65%] (and post-work in [0, 90%]) & exact fiscal accounting identity holds
+    # Unemployment always bounded in [0, 65%] (and post-work in [0, 90%]) with exact 100% capped conservation
     for row in base["annual"]:
         assert 0.0 <= float(row["unemployment_total_pct"]) <= 65.0
         assert 0.0 <= float(row["post_work_non_employed_pct"]) <= 90.0
         assert 0.0 <= float(row["material_employed_pct"]) <= 100.0
+        assert (
+            float(row["material_employed_pct"])
+            + float(row["chess_employed_capped_pct"])
+            + float(row["post_work_non_employed_pct"])
+        ) == pytest.approx(100.0, abs=0.05)
         expected_def = (
             float(row["public_core_spend_pct_gdp"])
             + float(row["transfer_spend_pct_gdp"])

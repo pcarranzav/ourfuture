@@ -355,9 +355,12 @@ def compute_sensitivity_bands() -> dict[str, dict[str, float]]:
     Anchored around the Abundant_Solar_No_Fusion regime to give Module 2 credible intervals
     rather than fragile point estimates (AGENTS.md §3).
     """
-    # 1. Solar+BESS electricity ($/kWh): co-located flexible vs 24/7 firm baseline vs high-WACC/BESS
+    # 1. Solar+BESS electricity ($/kWh): co-located flexible vs sunbelt diurnal-firm baseline vs high-WACC/BESS
     e_opt = compute_lcoe(default_energy_sources()[1])["total_usd_per_kwh"]
     e_base = compute_lcoe(default_energy_sources()[2])["total_usd_per_kwh"]
+    e_high_raw = compute_lcoe(
+        EnergySourceSpec("High-Cost PV Raw", 450, 0.07, 25, 0.22, 10, 0.002, 0.0, 0.0, 24.0, 0.25, 1.0)
+    )["total_usd_per_kwh"]
     e_high = compute_lcoe(
         EnergySourceSpec(
             "High-Cost Solar+BESS",
@@ -373,6 +376,7 @@ def compute_sensitivity_bands() -> dict[str, dict[str, float]]:
                 bess_capex_usd_per_kwh=100.0,
                 wacc=0.07,
                 pv_overbuild_factor=1.70,
+                raw_pv_lcoe_usd_per_kwh=float(e_high_raw),
                 transmission_usd_per_kwh=0.015,
             )["total_firming_usd_per_kwh"],
             24.0,

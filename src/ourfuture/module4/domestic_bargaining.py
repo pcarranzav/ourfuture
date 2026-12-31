@@ -34,7 +34,8 @@ class DomesticBargainingParams:
     y1_gdp: float  # Period 1 baseline normalized GDP (= 1.0)
     y2_gdp: float  # Period 2 post-automation GDP multiple (Module 2 Abundant Solar: 6.78 OECD, 3.19 Dev)
     gdp_per_cap_2026_usd: float  # 2026 baseline GDP/cap harmonized with Module 2 A-016 ($60k OECD, $8.5k Dev)
-    post_basket_annual_usd: float  # Module 1 Abundant Solar annual material basket ($2,736 OECD / $1,128 Dev local)
+    baseline_basket_2026_annual_usd: float  # 2026 Core Physical Basket ($8,484 OECD / $1,836 Dev local — no deflation double-count!)
+    stone_geary_discretionary_deflator: float  # Module 2 Abundant Solar discretionary price index (2.28 OECD / 1.56 Dev)
     citizen_pop_share: float  # 0.90 (non-elite citizens)
     p1_pre_leverage: float  # Period 1 base citizen leverage (0.64 OECD, 0.56 Developing)
     p2_post_leverage: float  # Period 2 post-automation citizen revolt probability (without extra coercion)
@@ -51,17 +52,22 @@ class DomesticBargainingParams:
 
 
 def default_domestic_params(economy: str = "OECD") -> DomesticBargainingParams:
-    """Return baseline Module 4 parameters anchored to Module 1 & Module 2 outputs (A-016)."""
+    """Return baseline Module 4 parameters anchored to Module 1 & Module 2 outputs (A-016).
+
+    Because Y2 GDP is ALREADY expressed in constant 2026 Material-good USD (matching Module 2
+    `distribution.py:245`), citizen baskets divide constant-2026 USD incomes by the 2026 Core
+    Physical Basket ($8,484/yr OECD, $1,836/yr Dev local) — avoiding any deflation double-count.
+    """
     if economy == "OECD":
-        # 2026 OECD GDP/cap = $60,000 (Module 2 A-016); Y2 = 6.78x -> $406,800/cap.
-        # Module 1 Abundant Solar OECD basket = $228/mo = $2,736/yr.
-        # Pure subsistence for 90% = 0.61% of Y2; Bread-and-Circuses comfort + digital media + utilities = 6.5% of Y2.
+        # 2026 OECD GDP/cap = $60,000 (Module 2 A-016); Y2 = 6.78x -> $406,800/cap in constant 2026 Material USD.
+        # Pure 2026 Core Physical Floor ($8,484/yr) for 90% = 1.88% of Y2; Bread-and-Circuses comfort + digital media = 6.5% of Y2.
         return DomesticBargainingParams(
             economy="OECD",
             y1_gdp=1.0,
             y2_gdp=6.78,
             gdp_per_cap_2026_usd=60_000.0,
-            post_basket_annual_usd=228.0 * 12.0,
+            baseline_basket_2026_annual_usd=707.0 * 12.0,  # $8,484/yr (exact Module 2 denominator)
+            stone_geary_discretionary_deflator=2.28,  # Module 2 OECD Abundant Solar discretionary price index
             citizen_pop_share=0.90,
             p1_pre_leverage=0.64,
             p2_post_leverage=0.14,
@@ -77,14 +83,15 @@ def default_domestic_params(economy: str = "OECD") -> DomesticBargainingParams:
             autonomous_security_cost_csec=0.10,
         )
     if economy == "Developing":
-        # 2026 Developing GDP/cap = $8,500 (Module 2 A-016); Y2 = 3.19x -> $27,115/cap.
-        # Module 1 Abundant Solar Local Subsistence basket = $94/mo = $1,128/yr.
+        # 2026 Developing GDP/cap = $8,500 (Module 2 A-016); Y2 = 3.19x -> $27,115/cap in constant 2026 Material USD.
+        # Pure 2026 Developing Core Subsistence ($1,836/yr) for 90% = 6.09% of Y2; Bread-and-Circuses buffer = 7.5% of Y2.
         return DomesticBargainingParams(
             economy="Developing",
             y1_gdp=1.0,
             y2_gdp=3.19,
             gdp_per_cap_2026_usd=8_500.0,
-            post_basket_annual_usd=94.0 * 12.0,
+            baseline_basket_2026_annual_usd=153.0 * 12.0,  # $1,836/yr (exact Module 2 denominator)
+            stone_geary_discretionary_deflator=1.56,  # Module 2 Developing Abundant Solar discretionary price index
             citizen_pop_share=0.90,
             p1_pre_leverage=0.61,
             p2_post_leverage=0.18,
@@ -298,7 +305,16 @@ def solve_domestic_bargaining_spe(p: DomesticBargainingParams) -> dict[str, obje
     p2_share = float(spe["p2_transfer_share"])
     p2_gdp_per_cap = p.gdp_per_cap_2026_usd * p.y2_gdp
     citizen_income_p2_usd = (p2_share / p.citizen_pop_share) * p2_gdp_per_cap
-    citizen_baskets_p2 = citizen_income_p2_usd / p.post_basket_annual_usd
+    # Exact Module 2 convention (no double-counting of deflation): divide constant-2026 material USD by 2026 basket
+    citizen_baskets_p2 = citizen_income_p2_usd / p.baseline_basket_2026_annual_usd
+    # Stone-Geary Composite real purchasing power (deflating discretionary income above subsistence by positional inflation)
+    sub_floor = p.baseline_basket_2026_annual_usd
+    citizen_composite_usd = (
+        sub_floor + (citizen_income_p2_usd - sub_floor) / p.stone_geary_discretionary_deflator
+        if citizen_income_p2_usd > sub_floor
+        else citizen_income_p2_usd
+    )
+    citizen_composite_baskets = citizen_composite_usd / sub_floor
 
     evaluated_public = [
         {
@@ -326,6 +342,8 @@ def solve_domestic_bargaining_spe(p: DomesticBargainingParams) -> dict[str, obje
         "p2_transfer_share_pct": round(p2_share * 100.0, 2),
         "citizen_p2_income_usd": round(citizen_income_p2_usd, 0),
         "citizen_p2_material_baskets": round(citizen_baskets_p2, 2),
+        "citizen_p2_composite_usd": round(citizen_composite_usd, 0),
+        "citizen_p2_composite_baskets": round(citizen_composite_baskets, 2),
         "elite_total_payoff": round(float(spe["elite_total_payoff_raw"]), 4),
         "citizen_total_payoff": round(float(spe["citizen_total_payoff_raw"]), 4),
         "citizen_revolt_outside_option": round(citizen_p1_revolt_payoff, 4),
@@ -351,7 +369,8 @@ def sweep_domestic_phase_diagram(economy: str = "OECD") -> dict[str, object]:
                 y1_gdp=base.y1_gdp,
                 y2_gdp=base.y2_gdp,
                 gdp_per_cap_2026_usd=base.gdp_per_cap_2026_usd,
-                post_basket_annual_usd=base.post_basket_annual_usd,
+                baseline_basket_2026_annual_usd=base.baseline_basket_2026_annual_usd,
+                stone_geary_discretionary_deflator=base.stone_geary_discretionary_deflator,
                 citizen_pop_share=base.citizen_pop_share,
                 p1_pre_leverage=base.p1_pre_leverage,
                 p2_post_leverage=base.p2_post_leverage,
@@ -376,6 +395,7 @@ def sweep_domestic_phase_diagram(economy: str = "OECD") -> dict[str, object]:
                     "regime": reg,
                     "p2_transfer_share_pct": res["p2_transfer_share_pct"],
                     "citizen_p2_material_baskets": res["citizen_p2_material_baskets"],
+                    "citizen_p2_composite_baskets": res["citizen_p2_composite_baskets"],
                 }
             )
 

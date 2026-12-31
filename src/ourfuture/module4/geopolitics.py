@@ -22,10 +22,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-# Module 1 Abundant Solar annual material baskets (USD/person/yr)
-OECD_POST_BASKET_USD = 228.0 * 12.0  # $2,736/yr (full OECD-standard material life)
-DEV_LOCAL_POST_BASKET_USD = 94.0 * 12.0  # $1,128/yr (developing local subsistence post-abundance)
-DEV_LOCAL_2026_BASKET_USD = 153.0 * 12.0  # $1,836/yr (2026 developing local subsistence)
+# Consistent 2026 Core Physical Basket denominators (exact Module 2 convention — NO deflation double-count!).
+# Because `eff_gdp_per_cap` is already measured in constant-2026 Material-good USD (via `real_gdp_mult`),
+# dividing by 2026 basket costs ($8,484/yr OECD, $1,836/yr Developing local) measures exact physical multiples.
+OECD_BASE_2026_BASKET_USD = 707.0 * 12.0  # $8,484/yr (Module 1 2026 OECD 4-commodity physical floor)
+DEV_LOCAL_2026_BASKET_USD = 153.0 * 12.0  # $1,836/yr (Module 1 2026 Developing local subsistence floor)
 
 
 @dataclass(frozen=True)
@@ -189,10 +190,10 @@ def solve_geopolitical_regimes(blocs: list[BlocProfile] | None = None) -> list[d
             defense_mult = (1.0 - float(rspec["defense_drag_frontier"])) if bname == "Frontier_Superpowers" else 0.98
             eff_gdp_per_cap = b.gdp_per_cap_2026_usd * float(o["real_gdp_mult"]) * float(o["terms_of_trade_mult"]) * defense_mult
 
-            # Effective material basket cost depends on robot/compute import access (Module 1 Abundant Solar floor * premium)
-            # Local subsistence has a 55% tradable/energy/robot share affected by import premium
-            eff_oecd_basket = OECD_POST_BASKET_USD * (0.45 + 0.55 * float(o["robot_price_premium"]))
-            eff_local_basket = DEV_LOCAL_POST_BASKET_USD * (0.50 + 0.50 * float(o["robot_price_premium"]))
+            # Consistent constant-2026 material-USD basket denominator (NO deflation double-count!).
+            # Export-control hardware premiums (`robot_price_premium > 1.0`) raise effective local basket cost.
+            eff_oecd_basket = OECD_BASE_2026_BASKET_USD * (0.45 + 0.55 * float(o["robot_price_premium"]))
+            eff_local_basket = DEV_LOCAL_2026_BASKET_USD * (0.50 + 0.50 * float(o["robot_price_premium"]))
 
             # Broad citizen access assumes 48% of GDP reaches household consumption (realistic post-redistribution mix;
             # under Mercantilist exclusion in Labor-Abundant states, informal/fiscal squeeze lowers reach to 38%)

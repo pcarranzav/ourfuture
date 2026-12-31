@@ -3,7 +3,7 @@ window.OURFUTURE_DATA = {
   "meta": {
     "project": "ourfuture",
     "repo_url": "https://github.com/pcarranzav/ourfuture",
-    "built_at_utc": "2026-12-31 12:33 UTC",
+    "built_at_utc": "2026-12-31 13:14 UTC",
     "modules": [
       {
         "id": "module1",
@@ -1289,12 +1289,12 @@ window.OURFUTURE_DATA = {
       "solar_bess_usd_per_kwh": {
         "optimistic": 0.0222,
         "baseline": 0.0398,
-        "conservative": 0.082
+        "conservative": 0.0927
       },
       "cognitive_usd_per_human_hr": {
         "optimistic": 7.6e-05,
         "baseline": 0.000298,
-        "conservative": 0.01334
+        "conservative": 0.01351
       },
       "robot_usd_per_human_hr": {
         "optimistic": 0.18,
@@ -1304,12 +1304,12 @@ window.OURFUTURE_DATA = {
       "food_usd_per_person_day": {
         "optimistic": 0.85,
         "baseline": 1.05,
-        "conservative": 2.8
+        "conservative": 2.97
       },
       "basic_basket_per_person_usd_month": {
         "optimistic": 157.0,
         "baseline": 228.1,
-        "conservative": 503.2
+        "conservative": 512.1
       }
     }
   },
@@ -7306,7 +7306,7 @@ window.OURFUTURE_DATA = {
         "path": "Fast_ASI_Fast_Robots",
         "peak_unemployment_pct": 43.31,
         "peak_unemployment_year": 2039,
-        "post_work_2056_pct": 71.51,
+        "post_work_2056_pct": 67.01,
         "material_employed_2026_pct": 80.21,
         "material_employed_2056_pct": 7.99,
         "peak_cog_hump_pct": 24.29,
@@ -7316,19 +7316,19 @@ window.OURFUTURE_DATA = {
         "decoupling_gap_years": 10,
         "peak_legacy_deficit_pct_gdp": 4.86,
         "peak_legacy_deficit_year": 2029,
-        "peak_capped_legacy_deficit_pct_gdp": 5.35,
+        "peak_capped_legacy_deficit_pct_gdp": 5.13,
         "peak_capped_legacy_deficit_year": 2039,
         "min_legacy_tax_rev_pct_gdp": 18.15,
         "tax_rev_2026_pct_gdp": 25.37,
         "reformed_balance_2045_pct_gdp": 12.28,
-        "capped_reformed_balance_2045_pct_gdp": 9.86
+        "capped_reformed_balance_2045_pct_gdp": 10.05
       },
       {
         "economy": "OECD",
         "path": "Baseline_Messy_Middle",
         "peak_unemployment_pct": 38.06,
         "peak_unemployment_year": 2046,
-        "post_work_2056_pct": 71.52,
+        "post_work_2056_pct": 67.02,
         "material_employed_2026_pct": 80.21,
         "material_employed_2056_pct": 7.99,
         "peak_cog_hump_pct": 20.8,
@@ -7338,19 +7338,19 @@ window.OURFUTURE_DATA = {
         "decoupling_gap_years": 15,
         "peak_legacy_deficit_pct_gdp": 4.77,
         "peak_legacy_deficit_year": 2031,
-        "peak_capped_legacy_deficit_pct_gdp": 5.96,
+        "peak_capped_legacy_deficit_pct_gdp": 5.72,
         "peak_capped_legacy_deficit_year": 2046,
         "min_legacy_tax_rev_pct_gdp": 18.18,
         "tax_rev_2026_pct_gdp": 25.37,
         "reformed_balance_2045_pct_gdp": 9.71,
-        "capped_reformed_balance_2045_pct_gdp": 8.26
+        "capped_reformed_balance_2045_pct_gdp": 8.52
       },
       {
         "economy": "OECD",
         "path": "Slow_Constrained_Rollout",
         "peak_unemployment_pct": 17.94,
         "peak_unemployment_year": 2035,
-        "post_work_2056_pct": 28.59,
+        "post_work_2056_pct": 24.1,
         "material_employed_2026_pct": 80.21,
         "material_employed_2056_pct": 50.91,
         "peak_cog_hump_pct": 13.44,
@@ -7360,19 +7360,19 @@ window.OURFUTURE_DATA = {
         "decoupling_gap_years": 21,
         "peak_legacy_deficit_pct_gdp": 4.16,
         "peak_legacy_deficit_year": 2035,
-        "peak_capped_legacy_deficit_pct_gdp": 4.75,
+        "peak_capped_legacy_deficit_pct_gdp": 4.34,
         "peak_capped_legacy_deficit_year": 2036,
         "min_legacy_tax_rev_pct_gdp": 19.58,
         "tax_rev_2026_pct_gdp": 25.37,
         "reformed_balance_2045_pct_gdp": 9.41,
-        "capped_reformed_balance_2045_pct_gdp": 7.81
+        "capped_reformed_balance_2045_pct_gdp": 8.22
       },
       {
         "economy": "Developing",
         "path": "Fast_ASI_Fast_Robots",
         "peak_unemployment_pct": 56.45,
         "peak_unemployment_year": 2045,
-        "post_work_2056_pct": 57.3,
+        "post_work_2056_pct": 51.19,
         "material_employed_2026_pct": 85.78,
         "material_employed_2056_pct": 19.95,
         "peak_cog_hump_pct": 7.22,
@@ -7382,19 +7382,19 @@ window.OURFUTURE_DATA = {
         "decoupling_gap_years": 15,
         "peak_legacy_deficit_pct_gdp": 3.29,
         "peak_legacy_deficit_year": 2045,
-        "peak_capped_legacy_deficit_pct_gdp": 3.55,
+        "peak_capped_legacy_deficit_pct_gdp": 3.35,
         "peak_capped_legacy_deficit_year": 2045,
         "min_legacy_tax_rev_pct_gdp": 10.69,
         "tax_rev_2026_pct_gdp": 13.31,
         "reformed_balance_2045_pct_gdp": 9.95,
-        "capped_reformed_balance_2045_pct_gdp": 9.7
+        "capped_reformed_balance_2045_pct_gdp": 9.89
       },
       {
         "economy": "Developing",
         "path": "Baseline_Messy_Middle",
         "peak_unemployment_pct": 22.52,
         "peak_unemployment_year": 2053,
-        "post_work_2056_pct": 19.61,
+        "post_work_2056_pct": 14.65,
         "material_employed_2026_pct": 85.78,
         "material_employed_2056_pct": 60.42,
         "peak_cog_hump_pct": 6.24,
@@ -7404,7 +7404,7 @@ window.OURFUTURE_DATA = {
         "decoupling_gap_years": 20,
         "peak_legacy_deficit_pct_gdp": 2.09,
         "peak_legacy_deficit_year": 2052,
-        "peak_capped_legacy_deficit_pct_gdp": 2.05,
+        "peak_capped_legacy_deficit_pct_gdp": 1.75,
         "peak_capped_legacy_deficit_year": 2053,
         "min_legacy_tax_rev_pct_gdp": 11.26,
         "tax_rev_2026_pct_gdp": 13.31,
@@ -7426,12 +7426,12 @@ window.OURFUTURE_DATA = {
         "decoupling_gap_years": null,
         "peak_legacy_deficit_pct_gdp": 1.46,
         "peak_legacy_deficit_year": 2038,
-        "peak_capped_legacy_deficit_pct_gdp": 1.37,
+        "peak_capped_legacy_deficit_pct_gdp": 0.94,
         "peak_capped_legacy_deficit_year": 2038,
         "min_legacy_tax_rev_pct_gdp": 12.65,
         "tax_rev_2026_pct_gdp": 13.31,
         "reformed_balance_2045_pct_gdp": 7.48,
-        "capped_reformed_balance_2045_pct_gdp": 7.48
+        "capped_reformed_balance_2045_pct_gdp": 7.5
       }
     ],
     "transitions": [
@@ -7442,7 +7442,7 @@ window.OURFUTURE_DATA = {
         "summary": {
           "peak_unemployment_pct": 43.31,
           "peak_unemployment_year": 2039,
-          "post_work_2056_pct": 71.51,
+          "post_work_2056_pct": 67.01,
           "material_employed_2026_pct": 80.21,
           "material_employed_2056_pct": 7.99,
           "peak_cog_hump_pct": 24.29,
@@ -7452,12 +7452,12 @@ window.OURFUTURE_DATA = {
           "decoupling_gap_years": 10,
           "peak_legacy_deficit_pct_gdp": 4.86,
           "peak_legacy_deficit_year": 2029,
-          "peak_capped_legacy_deficit_pct_gdp": 5.35,
+          "peak_capped_legacy_deficit_pct_gdp": 5.13,
           "peak_capped_legacy_deficit_year": 2039,
           "min_legacy_tax_rev_pct_gdp": 18.15,
           "tax_rev_2026_pct_gdp": 25.37,
           "reformed_balance_2045_pct_gdp": 12.28,
-          "capped_reformed_balance_2045_pct_gdp": 9.86
+          "capped_reformed_balance_2045_pct_gdp": 10.05
         },
         "annual": [
           {
@@ -7477,7 +7477,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 41.76,
             "chess_labor_share_pct": 10.3,
             "material_employed_pct": 80.21,
-            "chess_employed_capped_pct": 19.79,
+            "chess_employed_capped_pct": 15.29,
             "unemployment_total_pct": 4.5,
             "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -7507,9 +7507,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.18,
             "chess_labor_share_pct": 10.41,
             "material_employed_pct": 76.5,
-            "chess_employed_capped_pct": 20.61,
+            "chess_employed_capped_pct": 17.1,
             "unemployment_total_pct": 8.21,
-            "post_work_non_employed_pct": 7.39,
+            "post_work_non_employed_pct": 6.4,
             "unemployment_cog_hump_pct": 3.71,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.8,
@@ -7517,8 +7517,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 24.57,
             "legacy_fiscal_deficit_pct_gdp": 1.42,
             "reformed_fiscal_surplus_pct_gdp": -1.42,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.3,
-            "capped_reformed_fiscal_surplus_pct_gdp": -1.3
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.16,
+            "capped_reformed_fiscal_surplus_pct_gdp": -1.16
           },
           {
             "year": 2028,
@@ -7537,9 +7537,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 23.82,
             "chess_labor_share_pct": 10.77,
             "material_employed_pct": 62.71,
-            "chess_employed_capped_pct": 21.57,
+            "chess_employed_capped_pct": 18.83,
             "unemployment_total_pct": 21.18,
-            "post_work_non_employed_pct": 20.21,
+            "post_work_non_employed_pct": 18.45,
             "unemployment_cog_hump_pct": 16.68,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.05,
@@ -7547,8 +7547,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 22.23,
             "legacy_fiscal_deficit_pct_gdp": 4.44,
             "reformed_fiscal_surplus_pct_gdp": -3.13,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.32,
-            "capped_reformed_fiscal_surplus_pct_gdp": -3.01
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.1,
+            "capped_reformed_fiscal_surplus_pct_gdp": -2.79
           },
           {
             "year": 2029,
@@ -7567,9 +7567,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.6,
             "chess_labor_share_pct": 11.15,
             "material_employed_pct": 51.44,
-            "chess_employed_capped_pct": 22.33,
+            "chess_employed_capped_pct": 20.19,
             "unemployment_total_pct": 28.79,
-            "post_work_non_employed_pct": 30.73,
+            "post_work_non_employed_pct": 28.37,
             "unemployment_cog_hump_pct": 24.29,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.0,
@@ -7577,8 +7577,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.99,
             "legacy_fiscal_deficit_pct_gdp": 4.86,
             "reformed_fiscal_surplus_pct_gdp": -1.97,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.05,
-            "capped_reformed_fiscal_surplus_pct_gdp": -2.16
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.82,
+            "capped_reformed_fiscal_surplus_pct_gdp": -1.93
           },
           {
             "year": 2030,
@@ -7597,9 +7597,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.0,
             "chess_labor_share_pct": 11.37,
             "material_employed_pct": 52.68,
-            "chess_employed_capped_pct": 22.91,
+            "chess_employed_capped_pct": 21.25,
             "unemployment_total_pct": 22.2,
-            "post_work_non_employed_pct": 28.9,
+            "post_work_non_employed_pct": 26.07,
             "unemployment_cog_hump_pct": 17.7,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.2,
@@ -7607,8 +7607,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.75,
             "legacy_fiscal_deficit_pct_gdp": 3.29,
             "reformed_fiscal_surplus_pct_gdp": 1.13,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.85,
-            "capped_reformed_fiscal_surplus_pct_gdp": 0.57
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.61,
+            "capped_reformed_fiscal_surplus_pct_gdp": 0.81
           },
           {
             "year": 2031,
@@ -7627,9 +7627,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.01,
             "chess_labor_share_pct": 11.46,
             "material_employed_pct": 53.65,
-            "chess_employed_capped_pct": 23.37,
+            "chess_employed_capped_pct": 22.07,
             "unemployment_total_pct": 17.34,
-            "post_work_non_employed_pct": 27.48,
+            "post_work_non_employed_pct": 24.28,
             "unemployment_cog_hump_pct": 12.84,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.79,
@@ -7637,8 +7637,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.58,
             "legacy_fiscal_deficit_pct_gdp": 2.51,
             "reformed_fiscal_surplus_pct_gdp": 3.45,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.27,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.69
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.03,
+            "capped_reformed_fiscal_surplus_pct_gdp": 2.93
           },
           {
             "year": 2032,
@@ -7657,9 +7657,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.44,
             "chess_labor_share_pct": 11.5,
             "material_employed_pct": 54.41,
-            "chess_employed_capped_pct": 23.73,
+            "chess_employed_capped_pct": 22.72,
             "unemployment_total_pct": 13.76,
-            "post_work_non_employed_pct": 26.36,
+            "post_work_non_employed_pct": 22.88,
             "unemployment_cog_hump_pct": 9.26,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.59,
@@ -7667,8 +7667,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.49,
             "legacy_fiscal_deficit_pct_gdp": 2.09,
             "reformed_fiscal_surplus_pct_gdp": 5.42,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.0,
-            "capped_reformed_fiscal_surplus_pct_gdp": 4.51
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.75,
+            "capped_reformed_fiscal_surplus_pct_gdp": 4.76
           },
           {
             "year": 2033,
@@ -7687,9 +7687,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 12.98,
             "chess_labor_share_pct": 11.52,
             "material_employed_pct": 55.0,
-            "chess_employed_capped_pct": 24.01,
+            "chess_employed_capped_pct": 23.22,
             "unemployment_total_pct": 11.13,
-            "post_work_non_employed_pct": 25.49,
+            "post_work_non_employed_pct": 21.78,
             "unemployment_cog_hump_pct": 6.63,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.48,
@@ -7697,8 +7697,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.41,
             "legacy_fiscal_deficit_pct_gdp": 1.85,
             "reformed_fiscal_surplus_pct_gdp": 7.21,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.86,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.2
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.6,
+            "capped_reformed_fiscal_surplus_pct_gdp": 6.46
           },
           {
             "year": 2034,
@@ -7717,9 +7717,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 12.41,
             "chess_labor_share_pct": 11.54,
             "material_employed_pct": 55.46,
-            "chess_employed_capped_pct": 24.23,
+            "chess_employed_capped_pct": 23.61,
             "unemployment_total_pct": 9.21,
-            "post_work_non_employed_pct": 24.82,
+            "post_work_non_employed_pct": 20.93,
             "unemployment_cog_hump_pct": 4.71,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.39,
@@ -7727,8 +7727,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.31,
             "legacy_fiscal_deficit_pct_gdp": 1.71,
             "reformed_fiscal_surplus_pct_gdp": 8.94,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.78,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.87
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.51,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.13
           },
           {
             "year": 2035,
@@ -7747,9 +7747,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.47,
             "chess_labor_share_pct": 11.56,
             "material_employed_pct": 55.81,
-            "chess_employed_capped_pct": 24.4,
+            "chess_employed_capped_pct": 23.92,
             "unemployment_total_pct": 7.82,
-            "post_work_non_employed_pct": 24.29,
+            "post_work_non_employed_pct": 20.27,
             "unemployment_cog_hump_pct": 3.32,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.27,
@@ -7757,8 +7757,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.15,
             "legacy_fiscal_deficit_pct_gdp": 1.65,
             "reformed_fiscal_surplus_pct_gdp": 10.67,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.75,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.57
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.48,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.83
           },
           {
             "year": 2036,
@@ -7777,9 +7777,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 9.74,
             "chess_labor_share_pct": 11.59,
             "material_employed_pct": 54.61,
-            "chess_employed_capped_pct": 24.53,
+            "chess_employed_capped_pct": 24.16,
             "unemployment_total_pct": 8.29,
-            "post_work_non_employed_pct": 25.36,
+            "post_work_non_employed_pct": 21.24,
             "unemployment_cog_hump_pct": 2.59,
             "unemployment_phys_hump_pct": 1.21,
             "public_core_spend_pct_gdp": 21.11,
@@ -7787,8 +7787,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 19.84,
             "legacy_fiscal_deficit_pct_gdp": 1.8,
             "reformed_fiscal_surplus_pct_gdp": 10.79,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.9,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.69
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.63,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.95
           },
           {
             "year": 2037,
@@ -7807,9 +7807,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 6.85,
             "chess_labor_share_pct": 11.62,
             "material_employed_pct": 45.82,
-            "chess_employed_capped_pct": 24.63,
+            "chess_employed_capped_pct": 24.34,
             "unemployment_total_pct": 16.25,
-            "post_work_non_employed_pct": 34.05,
+            "post_work_non_employed_pct": 29.84,
             "unemployment_cog_hump_pct": 2.02,
             "unemployment_phys_hump_pct": 9.73,
             "public_core_spend_pct_gdp": 20.86,
@@ -7817,8 +7817,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 19.32,
             "legacy_fiscal_deficit_pct_gdp": 2.52,
             "reformed_fiscal_surplus_pct_gdp": 10.52,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.6,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.44
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.35,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.7
           },
           {
             "year": 2038,
@@ -7837,9 +7837,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 3.44,
             "chess_labor_share_pct": 11.67,
             "material_employed_pct": 29.94,
-            "chess_employed_capped_pct": 24.71,
+            "chess_employed_capped_pct": 24.49,
             "unemployment_total_pct": 29.54,
-            "post_work_non_employed_pct": 49.84,
+            "post_work_non_employed_pct": 45.57,
             "unemployment_cog_hump_pct": 1.57,
             "unemployment_phys_hump_pct": 23.47,
             "public_core_spend_pct_gdp": 20.52,
@@ -7847,8 +7847,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.72,
             "legacy_fiscal_deficit_pct_gdp": 3.45,
             "reformed_fiscal_surplus_pct_gdp": 10.13,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.58,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.0
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.34,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.24
           },
           {
             "year": 2039,
@@ -7867,9 +7867,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.92,
             "chess_labor_share_pct": 11.72,
             "material_employed_pct": 10.66,
-            "chess_employed_capped_pct": 24.78,
+            "chess_employed_capped_pct": 24.6,
             "unemployment_total_pct": 43.31,
-            "post_work_non_employed_pct": 69.06,
+            "post_work_non_employed_pct": 64.74,
             "unemployment_cog_hump_pct": 1.23,
             "unemployment_phys_hump_pct": 37.58,
             "public_core_spend_pct_gdp": 20.12,
@@ -7877,8 +7877,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.28,
             "legacy_fiscal_deficit_pct_gdp": 4.04,
             "reformed_fiscal_surplus_pct_gdp": 9.93,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.35,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.63
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.13,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.85
           },
           {
             "year": 2040,
@@ -7897,9 +7897,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.37,
             "chess_labor_share_pct": 11.76,
             "material_employed_pct": 7.92,
-            "chess_employed_capped_pct": 24.83,
+            "chess_employed_capped_pct": 24.69,
             "unemployment_total_pct": 37.52,
-            "post_work_non_employed_pct": 71.76,
+            "post_work_non_employed_pct": 67.4,
             "unemployment_cog_hump_pct": 0.93,
             "unemployment_phys_hump_pct": 32.09,
             "public_core_spend_pct_gdp": 19.76,
@@ -7907,8 +7907,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 3.31,
             "reformed_fiscal_surplus_pct_gdp": 10.75,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.89,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.17
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.69,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.37
           },
           {
             "year": 2041,
@@ -7927,9 +7927,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.19,
             "chess_labor_share_pct": 11.79,
             "material_employed_pct": 7.81,
-            "chess_employed_capped_pct": 24.86,
+            "chess_employed_capped_pct": 24.76,
             "unemployment_total_pct": 30.36,
-            "post_work_non_employed_pct": 71.82,
+            "post_work_non_employed_pct": 67.43,
             "unemployment_cog_hump_pct": 0.68,
             "unemployment_phys_hump_pct": 25.18,
             "public_core_spend_pct_gdp": 19.48,
@@ -7937,8 +7937,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.16,
             "legacy_fiscal_deficit_pct_gdp": 2.64,
             "reformed_fiscal_surplus_pct_gdp": 11.45,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.43,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.66
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.24,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.85
           },
           {
             "year": 2042,
@@ -7957,9 +7957,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.16,
             "chess_labor_share_pct": 11.79,
             "material_employed_pct": 7.82,
-            "chess_employed_capped_pct": 24.89,
+            "chess_employed_capped_pct": 24.81,
             "unemployment_total_pct": 24.66,
-            "post_work_non_employed_pct": 71.78,
+            "post_work_non_employed_pct": 67.37,
             "unemployment_cog_hump_pct": 0.48,
             "unemployment_phys_hump_pct": 19.68,
             "public_core_spend_pct_gdp": 19.41,
@@ -7967,8 +7967,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 2.31,
             "reformed_fiscal_surplus_pct_gdp": 11.78,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.3,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.79
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.11,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.97
           },
           {
             "year": 2043,
@@ -7987,9 +7987,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.16,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.86,
-            "chess_employed_capped_pct": 24.92,
+            "chess_employed_capped_pct": 24.85,
             "unemployment_total_pct": 20.19,
-            "post_work_non_employed_pct": 71.72,
+            "post_work_non_employed_pct": 67.29,
             "unemployment_cog_hump_pct": 0.33,
             "unemployment_phys_hump_pct": 15.35,
             "public_core_spend_pct_gdp": 19.4,
@@ -7997,8 +7997,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 2.1,
             "reformed_fiscal_surplus_pct_gdp": 11.99,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.27,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.82
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.08,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.0
           },
           {
             "year": 2044,
@@ -8017,9 +8017,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.16,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.89,
-            "chess_employed_capped_pct": 24.94,
+            "chess_employed_capped_pct": 24.88,
             "unemployment_total_pct": 16.71,
-            "post_work_non_employed_pct": 71.67,
+            "post_work_non_employed_pct": 67.23,
             "unemployment_cog_hump_pct": 0.23,
             "unemployment_phys_hump_pct": 11.98,
             "public_core_spend_pct_gdp": 19.38,
@@ -8027,8 +8027,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.93,
             "reformed_fiscal_surplus_pct_gdp": 12.15,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.24,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.84
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.06,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.03
           },
           {
             "year": 2045,
@@ -8047,9 +8047,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.91,
-            "chess_employed_capped_pct": 24.95,
+            "chess_employed_capped_pct": 24.91,
             "unemployment_total_pct": 14.0,
-            "post_work_non_employed_pct": 71.64,
+            "post_work_non_employed_pct": 67.18,
             "unemployment_cog_hump_pct": 0.15,
             "unemployment_phys_hump_pct": 9.34,
             "public_core_spend_pct_gdp": 19.37,
@@ -8057,8 +8057,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.81,
             "reformed_fiscal_surplus_pct_gdp": 12.28,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.22,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.86
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.04,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.05
           },
           {
             "year": 2046,
@@ -8077,9 +8077,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.93,
-            "chess_employed_capped_pct": 24.96,
+            "chess_employed_capped_pct": 24.93,
             "unemployment_total_pct": 11.89,
-            "post_work_non_employed_pct": 71.61,
+            "post_work_non_employed_pct": 67.14,
             "unemployment_cog_hump_pct": 0.1,
             "unemployment_phys_hump_pct": 7.29,
             "public_core_spend_pct_gdp": 19.36,
@@ -8087,8 +8087,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.71,
             "reformed_fiscal_surplus_pct_gdp": 12.38,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.21,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.88
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.02,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.07
           },
           {
             "year": 2047,
@@ -8107,9 +8107,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.95,
-            "chess_employed_capped_pct": 24.97,
+            "chess_employed_capped_pct": 24.95,
             "unemployment_total_pct": 10.25,
-            "post_work_non_employed_pct": 71.58,
+            "post_work_non_employed_pct": 67.11,
             "unemployment_cog_hump_pct": 0.06,
             "unemployment_phys_hump_pct": 5.69,
             "public_core_spend_pct_gdp": 19.36,
@@ -8117,8 +8117,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.63,
             "reformed_fiscal_surplus_pct_gdp": 12.45,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.19,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.89
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.01,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.08
           },
           {
             "year": 2048,
@@ -8137,9 +8137,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.96,
-            "chess_employed_capped_pct": 24.98,
+            "chess_employed_capped_pct": 24.96,
             "unemployment_total_pct": 8.97,
-            "post_work_non_employed_pct": 71.57,
+            "post_work_non_employed_pct": 67.08,
             "unemployment_cog_hump_pct": 0.04,
             "unemployment_phys_hump_pct": 4.43,
             "public_core_spend_pct_gdp": 19.35,
@@ -8147,8 +8147,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.58,
             "reformed_fiscal_surplus_pct_gdp": 12.51,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.19,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.9
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.0,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.09
           },
           {
             "year": 2049,
@@ -8167,9 +8167,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.97,
-            "chess_employed_capped_pct": 24.98,
+            "chess_employed_capped_pct": 24.97,
             "unemployment_total_pct": 7.98,
-            "post_work_non_employed_pct": 71.55,
+            "post_work_non_employed_pct": 67.07,
             "unemployment_cog_hump_pct": 0.02,
             "unemployment_phys_hump_pct": 3.46,
             "public_core_spend_pct_gdp": 19.35,
@@ -8177,8 +8177,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.53,
             "reformed_fiscal_surplus_pct_gdp": 12.56,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.18,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.91
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.99,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.1
           },
           {
             "year": 2050,
@@ -8197,9 +8197,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.97,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.97,
             "unemployment_total_pct": 7.21,
-            "post_work_non_employed_pct": 71.54,
+            "post_work_non_employed_pct": 67.05,
             "unemployment_cog_hump_pct": 0.01,
             "unemployment_phys_hump_pct": 2.7,
             "public_core_spend_pct_gdp": 19.35,
@@ -8207,8 +8207,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.5,
             "reformed_fiscal_surplus_pct_gdp": 12.59,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.17,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.91
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.99,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.1
           },
           {
             "year": 2051,
@@ -8227,9 +8227,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.98,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 6.61,
-            "post_work_non_employed_pct": 71.53,
+            "post_work_non_employed_pct": 67.04,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 2.11,
             "public_core_spend_pct_gdp": 19.34,
@@ -8237,8 +8237,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.47,
             "reformed_fiscal_surplus_pct_gdp": 12.62,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.17,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.92
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.98,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.1
           },
           {
             "year": 2052,
@@ -8257,9 +8257,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.98,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 6.14,
-            "post_work_non_employed_pct": 71.52,
+            "post_work_non_employed_pct": 67.03,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 1.64,
             "public_core_spend_pct_gdp": 19.34,
@@ -8267,8 +8267,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.45,
             "reformed_fiscal_surplus_pct_gdp": 12.64,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.17,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.92
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.98,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.11
           },
           {
             "year": 2053,
@@ -8289,7 +8289,7 @@ window.OURFUTURE_DATA = {
             "material_employed_pct": 7.99,
             "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 5.78,
-            "post_work_non_employed_pct": 71.52,
+            "post_work_non_employed_pct": 67.02,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 1.28,
             "public_core_spend_pct_gdp": 19.34,
@@ -8297,8 +8297,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.43,
             "reformed_fiscal_surplus_pct_gdp": 12.66,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.17,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.92
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.98,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.11
           },
           {
             "year": 2054,
@@ -8319,7 +8319,7 @@ window.OURFUTURE_DATA = {
             "material_employed_pct": 7.99,
             "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 5.5,
-            "post_work_non_employed_pct": 71.52,
+            "post_work_non_employed_pct": 67.02,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 1.0,
             "public_core_spend_pct_gdp": 19.34,
@@ -8327,8 +8327,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.42,
             "reformed_fiscal_surplus_pct_gdp": 12.67,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.16,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.92
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.98,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.11
           },
           {
             "year": 2055,
@@ -8347,9 +8347,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.99,
-            "chess_employed_capped_pct": 25.0,
+            "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 5.28,
-            "post_work_non_employed_pct": 71.51,
+            "post_work_non_employed_pct": 67.02,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 0.78,
             "public_core_spend_pct_gdp": 19.34,
@@ -8357,8 +8357,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.41,
             "reformed_fiscal_surplus_pct_gdp": 12.68,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.16,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.92
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.98,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.11
           },
           {
             "year": 2056,
@@ -8377,9 +8377,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.15,
             "chess_labor_share_pct": 11.8,
             "material_employed_pct": 7.99,
-            "chess_employed_capped_pct": 25.0,
+            "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 5.11,
-            "post_work_non_employed_pct": 71.51,
+            "post_work_non_employed_pct": 67.01,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 0.61,
             "public_core_spend_pct_gdp": 19.34,
@@ -8387,8 +8387,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.15,
             "legacy_fiscal_deficit_pct_gdp": 1.4,
             "reformed_fiscal_surplus_pct_gdp": 12.69,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.16,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.93
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.98,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.11
           }
         ]
       },
@@ -8399,7 +8399,7 @@ window.OURFUTURE_DATA = {
         "summary": {
           "peak_unemployment_pct": 38.06,
           "peak_unemployment_year": 2046,
-          "post_work_2056_pct": 71.52,
+          "post_work_2056_pct": 67.02,
           "material_employed_2026_pct": 80.21,
           "material_employed_2056_pct": 7.99,
           "peak_cog_hump_pct": 20.8,
@@ -8409,12 +8409,12 @@ window.OURFUTURE_DATA = {
           "decoupling_gap_years": 15,
           "peak_legacy_deficit_pct_gdp": 4.77,
           "peak_legacy_deficit_year": 2031,
-          "peak_capped_legacy_deficit_pct_gdp": 5.96,
+          "peak_capped_legacy_deficit_pct_gdp": 5.72,
           "peak_capped_legacy_deficit_year": 2046,
           "min_legacy_tax_rev_pct_gdp": 18.18,
           "tax_rev_2026_pct_gdp": 25.37,
           "reformed_balance_2045_pct_gdp": 9.71,
-          "capped_reformed_balance_2045_pct_gdp": 8.26
+          "capped_reformed_balance_2045_pct_gdp": 8.52
         },
         "annual": [
           {
@@ -8434,7 +8434,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 41.76,
             "chess_labor_share_pct": 10.3,
             "material_employed_pct": 80.21,
-            "chess_employed_capped_pct": 19.79,
+            "chess_employed_capped_pct": 15.29,
             "unemployment_total_pct": 4.5,
             "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -8464,9 +8464,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 40.81,
             "chess_labor_share_pct": 10.33,
             "material_employed_pct": 79.48,
-            "chess_employed_capped_pct": 19.95,
+            "chess_employed_capped_pct": 16.02,
             "unemployment_total_pct": 5.23,
-            "post_work_non_employed_pct": 5.07,
+            "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 0.73,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.96,
@@ -8474,8 +8474,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 25.2,
             "legacy_fiscal_deficit_pct_gdp": 0.53,
             "reformed_fiscal_surplus_pct_gdp": -0.53,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.51,
-            "capped_reformed_fiscal_surplus_pct_gdp": -0.51
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.42,
+            "capped_reformed_fiscal_surplus_pct_gdp": -0.42
           },
           {
             "year": 2028,
@@ -8494,9 +8494,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 38.19,
             "chess_labor_share_pct": 10.39,
             "material_employed_pct": 77.45,
-            "chess_employed_capped_pct": 20.52,
+            "chess_employed_capped_pct": 17.46,
             "unemployment_total_pct": 7.1,
-            "post_work_non_employed_pct": 6.53,
+            "post_work_non_employed_pct": 5.09,
             "unemployment_cog_hump_pct": 2.6,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.85,
@@ -8504,8 +8504,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 24.74,
             "legacy_fiscal_deficit_pct_gdp": 1.14,
             "reformed_fiscal_surplus_pct_gdp": -0.11,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.05,
-            "capped_reformed_fiscal_surplus_pct_gdp": -0.02
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.84,
+            "capped_reformed_fiscal_surplus_pct_gdp": 0.18
           },
           {
             "year": 2029,
@@ -8524,9 +8524,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 30.9,
             "chess_labor_share_pct": 10.57,
             "material_employed_pct": 70.96,
-            "chess_employed_capped_pct": 21.51,
+            "chess_employed_capped_pct": 19.12,
             "unemployment_total_pct": 13.02,
-            "post_work_non_employed_pct": 12.04,
+            "post_work_non_employed_pct": 9.93,
             "unemployment_cog_hump_pct": 8.52,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.5,
@@ -8534,8 +8534,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 23.46,
             "legacy_fiscal_deficit_pct_gdp": 2.81,
             "reformed_fiscal_surplus_pct_gdp": -0.46,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.67,
-            "capped_reformed_fiscal_surplus_pct_gdp": -0.33
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.39,
+            "capped_reformed_fiscal_surplus_pct_gdp": -0.04
           },
           {
             "year": 2030,
@@ -8554,9 +8554,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 22.17,
             "chess_labor_share_pct": 10.83,
             "material_employed_pct": 61.33,
-            "chess_employed_capped_pct": 22.28,
+            "chess_employed_capped_pct": 20.41,
             "unemployment_total_pct": 20.77,
-            "post_work_non_employed_pct": 20.89,
+            "post_work_non_employed_pct": 18.25,
             "unemployment_cog_hump_pct": 16.27,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.9,
@@ -8564,8 +8564,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 21.94,
             "legacy_fiscal_deficit_pct_gdp": 4.45,
             "reformed_fiscal_surplus_pct_gdp": -0.43,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": -0.44
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.15,
+            "capped_reformed_fiscal_surplus_pct_gdp": -0.13
           },
           {
             "year": 2031,
@@ -8584,9 +8584,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 17.23,
             "chess_labor_share_pct": 11.08,
             "material_employed_pct": 53.22,
-            "chess_employed_capped_pct": 22.88,
+            "chess_employed_capped_pct": 21.42,
             "unemployment_total_pct": 25.3,
-            "post_work_non_employed_pct": 28.4,
+            "post_work_non_employed_pct": 25.36,
             "unemployment_cog_hump_pct": 20.8,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.23,
@@ -8594,8 +8594,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 21.1,
             "legacy_fiscal_deficit_pct_gdp": 4.77,
             "reformed_fiscal_surplus_pct_gdp": 0.96,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.09,
-            "capped_reformed_fiscal_surplus_pct_gdp": 0.64
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.78,
+            "capped_reformed_fiscal_surplus_pct_gdp": 0.96
           },
           {
             "year": 2032,
@@ -8614,9 +8614,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.02,
             "chess_labor_share_pct": 11.24,
             "material_employed_pct": 53.36,
-            "chess_employed_capped_pct": 23.34,
+            "chess_employed_capped_pct": 22.21,
             "unemployment_total_pct": 20.59,
-            "post_work_non_employed_pct": 27.8,
+            "post_work_non_employed_pct": 24.43,
             "unemployment_cog_hump_pct": 16.09,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.69,
@@ -8624,8 +8624,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.91,
             "legacy_fiscal_deficit_pct_gdp": 3.68,
             "reformed_fiscal_surplus_pct_gdp": 3.59,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.35,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.93
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.04,
+            "capped_reformed_fiscal_surplus_pct_gdp": 3.24
           },
           {
             "year": 2033,
@@ -8644,9 +8644,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.31,
             "chess_labor_share_pct": 11.33,
             "material_employed_pct": 54.18,
-            "chess_employed_capped_pct": 23.71,
+            "chess_employed_capped_pct": 22.82,
             "unemployment_total_pct": 16.23,
-            "post_work_non_employed_pct": 26.61,
+            "post_work_non_employed_pct": 23.0,
             "unemployment_cog_hump_pct": 11.73,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.35,
@@ -8654,8 +8654,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.8,
             "legacy_fiscal_deficit_pct_gdp": 2.95,
             "reformed_fiscal_surplus_pct_gdp": 5.86,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.84,
-            "capped_reformed_fiscal_surplus_pct_gdp": 4.97
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.53,
+            "capped_reformed_fiscal_surplus_pct_gdp": 5.28
           },
           {
             "year": 2034,
@@ -8674,9 +8674,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.85,
             "chess_labor_share_pct": 11.38,
             "material_employed_pct": 54.82,
-            "chess_employed_capped_pct": 23.99,
+            "chess_employed_capped_pct": 23.3,
             "unemployment_total_pct": 13.01,
-            "post_work_non_employed_pct": 25.69,
+            "post_work_non_employed_pct": 21.88,
             "unemployment_cog_hump_pct": 8.51,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.16,
@@ -8684,8 +8684,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.72,
             "legacy_fiscal_deficit_pct_gdp": 2.51,
             "reformed_fiscal_surplus_pct_gdp": 7.82,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.55,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.78
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.23,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.09
           },
           {
             "year": 2035,
@@ -8704,9 +8704,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.53,
             "chess_labor_share_pct": 11.41,
             "material_employed_pct": 55.32,
-            "chess_employed_capped_pct": 24.21,
+            "chess_employed_capped_pct": 23.68,
             "unemployment_total_pct": 10.64,
-            "post_work_non_employed_pct": 24.97,
+            "post_work_non_employed_pct": 21.01,
             "unemployment_cog_hump_pct": 6.14,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.05,
@@ -8714,8 +8714,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.67,
             "legacy_fiscal_deficit_pct_gdp": 2.23,
             "reformed_fiscal_surplus_pct_gdp": 9.62,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.37,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.48
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.06,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.79
           },
           {
             "year": 2036,
@@ -8734,9 +8734,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.25,
             "chess_labor_share_pct": 11.42,
             "material_employed_pct": 55.71,
-            "chess_employed_capped_pct": 24.39,
+            "chess_employed_capped_pct": 23.97,
             "unemployment_total_pct": 8.9,
-            "post_work_non_employed_pct": 24.41,
+            "post_work_non_employed_pct": 20.33,
             "unemployment_cog_hump_pct": 4.4,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.97,
@@ -8744,8 +8744,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.62,
             "legacy_fiscal_deficit_pct_gdp": 2.05,
             "reformed_fiscal_surplus_pct_gdp": 9.84,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.27,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.62
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.95,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.95
           },
           {
             "year": 2037,
@@ -8764,9 +8764,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.95,
             "chess_labor_share_pct": 11.44,
             "material_employed_pct": 56.01,
-            "chess_employed_capped_pct": 24.52,
+            "chess_employed_capped_pct": 24.19,
             "unemployment_total_pct": 7.63,
-            "post_work_non_employed_pct": 23.97,
+            "post_work_non_employed_pct": 19.8,
             "unemployment_cog_hump_pct": 3.13,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.91,
@@ -8774,8 +8774,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.57,
             "legacy_fiscal_deficit_pct_gdp": 1.93,
             "reformed_fiscal_surplus_pct_gdp": 10.01,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.2,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.74
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.87,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.07
           },
           {
             "year": 2038,
@@ -8794,9 +8794,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.55,
             "chess_labor_share_pct": 11.45,
             "material_employed_pct": 56.25,
-            "chess_employed_capped_pct": 24.63,
+            "chess_employed_capped_pct": 24.37,
             "unemployment_total_pct": 6.7,
-            "post_work_non_employed_pct": 23.63,
+            "post_work_non_employed_pct": 19.38,
             "unemployment_cog_hump_pct": 2.2,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.85,
@@ -8804,8 +8804,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.5,
             "legacy_fiscal_deficit_pct_gdp": 1.86,
             "reformed_fiscal_surplus_pct_gdp": 10.14,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.15,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.85
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.83,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.17
           },
           {
             "year": 2039,
@@ -8824,9 +8824,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.0,
             "chess_labor_share_pct": 11.46,
             "material_employed_pct": 56.43,
-            "chess_employed_capped_pct": 24.71,
+            "chess_employed_capped_pct": 24.51,
             "unemployment_total_pct": 6.03,
-            "post_work_non_employed_pct": 23.36,
+            "post_work_non_employed_pct": 19.06,
             "unemployment_cog_hump_pct": 1.53,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.77,
@@ -8834,8 +8834,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.4,
             "legacy_fiscal_deficit_pct_gdp": 1.82,
             "reformed_fiscal_surplus_pct_gdp": 10.26,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.13,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.96
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.8,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.28
           },
           {
             "year": 2040,
@@ -8854,9 +8854,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 12.21,
             "chess_labor_share_pct": 11.48,
             "material_employed_pct": 56.58,
-            "chess_employed_capped_pct": 24.77,
+            "chess_employed_capped_pct": 24.62,
             "unemployment_total_pct": 5.55,
-            "post_work_non_employed_pct": 23.15,
+            "post_work_non_employed_pct": 18.81,
             "unemployment_cog_hump_pct": 1.05,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.68,
@@ -8864,8 +8864,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.27,
             "legacy_fiscal_deficit_pct_gdp": 1.82,
             "reformed_fiscal_surplus_pct_gdp": 10.38,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.12,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.09
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.8,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.41
           },
           {
             "year": 2041,
@@ -8884,9 +8884,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.13,
             "chess_labor_share_pct": 11.51,
             "material_employed_pct": 56.69,
-            "chess_employed_capped_pct": 24.82,
+            "chess_employed_capped_pct": 24.7,
             "unemployment_total_pct": 5.21,
-            "post_work_non_employed_pct": 22.99,
+            "post_work_non_employed_pct": 18.61,
             "unemployment_cog_hump_pct": 0.71,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 21.56,
@@ -8894,8 +8894,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.07,
             "legacy_fiscal_deficit_pct_gdp": 1.86,
             "reformed_fiscal_surplus_pct_gdp": 10.52,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.13,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.25
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.81,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.56
           },
           {
             "year": 2042,
@@ -8914,9 +8914,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 9.43,
             "chess_labor_share_pct": 11.53,
             "material_employed_pct": 53.79,
-            "chess_employed_capped_pct": 24.86,
+            "chess_employed_capped_pct": 24.77,
             "unemployment_total_pct": 7.95,
-            "post_work_non_employed_pct": 25.85,
+            "post_work_non_employed_pct": 21.44,
             "unemployment_cog_hump_pct": 0.55,
             "unemployment_phys_hump_pct": 2.89,
             "public_core_spend_pct_gdp": 21.41,
@@ -8924,8 +8924,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 19.77,
             "legacy_fiscal_deficit_pct_gdp": 2.19,
             "reformed_fiscal_surplus_pct_gdp": 10.46,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.42,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.22
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.12,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.53
           },
           {
             "year": 2043,
@@ -8944,9 +8944,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 7.18,
             "chess_labor_share_pct": 11.57,
             "material_employed_pct": 46.95,
-            "chess_employed_capped_pct": 24.89,
+            "chess_employed_capped_pct": 24.82,
             "unemployment_total_pct": 14.03,
-            "post_work_non_employed_pct": 32.66,
+            "post_work_non_employed_pct": 28.23,
             "unemployment_cog_hump_pct": 0.43,
             "unemployment_phys_hump_pct": 9.1,
             "public_core_spend_pct_gdp": 21.22,
@@ -8954,8 +8954,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 19.37,
             "legacy_fiscal_deficit_pct_gdp": 2.78,
             "reformed_fiscal_surplus_pct_gdp": 10.22,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.01,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.99
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.71,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.29
           },
           {
             "year": 2044,
@@ -8974,9 +8974,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 4.72,
             "chess_labor_share_pct": 11.61,
             "material_employed_pct": 36.72,
-            "chess_employed_capped_pct": 24.92,
+            "chess_employed_capped_pct": 24.86,
             "unemployment_total_pct": 22.16,
-            "post_work_non_employed_pct": 42.86,
+            "post_work_non_employed_pct": 38.42,
             "unemployment_cog_hump_pct": 0.34,
             "unemployment_phys_hump_pct": 17.33,
             "public_core_spend_pct_gdp": 20.99,
@@ -8984,8 +8984,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.94,
             "legacy_fiscal_deficit_pct_gdp": 3.44,
             "reformed_fiscal_surplus_pct_gdp": 9.95,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.73,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.66
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.45,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.93
           },
           {
             "year": 2045,
@@ -9004,9 +9004,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.49,
             "chess_labor_share_pct": 11.64,
             "material_employed_pct": 23.51,
-            "chess_employed_capped_pct": 24.93,
+            "chess_employed_capped_pct": 24.89,
             "unemployment_total_pct": 31.49,
-            "post_work_non_employed_pct": 56.06,
+            "post_work_non_employed_pct": 51.6,
             "unemployment_cog_hump_pct": 0.26,
             "unemployment_phys_hump_pct": 26.73,
             "public_core_spend_pct_gdp": 20.73,
@@ -9014,8 +9014,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.54,
             "legacy_fiscal_deficit_pct_gdp": 4.03,
             "reformed_fiscal_surplus_pct_gdp": 9.71,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.48,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.26
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.21,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.52
           },
           {
             "year": 2046,
@@ -9034,9 +9034,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.99,
             "chess_labor_share_pct": 11.68,
             "material_employed_pct": 11.0,
-            "chess_employed_capped_pct": 24.95,
+            "chess_employed_capped_pct": 24.91,
             "unemployment_total_pct": 38.06,
-            "post_work_non_employed_pct": 68.55,
+            "post_work_non_employed_pct": 64.09,
             "unemployment_cog_hump_pct": 0.2,
             "unemployment_phys_hump_pct": 33.36,
             "public_core_spend_pct_gdp": 20.46,
@@ -9044,8 +9044,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.28,
             "legacy_fiscal_deficit_pct_gdp": 4.28,
             "reformed_fiscal_surplus_pct_gdp": 9.69,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.96,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.01
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.72,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.26
           },
           {
             "year": 2047,
@@ -9064,9 +9064,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.52,
             "chess_labor_share_pct": 11.71,
             "material_employed_pct": 7.96,
-            "chess_employed_capped_pct": 24.96,
+            "chess_employed_capped_pct": 24.93,
             "unemployment_total_pct": 33.72,
-            "post_work_non_employed_pct": 71.58,
+            "post_work_non_employed_pct": 67.11,
             "unemployment_cog_hump_pct": 0.15,
             "unemployment_phys_hump_pct": 29.07,
             "public_core_spend_pct_gdp": 20.23,
@@ -9074,8 +9074,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.2,
             "legacy_fiscal_deficit_pct_gdp": 3.78,
             "reformed_fiscal_surplus_pct_gdp": 10.27,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.74,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.3
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.51,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.53
           },
           {
             "year": 2048,
@@ -9094,9 +9094,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.92,
-            "chess_employed_capped_pct": 24.97,
+            "chess_employed_capped_pct": 24.95,
             "unemployment_total_pct": 27.33,
-            "post_work_non_employed_pct": 71.61,
+            "post_work_non_employed_pct": 67.13,
             "unemployment_cog_hump_pct": 0.09,
             "unemployment_phys_hump_pct": 22.74,
             "public_core_spend_pct_gdp": 20.07,
@@ -9104,8 +9104,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 3.26,
             "reformed_fiscal_surplus_pct_gdp": 10.81,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.47,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.59
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.25,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.82
           },
           {
             "year": 2049,
@@ -9124,9 +9124,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.94,
-            "chess_employed_capped_pct": 24.98,
+            "chess_employed_capped_pct": 24.96,
             "unemployment_total_pct": 22.29,
-            "post_work_non_employed_pct": 71.59,
+            "post_work_non_employed_pct": 67.11,
             "unemployment_cog_hump_pct": 0.05,
             "unemployment_phys_hump_pct": 17.74,
             "public_core_spend_pct_gdp": 20.07,
@@ -9134,8 +9134,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 3.0,
             "reformed_fiscal_surplus_pct_gdp": 11.06,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.47,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.59
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.24,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.82
           },
           {
             "year": 2050,
@@ -9154,9 +9154,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.95,
-            "chess_employed_capped_pct": 24.98,
+            "chess_employed_capped_pct": 24.97,
             "unemployment_total_pct": 18.36,
-            "post_work_non_employed_pct": 71.57,
+            "post_work_non_employed_pct": 67.08,
             "unemployment_cog_hump_pct": 0.03,
             "unemployment_phys_hump_pct": 13.83,
             "public_core_spend_pct_gdp": 20.07,
@@ -9164,8 +9164,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.8,
             "reformed_fiscal_surplus_pct_gdp": 11.26,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.24,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.82
           },
           {
             "year": 2051,
@@ -9184,9 +9184,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.96,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 15.3,
-            "post_work_non_employed_pct": 71.55,
+            "post_work_non_employed_pct": 67.06,
             "unemployment_cog_hump_pct": 0.01,
             "unemployment_phys_hump_pct": 10.79,
             "public_core_spend_pct_gdp": 20.07,
@@ -9194,8 +9194,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.65,
             "reformed_fiscal_surplus_pct_gdp": 11.41,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.24,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.82
           },
           {
             "year": 2052,
@@ -9214,9 +9214,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.97,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 12.92,
-            "post_work_non_employed_pct": 71.54,
+            "post_work_non_employed_pct": 67.05,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 8.42,
             "public_core_spend_pct_gdp": 20.07,
@@ -9224,8 +9224,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.53,
             "reformed_fiscal_surplus_pct_gdp": 11.53,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.24,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.83
           },
           {
             "year": 2053,
@@ -9244,9 +9244,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.98,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 11.07,
-            "post_work_non_employed_pct": 71.53,
+            "post_work_non_employed_pct": 67.04,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 6.57,
             "public_core_spend_pct_gdp": 20.07,
@@ -9254,8 +9254,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.44,
             "reformed_fiscal_surplus_pct_gdp": 11.62,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.23,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.83
           },
           {
             "year": 2054,
@@ -9276,7 +9276,7 @@ window.OURFUTURE_DATA = {
             "material_employed_pct": 7.98,
             "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 9.62,
-            "post_work_non_employed_pct": 71.53,
+            "post_work_non_employed_pct": 67.03,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 5.12,
             "public_core_spend_pct_gdp": 20.07,
@@ -9284,8 +9284,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.37,
             "reformed_fiscal_surplus_pct_gdp": 11.7,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.23,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.83
           },
           {
             "year": 2055,
@@ -9306,7 +9306,7 @@ window.OURFUTURE_DATA = {
             "material_employed_pct": 7.99,
             "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 8.49,
-            "post_work_non_employed_pct": 71.52,
+            "post_work_non_employed_pct": 67.02,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 3.99,
             "public_core_spend_pct_gdp": 20.07,
@@ -9314,8 +9314,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.31,
             "reformed_fiscal_surplus_pct_gdp": 11.75,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.23,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.83
           },
           {
             "year": 2056,
@@ -9334,9 +9334,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 0.39,
             "chess_labor_share_pct": 11.73,
             "material_employed_pct": 7.99,
-            "chess_employed_capped_pct": 25.0,
+            "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 7.62,
-            "post_work_non_employed_pct": 71.52,
+            "post_work_non_employed_pct": 67.02,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 3.12,
             "public_core_spend_pct_gdp": 20.07,
@@ -9344,8 +9344,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 18.18,
             "legacy_fiscal_deficit_pct_gdp": 2.26,
             "reformed_fiscal_surplus_pct_gdp": 11.8,
-            "capped_legacy_fiscal_deficit_pct_gdp": 5.46,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 5.23,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.83
           }
         ]
       },
@@ -9356,7 +9356,7 @@ window.OURFUTURE_DATA = {
         "summary": {
           "peak_unemployment_pct": 17.94,
           "peak_unemployment_year": 2035,
-          "post_work_2056_pct": 28.59,
+          "post_work_2056_pct": 24.1,
           "material_employed_2026_pct": 80.21,
           "material_employed_2056_pct": 50.91,
           "peak_cog_hump_pct": 13.44,
@@ -9366,12 +9366,12 @@ window.OURFUTURE_DATA = {
           "decoupling_gap_years": 21,
           "peak_legacy_deficit_pct_gdp": 4.16,
           "peak_legacy_deficit_year": 2035,
-          "peak_capped_legacy_deficit_pct_gdp": 4.75,
+          "peak_capped_legacy_deficit_pct_gdp": 4.34,
           "peak_capped_legacy_deficit_year": 2036,
           "min_legacy_tax_rev_pct_gdp": 19.58,
           "tax_rev_2026_pct_gdp": 25.37,
           "reformed_balance_2045_pct_gdp": 9.41,
-          "capped_reformed_balance_2045_pct_gdp": 7.81
+          "capped_reformed_balance_2045_pct_gdp": 8.22
         },
         "annual": [
           {
@@ -9391,7 +9391,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 41.76,
             "chess_labor_share_pct": 10.3,
             "material_employed_pct": 80.21,
-            "chess_employed_capped_pct": 19.79,
+            "chess_employed_capped_pct": 15.29,
             "unemployment_total_pct": 4.5,
             "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -9421,9 +9421,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 41.47,
             "chess_labor_share_pct": 10.31,
             "material_employed_pct": 79.99,
-            "chess_employed_capped_pct": 19.84,
+            "chess_employed_capped_pct": 15.51,
             "unemployment_total_pct": 4.72,
-            "post_work_non_employed_pct": 4.68,
+            "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 0.22,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.99,
@@ -9431,8 +9431,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 25.32,
             "legacy_fiscal_deficit_pct_gdp": 0.37,
             "reformed_fiscal_surplus_pct_gdp": -0.37,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.37,
-            "capped_reformed_fiscal_surplus_pct_gdp": -0.37
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.34,
+            "capped_reformed_fiscal_surplus_pct_gdp": -0.34
           },
           {
             "year": 2028,
@@ -9451,9 +9451,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 40.95,
             "chess_labor_share_pct": 10.32,
             "material_employed_pct": 79.62,
-            "chess_employed_capped_pct": 19.96,
+            "chess_employed_capped_pct": 15.88,
             "unemployment_total_pct": 5.04,
-            "post_work_non_employed_pct": 4.92,
+            "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 0.54,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.97,
@@ -9461,8 +9461,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 25.23,
             "legacy_fiscal_deficit_pct_gdp": 0.49,
             "reformed_fiscal_surplus_pct_gdp": 0.49,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.47,
-            "capped_reformed_fiscal_surplus_pct_gdp": 0.5
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.41,
+            "capped_reformed_fiscal_surplus_pct_gdp": 0.57
           },
           {
             "year": 2029,
@@ -9481,9 +9481,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 40.01,
             "chess_labor_share_pct": 10.34,
             "material_employed_pct": 78.95,
-            "chess_employed_capped_pct": 20.2,
+            "chess_employed_capped_pct": 16.55,
             "unemployment_total_pct": 5.59,
-            "post_work_non_employed_pct": 5.35,
+            "post_work_non_employed_pct": 4.5,
             "unemployment_cog_hump_pct": 1.09,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.93,
@@ -9491,8 +9491,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 25.06,
             "legacy_fiscal_deficit_pct_gdp": 0.69,
             "reformed_fiscal_surplus_pct_gdp": 1.3,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.65,
-            "capped_reformed_fiscal_surplus_pct_gdp": 1.33
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.53,
+            "capped_reformed_fiscal_surplus_pct_gdp": 1.46
           },
           {
             "year": 2030,
@@ -9511,9 +9511,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 38.25,
             "chess_labor_share_pct": 10.39,
             "material_employed_pct": 77.66,
-            "chess_employed_capped_pct": 20.67,
+            "chess_employed_capped_pct": 17.82,
             "unemployment_total_pct": 6.64,
-            "post_work_non_employed_pct": 6.17,
+            "post_work_non_employed_pct": 4.51,
             "unemployment_cog_hump_pct": 2.14,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.85,
@@ -9521,8 +9521,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 24.75,
             "legacy_fiscal_deficit_pct_gdp": 1.06,
             "reformed_fiscal_surplus_pct_gdp": 2.02,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.0,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.09
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.76,
+            "capped_reformed_fiscal_surplus_pct_gdp": 2.33
           },
           {
             "year": 2031,
@@ -9541,9 +9541,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 34.99,
             "chess_labor_share_pct": 10.46,
             "material_employed_pct": 75.1,
-            "chess_employed_capped_pct": 21.6,
+            "chess_employed_capped_pct": 19.38,
             "unemployment_total_pct": 8.73,
-            "post_work_non_employed_pct": 7.8,
+            "post_work_non_employed_pct": 5.52,
             "unemployment_cog_hump_pct": 4.23,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.71,
@@ -9551,8 +9551,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 24.18,
             "legacy_fiscal_deficit_pct_gdp": 1.76,
             "reformed_fiscal_surplus_pct_gdp": 2.61,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.63,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.74
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.3,
+            "capped_reformed_fiscal_surplus_pct_gdp": 3.06
           },
           {
             "year": 2032,
@@ -9571,9 +9571,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 29.71,
             "chess_labor_share_pct": 10.59,
             "material_employed_pct": 70.41,
-            "chess_employed_capped_pct": 22.35,
+            "chess_employed_capped_pct": 20.61,
             "unemployment_total_pct": 12.49,
-            "post_work_non_employed_pct": 11.74,
+            "post_work_non_employed_pct": 8.98,
             "unemployment_cog_hump_pct": 7.99,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.44,
@@ -9581,8 +9581,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 23.25,
             "legacy_fiscal_deficit_pct_gdp": 2.87,
             "reformed_fiscal_surplus_pct_gdp": 3.1,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.77,
-            "capped_reformed_fiscal_surplus_pct_gdp": 3.2
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.39,
+            "capped_reformed_fiscal_surplus_pct_gdp": 3.58
           },
           {
             "year": 2033,
@@ -9601,9 +9601,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 24.91,
             "chess_labor_share_pct": 10.73,
             "material_employed_pct": 66.04,
-            "chess_employed_capped_pct": 22.93,
+            "chess_employed_capped_pct": 21.58,
             "unemployment_total_pct": 15.1,
-            "post_work_non_employed_pct": 15.53,
+            "post_work_non_employed_pct": 12.38,
             "unemployment_cog_hump_pct": 10.6,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 24.14,
@@ -9611,8 +9611,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 22.42,
             "legacy_fiscal_deficit_pct_gdp": 3.62,
             "reformed_fiscal_surplus_pct_gdp": 4.1,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.67,
-            "capped_reformed_fiscal_surplus_pct_gdp": 4.05
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.28,
+            "capped_reformed_fiscal_surplus_pct_gdp": 4.45
           },
           {
             "year": 2034,
@@ -9631,9 +9631,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 21.34,
             "chess_labor_share_pct": 10.86,
             "material_employed_pct": 61.87,
-            "chess_employed_capped_pct": 23.39,
+            "chess_employed_capped_pct": 22.33,
             "unemployment_total_pct": 16.95,
-            "post_work_non_employed_pct": 19.25,
+            "post_work_non_employed_pct": 15.8,
             "unemployment_cog_hump_pct": 12.45,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.83,
@@ -9641,8 +9641,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 21.8,
             "legacy_fiscal_deficit_pct_gdp": 4.03,
             "reformed_fiscal_surplus_pct_gdp": 5.46,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.3,
-            "capped_reformed_fiscal_surplus_pct_gdp": 5.19
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.9,
+            "capped_reformed_fiscal_surplus_pct_gdp": 5.59
           },
           {
             "year": 2035,
@@ -9661,9 +9661,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 18.89,
             "chess_labor_share_pct": 10.97,
             "material_employed_pct": 58.13,
-            "chess_employed_capped_pct": 23.74,
+            "chess_employed_capped_pct": 22.92,
             "unemployment_total_pct": 17.94,
-            "post_work_non_employed_pct": 22.63,
+            "post_work_non_employed_pct": 18.95,
             "unemployment_cog_hump_pct": 13.44,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.54,
@@ -9671,8 +9671,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 21.37,
             "legacy_fiscal_deficit_pct_gdp": 4.16,
             "reformed_fiscal_surplus_pct_gdp": 7.06,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.68,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.54
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.28,
+            "capped_reformed_fiscal_surplus_pct_gdp": 6.95
           },
           {
             "year": 2036,
@@ -9691,9 +9691,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 17.51,
             "chess_labor_share_pct": 11.05,
             "material_employed_pct": 56.01,
-            "chess_employed_capped_pct": 24.02,
+            "chess_employed_capped_pct": 23.38,
             "unemployment_total_pct": 17.11,
-            "post_work_non_employed_pct": 24.48,
+            "post_work_non_employed_pct": 20.62,
             "unemployment_cog_hump_pct": 12.61,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.31,
@@ -9701,8 +9701,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 21.14,
             "legacy_fiscal_deficit_pct_gdp": 3.97,
             "reformed_fiscal_surplus_pct_gdp": 7.46,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.75,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.68
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.34,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.09
           },
           {
             "year": 2037,
@@ -9721,9 +9721,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.82,
             "chess_labor_share_pct": 11.11,
             "material_employed_pct": 55.27,
-            "chess_employed_capped_pct": 24.23,
+            "chess_employed_capped_pct": 23.73,
             "unemployment_total_pct": 15.07,
-            "post_work_non_employed_pct": 25.0,
+            "post_work_non_employed_pct": 21.0,
             "unemployment_cog_hump_pct": 10.57,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 23.13,
@@ -9731,8 +9731,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 21.03,
             "legacy_fiscal_deficit_pct_gdp": 3.63,
             "reformed_fiscal_surplus_pct_gdp": 7.9,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.64,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.89
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.23,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.3
           },
           {
             "year": 2038,
@@ -9751,9 +9751,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.54,
             "chess_labor_share_pct": 11.16,
             "material_employed_pct": 55.53,
-            "chess_employed_capped_pct": 24.4,
+            "chess_employed_capped_pct": 24.01,
             "unemployment_total_pct": 12.49,
-            "post_work_non_employed_pct": 24.57,
+            "post_work_non_employed_pct": 20.46,
             "unemployment_cog_hump_pct": 7.99,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.99,
@@ -9761,8 +9761,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.99,
             "legacy_fiscal_deficit_pct_gdp": 3.24,
             "reformed_fiscal_surplus_pct_gdp": 8.33,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.43,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.14
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.03,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.54
           },
           {
             "year": 2039,
@@ -9781,9 +9781,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.37,
             "chess_labor_share_pct": 11.18,
             "material_employed_pct": 55.87,
-            "chess_employed_capped_pct": 24.53,
+            "chess_employed_capped_pct": 24.23,
             "unemployment_total_pct": 10.39,
-            "post_work_non_employed_pct": 24.1,
+            "post_work_non_employed_pct": 19.9,
             "unemployment_cog_hump_pct": 5.89,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.9,
@@ -9791,8 +9791,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.96,
             "legacy_fiscal_deficit_pct_gdp": 2.94,
             "reformed_fiscal_surplus_pct_gdp": 8.65,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.27,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.32
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.86,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.73
           },
           {
             "year": 2040,
@@ -9811,9 +9811,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.23,
             "chess_labor_share_pct": 11.2,
             "material_employed_pct": 56.14,
-            "chess_employed_capped_pct": 24.64,
+            "chess_employed_capped_pct": 24.4,
             "unemployment_total_pct": 8.82,
-            "post_work_non_employed_pct": 23.73,
+            "post_work_non_employed_pct": 19.46,
             "unemployment_cog_hump_pct": 4.32,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.83,
@@ -9821,8 +9821,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.94,
             "legacy_fiscal_deficit_pct_gdp": 2.73,
             "reformed_fiscal_surplus_pct_gdp": 8.88,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.15,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.46
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.75,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.86
           },
           {
             "year": 2041,
@@ -9841,9 +9841,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 16.1,
             "chess_labor_share_pct": 11.22,
             "material_employed_pct": 56.35,
-            "chess_employed_capped_pct": 24.72,
+            "chess_employed_capped_pct": 24.53,
             "unemployment_total_pct": 7.66,
-            "post_work_non_employed_pct": 23.44,
+            "post_work_non_employed_pct": 19.12,
             "unemployment_cog_hump_pct": 3.16,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.78,
@@ -9851,8 +9851,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.92,
             "legacy_fiscal_deficit_pct_gdp": 2.58,
             "reformed_fiscal_surplus_pct_gdp": 9.05,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.07,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.56
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.66,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.97
           },
           {
             "year": 2042,
@@ -9871,9 +9871,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.99,
             "chess_labor_share_pct": 11.23,
             "material_employed_pct": 56.51,
-            "chess_employed_capped_pct": 24.78,
+            "chess_employed_capped_pct": 24.63,
             "unemployment_total_pct": 6.81,
-            "post_work_non_employed_pct": 23.21,
+            "post_work_non_employed_pct": 18.86,
             "unemployment_cog_hump_pct": 2.31,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.74,
@@ -9881,8 +9881,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.9,
             "legacy_fiscal_deficit_pct_gdp": 2.47,
             "reformed_fiscal_surplus_pct_gdp": 9.17,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.01,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.64
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.6,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.05
           },
           {
             "year": 2043,
@@ -9901,9 +9901,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.87,
             "chess_labor_share_pct": 11.24,
             "material_employed_pct": 56.64,
-            "chess_employed_capped_pct": 24.83,
+            "chess_employed_capped_pct": 24.71,
             "unemployment_total_pct": 6.17,
-            "post_work_non_employed_pct": 23.04,
+            "post_work_non_employed_pct": 18.65,
             "unemployment_cog_hump_pct": 1.67,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.7,
@@ -9911,8 +9911,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.88,
             "legacy_fiscal_deficit_pct_gdp": 2.4,
             "reformed_fiscal_surplus_pct_gdp": 9.27,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.96,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.71
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.55,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.11
           },
           {
             "year": 2044,
@@ -9931,9 +9931,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.73,
             "chess_labor_share_pct": 11.25,
             "material_employed_pct": 56.73,
-            "chess_employed_capped_pct": 24.87,
+            "chess_employed_capped_pct": 24.78,
             "unemployment_total_pct": 5.71,
-            "post_work_non_employed_pct": 22.9,
+            "post_work_non_employed_pct": 18.49,
             "unemployment_cog_hump_pct": 1.21,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.67,
@@ -9941,8 +9941,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.86,
             "legacy_fiscal_deficit_pct_gdp": 2.34,
             "reformed_fiscal_surplus_pct_gdp": 9.34,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.92,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.76
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.51,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.17
           },
           {
             "year": 2045,
@@ -9961,9 +9961,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.58,
             "chess_labor_share_pct": 11.26,
             "material_employed_pct": 56.81,
-            "chess_employed_capped_pct": 24.9,
+            "chess_employed_capped_pct": 24.83,
             "unemployment_total_pct": 5.36,
-            "post_work_non_employed_pct": 22.79,
+            "post_work_non_employed_pct": 18.36,
             "unemployment_cog_hump_pct": 0.86,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.64,
@@ -9971,8 +9971,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.83,
             "legacy_fiscal_deficit_pct_gdp": 2.3,
             "reformed_fiscal_surplus_pct_gdp": 9.41,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.89,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.81
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.49,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.22
           },
           {
             "year": 2046,
@@ -9991,9 +9991,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.39,
             "chess_labor_share_pct": 11.27,
             "material_employed_pct": 56.87,
-            "chess_employed_capped_pct": 24.92,
+            "chess_employed_capped_pct": 24.86,
             "unemployment_total_pct": 5.11,
-            "post_work_non_employed_pct": 22.71,
+            "post_work_non_employed_pct": 18.26,
             "unemployment_cog_hump_pct": 0.61,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.61,
@@ -10001,8 +10001,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.8,
             "legacy_fiscal_deficit_pct_gdp": 2.27,
             "reformed_fiscal_surplus_pct_gdp": 9.46,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.87,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.86
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.47,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.27
           },
           {
             "year": 2047,
@@ -10021,9 +10021,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 15.16,
             "chess_labor_share_pct": 11.27,
             "material_employed_pct": 56.92,
-            "chess_employed_capped_pct": 24.94,
+            "chess_employed_capped_pct": 24.89,
             "unemployment_total_pct": 4.93,
-            "post_work_non_employed_pct": 22.64,
+            "post_work_non_employed_pct": 18.19,
             "unemployment_cog_hump_pct": 0.43,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.58,
@@ -10031,8 +10031,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.76,
             "legacy_fiscal_deficit_pct_gdp": 2.26,
             "reformed_fiscal_surplus_pct_gdp": 9.51,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.86,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.91
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.46,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.31
           },
           {
             "year": 2048,
@@ -10051,9 +10051,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.88,
             "chess_labor_share_pct": 11.28,
             "material_employed_pct": 56.96,
-            "chess_employed_capped_pct": 24.95,
+            "chess_employed_capped_pct": 24.92,
             "unemployment_total_pct": 4.8,
-            "post_work_non_employed_pct": 22.59,
+            "post_work_non_employed_pct": 18.13,
             "unemployment_cog_hump_pct": 0.3,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.54,
@@ -10061,8 +10061,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.71,
             "legacy_fiscal_deficit_pct_gdp": 2.26,
             "reformed_fiscal_surplus_pct_gdp": 9.55,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.85,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.96
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.45,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.36
           },
           {
             "year": 2049,
@@ -10081,9 +10081,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.53,
             "chess_labor_share_pct": 11.29,
             "material_employed_pct": 56.98,
-            "chess_employed_capped_pct": 24.96,
+            "chess_employed_capped_pct": 24.94,
             "unemployment_total_pct": 4.71,
-            "post_work_non_employed_pct": 22.55,
+            "post_work_non_employed_pct": 18.08,
             "unemployment_cog_hump_pct": 0.21,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.5,
@@ -10091,8 +10091,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.65,
             "legacy_fiscal_deficit_pct_gdp": 2.27,
             "reformed_fiscal_surplus_pct_gdp": 9.6,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.85,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.02
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.45,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.41
           },
           {
             "year": 2050,
@@ -10111,9 +10111,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 14.08,
             "chess_labor_share_pct": 11.31,
             "material_employed_pct": 57.01,
-            "chess_employed_capped_pct": 24.97,
+            "chess_employed_capped_pct": 24.95,
             "unemployment_total_pct": 4.64,
-            "post_work_non_employed_pct": 22.52,
+            "post_work_non_employed_pct": 18.04,
             "unemployment_cog_hump_pct": 0.14,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.45,
@@ -10121,8 +10121,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.57,
             "legacy_fiscal_deficit_pct_gdp": 2.29,
             "reformed_fiscal_surplus_pct_gdp": 9.65,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.86,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.08
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.46,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.47
           },
           {
             "year": 2051,
@@ -10141,9 +10141,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.53,
             "chess_labor_share_pct": 11.32,
             "material_employed_pct": 57.02,
-            "chess_employed_capped_pct": 24.98,
+            "chess_employed_capped_pct": 24.96,
             "unemployment_total_pct": 4.59,
-            "post_work_non_employed_pct": 22.5,
+            "post_work_non_employed_pct": 18.02,
             "unemployment_cog_hump_pct": 0.09,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.39,
@@ -10151,8 +10151,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.47,
             "legacy_fiscal_deficit_pct_gdp": 2.32,
             "reformed_fiscal_surplus_pct_gdp": 9.71,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.87,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.16
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.48,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.54
           },
           {
             "year": 2052,
@@ -10171,9 +10171,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 12.85,
             "chess_labor_share_pct": 11.34,
             "material_employed_pct": 57.04,
-            "chess_employed_capped_pct": 24.98,
+            "chess_employed_capped_pct": 24.97,
             "unemployment_total_pct": 4.56,
-            "post_work_non_employed_pct": 22.48,
+            "post_work_non_employed_pct": 17.99,
             "unemployment_cog_hump_pct": 0.06,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.32,
@@ -10181,8 +10181,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.35,
             "legacy_fiscal_deficit_pct_gdp": 2.36,
             "reformed_fiscal_surplus_pct_gdp": 9.77,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.88,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.25
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.5,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.63
           },
           {
             "year": 2053,
@@ -10201,9 +10201,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 12.04,
             "chess_labor_share_pct": 11.36,
             "material_employed_pct": 57.05,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 4.53,
-            "post_work_non_employed_pct": 22.47,
+            "post_work_non_employed_pct": 17.98,
             "unemployment_cog_hump_pct": 0.03,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.24,
@@ -10211,8 +10211,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.21,
             "legacy_fiscal_deficit_pct_gdp": 2.4,
             "reformed_fiscal_surplus_pct_gdp": 9.85,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.9,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.36
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.52,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.73
           },
           {
             "year": 2054,
@@ -10231,9 +10231,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.09,
             "chess_labor_share_pct": 11.39,
             "material_employed_pct": 57.06,
-            "chess_employed_capped_pct": 24.99,
+            "chess_employed_capped_pct": 24.98,
             "unemployment_total_pct": 4.52,
-            "post_work_non_employed_pct": 22.45,
+            "post_work_non_employed_pct": 17.96,
             "unemployment_cog_hump_pct": 0.02,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 22.13,
@@ -10241,8 +10241,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 20.05,
             "legacy_fiscal_deficit_pct_gdp": 2.45,
             "reformed_fiscal_surplus_pct_gdp": 9.95,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.92,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.49
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.55,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.85
           },
           {
             "year": 2055,
@@ -10263,7 +10263,7 @@ window.OURFUTURE_DATA = {
             "material_employed_pct": 54.88,
             "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 6.69,
-            "post_work_non_employed_pct": 24.63,
+            "post_work_non_employed_pct": 20.13,
             "unemployment_cog_hump_pct": 0.01,
             "unemployment_phys_hump_pct": 2.18,
             "public_core_spend_pct_gdp": 22.02,
@@ -10271,8 +10271,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 19.83,
             "legacy_fiscal_deficit_pct_gdp": 2.73,
             "reformed_fiscal_surplus_pct_gdp": 9.87,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.15,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.44
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.8,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.8
           },
           {
             "year": 2056,
@@ -10293,7 +10293,7 @@ window.OURFUTURE_DATA = {
             "material_employed_pct": 50.91,
             "chess_employed_capped_pct": 24.99,
             "unemployment_total_pct": 10.18,
-            "post_work_non_employed_pct": 28.59,
+            "post_work_non_employed_pct": 24.1,
             "unemployment_cog_hump_pct": 0.01,
             "unemployment_phys_hump_pct": 5.66,
             "public_core_spend_pct_gdp": 21.9,
@@ -10301,8 +10301,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 19.58,
             "legacy_fiscal_deficit_pct_gdp": 3.11,
             "reformed_fiscal_surplus_pct_gdp": 9.71,
-            "capped_legacy_fiscal_deficit_pct_gdp": 4.54,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.28
+            "capped_legacy_fiscal_deficit_pct_gdp": 4.19,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.63
           }
         ]
       },
@@ -10313,7 +10313,7 @@ window.OURFUTURE_DATA = {
         "summary": {
           "peak_unemployment_pct": 56.45,
           "peak_unemployment_year": 2045,
-          "post_work_2056_pct": 57.3,
+          "post_work_2056_pct": 51.19,
           "material_employed_2026_pct": 85.78,
           "material_employed_2056_pct": 19.95,
           "peak_cog_hump_pct": 7.22,
@@ -10323,12 +10323,12 @@ window.OURFUTURE_DATA = {
           "decoupling_gap_years": 15,
           "peak_legacy_deficit_pct_gdp": 3.29,
           "peak_legacy_deficit_year": 2045,
-          "peak_capped_legacy_deficit_pct_gdp": 3.55,
+          "peak_capped_legacy_deficit_pct_gdp": 3.35,
           "peak_capped_legacy_deficit_year": 2045,
           "min_legacy_tax_rev_pct_gdp": 10.69,
           "tax_rev_2026_pct_gdp": 13.31,
           "reformed_balance_2045_pct_gdp": 9.95,
-          "capped_reformed_balance_2045_pct_gdp": 9.7
+          "capped_reformed_balance_2045_pct_gdp": 9.89
         },
         "annual": [
           {
@@ -10348,7 +10348,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.31,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.78,
-            "chess_employed_capped_pct": 14.22,
+            "chess_employed_capped_pct": 7.72,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -10378,9 +10378,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.14,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.67,
-            "chess_employed_capped_pct": 14.24,
+            "chess_employed_capped_pct": 7.83,
             "unemployment_total_pct": 6.61,
-            "post_work_non_employed_pct": 6.59,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.11,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -10388,8 +10388,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.3,
             "legacy_fiscal_deficit_pct_gdp": 0.63,
             "reformed_fiscal_surplus_pct_gdp": -0.63,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.63,
-            "capped_reformed_fiscal_surplus_pct_gdp": -0.63
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.61,
+            "capped_reformed_fiscal_surplus_pct_gdp": -0.61
           },
           {
             "year": 2028,
@@ -10408,9 +10408,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 46.51,
             "chess_labor_share_pct": 7.86,
             "material_employed_pct": 85.27,
-            "chess_employed_capped_pct": 14.32,
+            "chess_employed_capped_pct": 8.23,
             "unemployment_total_pct": 6.99,
-            "post_work_non_employed_pct": 6.91,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.49,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.99,
@@ -10418,8 +10418,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.26,
             "legacy_fiscal_deficit_pct_gdp": 0.71,
             "reformed_fiscal_surplus_pct_gdp": 0.15,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.7,
-            "capped_reformed_fiscal_surplus_pct_gdp": 0.16
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.64,
+            "capped_reformed_fiscal_surplus_pct_gdp": 0.22
           },
           {
             "year": 2029,
@@ -10438,9 +10438,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 43.55,
             "chess_labor_share_pct": 7.92,
             "material_employed_pct": 83.32,
-            "chess_employed_capped_pct": 14.72,
+            "chess_employed_capped_pct": 9.66,
             "unemployment_total_pct": 8.86,
-            "post_work_non_employed_pct": 8.46,
+            "post_work_non_employed_pct": 7.02,
             "unemployment_cog_hump_pct": 2.36,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.94,
@@ -10448,8 +10448,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.09,
             "legacy_fiscal_deficit_pct_gdp": 1.08,
             "reformed_fiscal_surplus_pct_gdp": 0.74,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.02,
-            "capped_reformed_fiscal_surplus_pct_gdp": 0.8
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.82,
+            "capped_reformed_fiscal_surplus_pct_gdp": 1.0
           },
           {
             "year": 2030,
@@ -10468,9 +10468,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.54,
             "chess_labor_share_pct": 8.13,
             "material_employed_pct": 78.06,
-            "chess_employed_capped_pct": 15.95,
+            "chess_employed_capped_pct": 11.75,
             "unemployment_total_pct": 13.72,
-            "post_work_non_employed_pct": 12.49,
+            "post_work_non_employed_pct": 10.19,
             "unemployment_cog_hump_pct": 7.22,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.78,
@@ -10478,8 +10478,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.68,
             "legacy_fiscal_deficit_pct_gdp": 1.88,
             "reformed_fiscal_surplus_pct_gdp": 1.23,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.72,
-            "capped_reformed_fiscal_surplus_pct_gdp": 1.39
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.42,
+            "capped_reformed_fiscal_surplus_pct_gdp": 1.69
           },
           {
             "year": 2031,
@@ -10498,9 +10498,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.13,
             "chess_labor_share_pct": 8.3,
             "material_employed_pct": 77.56,
-            "chess_employed_capped_pct": 17.05,
+            "chess_employed_capped_pct": 13.57,
             "unemployment_total_pct": 12.99,
-            "post_work_non_employed_pct": 11.88,
+            "post_work_non_employed_pct": 8.87,
             "unemployment_cog_hump_pct": 6.49,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.63,
@@ -10508,8 +10508,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.67,
             "legacy_fiscal_deficit_pct_gdp": 1.56,
             "reformed_fiscal_surplus_pct_gdp": 2.61,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.42,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.75
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.05,
+            "capped_reformed_fiscal_surplus_pct_gdp": 3.11
           },
           {
             "year": 2032,
@@ -10528,9 +10528,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.77,
             "chess_labor_share_pct": 8.41,
             "material_employed_pct": 78.34,
-            "chess_employed_capped_pct": 17.83,
+            "chess_employed_capped_pct": 14.94,
             "unemployment_total_pct": 11.11,
-            "post_work_non_employed_pct": 10.32,
+            "post_work_non_employed_pct": 6.72,
             "unemployment_cog_hump_pct": 4.61,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.53,
@@ -10538,8 +10538,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.71,
             "legacy_fiscal_deficit_pct_gdp": 1.13,
             "reformed_fiscal_surplus_pct_gdp": 4.01,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.04,
-            "capped_reformed_fiscal_surplus_pct_gdp": 4.1
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.61,
+            "capped_reformed_fiscal_surplus_pct_gdp": 4.53
           },
           {
             "year": 2033,
@@ -10558,9 +10558,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.09,
             "chess_labor_share_pct": 8.46,
             "material_employed_pct": 78.99,
-            "chess_employed_capped_pct": 18.37,
+            "chess_employed_capped_pct": 14.51,
             "unemployment_total_pct": 9.68,
-            "post_work_non_employed_pct": 9.14,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 3.18,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.48,
@@ -10568,8 +10568,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.73,
             "legacy_fiscal_deficit_pct_gdp": 0.86,
             "reformed_fiscal_surplus_pct_gdp": 5.26,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.8,
-            "capped_reformed_fiscal_surplus_pct_gdp": 5.33
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.5,
+            "capped_reformed_fiscal_surplus_pct_gdp": 5.63
           },
           {
             "year": 2034,
@@ -10588,9 +10588,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.24,
             "chess_labor_share_pct": 8.49,
             "material_employed_pct": 79.52,
-            "chess_employed_capped_pct": 18.73,
+            "chess_employed_capped_pct": 13.98,
             "unemployment_total_pct": 8.6,
-            "post_work_non_employed_pct": 8.25,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 2.1,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.45,
@@ -10598,8 +10598,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.74,
             "legacy_fiscal_deficit_pct_gdp": 0.69,
             "reformed_fiscal_surplus_pct_gdp": 6.43,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.65,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.47
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.45,
+            "capped_reformed_fiscal_surplus_pct_gdp": 6.67
           },
           {
             "year": 2035,
@@ -10618,9 +10618,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.29,
             "chess_labor_share_pct": 8.51,
             "material_employed_pct": 79.97,
-            "chess_employed_capped_pct": 18.95,
+            "chess_employed_capped_pct": 13.53,
             "unemployment_total_pct": 7.8,
-            "post_work_non_employed_pct": 7.58,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 1.3,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.44,
@@ -10628,8 +10628,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.75,
             "legacy_fiscal_deficit_pct_gdp": 0.57,
             "reformed_fiscal_surplus_pct_gdp": 7.56,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.55,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.58
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.42,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.71
           },
           {
             "year": 2036,
@@ -10648,9 +10648,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.29,
             "chess_labor_share_pct": 8.52,
             "material_employed_pct": 80.33,
-            "chess_employed_capped_pct": 19.07,
+            "chess_employed_capped_pct": 13.17,
             "unemployment_total_pct": 7.21,
-            "post_work_non_employed_pct": 7.09,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.71,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.42,
@@ -10658,8 +10658,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.75,
             "legacy_fiscal_deficit_pct_gdp": 0.49,
             "reformed_fiscal_surplus_pct_gdp": 7.64,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.47,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.66
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.41,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.72
           },
           {
             "year": 2037,
@@ -10678,9 +10678,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.2,
             "chess_labor_share_pct": 8.54,
             "material_employed_pct": 80.64,
-            "chess_employed_capped_pct": 19.12,
+            "chess_employed_capped_pct": 12.86,
             "unemployment_total_pct": 6.78,
-            "post_work_non_employed_pct": 6.74,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.28,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.41,
@@ -10688,8 +10688,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.74,
             "legacy_fiscal_deficit_pct_gdp": 0.42,
             "reformed_fiscal_surplus_pct_gdp": 7.72,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.42,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.72
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.39,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.75
           },
           {
             "year": 2038,
@@ -10708,7 +10708,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.94,
             "chess_labor_share_pct": 8.56,
             "material_employed_pct": 80.89,
-            "chess_employed_capped_pct": 19.12,
+            "chess_employed_capped_pct": 12.61,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -10738,7 +10738,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.3,
             "chess_labor_share_pct": 8.59,
             "material_employed_pct": 81.11,
-            "chess_employed_capped_pct": 19.08,
+            "chess_employed_capped_pct": 12.39,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -10768,7 +10768,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 34.74,
             "chess_labor_share_pct": 8.66,
             "material_employed_pct": 81.28,
-            "chess_employed_capped_pct": 19.02,
+            "chess_employed_capped_pct": 12.22,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -10798,9 +10798,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 31.08,
             "chess_labor_share_pct": 8.77,
             "material_employed_pct": 80.92,
-            "chess_employed_capped_pct": 19.03,
+            "chess_employed_capped_pct": 12.58,
             "unemployment_total_pct": 6.86,
-            "post_work_non_employed_pct": 6.55,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 0.36,
             "public_core_spend_pct_gdp": 12.15,
@@ -10808,8 +10808,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.39,
             "legacy_fiscal_deficit_pct_gdp": 0.45,
             "reformed_fiscal_surplus_pct_gdp": 8.57,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.42,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.6
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.41,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.61
           },
           {
             "year": 2042,
@@ -10828,9 +10828,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 23.57,
             "chess_labor_share_pct": 8.97,
             "material_employed_pct": 75.88,
-            "chess_employed_capped_pct": 19.9,
+            "chess_employed_capped_pct": 14.54,
             "unemployment_total_pct": 11.84,
-            "post_work_non_employed_pct": 10.73,
+            "post_work_non_employed_pct": 9.58,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 5.34,
             "public_core_spend_pct_gdp": 11.9,
@@ -10838,8 +10838,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.95,
             "legacy_fiscal_deficit_pct_gdp": 1.02,
             "reformed_fiscal_surplus_pct_gdp": 9.1,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.91,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.2
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.81,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.31
           },
           {
             "year": 2043,
@@ -10858,9 +10858,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.4,
             "chess_labor_share_pct": 9.23,
             "material_employed_pct": 63.49,
-            "chess_employed_capped_pct": 21.61,
+            "chess_employed_capped_pct": 17.17,
             "unemployment_total_pct": 23.33,
-            "post_work_non_employed_pct": 21.4,
+            "post_work_non_employed_pct": 19.35,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 16.83,
             "public_core_spend_pct_gdp": 11.5,
@@ -10868,8 +10868,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.36,
             "legacy_fiscal_deficit_pct_gdp": 1.92,
             "reformed_fiscal_surplus_pct_gdp": 9.69,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.77,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.84
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.61,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.99
           },
           {
             "year": 2044,
@@ -10888,9 +10888,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 5.51,
             "chess_labor_share_pct": 9.43,
             "material_employed_pct": 41.17,
-            "chess_employed_capped_pct": 23.04,
+            "chess_employed_capped_pct": 19.35,
             "unemployment_total_pct": 42.78,
-            "post_work_non_employed_pct": 42.29,
+            "post_work_non_employed_pct": 39.48,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 36.28,
             "public_core_spend_pct_gdp": 11.08,
@@ -10898,8 +10898,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.9,
             "legacy_fiscal_deficit_pct_gdp": 2.9,
             "reformed_fiscal_surplus_pct_gdp": 9.86,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.87,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.89
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.69,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.07
           },
           {
             "year": 2045,
@@ -10918,9 +10918,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.16,
             "chess_labor_share_pct": 9.53,
             "material_employed_pct": 21.34,
-            "chess_employed_capped_pct": 24.22,
+            "chess_employed_capped_pct": 21.16,
             "unemployment_total_pct": 56.45,
-            "post_work_non_employed_pct": 60.94,
+            "post_work_non_employed_pct": 57.5,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 49.95,
             "public_core_spend_pct_gdp": 10.82,
@@ -10928,8 +10928,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.7,
             "legacy_fiscal_deficit_pct_gdp": 3.29,
             "reformed_fiscal_surplus_pct_gdp": 9.95,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.55,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.7
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.35,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.89
           },
           {
             "year": 2046,
@@ -10948,9 +10948,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.11,
             "chess_labor_share_pct": 9.54,
             "material_employed_pct": 21.01,
-            "chess_employed_capped_pct": 25.2,
+            "chess_employed_capped_pct": 22.66,
             "unemployment_total_pct": 48.29,
-            "post_work_non_employed_pct": 60.29,
+            "post_work_non_employed_pct": 56.33,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 41.79,
             "public_core_spend_pct_gdp": 10.8,
@@ -10958,8 +10958,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.7,
             "legacy_fiscal_deficit_pct_gdp": 2.8,
             "reformed_fiscal_surplus_pct_gdp": 10.45,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.47,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.78
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.25,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.0
           },
           {
             "year": 2047,
@@ -10978,9 +10978,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.08,
             "chess_labor_share_pct": 9.54,
             "material_employed_pct": 20.73,
-            "chess_employed_capped_pct": 26.02,
+            "chess_employed_capped_pct": 23.91,
             "unemployment_total_pct": 41.45,
-            "post_work_non_employed_pct": 59.75,
+            "post_work_non_employed_pct": 55.36,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 34.95,
             "public_core_spend_pct_gdp": 10.79,
@@ -10988,8 +10988,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.7,
             "legacy_fiscal_deficit_pct_gdp": 2.39,
             "reformed_fiscal_surplus_pct_gdp": 10.86,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.41,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.85
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.16,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.09
           },
           {
             "year": 2048,
@@ -11008,9 +11008,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.05,
             "chess_labor_share_pct": 9.55,
             "material_employed_pct": 20.52,
-            "chess_employed_capped_pct": 26.7,
+            "chess_employed_capped_pct": 24.95,
             "unemployment_total_pct": 35.73,
-            "post_work_non_employed_pct": 59.28,
+            "post_work_non_employed_pct": 54.53,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 29.23,
             "public_core_spend_pct_gdp": 10.78,
@@ -11018,8 +11018,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.7,
             "legacy_fiscal_deficit_pct_gdp": 2.06,
             "reformed_fiscal_surplus_pct_gdp": 11.2,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.36,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.9
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.1,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.16
           },
           {
             "year": 2049,
@@ -11038,9 +11038,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.03,
             "chess_labor_share_pct": 9.55,
             "material_employed_pct": 20.36,
-            "chess_employed_capped_pct": 27.26,
+            "chess_employed_capped_pct": 25.8,
             "unemployment_total_pct": 30.92,
-            "post_work_non_employed_pct": 58.89,
+            "post_work_non_employed_pct": 53.84,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 24.42,
             "public_core_spend_pct_gdp": 10.77,
@@ -11048,8 +11048,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.7,
             "legacy_fiscal_deficit_pct_gdp": 1.78,
             "reformed_fiscal_surplus_pct_gdp": 11.49,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.32,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.95
+            "capped_legacy_fiscal_deficit_pct_gdp": 3.04,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.22
           },
           {
             "year": 2050,
@@ -11068,9 +11068,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.02,
             "chess_labor_share_pct": 9.55,
             "material_employed_pct": 20.23,
-            "chess_employed_capped_pct": 27.72,
+            "chess_employed_capped_pct": 26.52,
             "unemployment_total_pct": 26.89,
-            "post_work_non_employed_pct": 58.54,
+            "post_work_non_employed_pct": 53.25,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 20.39,
             "public_core_spend_pct_gdp": 10.76,
@@ -11078,8 +11078,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 1.55,
             "reformed_fiscal_surplus_pct_gdp": 11.72,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.28,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.98
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.99,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.27
           },
           {
             "year": 2051,
@@ -11098,9 +11098,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.01,
             "chess_labor_share_pct": 9.55,
             "material_employed_pct": 20.14,
-            "chess_employed_capped_pct": 28.11,
+            "chess_employed_capped_pct": 27.11,
             "unemployment_total_pct": 23.52,
-            "post_work_non_employed_pct": 58.25,
+            "post_work_non_employed_pct": 52.75,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 17.02,
             "public_core_spend_pct_gdp": 10.76,
@@ -11108,8 +11108,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 1.35,
             "reformed_fiscal_surplus_pct_gdp": 11.91,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.26,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.01
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.96,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.31
           },
           {
             "year": 2052,
@@ -11128,9 +11128,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 2.0,
             "chess_labor_share_pct": 9.55,
             "material_employed_pct": 20.07,
-            "chess_employed_capped_pct": 28.43,
+            "chess_employed_capped_pct": 27.6,
             "unemployment_total_pct": 20.69,
-            "post_work_non_employed_pct": 57.99,
+            "post_work_non_employed_pct": 52.33,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 14.19,
             "public_core_spend_pct_gdp": 10.76,
@@ -11138,8 +11138,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 1.19,
             "reformed_fiscal_surplus_pct_gdp": 12.07,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.24,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.03
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.93,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.34
           },
           {
             "year": 2053,
@@ -11158,9 +11158,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 1.99,
             "chess_labor_share_pct": 9.56,
             "material_employed_pct": 20.02,
-            "chess_employed_capped_pct": 28.7,
+            "chess_employed_capped_pct": 28.01,
             "unemployment_total_pct": 18.33,
-            "post_work_non_employed_pct": 57.78,
+            "post_work_non_employed_pct": 51.97,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 11.83,
             "public_core_spend_pct_gdp": 10.75,
@@ -11168,8 +11168,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 1.06,
             "reformed_fiscal_surplus_pct_gdp": 12.21,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.22,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.05
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.9,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.37
           },
           {
             "year": 2054,
@@ -11188,9 +11188,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 1.99,
             "chess_labor_share_pct": 9.56,
             "material_employed_pct": 19.99,
-            "chess_employed_capped_pct": 28.92,
+            "chess_employed_capped_pct": 28.35,
             "unemployment_total_pct": 16.35,
-            "post_work_non_employed_pct": 57.59,
+            "post_work_non_employed_pct": 51.66,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 9.85,
             "public_core_spend_pct_gdp": 10.75,
@@ -11198,8 +11198,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 0.95,
             "reformed_fiscal_surplus_pct_gdp": 12.32,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.2,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.06
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.88,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.39
           },
           {
             "year": 2055,
@@ -11218,9 +11218,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 1.99,
             "chess_labor_share_pct": 9.56,
             "material_employed_pct": 19.97,
-            "chess_employed_capped_pct": 29.1,
+            "chess_employed_capped_pct": 28.63,
             "unemployment_total_pct": 14.7,
-            "post_work_non_employed_pct": 57.43,
+            "post_work_non_employed_pct": 51.41,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 8.2,
             "public_core_spend_pct_gdp": 10.75,
@@ -11228,8 +11228,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 0.86,
             "reformed_fiscal_surplus_pct_gdp": 12.41,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.19,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.08
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.86,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.4
           },
           {
             "year": 2056,
@@ -11248,9 +11248,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 1.98,
             "chess_labor_share_pct": 9.56,
             "material_employed_pct": 19.95,
-            "chess_employed_capped_pct": 29.26,
+            "chess_employed_capped_pct": 28.86,
             "unemployment_total_pct": 13.33,
-            "post_work_non_employed_pct": 57.3,
+            "post_work_non_employed_pct": 51.19,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 6.83,
             "public_core_spend_pct_gdp": 10.75,
@@ -11258,8 +11258,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 10.69,
             "legacy_fiscal_deficit_pct_gdp": 0.78,
             "reformed_fiscal_surplus_pct_gdp": 12.48,
-            "capped_legacy_fiscal_deficit_pct_gdp": 3.18,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.09
+            "capped_legacy_fiscal_deficit_pct_gdp": 2.85,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.42
           }
         ]
       },
@@ -11270,7 +11270,7 @@ window.OURFUTURE_DATA = {
         "summary": {
           "peak_unemployment_pct": 22.52,
           "peak_unemployment_year": 2053,
-          "post_work_2056_pct": 19.61,
+          "post_work_2056_pct": 14.65,
           "material_employed_2026_pct": 85.78,
           "material_employed_2056_pct": 60.42,
           "peak_cog_hump_pct": 6.24,
@@ -11280,7 +11280,7 @@ window.OURFUTURE_DATA = {
           "decoupling_gap_years": 20,
           "peak_legacy_deficit_pct_gdp": 2.09,
           "peak_legacy_deficit_year": 2052,
-          "peak_capped_legacy_deficit_pct_gdp": 2.05,
+          "peak_capped_legacy_deficit_pct_gdp": 1.75,
           "peak_capped_legacy_deficit_year": 2053,
           "min_legacy_tax_rev_pct_gdp": 11.26,
           "tax_rev_2026_pct_gdp": 13.31,
@@ -11305,7 +11305,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.31,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.78,
-            "chess_employed_capped_pct": 14.22,
+            "chess_employed_capped_pct": 7.72,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11335,9 +11335,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.26,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.75,
-            "chess_employed_capped_pct": 14.22,
+            "chess_employed_capped_pct": 7.75,
             "unemployment_total_pct": 6.53,
-            "post_work_non_employed_pct": 6.53,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.03,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -11365,9 +11365,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.15,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.68,
-            "chess_employed_capped_pct": 14.24,
+            "chess_employed_capped_pct": 7.82,
             "unemployment_total_pct": 6.6,
-            "post_work_non_employed_pct": 6.58,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.1,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -11375,8 +11375,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.3,
             "legacy_fiscal_deficit_pct_gdp": 0.63,
             "reformed_fiscal_surplus_pct_gdp": 0.22,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.63,
-            "capped_reformed_fiscal_surplus_pct_gdp": 0.22
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.61,
+            "capped_reformed_fiscal_surplus_pct_gdp": 0.23
           },
           {
             "year": 2029,
@@ -11395,9 +11395,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 46.86,
             "chess_labor_share_pct": 7.85,
             "material_employed_pct": 85.5,
-            "chess_employed_capped_pct": 14.28,
+            "chess_employed_capped_pct": 8.0,
             "unemployment_total_pct": 6.76,
-            "post_work_non_employed_pct": 6.72,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.26,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.99,
@@ -11405,8 +11405,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.28,
             "legacy_fiscal_deficit_pct_gdp": 0.66,
             "reformed_fiscal_surplus_pct_gdp": 1.04,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.65,
-            "capped_reformed_fiscal_surplus_pct_gdp": 1.04
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.62,
+            "capped_reformed_fiscal_surplus_pct_gdp": 1.07
           },
           {
             "year": 2030,
@@ -11425,9 +11425,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 45.97,
             "chess_labor_share_pct": 7.87,
             "material_employed_pct": 84.95,
-            "chess_employed_capped_pct": 14.41,
+            "chess_employed_capped_pct": 8.55,
             "unemployment_total_pct": 7.27,
-            "post_work_non_employed_pct": 7.14,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.77,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.98,
@@ -11435,8 +11435,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.23,
             "legacy_fiscal_deficit_pct_gdp": 0.77,
             "reformed_fiscal_surplus_pct_gdp": 1.83,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.75,
-            "capped_reformed_fiscal_surplus_pct_gdp": 1.85
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.66,
+            "capped_reformed_fiscal_surplus_pct_gdp": 1.94
           },
           {
             "year": 2031,
@@ -11455,9 +11455,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 43.09,
             "chess_labor_share_pct": 7.93,
             "material_employed_pct": 83.06,
-            "chess_employed_capped_pct": 14.84,
+            "chess_employed_capped_pct": 9.98,
             "unemployment_total_pct": 9.03,
-            "post_work_non_employed_pct": 8.6,
+            "post_work_non_employed_pct": 6.96,
             "unemployment_cog_hump_pct": 2.53,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.93,
@@ -11465,8 +11465,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.06,
             "legacy_fiscal_deficit_pct_gdp": 1.11,
             "reformed_fiscal_surplus_pct_gdp": 2.56,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.05,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.62
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.83,
+            "capped_reformed_fiscal_surplus_pct_gdp": 2.85
           },
           {
             "year": 2032,
@@ -11485,9 +11485,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.69,
             "chess_labor_share_pct": 8.08,
             "material_employed_pct": 79.26,
-            "chess_employed_capped_pct": 15.85,
+            "chess_employed_capped_pct": 11.81,
             "unemployment_total_pct": 12.39,
-            "post_work_non_employed_pct": 11.39,
+            "post_work_non_employed_pct": 8.93,
             "unemployment_cog_hump_pct": 5.89,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.82,
@@ -11495,8 +11495,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.75,
             "legacy_fiscal_deficit_pct_gdp": 1.7,
             "reformed_fiscal_surplus_pct_gdp": 3.38,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.57,
-            "capped_reformed_fiscal_surplus_pct_gdp": 3.51
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.25,
+            "capped_reformed_fiscal_surplus_pct_gdp": 3.84
           },
           {
             "year": 2033,
@@ -11515,9 +11515,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.87,
             "chess_labor_share_pct": 8.2,
             "material_employed_pct": 77.91,
-            "chess_employed_capped_pct": 16.91,
+            "chess_employed_capped_pct": 13.56,
             "unemployment_total_pct": 12.74,
-            "post_work_non_employed_pct": 11.68,
+            "post_work_non_employed_pct": 8.53,
             "unemployment_cog_hump_pct": 6.24,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.72,
@@ -11525,8 +11525,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.64,
             "legacy_fiscal_deficit_pct_gdp": 1.69,
             "reformed_fiscal_surplus_pct_gdp": 4.6,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.56,
-            "capped_reformed_fiscal_surplus_pct_gdp": 4.74
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.16,
+            "capped_reformed_fiscal_surplus_pct_gdp": 5.14
           },
           {
             "year": 2034,
@@ -11545,9 +11545,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.04,
             "chess_labor_share_pct": 8.28,
             "material_employed_pct": 78.34,
-            "chess_employed_capped_pct": 17.71,
+            "chess_employed_capped_pct": 14.93,
             "unemployment_total_pct": 11.26,
-            "post_work_non_employed_pct": 10.45,
+            "post_work_non_employed_pct": 6.73,
             "unemployment_cog_hump_pct": 4.76,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.65,
@@ -11555,8 +11555,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.66,
             "legacy_fiscal_deficit_pct_gdp": 1.38,
             "reformed_fiscal_surplus_pct_gdp": 5.93,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.28,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.03
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.82,
+            "capped_reformed_fiscal_surplus_pct_gdp": 6.49
           },
           {
             "year": 2035,
@@ -11575,9 +11575,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.33,
             "chess_labor_share_pct": 8.33,
             "material_employed_pct": 78.98,
-            "chess_employed_capped_pct": 18.28,
+            "chess_employed_capped_pct": 14.52,
             "unemployment_total_pct": 9.8,
-            "post_work_non_employed_pct": 9.24,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 3.3,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.6,
@@ -11585,8 +11585,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.68,
             "legacy_fiscal_deficit_pct_gdp": 1.11,
             "reformed_fiscal_surplus_pct_gdp": 7.19,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.04,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.26
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.71,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.59
           },
           {
             "year": 2036,
@@ -11605,9 +11605,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.51,
             "chess_labor_share_pct": 8.36,
             "material_employed_pct": 79.52,
-            "chess_employed_capped_pct": 18.65,
+            "chess_employed_capped_pct": 13.98,
             "unemployment_total_pct": 8.7,
-            "post_work_non_employed_pct": 8.33,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 2.2,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.58,
@@ -11615,8 +11615,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.69,
             "legacy_fiscal_deficit_pct_gdp": 0.92,
             "reformed_fiscal_surplus_pct_gdp": 7.35,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.88,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.39
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.66,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.61
           },
           {
             "year": 2037,
@@ -11635,9 +11635,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.62,
             "chess_labor_share_pct": 8.38,
             "material_employed_pct": 79.96,
-            "chess_employed_capped_pct": 18.89,
+            "chess_employed_capped_pct": 13.54,
             "unemployment_total_pct": 7.89,
-            "post_work_non_employed_pct": 7.65,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 1.39,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.56,
@@ -11645,8 +11645,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.7,
             "legacy_fiscal_deficit_pct_gdp": 0.79,
             "reformed_fiscal_surplus_pct_gdp": 7.46,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.76,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.48
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.63,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.62
           },
           {
             "year": 2038,
@@ -11665,9 +11665,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.71,
             "chess_labor_share_pct": 8.4,
             "material_employed_pct": 80.33,
-            "chess_employed_capped_pct": 19.02,
+            "chess_employed_capped_pct": 13.17,
             "unemployment_total_pct": 7.28,
-            "post_work_non_employed_pct": 7.15,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.78,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.54,
@@ -11675,8 +11675,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.71,
             "legacy_fiscal_deficit_pct_gdp": 0.7,
             "reformed_fiscal_surplus_pct_gdp": 7.54,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.68,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.55
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.6,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.63
           },
           {
             "year": 2039,
@@ -11695,9 +11695,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.77,
             "chess_labor_share_pct": 8.41,
             "material_employed_pct": 80.64,
-            "chess_employed_capped_pct": 19.08,
+            "chess_employed_capped_pct": 12.86,
             "unemployment_total_pct": 6.84,
-            "post_work_non_employed_pct": 6.78,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.34,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.53,
@@ -11705,8 +11705,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.71,
             "legacy_fiscal_deficit_pct_gdp": 0.62,
             "reformed_fiscal_surplus_pct_gdp": 7.6,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.62,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.61
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.58,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.64
           },
           {
             "year": 2040,
@@ -11725,9 +11725,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.81,
             "chess_labor_share_pct": 8.42,
             "material_employed_pct": 80.89,
-            "chess_employed_capped_pct": 19.08,
+            "chess_employed_capped_pct": 12.61,
             "unemployment_total_pct": 6.53,
-            "post_work_non_employed_pct": 6.52,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.03,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.52,
@@ -11735,7 +11735,7 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.71,
             "legacy_fiscal_deficit_pct_gdp": 0.57,
             "reformed_fiscal_surplus_pct_gdp": 7.65,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.57,
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.56,
             "capped_reformed_fiscal_surplus_pct_gdp": 7.65
           },
           {
@@ -11755,7 +11755,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.83,
             "chess_labor_share_pct": 8.44,
             "material_employed_pct": 81.1,
-            "chess_employed_capped_pct": 19.05,
+            "chess_employed_capped_pct": 12.4,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11785,7 +11785,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.82,
             "chess_labor_share_pct": 8.45,
             "material_employed_pct": 81.28,
-            "chess_employed_capped_pct": 18.99,
+            "chess_employed_capped_pct": 12.22,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11815,7 +11815,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.74,
             "chess_labor_share_pct": 8.46,
             "material_employed_pct": 81.42,
-            "chess_employed_capped_pct": 18.92,
+            "chess_employed_capped_pct": 12.08,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11845,7 +11845,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.55,
             "chess_labor_share_pct": 8.48,
             "material_employed_pct": 81.55,
-            "chess_employed_capped_pct": 18.84,
+            "chess_employed_capped_pct": 11.95,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11875,7 +11875,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.2,
             "chess_labor_share_pct": 8.5,
             "material_employed_pct": 81.65,
-            "chess_employed_capped_pct": 18.76,
+            "chess_employed_capped_pct": 11.85,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11905,7 +11905,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.57,
             "chess_labor_share_pct": 8.52,
             "material_employed_pct": 81.73,
-            "chess_employed_capped_pct": 18.68,
+            "chess_employed_capped_pct": 11.77,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11935,7 +11935,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 34.45,
             "chess_labor_share_pct": 8.56,
             "material_employed_pct": 81.8,
-            "chess_employed_capped_pct": 18.6,
+            "chess_employed_capped_pct": 11.7,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11965,7 +11965,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 32.54,
             "chess_labor_share_pct": 8.62,
             "material_employed_pct": 81.8,
-            "chess_employed_capped_pct": 18.53,
+            "chess_employed_capped_pct": 11.7,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -11995,9 +11995,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 29.38,
             "chess_labor_share_pct": 8.71,
             "material_employed_pct": 80.1,
-            "chess_employed_capped_pct": 18.76,
+            "chess_employed_capped_pct": 13.09,
             "unemployment_total_pct": 8.21,
-            "post_work_non_employed_pct": 7.64,
+            "post_work_non_employed_pct": 6.81,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 1.71,
             "public_core_spend_pct_gdp": 12.22,
@@ -12005,8 +12005,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.29,
             "legacy_fiscal_deficit_pct_gdp": 0.78,
             "reformed_fiscal_surplus_pct_gdp": 8.51,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.72,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.56
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.64,
+            "capped_reformed_fiscal_surplus_pct_gdp": 8.65
           },
           {
             "year": 2050,
@@ -12025,9 +12025,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 24.65,
             "chess_labor_share_pct": 8.84,
             "material_employed_pct": 76.89,
-            "chess_employed_capped_pct": 19.5,
+            "chess_employed_capped_pct": 14.8,
             "unemployment_total_pct": 11.13,
-            "post_work_non_employed_pct": 10.11,
+            "post_work_non_employed_pct": 8.32,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 4.63,
             "public_core_spend_pct_gdp": 12.06,
@@ -12035,8 +12035,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.01,
             "legacy_fiscal_deficit_pct_gdp": 1.14,
             "reformed_fiscal_surplus_pct_gdp": 8.84,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.04,
-            "capped_reformed_fiscal_surplus_pct_gdp": 8.94
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.86,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.11
           },
           {
             "year": 2051,
@@ -12055,9 +12055,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 18.85,
             "chess_labor_share_pct": 9.0,
             "material_employed_pct": 71.42,
-            "chess_employed_capped_pct": 21.05,
+            "chess_employed_capped_pct": 17.14,
             "unemployment_total_pct": 15.81,
-            "post_work_non_employed_pct": 14.04,
+            "post_work_non_employed_pct": 11.44,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 9.31,
             "public_core_spend_pct_gdp": 11.86,
@@ -12065,8 +12065,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.67,
             "legacy_fiscal_deficit_pct_gdp": 1.6,
             "reformed_fiscal_surplus_pct_gdp": 9.23,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.44,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.38
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.21,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.62
           },
           {
             "year": 2052,
@@ -12085,9 +12085,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 13.27,
             "chess_labor_share_pct": 9.15,
             "material_employed_pct": 63.35,
-            "chess_employed_capped_pct": 22.57,
+            "chess_employed_capped_pct": 19.33,
             "unemployment_total_pct": 22.3,
-            "post_work_non_employed_pct": 20.59,
+            "post_work_non_employed_pct": 17.33,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 15.8,
             "public_core_spend_pct_gdp": 11.63,
@@ -12095,8 +12095,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.34,
             "legacy_fiscal_deficit_pct_gdp": 2.09,
             "reformed_fiscal_surplus_pct_gdp": 9.55,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.95,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.69
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.69,
+            "capped_reformed_fiscal_surplus_pct_gdp": 9.95
           },
           {
             "year": 2053,
@@ -12115,9 +12115,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.78,
             "chess_labor_share_pct": 9.19,
             "material_employed_pct": 60.44,
-            "chess_employed_capped_pct": 23.83,
+            "chess_employed_capped_pct": 21.14,
             "unemployment_total_pct": 22.52,
-            "post_work_non_employed_pct": 22.23,
+            "post_work_non_employed_pct": 18.42,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 16.02,
             "public_core_spend_pct_gdp": 11.56,
@@ -12125,8 +12125,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.26,
             "legacy_fiscal_deficit_pct_gdp": 2.07,
             "reformed_fiscal_surplus_pct_gdp": 9.78,
-            "capped_legacy_fiscal_deficit_pct_gdp": 2.05,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.81
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.75,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.1
           },
           {
             "year": 2054,
@@ -12145,9 +12145,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.78,
             "chess_labor_share_pct": 9.19,
             "material_employed_pct": 60.43,
-            "chess_employed_capped_pct": 24.88,
+            "chess_employed_capped_pct": 22.65,
             "unemployment_total_pct": 19.8,
-            "post_work_non_employed_pct": 21.19,
+            "post_work_non_employed_pct": 16.92,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 13.3,
             "public_core_spend_pct_gdp": 11.56,
@@ -12155,8 +12155,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.26,
             "legacy_fiscal_deficit_pct_gdp": 1.86,
             "reformed_fiscal_surplus_pct_gdp": 10.0,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.97,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.89
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.63,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.22
           },
           {
             "year": 2055,
@@ -12175,9 +12175,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.78,
             "chess_labor_share_pct": 9.19,
             "material_employed_pct": 60.42,
-            "chess_employed_capped_pct": 25.75,
+            "chess_employed_capped_pct": 23.9,
             "unemployment_total_pct": 17.55,
-            "post_work_non_employed_pct": 20.33,
+            "post_work_non_employed_pct": 15.68,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 11.05,
             "public_core_spend_pct_gdp": 11.56,
@@ -12185,8 +12185,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.26,
             "legacy_fiscal_deficit_pct_gdp": 1.68,
             "reformed_fiscal_surplus_pct_gdp": 10.18,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.9,
-            "capped_reformed_fiscal_surplus_pct_gdp": 9.96
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.53,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.32
           },
           {
             "year": 2056,
@@ -12205,9 +12205,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 11.77,
             "chess_labor_share_pct": 9.19,
             "material_employed_pct": 60.42,
-            "chess_employed_capped_pct": 26.47,
+            "chess_employed_capped_pct": 24.93,
             "unemployment_total_pct": 15.68,
-            "post_work_non_employed_pct": 19.61,
+            "post_work_non_employed_pct": 14.65,
             "unemployment_cog_hump_pct": 0.0,
             "unemployment_phys_hump_pct": 9.18,
             "public_core_spend_pct_gdp": 11.56,
@@ -12215,8 +12215,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 11.26,
             "legacy_fiscal_deficit_pct_gdp": 1.53,
             "reformed_fiscal_surplus_pct_gdp": 10.32,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.84,
-            "capped_reformed_fiscal_surplus_pct_gdp": 10.01
+            "capped_legacy_fiscal_deficit_pct_gdp": 1.45,
+            "capped_reformed_fiscal_surplus_pct_gdp": 10.4
           }
         ]
       },
@@ -12237,12 +12237,12 @@ window.OURFUTURE_DATA = {
           "decoupling_gap_years": null,
           "peak_legacy_deficit_pct_gdp": 1.46,
           "peak_legacy_deficit_year": 2038,
-          "peak_capped_legacy_deficit_pct_gdp": 1.37,
+          "peak_capped_legacy_deficit_pct_gdp": 0.94,
           "peak_capped_legacy_deficit_year": 2038,
           "min_legacy_tax_rev_pct_gdp": 12.65,
           "tax_rev_2026_pct_gdp": 13.31,
           "reformed_balance_2045_pct_gdp": 7.48,
-          "capped_reformed_balance_2045_pct_gdp": 7.48
+          "capped_reformed_balance_2045_pct_gdp": 7.5
         },
         "annual": [
           {
@@ -12262,7 +12262,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.31,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.78,
-            "chess_employed_capped_pct": 14.22,
+            "chess_employed_capped_pct": 7.72,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -12292,9 +12292,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.29,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.77,
-            "chess_employed_capped_pct": 14.22,
+            "chess_employed_capped_pct": 7.73,
             "unemployment_total_pct": 6.51,
-            "post_work_non_employed_pct": 6.51,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.01,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -12322,9 +12322,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.26,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.76,
-            "chess_employed_capped_pct": 14.22,
+            "chess_employed_capped_pct": 7.74,
             "unemployment_total_pct": 6.52,
-            "post_work_non_employed_pct": 6.52,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.02,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -12352,9 +12352,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.22,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.73,
-            "chess_employed_capped_pct": 14.23,
+            "chess_employed_capped_pct": 7.77,
             "unemployment_total_pct": 6.55,
-            "post_work_non_employed_pct": 6.54,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.05,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -12362,7 +12362,7 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.3,
             "legacy_fiscal_deficit_pct_gdp": 0.62,
             "reformed_fiscal_surplus_pct_gdp": 1.07,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.62,
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.61,
             "capped_reformed_fiscal_surplus_pct_gdp": 1.07
           },
           {
@@ -12382,9 +12382,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.14,
             "chess_labor_share_pct": 7.84,
             "material_employed_pct": 85.69,
-            "chess_employed_capped_pct": 14.24,
+            "chess_employed_capped_pct": 7.81,
             "unemployment_total_pct": 6.58,
-            "post_work_non_employed_pct": 6.57,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.08,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -12393,7 +12393,7 @@ window.OURFUTURE_DATA = {
             "legacy_fiscal_deficit_pct_gdp": 0.63,
             "reformed_fiscal_surplus_pct_gdp": 1.91,
             "capped_legacy_fiscal_deficit_pct_gdp": 0.62,
-            "capped_reformed_fiscal_surplus_pct_gdp": 1.91
+            "capped_reformed_fiscal_surplus_pct_gdp": 1.92
           },
           {
             "year": 2031,
@@ -12412,9 +12412,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 47.0,
             "chess_labor_share_pct": 7.85,
             "material_employed_pct": 85.61,
-            "chess_employed_capped_pct": 14.27,
+            "chess_employed_capped_pct": 7.89,
             "unemployment_total_pct": 6.65,
-            "post_work_non_employed_pct": 6.62,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.15,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 13.0,
@@ -12422,8 +12422,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.29,
             "legacy_fiscal_deficit_pct_gdp": 0.64,
             "reformed_fiscal_surplus_pct_gdp": 2.74,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.64,
-            "capped_reformed_fiscal_surplus_pct_gdp": 2.75
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.62,
+            "capped_reformed_fiscal_surplus_pct_gdp": 2.77
           },
           {
             "year": 2032,
@@ -12442,9 +12442,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 46.73,
             "chess_labor_share_pct": 7.85,
             "material_employed_pct": 85.45,
-            "chess_employed_capped_pct": 14.32,
+            "chess_employed_capped_pct": 8.05,
             "unemployment_total_pct": 6.78,
-            "post_work_non_employed_pct": 6.73,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.28,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.99,
@@ -12452,8 +12452,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.28,
             "legacy_fiscal_deficit_pct_gdp": 0.67,
             "reformed_fiscal_surplus_pct_gdp": 3.59,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.66,
-            "capped_reformed_fiscal_surplus_pct_gdp": 3.59
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.63,
+            "capped_reformed_fiscal_surplus_pct_gdp": 3.63
           },
           {
             "year": 2033,
@@ -12472,9 +12472,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 46.21,
             "chess_labor_share_pct": 7.86,
             "material_employed_pct": 85.15,
-            "chess_employed_capped_pct": 14.41,
+            "chess_employed_capped_pct": 8.35,
             "unemployment_total_pct": 7.03,
-            "post_work_non_employed_pct": 6.94,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.53,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.98,
@@ -12482,8 +12482,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.24,
             "legacy_fiscal_deficit_pct_gdp": 0.73,
             "reformed_fiscal_surplus_pct_gdp": 4.44,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.71,
-            "capped_reformed_fiscal_surplus_pct_gdp": 4.45
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.65,
+            "capped_reformed_fiscal_surplus_pct_gdp": 4.52
           },
           {
             "year": 2034,
@@ -12502,9 +12502,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 45.2,
             "chess_labor_share_pct": 7.88,
             "material_employed_pct": 84.54,
-            "chess_employed_capped_pct": 14.59,
+            "chess_employed_capped_pct": 8.96,
             "unemployment_total_pct": 7.55,
-            "post_work_non_employed_pct": 7.37,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 1.05,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.97,
@@ -12512,8 +12512,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.18,
             "legacy_fiscal_deficit_pct_gdp": 0.84,
             "reformed_fiscal_surplus_pct_gdp": 5.32,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.81,
-            "capped_reformed_fiscal_surplus_pct_gdp": 5.35
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.69,
+            "capped_reformed_fiscal_surplus_pct_gdp": 5.47
           },
           {
             "year": 2035,
@@ -12532,9 +12532,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 43.41,
             "chess_labor_share_pct": 7.92,
             "material_employed_pct": 83.46,
-            "chess_employed_capped_pct": 14.92,
+            "chess_employed_capped_pct": 10.04,
             "unemployment_total_pct": 8.45,
-            "post_work_non_employed_pct": 8.12,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 1.95,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.94,
@@ -12542,8 +12542,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 13.08,
             "legacy_fiscal_deficit_pct_gdp": 1.02,
             "reformed_fiscal_surplus_pct_gdp": 6.28,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.98,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.32
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.76,
+            "capped_reformed_fiscal_surplus_pct_gdp": 6.54
           },
           {
             "year": 2036,
@@ -12562,9 +12562,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 40.96,
             "chess_labor_share_pct": 7.98,
             "material_employed_pct": 81.96,
-            "chess_employed_capped_pct": 15.45,
+            "chess_employed_capped_pct": 11.4,
             "unemployment_total_pct": 9.62,
-            "post_work_non_employed_pct": 9.09,
+            "post_work_non_employed_pct": 6.64,
             "unemployment_cog_hump_pct": 3.12,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.9,
@@ -12572,8 +12572,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.94,
             "legacy_fiscal_deficit_pct_gdp": 1.26,
             "reformed_fiscal_surplus_pct_gdp": 6.4,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.19,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.47
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.86,
+            "capped_reformed_fiscal_surplus_pct_gdp": 6.8
           },
           {
             "year": 2037,
@@ -12592,9 +12592,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 38.61,
             "chess_labor_share_pct": 8.05,
             "material_employed_pct": 80.6,
-            "chess_employed_capped_pct": 16.12,
+            "chess_employed_capped_pct": 12.76,
             "unemployment_total_pct": 10.45,
-            "post_work_non_employed_pct": 9.78,
+            "post_work_non_employed_pct": 6.64,
             "unemployment_cog_hump_pct": 3.95,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.85,
@@ -12602,8 +12602,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.8,
             "legacy_fiscal_deficit_pct_gdp": 1.44,
             "reformed_fiscal_surplus_pct_gdp": 6.57,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.35,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.66
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.93,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.07
           },
           {
             "year": 2038,
@@ -12622,9 +12622,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 37.04,
             "chess_labor_share_pct": 8.1,
             "material_employed_pct": 79.91,
-            "chess_employed_capped_pct": 16.8,
+            "chess_employed_capped_pct": 13.59,
             "unemployment_total_pct": 10.47,
-            "post_work_non_employed_pct": 9.8,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 3.97,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.8,
@@ -12632,8 +12632,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.71,
             "legacy_fiscal_deficit_pct_gdp": 1.46,
             "reformed_fiscal_surplus_pct_gdp": 6.77,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.37,
-            "capped_reformed_fiscal_surplus_pct_gdp": 6.86
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.94,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.29
           },
           {
             "year": 2039,
@@ -12652,9 +12652,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.45,
             "chess_labor_share_pct": 8.13,
             "material_employed_pct": 79.93,
-            "chess_employed_capped_pct": 17.35,
+            "chess_employed_capped_pct": 13.57,
             "unemployment_total_pct": 9.77,
-            "post_work_non_employed_pct": 9.22,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 3.27,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.77,
@@ -12662,8 +12662,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.68,
             "legacy_fiscal_deficit_pct_gdp": 1.36,
             "reformed_fiscal_surplus_pct_gdp": 6.95,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.29,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.02
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.94,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.37
           },
           {
             "year": 2040,
@@ -12682,9 +12682,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.18,
             "chess_labor_share_pct": 8.16,
             "material_employed_pct": 80.13,
-            "chess_employed_capped_pct": 17.78,
+            "chess_employed_capped_pct": 13.37,
             "unemployment_total_pct": 9.01,
-            "post_work_non_employed_pct": 8.59,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 2.51,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.75,
@@ -12692,8 +12692,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.66,
             "legacy_fiscal_deficit_pct_gdp": 1.25,
             "reformed_fiscal_surplus_pct_gdp": 7.1,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.2,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.15
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.93,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.42
           },
           {
             "year": 2041,
@@ -12712,9 +12712,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.04,
             "chess_labor_share_pct": 8.18,
             "material_employed_pct": 80.39,
-            "chess_employed_capped_pct": 18.09,
+            "chess_employed_capped_pct": 13.11,
             "unemployment_total_pct": 8.33,
-            "post_work_non_employed_pct": 8.02,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 1.83,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.74,
@@ -12722,8 +12722,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.65,
             "legacy_fiscal_deficit_pct_gdp": 1.15,
             "reformed_fiscal_surplus_pct_gdp": 7.22,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.11,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.26
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.92,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.45
           },
           {
             "year": 2042,
@@ -12742,9 +12742,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.98,
             "chess_labor_share_pct": 8.19,
             "material_employed_pct": 80.65,
-            "chess_employed_capped_pct": 18.3,
+            "chess_employed_capped_pct": 12.85,
             "unemployment_total_pct": 7.76,
-            "post_work_non_employed_pct": 7.54,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 1.26,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.73,
@@ -12752,8 +12752,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.65,
             "legacy_fiscal_deficit_pct_gdp": 1.06,
             "reformed_fiscal_surplus_pct_gdp": 7.31,
-            "capped_legacy_fiscal_deficit_pct_gdp": 1.04,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.34
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.9,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.47
           },
           {
             "year": 2043,
@@ -12772,9 +12772,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.96,
             "chess_labor_share_pct": 8.2,
             "material_employed_pct": 80.9,
-            "chess_employed_capped_pct": 18.44,
+            "chess_employed_capped_pct": 12.6,
             "unemployment_total_pct": 7.29,
-            "post_work_non_employed_pct": 7.16,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.79,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.72,
@@ -12782,8 +12782,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.65,
             "legacy_fiscal_deficit_pct_gdp": 0.99,
             "reformed_fiscal_surplus_pct_gdp": 7.38,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.98,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.4
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.89,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.48
           },
           {
             "year": 2044,
@@ -12802,9 +12802,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.96,
             "chess_labor_share_pct": 8.21,
             "material_employed_pct": 81.13,
-            "chess_employed_capped_pct": 18.51,
+            "chess_employed_capped_pct": 12.37,
             "unemployment_total_pct": 6.93,
-            "post_work_non_employed_pct": 6.86,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.43,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.71,
@@ -12812,8 +12812,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.65,
             "legacy_fiscal_deficit_pct_gdp": 0.94,
             "reformed_fiscal_surplus_pct_gdp": 7.44,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.93,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.45
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.88,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.49
           },
           {
             "year": 2045,
@@ -12832,9 +12832,9 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.98,
             "chess_labor_share_pct": 8.22,
             "material_employed_pct": 81.32,
-            "chess_employed_capped_pct": 18.54,
+            "chess_employed_capped_pct": 12.18,
             "unemployment_total_pct": 6.67,
-            "post_work_non_employed_pct": 6.64,
+            "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.17,
             "unemployment_phys_hump_pct": 0.0,
             "public_core_spend_pct_gdp": 12.7,
@@ -12842,8 +12842,8 @@ window.OURFUTURE_DATA = {
             "legacy_tax_rev_pct_gdp": 12.65,
             "legacy_fiscal_deficit_pct_gdp": 0.89,
             "reformed_fiscal_surplus_pct_gdp": 7.48,
-            "capped_legacy_fiscal_deficit_pct_gdp": 0.89,
-            "capped_reformed_fiscal_surplus_pct_gdp": 7.48
+            "capped_legacy_fiscal_deficit_pct_gdp": 0.87,
+            "capped_reformed_fiscal_surplus_pct_gdp": 7.5
           },
           {
             "year": 2046,
@@ -12862,7 +12862,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.0,
             "chess_labor_share_pct": 8.23,
             "material_employed_pct": 81.49,
-            "chess_employed_capped_pct": 18.54,
+            "chess_employed_capped_pct": 12.01,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -12892,7 +12892,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.02,
             "chess_labor_share_pct": 8.23,
             "material_employed_pct": 81.63,
-            "chess_employed_capped_pct": 18.51,
+            "chess_employed_capped_pct": 11.87,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -12922,7 +12922,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.05,
             "chess_labor_share_pct": 8.24,
             "material_employed_pct": 81.74,
-            "chess_employed_capped_pct": 18.47,
+            "chess_employed_capped_pct": 11.76,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -12952,7 +12952,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.06,
             "chess_labor_share_pct": 8.25,
             "material_employed_pct": 81.84,
-            "chess_employed_capped_pct": 18.41,
+            "chess_employed_capped_pct": 11.66,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -12982,7 +12982,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.08,
             "chess_labor_share_pct": 8.25,
             "material_employed_pct": 81.93,
-            "chess_employed_capped_pct": 18.36,
+            "chess_employed_capped_pct": 11.57,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -13012,7 +13012,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.08,
             "chess_labor_share_pct": 8.26,
             "material_employed_pct": 81.99,
-            "chess_employed_capped_pct": 18.3,
+            "chess_employed_capped_pct": 11.51,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -13042,7 +13042,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.07,
             "chess_labor_share_pct": 8.26,
             "material_employed_pct": 82.05,
-            "chess_employed_capped_pct": 18.24,
+            "chess_employed_capped_pct": 11.45,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -13072,7 +13072,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.05,
             "chess_labor_share_pct": 8.26,
             "material_employed_pct": 82.1,
-            "chess_employed_capped_pct": 18.18,
+            "chess_employed_capped_pct": 11.4,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -13102,7 +13102,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 36.02,
             "chess_labor_share_pct": 8.27,
             "material_employed_pct": 82.14,
-            "chess_employed_capped_pct": 18.13,
+            "chess_employed_capped_pct": 11.36,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -13132,7 +13132,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.97,
             "chess_labor_share_pct": 8.27,
             "material_employed_pct": 82.17,
-            "chess_employed_capped_pct": 18.08,
+            "chess_employed_capped_pct": 11.33,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -13162,7 +13162,7 @@ window.OURFUTURE_DATA = {
             "material_labor_share_pct": 35.9,
             "chess_labor_share_pct": 8.27,
             "material_employed_pct": 82.2,
-            "chess_employed_capped_pct": 18.03,
+            "chess_employed_capped_pct": 11.3,
             "unemployment_total_pct": 6.5,
             "post_work_non_employed_pct": 6.5,
             "unemployment_cog_hump_pct": 0.0,
@@ -17425,7 +17425,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Honor_UBE",
           "p2_transfer_share_pct": 30.0,
           "citizen_p2_income_usd": 135600.0,
-          "citizen_p2_material_baskets": 49.56,
+          "citizen_p2_material_baskets": 15.98,
+          "citizen_p2_composite_usd": 64237.0,
+          "citizen_p2_composite_baskets": 7.57,
           "elite_total_payoff": 4.6541,
           "citizen_total_payoff": 2.1089,
           "citizen_revolt_outside_option": 1.554,
@@ -17474,7 +17476,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Sustain_Annual_UBI",
           "p2_transfer_share_pct": 18.0,
           "citizen_p2_income_usd": 81360.0,
-          "citizen_p2_material_baskets": 29.74,
+          "citizen_p2_material_baskets": 9.59,
+          "citizen_p2_composite_usd": 40447.0,
+          "citizen_p2_composite_baskets": 4.77,
           "elite_total_payoff": 5.3857,
           "citizen_total_payoff": 1.3773,
           "citizen_revolt_outside_option": 1.0187,
@@ -17523,7 +17527,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Offer_Patronage",
           "p2_transfer_share_pct": 6.5,
           "citizen_p2_income_usd": 29380.0,
-          "citizen_p2_material_baskets": 10.74,
+          "citizen_p2_material_baskets": 3.46,
+          "citizen_p2_composite_usd": 17649.0,
+          "citizen_p2_composite_baskets": 2.08,
           "elite_total_payoff": 6.1084,
           "citizen_total_payoff": 0.6546,
           "citizen_revolt_outside_option": 0.2692,
@@ -17572,7 +17578,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Deploy_Coercion",
           "p2_transfer_share_pct": 1.0,
           "citizen_p2_income_usd": 4520.0,
-          "citizen_p2_material_baskets": 1.65,
+          "citizen_p2_material_baskets": 0.53,
+          "citizen_p2_composite_usd": 4520.0,
+          "citizen_p2_composite_baskets": 0.53,
           "elite_total_payoff": 6.2813,
           "citizen_total_payoff": 0.3376,
           "citizen_revolt_outside_option": 0.1622,
@@ -17621,7 +17629,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Honor_UBE",
           "p2_transfer_share_pct": 28.0,
           "citizen_p2_income_usd": 8436.0,
-          "citizen_p2_material_baskets": 7.48,
+          "citizen_p2_material_baskets": 4.59,
+          "citizen_p2_composite_usd": 6067.0,
+          "citizen_p2_composite_baskets": 3.3,
           "elite_total_payoff": 2.5723,
           "citizen_total_payoff": 1.1392,
           "citizen_revolt_outside_option": 0.8106,
@@ -17670,7 +17680,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Sustain_Annual_UBI",
           "p2_transfer_share_pct": 17.0,
           "citizen_p2_income_usd": 5122.0,
-          "citizen_p2_material_baskets": 4.54,
+          "citizen_p2_material_baskets": 2.79,
+          "citizen_p2_composite_usd": 3942.0,
+          "citizen_p2_composite_baskets": 2.15,
           "elite_total_payoff": 2.9105,
           "citizen_total_payoff": 0.801,
           "citizen_revolt_outside_option": 0.5234,
@@ -17719,7 +17731,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Offer_Patronage",
           "p2_transfer_share_pct": 7.5,
           "citizen_p2_income_usd": 2260.0,
-          "citizen_p2_material_baskets": 2.0,
+          "citizen_p2_material_baskets": 1.23,
+          "citizen_p2_composite_usd": 2108.0,
+          "citizen_p2_composite_baskets": 1.15,
           "elite_total_payoff": 3.2281,
           "citizen_total_payoff": 0.4834,
           "citizen_revolt_outside_option": 0.1214,
@@ -17768,7 +17782,9 @@ window.OURFUTURE_DATA = {
           "p2_action": "Deploy_Coercion",
           "p2_transfer_share_pct": 1.0,
           "citizen_p2_income_usd": 301.0,
-          "citizen_p2_material_baskets": 0.27,
+          "citizen_p2_material_baskets": 0.16,
+          "citizen_p2_composite_usd": 301.0,
+          "citizen_p2_composite_baskets": 0.16,
           "elite_total_payoff": 3.3366,
           "citizen_total_payoff": 0.3071,
           "citizen_revolt_outside_option": 0.064,
@@ -17858,1638 +17874,1872 @@ window.OURFUTURE_DATA = {
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.02,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.02,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.02,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.02,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.04,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.04,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.04,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.04,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.06,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.06,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.06,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.06,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.08,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.08,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 1.65
+              "citizen_p2_material_baskets": 0.53,
+              "citizen_p2_composite_baskets": 0.53
             },
             {
               "kappa": 0.08,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.08,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 9.6,
-              "citizen_p2_material_baskets": 15.85
+              "citizen_p2_material_baskets": 5.11,
+              "citizen_p2_composite_baskets": 2.8
             },
             {
               "kappa": 0.1,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 9.6,
-              "citizen_p2_material_baskets": 15.85
+              "citizen_p2_material_baskets": 5.11,
+              "citizen_p2_composite_baskets": 2.8
             },
             {
               "kappa": 0.1,
               "c_sec": 0.04,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 9.6,
-              "citizen_p2_material_baskets": 15.85
+              "citizen_p2_material_baskets": 5.11,
+              "citizen_p2_composite_baskets": 2.8
             },
             {
               "kappa": 0.1,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.1,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 11.09,
-              "citizen_p2_material_baskets": 18.32
+              "citizen_p2_material_baskets": 5.91,
+              "citizen_p2_composite_baskets": 3.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 11.09,
-              "citizen_p2_material_baskets": 18.32
+              "citizen_p2_material_baskets": 5.91,
+              "citizen_p2_composite_baskets": 3.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.04,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 11.09,
-              "citizen_p2_material_baskets": 18.32
+              "citizen_p2_material_baskets": 5.91,
+              "citizen_p2_composite_baskets": 3.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.12,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 12.59,
-              "citizen_p2_material_baskets": 20.8
+              "citizen_p2_material_baskets": 6.71,
+              "citizen_p2_composite_baskets": 3.5
             },
             {
               "kappa": 0.14,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 12.59,
-              "citizen_p2_material_baskets": 20.8
+              "citizen_p2_material_baskets": 6.71,
+              "citizen_p2_composite_baskets": 3.5
             },
             {
               "kappa": 0.14,
               "c_sec": 0.04,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 12.59,
-              "citizen_p2_material_baskets": 20.8
+              "citizen_p2_material_baskets": 6.71,
+              "citizen_p2_composite_baskets": 3.5
             },
             {
               "kappa": 0.14,
               "c_sec": 0.055,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.14,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 6.5,
-              "citizen_p2_material_baskets": 10.74
+              "citizen_p2_material_baskets": 3.46,
+              "citizen_p2_composite_baskets": 2.08
             },
             {
               "kappa": 0.16,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.04,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.055,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.07,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.085,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.1,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.115,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.13,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.145,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.16,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.175,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.16,
               "c_sec": 0.19,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.09,
-              "citizen_p2_material_baskets": 23.27
+              "citizen_p2_material_baskets": 7.5,
+              "citizen_p2_composite_baskets": 3.85
             },
             {
               "kappa": 0.18,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 15.58,
-              "citizen_p2_material_baskets": 25.74
+              "citizen_p2_material_baskets": 8.3,
+              "citizen_p2_composite_baskets": 4.2
             },
             {
               "kappa": 0.18,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 15.58,
-              "citizen_p2_material_baskets": 25.74
+              "citizen_p2_material_baskets": 8.3,
+              "citizen_p2_composite_baskets": 4.2
             },
             {
               "kappa": 0.18,
               "c_sec": 0.04,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 15.58,
-              "citizen_p2_material_baskets": 25.74
+              "citizen_p2_material_baskets": 8.3,
+              "citizen_p2_composite_baskets": 4.2
             },
             {
               "kappa": 0.18,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.18,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 17.08,
-              "citizen_p2_material_baskets": 28.22
+              "citizen_p2_material_baskets": 9.1,
+              "citizen_p2_composite_baskets": 4.55
             },
             {
               "kappa": 0.2,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 17.08,
-              "citizen_p2_material_baskets": 28.22
+              "citizen_p2_material_baskets": 9.1,
+              "citizen_p2_composite_baskets": 4.55
             },
             {
               "kappa": 0.2,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.2,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 18.58,
-              "citizen_p2_material_baskets": 30.69
+              "citizen_p2_material_baskets": 9.9,
+              "citizen_p2_composite_baskets": 4.9
             },
             {
               "kappa": 0.22,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.22,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.01,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.24,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.01,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.26,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 18.0,
-              "citizen_p2_material_baskets": 29.74
+              "citizen_p2_material_baskets": 9.59,
+              "citizen_p2_composite_baskets": 4.77
             },
             {
               "kappa": 0.28,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.28,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.3,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.32,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.34,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             },
             {
               "kappa": 0.36,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 30.0,
-              "citizen_p2_material_baskets": 49.56
+              "citizen_p2_material_baskets": 15.98,
+              "citizen_p2_composite_baskets": 7.57
             }
           ]
         },
@@ -19543,1638 +19793,1872 @@ window.OURFUTURE_DATA = {
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.02,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.02,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.02,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.02,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.02,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.04,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.04,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.04,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.04,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.04,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.06,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.06,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.06,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.06,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.06,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.08,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.08,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.08,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.08,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.08,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.1,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.1,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.1,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.1,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.1,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.12,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.12,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.12,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.12,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.12,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.01,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.14,
               "c_sec": 0.025,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.14,
               "c_sec": 0.04,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.14,
               "c_sec": 0.055,
               "regime": "Neo_Feudal_Coercion",
               "p2_transfer_share_pct": 1.0,
-              "citizen_p2_material_baskets": 0.27
+              "citizen_p2_material_baskets": 0.16,
+              "citizen_p2_composite_baskets": 0.16
             },
             {
               "kappa": 0.14,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.14,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 13.1,
-              "citizen_p2_material_baskets": 3.5
+              "citizen_p2_material_baskets": 2.15,
+              "citizen_p2_composite_baskets": 1.74
             },
             {
               "kappa": 0.16,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 13.1,
-              "citizen_p2_material_baskets": 3.5
+              "citizen_p2_material_baskets": 2.15,
+              "citizen_p2_composite_baskets": 1.74
             },
             {
               "kappa": 0.16,
               "c_sec": 0.04,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 13.1,
-              "citizen_p2_material_baskets": 3.5
+              "citizen_p2_material_baskets": 2.15,
+              "citizen_p2_composite_baskets": 1.74
             },
             {
               "kappa": 0.16,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.16,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.48,
-              "citizen_p2_material_baskets": 3.87
+              "citizen_p2_material_baskets": 2.38,
+              "citizen_p2_composite_baskets": 1.88
             },
             {
               "kappa": 0.18,
               "c_sec": 0.025,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 14.48,
-              "citizen_p2_material_baskets": 3.87
+              "citizen_p2_material_baskets": 2.38,
+              "citizen_p2_composite_baskets": 1.88
             },
             {
               "kappa": 0.18,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.07,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.085,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.1,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.115,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.13,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.145,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.16,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.175,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.18,
               "c_sec": 0.19,
               "regime": "Bread_and_Circuses_Patronage",
               "p2_transfer_share_pct": 7.5,
-              "citizen_p2_material_baskets": 2.0
+              "citizen_p2_material_baskets": 1.23,
+              "citizen_p2_composite_baskets": 1.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 15.87,
-              "citizen_p2_material_baskets": 4.24
+              "citizen_p2_material_baskets": 2.6,
+              "citizen_p2_composite_baskets": 2.03
             },
             {
               "kappa": 0.2,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.2,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.01,
               "regime": "Period1_Disruptive_Conflict",
               "p2_transfer_share_pct": 17.26,
-              "citizen_p2_material_baskets": 4.61
+              "citizen_p2_material_baskets": 2.83,
+              "citizen_p2_composite_baskets": 2.17
             },
             {
               "kappa": 0.22,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.22,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.01,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.24,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.01,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.26,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.01,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.025,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.04,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.055,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.07,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.085,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.1,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.115,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.13,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.145,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.16,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.175,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.28,
               "c_sec": 0.19,
               "regime": "Fragile_Annual_UBI",
               "p2_transfer_share_pct": 17.0,
-              "citizen_p2_material_baskets": 4.54
+              "citizen_p2_material_baskets": 2.79,
+              "citizen_p2_composite_baskets": 2.15
             },
             {
               "kappa": 0.3,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.3,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.32,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.34,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.01,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.025,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.04,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.055,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.07,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.085,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.1,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.115,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.13,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.145,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.16,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.175,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             },
             {
               "kappa": 0.36,
               "c_sec": 0.19,
               "regime": "Pre_Committed_UBE",
               "p2_transfer_share_pct": 28.0,
-              "citizen_p2_material_baskets": 7.48
+              "citizen_p2_material_baskets": 4.59,
+              "citizen_p2_composite_baskets": 3.3
             }
           ]
         }
@@ -24356,19 +24840,19 @@ window.OURFUTURE_DATA = {
         {
           "regime": "Open_Commodity_Diffusion",
           "description": "Open-weight ASI models + competitive robotic exports near Module 1 cost floors + open mineral trade.",
-          "world_avg_oecd_baskets": 10.94,
-          "frontier_to_labor_welfare_ratio": 19.15,
-          "labor_abundant_oecd_baskets": 1.81,
-          "labor_abundant_local_baskets": 4.42,
+          "world_avg_oecd_baskets": 3.53,
+          "frontier_to_labor_welfare_ratio": 19.28,
+          "labor_abundant_oecd_baskets": 0.58,
+          "labor_abundant_local_baskets": 2.72,
           "labor_abundant_instability": 0.28,
           "blocs": [
             {
               "bloc": "Frontier_Superpowers",
               "pop_billions": 1.8,
               "eff_gdp_per_cap_usd": 197568.0,
-              "eff_oecd_basket_annual_usd": 2736.0,
-              "oecd_standard_baskets_per_cap": 34.66,
-              "local_subsistence_baskets_per_cap": 84.07,
+              "eff_oecd_basket_annual_usd": 8484.0,
+              "oecd_standard_baskets_per_cap": 11.18,
+              "local_subsistence_baskets_per_cap": 51.65,
               "robot_price_premium": 1.0,
               "terms_of_trade_mult": 1.0,
               "ubi_fiscal_feasibility": "High (Domestic Capital/UBE Surplus)",
@@ -24378,9 +24862,9 @@ window.OURFUTURE_DATA = {
               "bloc": "Resource_Rich_States",
               "pop_billions": 1.9,
               "eff_gdp_per_cap_usd": 60104.0,
-              "eff_oecd_basket_annual_usd": 2856.0,
-              "oecd_standard_baskets_per_cap": 10.1,
-              "local_subsistence_baskets_per_cap": 24.59,
+              "eff_oecd_basket_annual_usd": 8857.0,
+              "oecd_standard_baskets_per_cap": 3.26,
+              "local_subsistence_baskets_per_cap": 15.11,
               "robot_price_premium": 1.08,
               "terms_of_trade_mult": 1.18,
               "ubi_fiscal_feasibility": "High (Sovereign Resource + Solar Fund)",
@@ -24390,9 +24874,9 @@ window.OURFUTURE_DATA = {
               "bloc": "Labor_Abundant_Developing",
               "pop_billions": 4.5,
               "eff_gdp_per_cap_usd": 11171.0,
-              "eff_oecd_basket_annual_usd": 2962.0,
-              "oecd_standard_baskets_per_cap": 1.81,
-              "local_subsistence_baskets_per_cap": 4.42,
+              "eff_oecd_basket_annual_usd": 9184.0,
+              "oecd_standard_baskets_per_cap": 0.58,
+              "local_subsistence_baskets_per_cap": 2.72,
               "robot_price_premium": 1.15,
               "terms_of_trade_mult": 0.92,
               "ubi_fiscal_feasibility": "Moderate-High (Domestic Solar/Robotics Tax + Open AI)",
@@ -24403,19 +24887,19 @@ window.OURFUTURE_DATA = {
         {
           "regime": "Bipolar_Tech_Bloc_Competition",
           "description": "Two rival superpowers compete for mineral and diplomatic alignment via subsidized robotics & compute spheres (+6% defense overhead).",
-          "world_avg_oecd_baskets": 9.72,
-          "frontier_to_labor_welfare_ratio": 21.7,
-          "labor_abundant_oecd_baskets": 1.22,
-          "labor_abundant_local_baskets": 3.0,
+          "world_avg_oecd_baskets": 3.14,
+          "frontier_to_labor_welfare_ratio": 21.87,
+          "labor_abundant_oecd_baskets": 0.39,
+          "labor_abundant_local_baskets": 1.85,
           "labor_abundant_instability": 0.46,
           "blocs": [
             {
               "bloc": "Frontier_Superpowers",
               "pop_billions": 1.8,
               "eff_gdp_per_cap_usd": 160808.0,
-              "eff_oecd_basket_annual_usd": 2917.0,
-              "oecd_standard_baskets_per_cap": 26.47,
-              "local_subsistence_baskets_per_cap": 64.56,
+              "eff_oecd_basket_annual_usd": 9044.0,
+              "oecd_standard_baskets_per_cap": 8.53,
+              "local_subsistence_baskets_per_cap": 39.66,
               "robot_price_premium": 1.12,
               "terms_of_trade_mult": 0.96,
               "ubi_fiscal_feasibility": "High (National Champion Equity Tax)",
@@ -24425,9 +24909,9 @@ window.OURFUTURE_DATA = {
               "bloc": "Resource_Rich_States",
               "pop_billions": 1.9,
               "eff_gdp_per_cap_usd": 77594.0,
-              "eff_oecd_basket_annual_usd": 2661.0,
-              "oecd_standard_baskets_per_cap": 14.0,
-              "local_subsistence_baskets_per_cap": 33.87,
+              "eff_oecd_basket_annual_usd": 8251.0,
+              "oecd_standard_baskets_per_cap": 4.51,
+              "local_subsistence_baskets_per_cap": 20.81,
               "robot_price_premium": 0.95,
               "terms_of_trade_mult": 1.38,
               "ubi_fiscal_feasibility": "Very High (Dual-Bloc Bidding Rents)",
@@ -24437,9 +24921,9 @@ window.OURFUTURE_DATA = {
               "bloc": "Labor_Abundant_Developing",
               "pop_billions": 4.5,
               "eff_gdp_per_cap_usd": 8047.0,
-              "eff_oecd_basket_annual_usd": 3157.0,
-              "oecd_standard_baskets_per_cap": 1.22,
-              "local_subsistence_baskets_per_cap": 3.0,
+              "eff_oecd_basket_annual_usd": 9791.0,
+              "oecd_standard_baskets_per_cap": 0.39,
+              "local_subsistence_baskets_per_cap": 1.85,
               "robot_price_premium": 1.28,
               "terms_of_trade_mult": 0.85,
               "ubi_fiscal_feasibility": "Moderate (Bloc Infrastructure Credit + Local Solar)",
@@ -24450,19 +24934,19 @@ window.OURFUTURE_DATA = {
         {
           "regime": "Mercantilist_Export_Controls",
           "description": "Frontier compute & robotics export cartel extracts Singleton API rents; Resource-Rich states retaliate with mineral counter-embargoes; Labor-Abundant states are excluded.",
-          "world_avg_oecd_baskets": 6.47,
-          "frontier_to_labor_welfare_ratio": 127.41,
-          "labor_abundant_oecd_baskets": 0.17,
-          "labor_abundant_local_baskets": 0.43,
+          "world_avg_oecd_baskets": 2.09,
+          "frontier_to_labor_welfare_ratio": 139.8,
+          "labor_abundant_oecd_baskets": 0.05,
+          "labor_abundant_local_baskets": 0.27,
           "labor_abundant_instability": 0.82,
           "blocs": [
             {
               "bloc": "Frontier_Superpowers",
               "pop_billions": 1.8,
               "eff_gdp_per_cap_usd": 147231.0,
-              "eff_oecd_basket_annual_usd": 3263.0,
-              "oecd_standard_baskets_per_cap": 21.66,
-              "local_subsistence_baskets_per_cap": 53.32,
+              "eff_oecd_basket_annual_usd": 10117.0,
+              "oecd_standard_baskets_per_cap": 6.99,
+              "local_subsistence_baskets_per_cap": 32.76,
               "robot_price_premium": 1.35,
               "terms_of_trade_mult": 1.05,
               "ubi_fiscal_feasibility": "High (Cartel Monopoly Rents)",
@@ -24472,9 +24956,9 @@ window.OURFUTURE_DATA = {
               "bloc": "Resource_Rich_States",
               "pop_billions": 1.9,
               "eff_gdp_per_cap_usd": 60699.0,
-              "eff_oecd_basket_annual_usd": 4166.0,
-              "oecd_standard_baskets_per_cap": 6.99,
-              "local_subsistence_baskets_per_cap": 17.51,
+              "eff_oecd_basket_annual_usd": 12917.0,
+              "oecd_standard_baskets_per_cap": 2.26,
+              "local_subsistence_baskets_per_cap": 10.76,
               "robot_price_premium": 1.95,
               "terms_of_trade_mult": 1.48,
               "ubi_fiscal_feasibility": "Moderate-High (Mineral Cartel Rents)",
@@ -24484,9 +24968,9 @@ window.OURFUTURE_DATA = {
               "bloc": "Labor_Abundant_Developing",
               "pop_billions": 4.5,
               "eff_gdp_per_cap_usd": 2817.0,
-              "eff_oecd_basket_annual_usd": 6348.0,
-              "oecd_standard_baskets_per_cap": 0.17,
-              "local_subsistence_baskets_per_cap": 0.43,
+              "eff_oecd_basket_annual_usd": 19683.0,
+              "oecd_standard_baskets_per_cap": 0.05,
+              "local_subsistence_baskets_per_cap": 0.27,
               "robot_price_premium": 3.4,
               "terms_of_trade_mult": 0.58,
               "ubi_fiscal_feasibility": "Critical Failure (No Tax Base, Expensive Imports)",
@@ -24665,6 +25149,11 @@ window.OURFUTURE_DATA = {
         "meaning": "Annual plant operating costs independent of energy output (staffing, insurance, scheduled servicing)."
       },
       {
+        "term": "FX",
+        "expansion": "Foreign Exchange",
+        "meaning": "Hard-currency reserves or cross-border financing required by developing nations to import capital goods (solar, chips, robots) during the transition."
+      },
+      {
         "term": "GDP",
         "expansion": "Gross Domestic Product",
         "meaning": "Total market value of final goods and services produced in an economy over a given period."
@@ -24713,6 +25202,11 @@ window.OURFUTURE_DATA = {
         "term": "LTV",
         "expansion": "Loan-to-Value (Ratio)",
         "meaning": "Outstanding nominal mortgage principal divided by current market value of the home (`>100%` means the homeowner is \"underwater\" with negative equity)."
+      },
+      {
+        "term": "M&A",
+        "expansion": "Mergers and Acquisitions",
+        "meaning": "Corporate buyouts and asset consolidations through which frontier firms could absorb capital or land onto their balance sheets."
       },
       {
         "term": "MAC",
@@ -24808,6 +25302,11 @@ window.OURFUTURE_DATA = {
         "term": "SSA",
         "expansion": "Sub-Saharan Africa",
         "meaning": "Fastest-growing demographic macro-region in the 21st century (2026 baseline population 1.30B, TFR \u22484.10)."
+      },
+      {
+        "term": "SWF",
+        "expansion": "Sovereign Wealth Fund",
+        "meaning": "State-backed, independently governed public investment fund (e.g., Norway's GPFG or Alaska's Permanent Fund) that holds diversified equity or land-rent assets to pay citizen dividends."
       },
       {
         "term": "SWRO",

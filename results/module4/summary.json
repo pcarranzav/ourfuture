@@ -14,7 +14,9 @@
         "p2_action": "Honor_UBE",
         "p2_transfer_share_pct": 30.0,
         "citizen_p2_income_usd": 135600.0,
-        "citizen_p2_material_baskets": 49.56,
+        "citizen_p2_material_baskets": 15.98,
+        "citizen_p2_composite_usd": 64237.0,
+        "citizen_p2_composite_baskets": 7.57,
         "elite_total_payoff": 4.6541,
         "citizen_total_payoff": 2.1089,
         "citizen_revolt_outside_option": 1.554,
@@ -63,7 +65,9 @@
         "p2_action": "Sustain_Annual_UBI",
         "p2_transfer_share_pct": 18.0,
         "citizen_p2_income_usd": 81360.0,
-        "citizen_p2_material_baskets": 29.74,
+        "citizen_p2_material_baskets": 9.59,
+        "citizen_p2_composite_usd": 40447.0,
+        "citizen_p2_composite_baskets": 4.77,
         "elite_total_payoff": 5.3857,
         "citizen_total_payoff": 1.3773,
         "citizen_revolt_outside_option": 1.0187,
@@ -112,7 +116,9 @@
         "p2_action": "Offer_Patronage",
         "p2_transfer_share_pct": 6.5,
         "citizen_p2_income_usd": 29380.0,
-        "citizen_p2_material_baskets": 10.74,
+        "citizen_p2_material_baskets": 3.46,
+        "citizen_p2_composite_usd": 17649.0,
+        "citizen_p2_composite_baskets": 2.08,
         "elite_total_payoff": 6.1084,
         "citizen_total_payoff": 0.6546,
         "citizen_revolt_outside_option": 0.2692,
@@ -161,7 +167,9 @@
         "p2_action": "Deploy_Coercion",
         "p2_transfer_share_pct": 1.0,
         "citizen_p2_income_usd": 4520.0,
-        "citizen_p2_material_baskets": 1.65,
+        "citizen_p2_material_baskets": 0.53,
+        "citizen_p2_composite_usd": 4520.0,
+        "citizen_p2_composite_baskets": 0.53,
         "elite_total_payoff": 6.2813,
         "citizen_total_payoff": 0.3376,
         "citizen_revolt_outside_option": 0.1622,
@@ -210,7 +218,9 @@
         "p2_action": "Honor_UBE",
         "p2_transfer_share_pct": 28.0,
         "citizen_p2_income_usd": 8436.0,
-        "citizen_p2_material_baskets": 7.48,
+        "citizen_p2_material_baskets": 4.59,
+        "citizen_p2_composite_usd": 6067.0,
+        "citizen_p2_composite_baskets": 3.3,
         "elite_total_payoff": 2.5723,
         "citizen_total_payoff": 1.1392,
         "citizen_revolt_outside_option": 0.8106,
@@ -259,7 +269,9 @@
         "p2_action": "Sustain_Annual_UBI",
         "p2_transfer_share_pct": 17.0,
         "citizen_p2_income_usd": 5122.0,
-        "citizen_p2_material_baskets": 4.54,
+        "citizen_p2_material_baskets": 2.79,
+        "citizen_p2_composite_usd": 3942.0,
+        "citizen_p2_composite_baskets": 2.15,
         "elite_total_payoff": 2.9105,
         "citizen_total_payoff": 0.801,
         "citizen_revolt_outside_option": 0.5234,
@@ -308,7 +320,9 @@
         "p2_action": "Offer_Patronage",
         "p2_transfer_share_pct": 7.5,
         "citizen_p2_income_usd": 2260.0,
-        "citizen_p2_material_baskets": 2.0,
+        "citizen_p2_material_baskets": 1.23,
+        "citizen_p2_composite_usd": 2108.0,
+        "citizen_p2_composite_baskets": 1.15,
         "elite_total_payoff": 3.2281,
         "citizen_total_payoff": 0.4834,
         "citizen_revolt_outside_option": 0.1214,
@@ -357,7 +371,9 @@
         "p2_action": "Deploy_Coercion",
         "p2_transfer_share_pct": 1.0,
         "citizen_p2_income_usd": 301.0,
-        "citizen_p2_material_baskets": 0.27,
+        "citizen_p2_material_baskets": 0.16,
+        "citizen_p2_composite_usd": 301.0,
+        "citizen_p2_composite_baskets": 0.16,
         "elite_total_payoff": 3.3366,
         "citizen_total_payoff": 0.3071,
         "citizen_revolt_outside_option": 0.064,
@@ -447,1638 +463,1872 @@
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.02,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.02,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.02,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.02,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.04,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.04,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.04,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.04,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.06,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.06,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.06,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.06,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.08,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.08,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 1.65
+            "citizen_p2_material_baskets": 0.53,
+            "citizen_p2_composite_baskets": 0.53
           },
           {
             "kappa": 0.08,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.08,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 9.6,
-            "citizen_p2_material_baskets": 15.85
+            "citizen_p2_material_baskets": 5.11,
+            "citizen_p2_composite_baskets": 2.8
           },
           {
             "kappa": 0.1,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 9.6,
-            "citizen_p2_material_baskets": 15.85
+            "citizen_p2_material_baskets": 5.11,
+            "citizen_p2_composite_baskets": 2.8
           },
           {
             "kappa": 0.1,
             "c_sec": 0.04,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 9.6,
-            "citizen_p2_material_baskets": 15.85
+            "citizen_p2_material_baskets": 5.11,
+            "citizen_p2_composite_baskets": 2.8
           },
           {
             "kappa": 0.1,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.1,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 11.09,
-            "citizen_p2_material_baskets": 18.32
+            "citizen_p2_material_baskets": 5.91,
+            "citizen_p2_composite_baskets": 3.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 11.09,
-            "citizen_p2_material_baskets": 18.32
+            "citizen_p2_material_baskets": 5.91,
+            "citizen_p2_composite_baskets": 3.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.04,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 11.09,
-            "citizen_p2_material_baskets": 18.32
+            "citizen_p2_material_baskets": 5.91,
+            "citizen_p2_composite_baskets": 3.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.12,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 12.59,
-            "citizen_p2_material_baskets": 20.8
+            "citizen_p2_material_baskets": 6.71,
+            "citizen_p2_composite_baskets": 3.5
           },
           {
             "kappa": 0.14,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 12.59,
-            "citizen_p2_material_baskets": 20.8
+            "citizen_p2_material_baskets": 6.71,
+            "citizen_p2_composite_baskets": 3.5
           },
           {
             "kappa": 0.14,
             "c_sec": 0.04,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 12.59,
-            "citizen_p2_material_baskets": 20.8
+            "citizen_p2_material_baskets": 6.71,
+            "citizen_p2_composite_baskets": 3.5
           },
           {
             "kappa": 0.14,
             "c_sec": 0.055,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.14,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 6.5,
-            "citizen_p2_material_baskets": 10.74
+            "citizen_p2_material_baskets": 3.46,
+            "citizen_p2_composite_baskets": 2.08
           },
           {
             "kappa": 0.16,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.04,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.055,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.07,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.085,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.1,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.115,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.13,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.145,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.16,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.175,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.16,
             "c_sec": 0.19,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.09,
-            "citizen_p2_material_baskets": 23.27
+            "citizen_p2_material_baskets": 7.5,
+            "citizen_p2_composite_baskets": 3.85
           },
           {
             "kappa": 0.18,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 15.58,
-            "citizen_p2_material_baskets": 25.74
+            "citizen_p2_material_baskets": 8.3,
+            "citizen_p2_composite_baskets": 4.2
           },
           {
             "kappa": 0.18,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 15.58,
-            "citizen_p2_material_baskets": 25.74
+            "citizen_p2_material_baskets": 8.3,
+            "citizen_p2_composite_baskets": 4.2
           },
           {
             "kappa": 0.18,
             "c_sec": 0.04,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 15.58,
-            "citizen_p2_material_baskets": 25.74
+            "citizen_p2_material_baskets": 8.3,
+            "citizen_p2_composite_baskets": 4.2
           },
           {
             "kappa": 0.18,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.18,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 17.08,
-            "citizen_p2_material_baskets": 28.22
+            "citizen_p2_material_baskets": 9.1,
+            "citizen_p2_composite_baskets": 4.55
           },
           {
             "kappa": 0.2,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 17.08,
-            "citizen_p2_material_baskets": 28.22
+            "citizen_p2_material_baskets": 9.1,
+            "citizen_p2_composite_baskets": 4.55
           },
           {
             "kappa": 0.2,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.2,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 18.58,
-            "citizen_p2_material_baskets": 30.69
+            "citizen_p2_material_baskets": 9.9,
+            "citizen_p2_composite_baskets": 4.9
           },
           {
             "kappa": 0.22,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.22,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.01,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.24,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.01,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.26,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 18.0,
-            "citizen_p2_material_baskets": 29.74
+            "citizen_p2_material_baskets": 9.59,
+            "citizen_p2_composite_baskets": 4.77
           },
           {
             "kappa": 0.28,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.28,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.3,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.32,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.34,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           },
           {
             "kappa": 0.36,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 30.0,
-            "citizen_p2_material_baskets": 49.56
+            "citizen_p2_material_baskets": 15.98,
+            "citizen_p2_composite_baskets": 7.57
           }
         ]
       },
@@ -2132,1638 +2382,1872 @@
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.02,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.02,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.02,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.02,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.02,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.04,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.04,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.04,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.04,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.04,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.06,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.06,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.06,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.06,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.06,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.08,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.08,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.08,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.08,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.08,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.1,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.1,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.1,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.1,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.1,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.12,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.12,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.12,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.12,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.12,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.01,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.14,
             "c_sec": 0.025,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.14,
             "c_sec": 0.04,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.14,
             "c_sec": 0.055,
             "regime": "Neo_Feudal_Coercion",
             "p2_transfer_share_pct": 1.0,
-            "citizen_p2_material_baskets": 0.27
+            "citizen_p2_material_baskets": 0.16,
+            "citizen_p2_composite_baskets": 0.16
           },
           {
             "kappa": 0.14,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.14,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 13.1,
-            "citizen_p2_material_baskets": 3.5
+            "citizen_p2_material_baskets": 2.15,
+            "citizen_p2_composite_baskets": 1.74
           },
           {
             "kappa": 0.16,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 13.1,
-            "citizen_p2_material_baskets": 3.5
+            "citizen_p2_material_baskets": 2.15,
+            "citizen_p2_composite_baskets": 1.74
           },
           {
             "kappa": 0.16,
             "c_sec": 0.04,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 13.1,
-            "citizen_p2_material_baskets": 3.5
+            "citizen_p2_material_baskets": 2.15,
+            "citizen_p2_composite_baskets": 1.74
           },
           {
             "kappa": 0.16,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.16,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.48,
-            "citizen_p2_material_baskets": 3.87
+            "citizen_p2_material_baskets": 2.38,
+            "citizen_p2_composite_baskets": 1.88
           },
           {
             "kappa": 0.18,
             "c_sec": 0.025,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 14.48,
-            "citizen_p2_material_baskets": 3.87
+            "citizen_p2_material_baskets": 2.38,
+            "citizen_p2_composite_baskets": 1.88
           },
           {
             "kappa": 0.18,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.07,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.085,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.1,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.115,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.13,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.145,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.16,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.175,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.18,
             "c_sec": 0.19,
             "regime": "Bread_and_Circuses_Patronage",
             "p2_transfer_share_pct": 7.5,
-            "citizen_p2_material_baskets": 2.0
+            "citizen_p2_material_baskets": 1.23,
+            "citizen_p2_composite_baskets": 1.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 15.87,
-            "citizen_p2_material_baskets": 4.24
+            "citizen_p2_material_baskets": 2.6,
+            "citizen_p2_composite_baskets": 2.03
           },
           {
             "kappa": 0.2,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.2,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.01,
             "regime": "Period1_Disruptive_Conflict",
             "p2_transfer_share_pct": 17.26,
-            "citizen_p2_material_baskets": 4.61
+            "citizen_p2_material_baskets": 2.83,
+            "citizen_p2_composite_baskets": 2.17
           },
           {
             "kappa": 0.22,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.22,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.01,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.24,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.01,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.26,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.01,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.025,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.04,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.055,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.07,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.085,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.1,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.115,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.13,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.145,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.16,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.175,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.28,
             "c_sec": 0.19,
             "regime": "Fragile_Annual_UBI",
             "p2_transfer_share_pct": 17.0,
-            "citizen_p2_material_baskets": 4.54
+            "citizen_p2_material_baskets": 2.79,
+            "citizen_p2_composite_baskets": 2.15
           },
           {
             "kappa": 0.3,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.3,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.32,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.34,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.01,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.025,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.04,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.055,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.07,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.085,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.1,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.115,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.13,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.145,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.16,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.175,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           },
           {
             "kappa": 0.36,
             "c_sec": 0.19,
             "regime": "Pre_Committed_UBE",
             "p2_transfer_share_pct": 28.0,
-            "citizen_p2_material_baskets": 7.48
+            "citizen_p2_material_baskets": 4.59,
+            "citizen_p2_composite_baskets": 3.3
           }
         ]
       }
@@ -6945,19 +7429,19 @@
       {
         "regime": "Open_Commodity_Diffusion",
         "description": "Open-weight ASI models + competitive robotic exports near Module 1 cost floors + open mineral trade.",
-        "world_avg_oecd_baskets": 10.94,
-        "frontier_to_labor_welfare_ratio": 19.15,
-        "labor_abundant_oecd_baskets": 1.81,
-        "labor_abundant_local_baskets": 4.42,
+        "world_avg_oecd_baskets": 3.53,
+        "frontier_to_labor_welfare_ratio": 19.28,
+        "labor_abundant_oecd_baskets": 0.58,
+        "labor_abundant_local_baskets": 2.72,
         "labor_abundant_instability": 0.28,
         "blocs": [
           {
             "bloc": "Frontier_Superpowers",
             "pop_billions": 1.8,
             "eff_gdp_per_cap_usd": 197568.0,
-            "eff_oecd_basket_annual_usd": 2736.0,
-            "oecd_standard_baskets_per_cap": 34.66,
-            "local_subsistence_baskets_per_cap": 84.07,
+            "eff_oecd_basket_annual_usd": 8484.0,
+            "oecd_standard_baskets_per_cap": 11.18,
+            "local_subsistence_baskets_per_cap": 51.65,
             "robot_price_premium": 1.0,
             "terms_of_trade_mult": 1.0,
             "ubi_fiscal_feasibility": "High (Domestic Capital/UBE Surplus)",
@@ -6967,9 +7451,9 @@
             "bloc": "Resource_Rich_States",
             "pop_billions": 1.9,
             "eff_gdp_per_cap_usd": 60104.0,
-            "eff_oecd_basket_annual_usd": 2856.0,
-            "oecd_standard_baskets_per_cap": 10.1,
-            "local_subsistence_baskets_per_cap": 24.59,
+            "eff_oecd_basket_annual_usd": 8857.0,
+            "oecd_standard_baskets_per_cap": 3.26,
+            "local_subsistence_baskets_per_cap": 15.11,
             "robot_price_premium": 1.08,
             "terms_of_trade_mult": 1.18,
             "ubi_fiscal_feasibility": "High (Sovereign Resource + Solar Fund)",
@@ -6979,9 +7463,9 @@
             "bloc": "Labor_Abundant_Developing",
             "pop_billions": 4.5,
             "eff_gdp_per_cap_usd": 11171.0,
-            "eff_oecd_basket_annual_usd": 2962.0,
-            "oecd_standard_baskets_per_cap": 1.81,
-            "local_subsistence_baskets_per_cap": 4.42,
+            "eff_oecd_basket_annual_usd": 9184.0,
+            "oecd_standard_baskets_per_cap": 0.58,
+            "local_subsistence_baskets_per_cap": 2.72,
             "robot_price_premium": 1.15,
             "terms_of_trade_mult": 0.92,
             "ubi_fiscal_feasibility": "Moderate-High (Domestic Solar/Robotics Tax + Open AI)",
@@ -6992,19 +7476,19 @@
       {
         "regime": "Bipolar_Tech_Bloc_Competition",
         "description": "Two rival superpowers compete for mineral and diplomatic alignment via subsidized robotics & compute spheres (+6% defense overhead).",
-        "world_avg_oecd_baskets": 9.72,
-        "frontier_to_labor_welfare_ratio": 21.7,
-        "labor_abundant_oecd_baskets": 1.22,
-        "labor_abundant_local_baskets": 3.0,
+        "world_avg_oecd_baskets": 3.14,
+        "frontier_to_labor_welfare_ratio": 21.87,
+        "labor_abundant_oecd_baskets": 0.39,
+        "labor_abundant_local_baskets": 1.85,
         "labor_abundant_instability": 0.46,
         "blocs": [
           {
             "bloc": "Frontier_Superpowers",
             "pop_billions": 1.8,
             "eff_gdp_per_cap_usd": 160808.0,
-            "eff_oecd_basket_annual_usd": 2917.0,
-            "oecd_standard_baskets_per_cap": 26.47,
-            "local_subsistence_baskets_per_cap": 64.56,
+            "eff_oecd_basket_annual_usd": 9044.0,
+            "oecd_standard_baskets_per_cap": 8.53,
+            "local_subsistence_baskets_per_cap": 39.66,
             "robot_price_premium": 1.12,
             "terms_of_trade_mult": 0.96,
             "ubi_fiscal_feasibility": "High (National Champion Equity Tax)",
@@ -7014,9 +7498,9 @@
             "bloc": "Resource_Rich_States",
             "pop_billions": 1.9,
             "eff_gdp_per_cap_usd": 77594.0,
-            "eff_oecd_basket_annual_usd": 2661.0,
-            "oecd_standard_baskets_per_cap": 14.0,
-            "local_subsistence_baskets_per_cap": 33.87,
+            "eff_oecd_basket_annual_usd": 8251.0,
+            "oecd_standard_baskets_per_cap": 4.51,
+            "local_subsistence_baskets_per_cap": 20.81,
             "robot_price_premium": 0.95,
             "terms_of_trade_mult": 1.38,
             "ubi_fiscal_feasibility": "Very High (Dual-Bloc Bidding Rents)",
@@ -7026,9 +7510,9 @@
             "bloc": "Labor_Abundant_Developing",
             "pop_billions": 4.5,
             "eff_gdp_per_cap_usd": 8047.0,
-            "eff_oecd_basket_annual_usd": 3157.0,
-            "oecd_standard_baskets_per_cap": 1.22,
-            "local_subsistence_baskets_per_cap": 3.0,
+            "eff_oecd_basket_annual_usd": 9791.0,
+            "oecd_standard_baskets_per_cap": 0.39,
+            "local_subsistence_baskets_per_cap": 1.85,
             "robot_price_premium": 1.28,
             "terms_of_trade_mult": 0.85,
             "ubi_fiscal_feasibility": "Moderate (Bloc Infrastructure Credit + Local Solar)",
@@ -7039,19 +7523,19 @@
       {
         "regime": "Mercantilist_Export_Controls",
         "description": "Frontier compute & robotics export cartel extracts Singleton API rents; Resource-Rich states retaliate with mineral counter-embargoes; Labor-Abundant states are excluded.",
-        "world_avg_oecd_baskets": 6.47,
-        "frontier_to_labor_welfare_ratio": 127.41,
-        "labor_abundant_oecd_baskets": 0.17,
-        "labor_abundant_local_baskets": 0.43,
+        "world_avg_oecd_baskets": 2.09,
+        "frontier_to_labor_welfare_ratio": 139.8,
+        "labor_abundant_oecd_baskets": 0.05,
+        "labor_abundant_local_baskets": 0.27,
         "labor_abundant_instability": 0.82,
         "blocs": [
           {
             "bloc": "Frontier_Superpowers",
             "pop_billions": 1.8,
             "eff_gdp_per_cap_usd": 147231.0,
-            "eff_oecd_basket_annual_usd": 3263.0,
-            "oecd_standard_baskets_per_cap": 21.66,
-            "local_subsistence_baskets_per_cap": 53.32,
+            "eff_oecd_basket_annual_usd": 10117.0,
+            "oecd_standard_baskets_per_cap": 6.99,
+            "local_subsistence_baskets_per_cap": 32.76,
             "robot_price_premium": 1.35,
             "terms_of_trade_mult": 1.05,
             "ubi_fiscal_feasibility": "High (Cartel Monopoly Rents)",
@@ -7061,9 +7545,9 @@
             "bloc": "Resource_Rich_States",
             "pop_billions": 1.9,
             "eff_gdp_per_cap_usd": 60699.0,
-            "eff_oecd_basket_annual_usd": 4166.0,
-            "oecd_standard_baskets_per_cap": 6.99,
-            "local_subsistence_baskets_per_cap": 17.51,
+            "eff_oecd_basket_annual_usd": 12917.0,
+            "oecd_standard_baskets_per_cap": 2.26,
+            "local_subsistence_baskets_per_cap": 10.76,
             "robot_price_premium": 1.95,
             "terms_of_trade_mult": 1.48,
             "ubi_fiscal_feasibility": "Moderate-High (Mineral Cartel Rents)",
@@ -7073,9 +7557,9 @@
             "bloc": "Labor_Abundant_Developing",
             "pop_billions": 4.5,
             "eff_gdp_per_cap_usd": 2817.0,
-            "eff_oecd_basket_annual_usd": 6348.0,
-            "oecd_standard_baskets_per_cap": 0.17,
-            "local_subsistence_baskets_per_cap": 0.43,
+            "eff_oecd_basket_annual_usd": 19683.0,
+            "oecd_standard_baskets_per_cap": 0.05,
+            "local_subsistence_baskets_per_cap": 0.27,
             "robot_price_premium": 3.4,
             "terms_of_trade_mult": 0.58,
             "ubi_fiscal_feasibility": "Critical Failure (No Tax Base, Expensive Imports)",

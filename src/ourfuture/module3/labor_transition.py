@@ -168,10 +168,12 @@ def simulate_labor_and_fiscal_transition(
         u_trans_total = u_cog_pool + u_phys_pool
         u_total = min(0.65, spec.natural_unemployment_rate + u_trans_total)
 
-        # Total structural non-employment / post-work under Capped Superstar Chess Economy
+        # Total structural non-employment / post-work under Capped Superstar Chess Economy.
+        # Exact 100% labor-force conservation: material_employed + chess_employed_capped + post_work == 100.0%
         mat_emp_share = min(1.0, max(0.0, emp_cog + emp_phys))
-        non_emp_structural = max(0.0, 1.0 - mat_emp_share - emp_h_capped)
-        u_capped_total = min(0.90, spec.natural_unemployment_rate + non_emp_structural)
+        emp_h_actual = min(emp_h_capped, max(0.0, 1.0 - mat_emp_share - spec.natural_unemployment_rate))
+        u_capped_total = max(spec.natural_unemployment_rate, 1.0 - mat_emp_share - emp_h_actual)
+        emp_h_capped = emp_h_actual
 
         # Real 3-sector GDP per capita (constant 2026 Material-good USD)
         gdp_m = float(ts["total_gdp_in_material_units"])

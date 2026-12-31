@@ -44,7 +44,7 @@ ROBOT_RAW_MATERIAL_COST_USD = {
     "silicon_sensors_pcbs": 215.0,
 }  # Sum = $1,050 raw material floor
 
-# Critical material intensities (kg per robot, incl. 1 mid-life battery swap for Li)
+# Critical material intensities (kg per initial robot build; Li reflects 1 initial 2.5 kWh pack)
 # vs. ~2025/2026 global annual mined/refined production (tonnes/yr)
 CRITICAL_MINERALS = {
     "Copper (robots only)": {

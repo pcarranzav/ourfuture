@@ -106,7 +106,7 @@ def plot_domestic_phase_diagram(results: dict, out_path: Path) -> None:
         )
         ax.grid(False)
         ax.set_xlabel("Institutional Commitment / Constitutional Depth κ (Fraction of Y₂)")
-        ax.set_ylabel("Autonomous Security / Coercion Cost c_sec (Fraction of Y₂)")
+        ax.set_ylabel("All-In Coercion & Coup-Proofing Cost c_sec (Fraction of Y₂)")
         ax.set_title(title)
 
         # Annotate baseline points dynamically from default_domestic_params
@@ -225,13 +225,13 @@ def plot_geopolitics_3bloc(results: dict, out_path: Path) -> None:
         ]
         bars = ax1.bar(x + (b_idx - 1) * w, vals, w, color=col, label=blbl)
         for bar, v in zip(bars, vals):
-            ax1.text(bar.get_x() + bar.get_width() / 2, v + 0.6, f"{v:.1f}×", ha="center", va="bottom", fontsize=7.8, fontweight="bold")
+            ax1.text(bar.get_x() + bar.get_width() / 2, v + 0.25, f"{v:.1f}×", ha="center", va="bottom", fontsize=7.8, fontweight="bold")
 
     ax1.axhline(1.0, color=PALETTE["coral"], linestyle="--", linewidth=1.2, label="1.0× Full OECD Material Basket")
     ax1.set_xticks(x)
     ax1.set_xticklabels([lbl for _, lbl in reg_order])
-    ax1.set_ylabel("Broad Citizen Material Welfare (OECD Baskets / Person)")
-    ax1.set_ylim(0, 42)
+    ax1.set_ylabel("Broad Citizen Material Welfare (OECD Physical Baskets / Person)")
+    ax1.set_ylim(0, 14.5)
     ax1.set_title("A. Real Living Standards Across Three Global Blocs (~2045)")
     ax1.legend(loc="upper right", fontsize=7.9)
 
@@ -241,9 +241,9 @@ def plot_geopolitics_3bloc(results: dict, out_path: Path) -> None:
 
     bars_l = ax2.bar(x - 0.18, labor_local, 0.34, color=PALETTE["emerald"], label="Labor-Abundant Welfare (Local Subsistence Baskets)")
     ax2.set_ylabel("Labor-Abundant Local Subsistence Baskets (×)", color=PALETTE["emerald"])
-    ax2.set_ylim(0, 6.2)
+    ax2.set_ylim(0, 3.8)
     for bar, v in zip(bars_l, labor_local):
-        ax2.text(bar.get_x() + bar.get_width() / 2, v + 0.14, f"{v:.2f}×", ha="center", va="bottom", fontsize=8.4, fontweight="bold", color=PALETTE["emerald"])
+        ax2.text(bar.get_x() + bar.get_width() / 2, v + 0.08, f"{v:.2f}×", ha="center", va="bottom", fontsize=8.4, fontweight="bold", color=PALETTE["emerald"])
 
     ax2_r = ax2.twinx()
     bars_g = ax2_r.bar(x + 0.18, gap_ratio, 0.34, color=PALETTE["coral"], alpha=0.85, label="Frontier / Labor-Abundant Welfare Ratio (×)")

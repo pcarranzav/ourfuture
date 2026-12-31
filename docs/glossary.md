@@ -29,6 +29,7 @@ A plain-language reference for all acronyms, physical units, and economic/game-t
 | **EUV** | Extreme Ultraviolet (Lithography) | Cutting-edge chipmaking lithography required for leading-edge semiconductor nodes. |
 | **FAR** | Floor Area Ratio | Zoning limit capping a building's total floor area relative to its land lot area. |
 | **FOM** | Fixed Operations and Maintenance | Annual plant operating costs independent of energy output (staffing, insurance, scheduled servicing). |
+| **FX** | Foreign Exchange | Hard-currency reserves or cross-border financing required by developing nations to import capital goods (solar, chips, robots) during the transition. |
 | **GDP** | Gross Domestic Product | Total market value of final goods and services produced in an economy over a given period. |
 | **GFM** | GitHub Flavored Markdown | GitHub's Markdown dialect supporting tables, task lists, strikethrough, and MathJax equations. |
 | **HVDC** | High-Voltage Direct Current | Long-distance electrical transmission technology used to move sunbelt solar power to distant demand centers with low losses. |
@@ -39,6 +40,7 @@ A plain-language reference for all acronyms, physical units, and economic/game-t
 | **LCOE** | Levelized Cost of Electricity | Lifecycle average cost per unit of electricity produced (USD/kWh or USD/MWh), combining amortized CapEx, O&M, fuel, and firming. |
 | **LEV** | Longevity Escape Velocity | Medical threshold at which biological rejuvenation extends remaining healthy life expectancy by more than one year per calendar year elapsed. |
 | **LTV** | Loan-to-Value (Ratio) | Outstanding nominal mortgage principal divided by current market value of the home (`>100%` means the homeowner is "underwater" with negative equity). |
+| **M&A** | Mergers and Acquisitions | Corporate buyouts and asset consolidations through which frontier firms could absorb capital or land onto their balance sheets. |
 | **MAC** | Multiply-Accumulate (Operation) | Core arithmetic operation inside neural network matrix multiplications. |
 | **MEP** | Mechanical, Electrical, and Plumbing | Building infrastructure systems (heating/cooling, power distribution, water/sanitation). |
 | **NdFeB / NdPr** | Neodymium-Iron-Boron / Neodymium-Praseodymium | High-strength permanent magnet alloy and its critical rare-earth metal inputs used in compact robotic actuators. |
@@ -58,6 +60,7 @@ A plain-language reference for all acronyms, physical units, and economic/game-t
 | **SMR** | Small Modular Reactor | Compact, factory-fabricated nuclear fission reactor design. |
 | **SPE** | Subgame-Perfect Equilibrium | Game-theoretic equilibrium (Selten, 1965) in which players' strategies form a Nash equilibrium in every subgame, eliminating non-credible threats and promises. |
 | **SSA** | Sub-Saharan Africa | Fastest-growing demographic macro-region in the 21st century (2026 baseline population 1.30B, TFR ≈4.10). |
+| **SWF** | Sovereign Wealth Fund | State-backed, independently governed public investment fund (e.g., Norway's GPFG or Alaska's Permanent Fund) that holds diversified equity or land-rent assets to pay citizen dividends. |
 | **SWRO** | Seawater Reverse Osmosis | Membrane-based desalination technology that separates freshwater from seawater using high pressure. |
 | **TFR** | Total Fertility Rate | Average number of children a woman would bear over her lifetime at current age-specific fertility rates (≈`2.1` is demographic replacement in low-mortality countries). |
 | **TW_e / TW_th** | Terawatts Electric / Terawatts Thermal | Units of power (`1 TW = 10¹² W`), distinguishing delivered electrical power (`TW_e`, `W_e`) from total thermal energy/heat (`TW_th`, `W_th`, `MWh_th`). |

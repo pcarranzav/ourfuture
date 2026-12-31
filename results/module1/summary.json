@@ -1244,12 +1244,12 @@
     "solar_bess_usd_per_kwh": {
       "optimistic": 0.0222,
       "baseline": 0.0398,
-      "conservative": 0.082
+      "conservative": 0.0927
     },
     "cognitive_usd_per_human_hr": {
       "optimistic": 7.6e-05,
       "baseline": 0.000298,
-      "conservative": 0.01334
+      "conservative": 0.01351
     },
     "robot_usd_per_human_hr": {
       "optimistic": 0.18,
@@ -1259,12 +1259,12 @@
     "food_usd_per_person_day": {
       "optimistic": 0.85,
       "baseline": 1.05,
-      "conservative": 2.8
+      "conservative": 2.97
     },
     "basic_basket_per_person_usd_month": {
       "optimistic": 157.0,
       "baseline": 228.1,
-      "conservative": 503.2
+      "conservative": 512.1
     }
   }
 }

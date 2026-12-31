@@ -4,6 +4,8 @@
 
 This open research project explores how Artificial Superintelligence (ASI), robotics, and energy breakthroughs could reshape prices, wages, capital concentration, demographics, social contracts, and international power across both developed (Organisation for Economic Co-operation and Development (OECD)) and developing economies over the next **20–30 years** (transition + early post-singularity) and beyond (**50–100+ years**).
 
+> **Scope & Boundaries (`D-002`):** This baseline assumes broadly controllable ASI and non-nuclear interstate competition so we can isolate physical, macroeconomic, demographic, and institutional game-theoretic dynamics. Alignment failure (`p(doom)`) and kinetic superpower war are real exogenous tail risks outside the baseline model.
+
 - **Interactive Research Website (Living Atlas):** Explore all four live modules—animated economy flows, global OECD & Developing material baskets, waste-heat gauge, robot cohort buildout, substitutability $\sigma = \infty$, live Lorenz curve & redistribution sandbox, two-wave transition curves, Fisher mortgage debt-deflation, 2101 Leslie demographics, interactive 2D social-contract phase diagram, state-capture tipping cliff, and 3-bloc geopolitics—in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
 - **Synthesis & Epilogue:** Six 10-year levers for the 2026–2036 window and reflections on human purpose beyond raw numbers in [docs/synthesis-and-epilogue.md](docs/synthesis-and-epilogue.md).
 - **Decisions & Assumptions Log:** Every modeling assumption and structural choice is tracked openly—with explicit `Human` / `Agent` / `Joint` attribution—in [docs/decisions-and-assumptions.md](docs/decisions-and-assumptions.md).
@@ -31,7 +33,7 @@ This open research project explores how Artificial Superintelligence (ASI), robo
 | **Abundant Solar (No Fusion)** | $0.040/kWh | $0.00030/hr | $0.68/hr | $1.05/day | $0.33/m³ | $228/mo |
 | **Fusion / Post-Scarcity** | $0.016/kWh | $0.000016/hr | $0.18/hr | $0.76/day | $0.24/m³ | $152/mo |
 
-> <sup>*</sup>*OECD-Standard Material Basket = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² modern abundant-land home (2.5-person household, non-depreciating land carry) + 300 kWh/mo electricity + 6.1 m³/mo municipal desalinated water (2026 USD). Our **2026 Developing-World Subsistence Benchmark** is **$153/person/mo** today (falling to **$94/mo** under Abundant Solar and **$70/mo** under Fusion), while prime urban housing remains 77%–95% positional land.*
+> <sup>*</sup>*Core 4-Commodity Physical Input Floor (OECD-Standard) = 30.42 days of 3,000 kcal/day food + 40 m² share of a 100 m² modern abundant-land home (2.5-person household, non-depreciating land carry) + 300 kWh/mo wholesale firm electricity + 6.1 m³/mo coastal desalinated water (constant 2026 USD; excludes healthcare, transport, retail distribution tariffs, consumer durables, and taxes). Our **2026 Developing-World Local Subsistence Floor** is **$153/person/mo** today (falling to **$94/mo** under Abundant Solar and **$70/mo** under Fusion), while prime urban housing remains 77%–95% positional land.*
 
 ![Cognitive and Physical Labor Cost Floors](docs/figures/fig2_labor_cost_floors.png)
 
@@ -60,8 +62,9 @@ Read the full analysis in [docs/module2-macro-distribution.md](docs/module2-macr
 | Dimension (`Baseline_Messy_Middle` / 2101 Attractors) | OECD (Developed) | Developing / Global |
 |---|---:|---:|
 | **Two-Wave Frictional Unemployment** | Cog **20.8%** (2031) → Phys **33.4%** (2046); Peak **38.1%** (+15y gap) | Cog **6.2%** (2033) → Phys **16.0%** (2053); Peak **22.5%** (+20y gap) |
+| **Permanent Post-Work (Capped Chess, 2056)** | **67.0%** non-employed (8.0% Material + 25.0% Chess cap) | **14.7%** Baseline / **51.2%** Fast Robots |
 | **Fiscal Scissors (Legacy Deficit → Capital-Tax Reform)** | **−4.77% Gross Domestic Product (GDP)** (2031) → **+9.71% GDP** (2045) | **−2.09% GDP** (2052) → **+7.79% GDP** (2045) |
-| **Fisher Mortgage Peak Loan-to-Value (LTV) (`Fixed Money` vs. `CPI +2%`)** | **562.2%** (25 underwater yrs) vs. **80.0%** (0 yrs); Prime Urban **26.9×** | **87.5%** (0 underwater yrs) vs. **80.0%** (0 yrs); Prime Urban **7.7×** |
+| **Fisher Mortgage Peak Loan-to-Value (LTV) (`Fixed Money` vs. `CPI +2%`)** | **562.2%** stress bound (25 underwater yrs) vs. **80.0%** (0 yrs); Prime Urban **26.9×** | **87.5%** (0 underwater yrs) vs. **80.0%** (0 yrs); Prime Urban **7.7×** |
 | **2101 Global Population (21-Cohort Leslie, from 8.20B)** | Anti-Natalist **7.75B** • Cultural Selection **9.09B** | Longevity Escape Velocity (LEV) **10.76B** (med. age **59.4**) • Pro-Natalist **13.22B** |
 
 ![Two-Wave Messy Middle Unemployment](docs/figures/fig10_messy_middle_unemployment.png)
@@ -74,9 +77,9 @@ Read the full analysis in [docs/module3-transition-demographics.md](docs/module3
 
 | Strategic Pillar | Key Equilibrium Result |
 |---|---|
-| **Domestic Social Contract (SPE)** | Pre-Committed Constitutional UBE (`28%–30%` GDP = **49.6×** OECD / **7.5×** Dev baskets) requires lock-in at $`\kappa \ge 0.28\text{–}0.30`$; below that, **Bread-and-Circuses Patronage** (`6.5%–7.5%` GDP) strictly beats violent coercion across realistic security costs ($`c_{\text{sec}} \ge 5.5\%\text{–}7.0\%`$). |
+| **Domestic Social Contract (SPE)** | Pre-Committed Constitutional UBE (`28%–30%` GDP = **16.0×** OECD material / **7.6×** Stone-Geary composite, **4.6×** Dev local baskets) requires lock-in at $`\kappa \ge 0.28\text{–}0.30`$; below that, **Bread-and-Circuses Patronage** (`6.5%–7.5%` GDP) strictly beats violent coercion across realistic all-in coercion & coup-proofing costs ($`c_{\text{sec}} \ge 5.5\%\text{–}7.0\%`$). |
 | **Frontier Lab vs. Host State** | Under baseline regulation, international race pressure $\rho_{\text{race}} \ge 0.59$ tips the Nash equilibrium into a **State-Fused National Champion Singleton**; **Velocity-Preserving Sovereign Equity** keeps Cooperative UBE State-dominant across $\rho_{\text{race}} \in [0, 1]$. |
-| **3-Bloc Global Diffusion (~2045)** | Labor-Abundant Developing (`4.5B` people) reaches **4.42×** local subsistence under **Open Diffusion** and **3.00×** under **Bipolar Tech-Bloc Competition** (the unique 2-Superpower Nash Equilibrium), vs. collapsing to **0.43×** under a **Mercantilist Cartel** (`127.4×` global gap). |
+| **3-Bloc Global Diffusion (≈2045)** | Labor-Abundant Developing (`4.5B` people) reaches **2.72×** local subsistence under **Open Diffusion** and **1.85×** under **Bipolar Tech-Bloc Competition** (the unique 2-Superpower Nash Equilibrium), vs. collapsing to **0.27×** under a **Mercantilist Cartel** (`139.8×` global gap). |
 
 ![Domestic Social-Contract SPE Phase Diagram](docs/figures/fig14_domestic_phase_diagram.png)
 
