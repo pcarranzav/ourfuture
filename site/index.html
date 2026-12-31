@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ourfuture — Post-Singularity Futures from First Principles</title>
+  <meta name="description" content="An interactive, first-principles research atlas modeling post-singularity physics, economics, capital concentration, and game theory." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141b2d'/%3E%3Cpath d='M10 38 Q30 34 54 16' fill='none' stroke='%23d94e34' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M10 38 Q30 40 54 50' fill='none' stroke='%232dd4bf' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='38' r='4.5' fill='%23faf8f4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header & Reading Progress -->
+  <header class="topbar">
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">ourfuture</span>
+        <span class="brand-tag">Living Research Atlas</span>
+      </a>
+      <nav class="nav-links" aria-label="Chapter Navigation">
+        <a class="nav-pill" href="#act-1">I. Physical Floors</a>
+        <a class="nav-pill" href="#act-2">II. Macro &amp; Capital</a>
+        <a class="nav-pill" href="#act-3">III. Roadmap</a>
+        <a class="nav-pill" href="#registry">Assumptions Log</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="open-glossary-btn" type="button">Glossary</button>
+        <button class="icon-btn" id="theme-toggle-btn" type="button" aria-label="Toggle dark mode">Dark</button>
+        <a class="icon-btn" href="https://github.com/pcarranzav/ourfuture" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero with Animated Phase-Space Canvas -->
+  <section class="hero" id="top">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <div class="eyebrow">First-Principles Modeling • Physics • Economics • Game Theory</div>
+      <h1>What futures do physics and economics <em>actually</em> allow?</h1>
+      <p class="hero-lead">
+        An open, data-driven research project exploring how
+        <span class="gloss" data-term="ASI">Artificial Superintelligence (ASI)</span>,
+        mass-scale robotics, and abundant energy reshape prices, wages, capital concentration, and global
+        inequality across both <span class="gloss" data-term="OECD">Organisation for Economic Co-operation and Development (OECD)</span> and developing economies.
+        Every chart and simulator below is live-synced to our Python models and transparent assumptions log.
+      </p>
+      <div class="hero-cta-row">
+        <a class="btn-primary" href="#act-1">Start Reading the Story ↓</a>
+        <a class="btn-secondary" href="#dist-sandbox">Jump to Redistribution Sandbox</a>
+        <a class="btn-secondary" href="#registry">Inspect All Assumptions</a>
+      </div>
+      <div class="module-strip" id="module-strip"></div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ================================================================ -->
+    <!-- ACT I: MODULE 1 — PHYSICAL COST FLOORS                           -->
+    <!-- ================================================================ -->
+    <section class="act-section" id="act-1">
+      <div class="act-header">
+        <div>
+          <div class="act-kicker">Act I • Module 1 (v1.2)</div>
+          <h2>The Physical "Speed of Light"</h2>
+          <p class="act-subtitle">
+            Before modeling wages, politics, or <span class="gloss" data-term="UBI">Universal Basic Income (UBI)</span>,
+            we calculate from thermodynamics and engineering what can become radically cheap—and what stays stubbornly scarce forever.
+          </p>
+        </div>
+        <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module1-physical-floors.md" target="_blank" rel="noopener">Full Technical Report ↗</a>
+      </div>
+
+      <!-- Chapter 1.0: The Global Material Basket -->
+      <article class="chapter" id="ch-basket">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 1.1 • Material Abundance &amp; Global Convergence</div>
+          <h3>An OECD-standard material life can deflate 68–78%—converging toward today's developing-world price floor</h3>
+          <p>
+            Select a physical regime below to see how the monthly per-person cost of food, shelter, electricity, and clean water transforms.
+            Notice the global asymmetry: robotics slashes expensive OECD construction labor, while in developing economies it brings
+            <em>OECD-quality</em> modern living down to roughly today's local subsistence cost.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="control-bar">
+            <div class="segmented" id="basket-scenario-pills"></div>
+            <span class="badge badge-live" id="basket-delta-badge">Baseline</span>
+          </div>
+
+          <div class="grid-4" id="basket-kpis"></div>
+
+          <div style="margin-top: 1.15rem;">
+            <div class="slider-label">
+              <span>Monthly Per-Person Material Basket Breakdown (constant 2026 USD)</span>
+              <span class="slider-val" id="basket-total-label">$707/mo</span>
+            </div>
+            <div class="stacked-bar" id="basket-bar"></div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="legend-dot" style="background:var(--navy)"></span>Shelter (abundant land)</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--emerald)"></span>Food (3,000 kcal/day)</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--amber)"></span>Electricity</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--indigo)"></span>Freshwater</span>
+            </div>
+          </div>
+
+          <div class="callout" id="basket-callout"></div>
+        </div>
+      </article>
+
+      <!-- Chapter 1.2: Energy & Earth's Thermal Wall -->
+      <article class="chapter" id="ch-energy">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 1.2 • Energy &amp; Thermodynamics</div>
+          <h3>Fusion isn't literally "free energy"—and Earth hits a waste-heat wall at ~239 TW of fusion electricity</h3>
+          <p>
+            Even when fuel costs drop to fractions of a penny, power stays <span class="gloss" data-term="CapEx">Capital Expenditure (CapEx)</span>-dominated.
+            Conventional <span class="gloss" data-term="D-T">Deuterium-Tritium (D-T)</span> fusion ties with 24/7 firm solar+<span class="gloss" data-term="BESS">Battery Energy Storage System (BESS)</span>
+            on price (~$39–$40/MWh), while winning by 66× on land density (up to ~140× for compact fusion). Meanwhile, every watt of non-solar thermal power warms the planet directly.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4 class="card-title">Itemized Electricity Cost Floor (<span class="gloss" data-term="LCOE">Levelized Cost of Electricity, LCOE</span>)</h4>
+            <p class="card-sub">Amortized CapEx, Operations and Maintenance (O&amp;M), fuel, and bottom-up 24/7 storage/grid firming (2026 USD/MWh).</p>
+            <div class="hbar-list" id="energy-lcoe-bars"></div>
+            <div class="legend-row" style="margin-top:0.85rem;">
+              <span class="legend-item"><span class="legend-dot" style="background:var(--navy)"></span>CapEx (incl. <span class="gloss" data-term="IDC">IDC</span>)</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--teal)"></span>O&amp;M</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--amber)"></span>Fuel</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--ink-faint)"></span>24/7 Firming / Grid</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Interactive Planetary Waste-Heat Gauge</h4>
+            <p class="card-sub">Drag global delivered electricity (<span class="gloss" data-term="TW_e / TW_th">Terawatts Electric, TW_e</span>) to test Earth's direct thermal &amp; <span class="gloss" data-term="Albedo">albedo</span> warming ceiling.</p>
+            <div class="segmented segmented-compact" id="heat-source-pills" style="margin-bottom:0.85rem;">
+              <button class="seg-btn active" data-heat="dt">D-T Fusion (38%)</button>
+              <button class="seg-btn" data-heat="direct">Direct Fusion (60%)</button>
+              <button class="seg-btn" data-heat="pv">Desert Solar Albedo</button>
+            </div>
+            <div class="slider-group">
+              <div class="slider-label">
+                <label for="heat-tw-slider">Global Delivered Electricity</label>
+                <span class="slider-val" id="heat-tw-val">100 TW_e</span>
+              </div>
+              <input type="range" id="heat-tw-slider" aria-label="Global delivered electricity in terawatts electric" min="3.5" max="750" step="1.5" value="100" />
+            </div>
+            <svg class="viz-svg" id="earth-heat-svg" viewBox="0 0 460 195" aria-label="Earth waste heat gauge"></svg>
+            <div class="callout coral" id="heat-callout"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 1.3: Bits vs. Atoms -->
+      <article class="chapter" id="ch-robots">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 1.3 • Bits vs. Atoms</div>
+          <h3>Cognitive labor is already 650× cheaper than OECD wages—but scaling physical robots takes 5–15 years</h3>
+          <p>
+            Software copies at the speed of light; humanoid robots need factories, copper, batteries, and magnets.
+            Even once a 60 kg robot's amortized cost converges to <strong>$0.18–$0.68/hr</strong>, physical buildout lag creates a
+            multi-year "messy middle" where white-collar work automates long before physical trades.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4 class="card-title">Log-Scale Labor Cost Collapse (USD / Human-Equiv. Hour)</h4>
+            <p class="card-sub">Toggle between Cognitive (50k tokens/hr) and Physical (dexterous robot) trajectories.</p>
+            <div class="segmented" id="labor-tab-pills" style="margin-bottom:0.9rem;">
+              <button class="seg-btn active" data-labor="cog">Cognitive Labor</button>
+              <button class="seg-btn" data-labor="phys">Physical Labor</button>
+            </div>
+            <div class="hbar-list" id="labor-collapse-bars"></div>
+            <div class="callout" id="labor-callout"></div>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Interactive Robot Fleet &amp; Mineral Stress Simulator</h4>
+            <p class="card-sub">Live continuous logistic cohort <span class="gloss" data-term="ODE">Ordinary Differential Equation (ODE)</span> (5-yr retirement, 300M/yr cap).</p>
+            <div class="slider-group">
+              <div class="slider-label">
+                <label for="robot-doubling-slider">Factory Production Doubling Time</label>
+                <span class="slider-val" id="robot-doubling-val">1.5 yrs</span>
+              </div>
+              <input type="range" id="robot-doubling-slider" aria-label="Robot factory production doubling time in years" min="0.8" max="2.5" step="0.1" value="1.5" />
+            </div>
+            <svg class="viz-svg" id="robot-fleet-svg" viewBox="0 0 460 185" aria-label="Robot fleet scaling curve"></svg>
+            <div class="control-bar" style="margin:0.65rem 0 0.4rem;">
+              <span style="font-size:0.78rem;font-weight:600;">Mineral Stress at 200M Robots/yr:</span>
+              <div class="segmented" id="mineral-mode-pills">
+                <button class="seg-btn active" data-minmode="ramp">Virgin Ramp-Up</button>
+                <button class="seg-btn" data-minmode="steady">80–90% Recycled</button>
+              </div>
+            </div>
+            <div class="hbar-list" id="mineral-bars"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 1.4: Food, Water & The Positional Land Wall -->
+      <article class="chapter" id="ch-food-shelter">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 1.4 • Land, Food, Water &amp; Irreducible Scarcity</div>
+          <h3>Robots cut rural home costs by 61% upfront (71% monthly)—yet prime urban real estate stays 93% irreducible positional land</h3>
+          <p>
+            Two physical surprises stand out. First, automated open-field crops stay cheaper and more desirable than microbial food
+            ($1.05/day vs. $1.26/day), while energy+<span class="gloss" data-term="DAC">Direct Air Capture (DAC)</span> fermentation serves as a famine backstop
+            and animal-feed/dairy disrupter. Second, abundant construction collapses rural housing while leaving prime city land untouched.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4 class="card-title">Food: Open-Field "Speed of Light" vs. Backstop</h4>
+            <p class="card-sub">People fed per hectare (log scale, 3,000 kcal/day supply) and daily cost floor.</p>
+            <div class="hbar-list" id="food-bars"></div>
+            <div class="callout" style="margin-top:0.85rem;">
+              <strong>Freshwater check (<span class="gloss" data-term="SWRO">Seawater Reverse Osmosis, SWRO</span>):</strong>
+              Coastal desalinated water drops to <strong>$0.33/m³</strong> under solar ($0.24/m³ fusion),
+              while inland gravity lift (+1,500 m, 600 km) triples cost to <strong>$0.93/m³</strong>.
+            </div>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Animated Shelter Morph: Structure vs. Positional Land</h4>
+            <p class="card-sub">Toggle 2026 vs. Robotic Abundance for a 100 m² home (non-depreciating land carry).</p>
+            <div class="segmented" id="shelter-regime-pills" style="margin-bottom:0.9rem;">
+              <button class="seg-btn active" data-shelter="2026">2026 Baseline</button>
+              <button class="seg-btn" data-shelter="robotic">Robotic Abundance</button>
+            </div>
+            <div id="shelter-morph-viz" style="display:flex;flex-direction:column;gap:0.75rem;"></div>
+            <div class="legend-row" style="margin-top:0.75rem;">
+              <span class="legend-item"><span class="legend-dot" style="background:var(--teal)"></span>Materials &amp; Utilities</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--amber)"></span>Construction Labor</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--coral)"></span>Positional Land (irreducible)</span>
+            </div>
+            <div class="callout coral" id="shelter-callout"></div>
+          </div>
+        </div>
+
+        <details class="deep-dive">
+          <summary>Dive into Module 1 Physics, Sensitivity Bands &amp; Logged Assumptions (A-001–A-015)</summary>
+          <div class="deep-dive-body">
+            <p id="m1-sens-summary">
+              Every physical floor is computed from first-principles conservation and engineering equations with explicit
+              <strong>Optimistic / Baseline / Conservative</strong> 2040s intervals.
+            </p>
+            <div class="eq-box">
+              LCOE = (CapEx · CRF(r, N) + FOM) / (CF · 8760) + VOM + Fuel + Firming &nbsp;|&nbsp;
+              ΔT_waste ≈ λ · (P_electric / η_th) / A_Earth, &nbsp; λ = 0.81 K/(W/m²)
+            </div>
+            <div class="tag-row" id="m1-assump-tags"></div>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- ACT II: MODULE 2 — MACROECONOMICS & CAPITAL CONCENTRATION        -->
+    <!-- ================================================================ -->
+    <section class="act-section" id="act-2">
+      <div class="act-header">
+        <div>
+          <div class="act-kicker">Act II • Module 2 (v1.0)</div>
+          <h2>Who Gets Rich? Wages, Rents &amp; The Chess Economy</h2>
+          <p class="act-subtitle">
+            Feeding Module 1's physical floors into a nested <span class="gloss" data-term="CES">Constant Elasticity of Substitution (CES)</span> general-equilibrium
+            economy reveals where rents actually go, how big the human-authenticity sector can grow, and why rich and developing nations diverge.
+          </p>
+        </div>
+        <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/module2-macro-distribution.md" target="_blank" rel="noopener">Full Technical Report ↗</a>
+      </div>
+
+      <!-- Chapter 2.1: Animated Economy Flow & Substitutability Sandbox -->
+      <article class="chapter" id="ch-macro-flow">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 2.1 • Factor Shares &amp; The Endogenous "Messy Middle"</div>
+          <h3>When Artificial Intelligence (AI) substitutes for desk work faster than robots replace trades, physical wages boom +40% before falling</h3>
+          <p>
+            Explore how factor income shares flow through the economy across regimes and regions, then drag
+            <strong>Substitutability (σ)</strong> to see the exact knife-edge between "AI as a wage-boosting tool"
+            (<span class="gloss" data-term="Elasticity of Substitution">σ &lt; 1</span>) and "AI as a labor-displacing substitute" (σ ≥ 2.5).
+          </p>
+        </div>
+
+        <div class="card" style="margin-bottom:1.25rem;">
+          <div class="control-bar">
+            <div class="segmented" id="flow-econ-pills">
+              <button class="seg-btn active" data-fecon="OECD">OECD (Developed)</button>
+              <button class="seg-btn" data-fecon="Developing">Developing (Global South)</button>
+            </div>
+            <div class="segmented" id="flow-regime-pills">
+              <button class="seg-btn" data-freg="Baseline_2026">2026</button>
+              <button class="seg-btn" data-freg="Constrained_Transition">Transition</button>
+              <button class="seg-btn active" data-freg="Abundant_Solar_No_Fusion">Abundant Solar</button>
+              <button class="seg-btn" data-freg="Fusion_Post_Scarcity">Fusion</button>
+            </div>
+          </div>
+          <p class="card-sub" style="margin-top:-0.5rem;margin-bottom:0.65rem;">Commoditized AI (1.1× markup), 1-sector Material CES inputs coupled to 3-sector downstream output bifurcation.</p>
+          <svg class="viz-svg" id="economy-flow-svg" viewBox="0 0 980 235" aria-label="Animated income flow diagram"></svg>
+          <div class="grid-4" id="flow-kpis" style="margin-top:0.85rem;"></div>
+        </div>
+
+        <div class="card">
+          <div class="control-bar">
+            <div>
+              <h4 class="card-title">Interactive Substitutability Sandbox (Abundant Solar, Commoditized AI)</h4>
+              <p class="card-sub" style="margin-bottom:0;">Slide σ_c and σ_p jointly from Gross Complements (0.7) to Near-Perfect Automation Substitutes (5.0 / 3.5).</p>
+            </div>
+            <div class="segmented" id="sigma-econ-pills">
+              <button class="seg-btn active" data-secon="OECD">OECD</button>
+              <button class="seg-btn" data-secon="Developing">Developing</button>
+            </div>
+          </div>
+          <div class="slider-group">
+            <div class="slider-label">
+              <label for="sigma-slider">Cognitive &amp; Physical Substitutability (σ_c, σ_p)</label>
+              <span class="slider-val" id="sigma-val-label">σ_c = 2.5, σ_p = 2.0 (Baseline Substitutes)</span>
+            </div>
+            <input type="range" id="sigma-slider" aria-label="Cognitive and physical elasticity of substitution" min="0" max="5" step="1" value="3" />
+          </div>
+          <div class="grid-4" id="sigma-kpis"></div>
+        </div>
+      </article>
+
+      <!-- Chapter 2.2: Market Structure — The Rent-Shifting Theorem -->
+      <article class="chapter" id="ch-market">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 2.2 • Singleton vs. Oligopoly vs. Commoditized AI</div>
+          <h3>The Rent-Shifting Theorem: Commoditizing AI multiplies abundance 2.5×—and hands 50% of income to landowners</h3>
+          <p>
+            Click between a <span class="gloss" data-term="Singleton">Singleton</span> monopoly (10× markup), a frontier Oligopoly (2.5×),
+            and Commoditized open-weight AI (1.1×). Commoditizing intelligence does not make rents vanish—it shifts them from
+            AI labs onto the scarce complements that cannot be copied: fixed land, energy, and physical capital.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="control-bar">
+            <div class="segmented" id="mkt-pills">
+              <button class="seg-btn active" data-mkt="Commoditized_Multipolar">Commoditized (1.1×)</button>
+              <button class="seg-btn" data-mkt="Oligopoly_Frontier_Labs">Oligopoly (2.5×)</button>
+              <button class="seg-btn" data-mkt="Singleton_Monopoly">Singleton (10×)</button>
+            </div>
+            <div class="segmented" id="mkt-econ-pills">
+              <button class="seg-btn active" data-mecon="OECD">OECD</button>
+              <button class="seg-btn" data-mecon="Developing">Developing</button>
+            </div>
+          </div>
+
+          <div class="grid-4" id="mkt-kpis"></div>
+          <div style="margin-top:1rem;">
+            <div class="slider-label">
+              <span>Where Material-Sector Income Goes (Abundant Solar Regime)</span>
+              <span class="slider-val" id="mkt-output-badge">4.70× 2026 Output</span>
+            </div>
+            <div class="stacked-bar" id="mkt-rent-bar"></div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="legend-dot" style="background:var(--indigo)"></span>AI/Robot Monopoly Rent</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--coral)"></span>Fixed Land &amp; Scarce Complements</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--amber)"></span>Compute, Robot &amp; Energy CapEx</span>
+              <span class="legend-item"><span class="legend-dot" style="background:var(--teal)"></span>Human Labor</span>
+            </div>
+          </div>
+          <div class="callout indigo" id="mkt-callout"></div>
+        </div>
+      </article>
+
+      <!-- Chapter 2.3: Price Bifurcation & The Chess Economy -->
+      <article class="chapter" id="ch-chess">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 2.3 • Price Bifurcation &amp; The "Chess Economy"</div>
+          <h3>Material costs plunge 83% while prime cities surge 7.4×—can human-only services rescue wages?</h3>
+          <p>
+            After Stockfish beat humans at chess, human chess didn't die—people still pay to watch humans compete.
+            In our 3-sector equilibrium, displaced white-collar workers migrate first into the
+            <span class="gloss" data-term="Chess Economy">Chess Economy</span> (sports, authentic art, companionship, care, governance).
+            Drag the slider below to test how much humanity values authenticity (β_H).
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4 class="card-title">The Great Price Scissors (Oligopoly, 3-Sector)</h4>
+            <p class="card-sub">Fixed positional prices (P_P / P_M) rocket upward as reproducible material costs (1 / Y_M) collapse.</p>
+            <svg class="viz-svg" id="scissors-svg" viewBox="0 0 460 225" aria-label="Price bifurcation scissors chart"></svg>
+            <div class="callout coral" style="margin-top:0.85rem;">
+              <strong>Positional Inflation:</strong> As material abundance expands 4×–7×, fixed prime real estate &amp; status assets
+              get bid up <strong>4.1×–7.4×</strong> in OECD economies (1.5×–2.5× in Developing)—splitting wealth into two divergent worlds.
+            </div>
+          </div>
+
+          <div class="card">
+            <h4 class="card-title">Interactive Chess Economy Explorer (Abundant Solar, Commoditized AI)</h4>
+            <p class="card-sub">Discretionary spending on exclusively human services (β_H) sets the endogenous human wage floor.</p>
+            <div class="segmented" id="chess-econ-pills" style="margin-bottom:0.85rem;">
+              <button class="seg-btn active" data-cecon="OECD">OECD</button>
+              <button class="seg-btn" data-cecon="Developing">Developing</button>
+            </div>
+            <div class="slider-group">
+              <div class="slider-label">
+                <label for="chess-slider">Authenticity Spending Share (β_H)</label>
+                <span class="slider-val" id="chess-bh-val">12% (Baseline)</span>
+              </div>
+              <input type="range" id="chess-slider" aria-label="Discretionary spending share on exclusively human services" min="0" max="4" step="1" value="2" />
+            </div>
+            <div class="grid-2" id="chess-kpis"></div>
+            <div class="callout" id="chess-callout"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 2.4: Interactive Redistribution & Lorenz Sandbox -->
+      <article class="chapter" id="dist-sandbox">
+        <div class="chapter-head">
+          <div class="chapter-num">Chapter 2.4 • Inequality, UBI vs. UBE &amp; The Global Chasm</div>
+          <h3>Without shared equity or redistribution, Gini spikes to 0.67—and domestic UBE alone still leaves a 20× global gap</h3>
+          <p>
+            Use the live simulator below (running exact 5-tier <span class="gloss" data-term="WID">World Inequality Database (WID)</span> wealth cohorts and the
+            Stone-Geary <span class="gloss" data-term="COLI">Cost-of-Living Index (COLI)</span>) to design your own fiscal or
+            <span class="gloss" data-term="UBE">Universal Basic Equity (UBE)</span> regime across OECD and Developing economies.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="control-bar">
+            <div class="segmented" id="dist-econ-pills">
+              <button class="seg-btn active" data-decon="OECD">OECD (Developed)</button>
+              <button class="seg-btn" data-decon="Developing">Developing (Global South)</button>
+            </div>
+            <div class="segmented" id="dist-preset-pills">
+              <button class="seg-btn" data-dpreset="lf">Laissez-Faire</button>
+              <button class="seg-btn" data-dpreset="patron">Patronage (5%)</button>
+              <button class="seg-btn active" data-dpreset="ubi">Tax UBI (30%)</button>
+              <button class="seg-btn" data-dpreset="ube">UBE (35% Equity)</button>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <div class="slider-group">
+                <div class="slider-label">
+                  <label for="tax-slider">Capital &amp; Land Rent Tax (UBI)</label>
+                  <span class="slider-val" id="tax-slider-val">30%</span>
+                </div>
+                <input type="range" id="tax-slider" aria-label="Flat tax rate on capital and land rents" min="0" max="65" step="1" value="30" />
+                <div style="font-size:0.75rem;color:var(--ink-faint);font-family:var(--font-mono);" id="mon-tax-readout">Effective monopoly rent tax: 45%</div>
+              </div>
+              <div class="slider-group">
+                <div class="slider-label">
+                  <label for="ube-slider">Citizen Sovereign Equity Stake (UBE)</label>
+                  <span class="slider-val" id="ube-slider-val">0%</span>
+                </div>
+                <input type="range" id="ube-slider" aria-label="Citizen sovereign equity stake in productive capital and rents" min="0" max="65" step="1" value="0" />
+              </div>
+
+              <div class="grid-2" id="dist-kpis" style="margin-top:0.75rem;"></div>
+              <div class="callout coral" id="dist-callout"></div>
+            </div>
+
+            <div>
+              <h4 class="card-title" style="margin-bottom:0.35rem;">Live Lorenz Curve &amp; Income Concentration</h4>
+              <p class="card-sub">Dashed = 2026 pre-tax baseline; solid = your simulated policy (Abundant Solar, Oligopoly).</p>
+              <svg class="viz-svg" id="lorenz-svg" viewBox="0 0 380 265" aria-label="Interactive Lorenz curve"></svg>
+            </div>
+          </div>
+        </div>
+
+        <details class="deep-dive">
+          <summary>Dive into Module 2 Equations, Calibrations &amp; Logged Assumptions (A-016–A-020)</summary>
+          <div class="deep-dive-body">
+            <p>
+              Nested <span class="gloss" data-term="CRS">Constant Returns to Scale (CRS)</span> CES production clears fixed human cognitive/physical endowments and land
+              to <code>1e-13</code> Euler precision, coupled to a Walras-consistent 3-sector Stone-Geary equilibrium with independent
+              cognitive/physical skill migration and exact Stone-Geary COLI welfare.
+            </p>
+            <div class="eq-box">
+              I = Y_M + P_P·Q_P + P_H·Y_H &nbsp;|&nbsp;
+              P_P·Q_P = (β_P / β_M)·(Y_M − m̄) &nbsp;|&nbsp;
+              I_composite = m̄ + (I − m̄) / (P_P^β_P · (w_H/w_H0)^β_H)
+            </div>
+            <div class="tag-row" id="m2-assump-tags"></div>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- ACT III: COMING NEXT — MODULES 3 & 4                             -->
+    <!-- ================================================================ -->
+    <section class="act-section" id="act-3">
+      <div class="act-header">
+        <div>
+          <div class="act-kicker">Act III • Expanding the Atlas</div>
+          <h2>What Comes Next: Dynamics &amp; Game Theory</h2>
+          <p class="act-subtitle">
+            Modules 1 and 2 map physical limits and comparative-statics equilibria. Next, we add time, demographics, and strategic power.
+          </p>
+        </div>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="roadmap-card">
+          <span class="badge badge-planned">Module 3 • Up Next</span>
+          <h4>Transition Dynamics &amp; Demographics (2026–2056+)</h4>
+          <p style="color:var(--ink-muted);font-size:0.9rem;margin:0;">
+            Year-by-year dynamic simulation of the messy middle between software automation and physical robotic saturation.
+          </p>
+          <ul>
+            <li>5–15 year cognitive-vs.-physical wage divergence &amp; unemployment shocks</li>
+            <li>Debt deflation, mortgage/asset repricing, and capital accumulation lags</li>
+            <li>Global fertility collapse vs. pro-natalist abundance &amp; radical life extension</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <span class="badge badge-planned">Module 4 • Planned</span>
+          <h4>Game Theory, Social Contracts &amp; Geopolitics</h4>
+          <p style="color:var(--ink-muted);font-size:0.9rem;margin:0;">
+            When elites no longer need citizens as workers or soldiers, what makes redistribution and international peace incentive-compatible?
+          </p>
+          <ul>
+            <li>Domestic bargaining game: pre-committed UBE vs. fragile UBI vs. neo-feudalism</li>
+            <li>Frontier AI nations vs. Resource-Rich vs. Labor-Abundant Developing nations</li>
+            <li>Open capital-goods diffusion vs. mercantilist export controls &amp; compute hoarding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- LIVING APPENDIX: ASSUMPTIONS & DECISIONS REGISTRY                -->
+    <!-- ================================================================ -->
+    <section class="act-section" id="registry">
+      <div class="act-header">
+        <div>
+          <div class="act-kicker">Transparency &amp; Attribution</div>
+          <h2>Living Decisions &amp; Assumptions Log</h2>
+          <p class="act-subtitle">
+            Auto-synced from <code>docs/decisions-and-assumptions.md</code>. Every structural decision (<code>D-xxx</code>) and
+            modeling assumption (<code>A-xxx</code>) is attributed to <strong>Human</strong>, <strong>Agent</strong>, or <strong>Joint</strong>.
+          </p>
+        </div>
+        <a class="act-meta-link" href="https://github.com/pcarranzav/ourfuture/blob/main/docs/decisions-and-assumptions.md" target="_blank" rel="noopener">View Source Log ↗</a>
+      </div>
+
+      <div class="control-bar">
+        <div class="segmented" id="reg-owner-pills">
+          <button class="seg-btn active" data-rowner="All">All Owners</button>
+          <button class="seg-btn" data-rowner="Human">Human</button>
+          <button class="seg-btn" data-rowner="Joint">Joint</button>
+          <button class="seg-btn" data-rowner="Agent">Agent</button>
+        </div>
+        <div class="segmented" id="reg-mod-pills"></div>
+        <input class="search-input" id="reg-search" aria-label="Filter decisions and assumptions" type="search" placeholder="Filter by ID, keyword, parameter..." />
+      </div>
+
+      <div class="registry-list" id="registry-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>ourfuture</strong> — Open MIT-licensed research project.
+        <span id="build-timestamp"></span>
+      </div>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+        <a href="https://github.com/pcarranzav/ourfuture" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/pcarranzav/ourfuture/blob/main/docs/glossary.md" target="_blank" rel="noopener">Glossary</a>
+        <a href="https://github.com/pcarranzav/ourfuture/blob/main/AGENTS.md" target="_blank" rel="noopener">Methodology &amp; Rules</a>
+        <a href="data/research_data.json" target="_blank" rel="noopener">Raw JSON Data</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hover Glossary Tooltip -->
+  <div class="tooltip-popover" id="tooltip-popover" role="tooltip">
+    <div class="tooltip-title" id="tooltip-title"></div>
+    <div id="tooltip-body"></div>
+  </div>
+
+  <!-- Slide-Over Glossary Drawer -->
+  <div class="drawer-backdrop" id="glossary-drawer" role="dialog" aria-modal="true" aria-labelledby="glossary-drawer-title" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3 id="glossary-drawer-title">Glossary</h3>
+        <button class="icon-btn" id="close-glossary-btn" type="button" aria-label="Close glossary">Close ✕</button>
+      </div>
+      <div style="padding:0.85rem 1.25rem;border-bottom:1px solid var(--border);">
+        <input class="search-input" id="glossary-search" aria-label="Search glossary acronyms and concepts" style="max-width:100%;" type="search" placeholder="Search acronyms &amp; economic concepts..." />
+      </div>
+      <div class="drawer-body" id="glossary-list"></div>
+    </div>
+  </div>
+
+  <!-- Auto-synced data bundle (works offline via file:// and online via GitHub Pages) -->
+  <script src="data/research_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

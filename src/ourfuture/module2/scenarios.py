@@ -10,7 +10,7 @@ Runs both OECD and Developing economies across:
 
 from __future__ import annotations
 
-from dataclasses import replace
+from dataclasses import asdict, replace
 
 from ourfuture.module1.scenarios import run_all_scenarios as run_module1_scenarios
 
@@ -255,4 +255,6 @@ def run_all_module2_scenarios() -> dict:
         "chess_economy_sweep": chess_sweep,
         "three_sector_progression": three_sector_progression,
         "distribution_matrix": distribution_matrix,
+        "wealth_profiles": {k: asdict(v) for k, v in profiles.items()},
+        "redistribution_regimes": [asdict(r) for r in redists],
     }

@@ -4,6 +4,7 @@
 
 This open research project explores how Artificial Superintelligence (ASI), robotics, and energy breakthroughs could reshape prices, wages, capital concentration, demographics, social contracts, and international power across both developed (Organisation for Economic Co-operation and Development (OECD)) and developing economies over the next **20–30 years** (transition + early post-singularity) and beyond (**50–100+ years**).
 
+- **Interactive Research Website (Living Atlas):** Explore the visual story, animated economy flows, interactive simulators (waste-heat ceiling, robot fleet buildout, substitutability $\sigma$, Chess Economy, live Lorenz curve & redistribution sandbox), and filterable assumptions log in [`site/index.html`](site/index.html) (auto-deployed to [pcarranzav.github.io/ourfuture](https://pcarranzav.github.io/ourfuture/) via GitHub Pages).
 - **Decisions & Assumptions Log:** Every modeling assumption and structural choice is tracked openly—with explicit `Human` / `Agent` / `Joint` attribution—in [docs/decisions-and-assumptions.md](docs/decisions-and-assumptions.md).
 - **Glossary:** Plain-language definitions of all acronyms and physics/economics terms live in [docs/glossary.md](docs/glossary.md).
 
@@ -64,8 +65,11 @@ uv sync                                 # Install dependencies
 uv run pytest                           # Run unit tests & physical/economic sanity checks
 uv run python scripts/run_module1.py    # Recompute Module 1 JSON/CSV, figures, and interactive HTML
 uv run python scripts/run_module2.py    # Recompute Module 2 JSON/CSV, figures, and interactive HTML
+uv run python scripts/build_site.py     # Rebuild Living Research Atlas site data from models & docs
 uv run python scripts/check_markdown.py # Verify links & live GitHub Flavored Markdown (GFM) rendering
 ```
+
+To preview the interactive website locally, open `site/index.html` directly in a browser (offline-ready) or serve it with `python3 -m http.server 8000 -d site`.
 
 ---
 
