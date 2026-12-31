@@ -9,6 +9,7 @@ A plain-language reference for all acronyms, physical units, and economic/game-t
 | Acronym | Expansion | Meaning in This Project |
 |---|---|---|
 | **AI** | Artificial Intelligence | Machine intelligence systems ranging from narrow models to general agents. |
+| **API** | Application Programming Interface | Metered software endpoint through which an AI lab sells inference or agentic intelligence to external customers. |
 | **ASI** | Artificial Superintelligence | Intelligence that vastly outperforms humans across virtually all cognitive and strategic domains. |
 | **ASIC** | Application-Specific Integrated Circuit | Custom-designed chip (e.g., dedicated AI inference silicon) optimized for high energy efficiency on a single workload. |
 | **BESS** | Battery Energy Storage System | Grid- or site-scale rechargeable batteries used to firm intermittent renewable power (especially solar). |

@@ -3,7 +3,7 @@ window.OURFUTURE_DATA = {
   "meta": {
     "project": "ourfuture",
     "repo_url": "https://github.com/pcarranzav/ourfuture",
-    "built_at_utc": "2026-12-31 02:34 UTC",
+    "built_at_utc": "2026-12-31 02:45 UTC",
     "modules": [
       {
         "id": "module1",
@@ -1880,8 +1880,19 @@ window.OURFUTURE_DATA = {
         "share_capital_and_rents_total": 0.8890550792943673,
         "euler_residual": 1.701648332882416e-15,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "mu_c": 1.1,
-        "mu_p": 1.15
+        "mu_p": 1.15,
+        "capital_absorption_share": 0.0,
+        "land_absorption_share": 0.0,
+        "share_frontier_balance_sheet": 0.033040518091819626,
+        "share_external_land": 0.5048795509251616,
+        "share_external_cap_energy": 0.3511350102773878,
+        "laissez_faire_gini": 0.6604417685217585,
+        "laissez_faire_top1_share": 0.2464924140324917,
+        "laissez_faire_b50_material_usd_yr": 40924.57253603347,
+        "ube_35pct_gini": 0.41010779492428096,
+        "ube_35pct_b50_material_usd_yr": 134641.55917374452
       },
       {
         "economy": "OECD",
@@ -1908,8 +1919,58 @@ window.OURFUTURE_DATA = {
         "share_capital_and_rents_total": 0.8331834847476773,
         "euler_residual": 4.523045465888852e-15,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "mu_c": 2.5,
-        "mu_p": 1.5
+        "mu_p": 1.5,
+        "capital_absorption_share": 0.0,
+        "land_absorption_share": 0.0,
+        "share_frontier_balance_sheet": 0.1573589002935041,
+        "share_external_land": 0.42536964980955083,
+        "share_external_cap_energy": 0.2504549346446179,
+        "laissez_faire_gini": 0.6673275090540459,
+        "laissez_faire_top1_share": 0.28187758099551496,
+        "laissez_faire_b50_material_usd_yr": 32121.2057372829,
+        "ube_35pct_gini": 0.4122108647840007,
+        "ube_35pct_b50_material_usd_yr": 102128.36729208674
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "real_output_y_m": 4.422135377773785,
+        "gdp_per_capita_real_usd": 265328.12266642705,
+        "material_price_index_vs_gdp": 0.22613509415069635,
+        "w_c_real_index": 0.455917253244551,
+        "w_p_real_index": 1.3808477171385996,
+        "w_c_real_usd_hr": 25.075448928450307,
+        "w_p_real_usd_hr": 38.663736079880785,
+        "r_t_real_index": 11.913884614373933,
+        "k_c_quantity": 20.669693920158103,
+        "k_p_quantity": 9.260007808907949,
+        "e_quantity": 0.7306081513791152,
+        "share_human_cognitive": 0.03983741147752496,
+        "share_human_physical": 0.08331046868991274,
+        "share_human_labor_total": 0.12314788016743769,
+        "share_ai_compute_capex": 0.12096406238926455,
+        "share_robot_capex": 0.11578529550719496,
+        "share_monopoly_rent": 0.07128374571304134,
+        "share_energy_materials": 0.08387248080810486,
+        "share_land_resources": 0.4849465354149567,
+        "share_capital_and_rents_total": 0.8768521198325623,
+        "euler_residual": 0.0,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "mu_c": 1.35,
+        "mu_p": 1.25,
+        "capital_absorption_share": 0.45,
+        "land_absorption_share": 0.2,
+        "share_frontier_balance_sheet": 0.3125528802130867,
+        "share_external_land": 0.3879572283319654,
+        "share_external_cap_energy": 0.17634201128751043,
+        "laissez_faire_gini": 0.707191972568251,
+        "laissez_faire_top1_share": 0.355273557766842,
+        "laissez_faire_b50_material_usd_yr": 34966.51398924999,
+        "ube_35pct_gini": 0.4365430094364847,
+        "ube_35pct_b50_material_usd_yr": 124261.73346905409
       },
       {
         "economy": "OECD",
@@ -1936,8 +1997,58 @@ window.OURFUTURE_DATA = {
         "share_capital_and_rents_total": 0.6156013675864418,
         "euler_residual": 1.1891222276787972e-15,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "mu_c": 10.0,
-        "mu_p": 3.0
+        "mu_p": 3.0,
+        "capital_absorption_share": 0.0,
+        "land_absorption_share": 0.0,
+        "share_frontier_balance_sheet": 0.20991684690071366,
+        "share_external_land": 0.2729490941050951,
+        "share_external_cap_energy": 0.13273542658063417,
+        "laissez_faire_gini": 0.6131288085368845,
+        "laissez_faire_top1_share": 0.2614476691102218,
+        "laissez_faire_b50_material_usd_yr": 22484.23987913492,
+        "ube_35pct_gini": 0.3999925201167114,
+        "ube_35pct_b50_material_usd_yr": 51148.915627600334
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "real_output_y_m": 4.61401274194848,
+        "gdp_per_capita_real_usd": 276840.7645169088,
+        "material_price_index_vs_gdp": 0.21673108765141896,
+        "w_c_real_index": 0.4143548571653137,
+        "w_p_real_index": 1.3863124368716888,
+        "w_c_real_usd_hr": 22.78951714409225,
+        "w_p_real_usd_hr": 38.816748232407285,
+        "r_t_real_index": 12.787863224826834,
+        "k_c_quantity": 24.30188058500166,
+        "k_p_quantity": 10.127437065639556,
+        "e_quantity": 0.7623093894361339,
+        "share_human_cognitive": 0.034700102874242335,
+        "share_human_physical": 0.0801619282050731,
+        "share_human_labor_total": 0.11486203107931545,
+        "share_ai_compute_capex": 0.13630614794929236,
+        "share_robot_capex": 0.12136538915760013,
+        "share_monopoly_rent": 0.044719000023913866,
+        "share_energy_materials": 0.08387248080810486,
+        "share_land_resources": 0.4988749509817743,
+        "share_capital_and_rents_total": 0.8851379689206845,
+        "euler_residual": 9.624793746506332e-16,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "mu_c": 1.15,
+        "mu_p": 1.2,
+        "capital_absorption_share": 0.75,
+        "land_absorption_share": 0.45,
+        "share_frontier_balance_sheet": 0.5253707414019604,
+        "share_external_land": 0.2743812230399759,
+        "share_external_cap_energy": 0.08538600447874933,
+        "laissez_faire_gini": 0.7545777006148926,
+        "laissez_faire_top1_share": 0.45418035195011497,
+        "laissez_faire_b50_material_usd_yr": 32118.82427824398,
+        "ube_35pct_gini": 0.46496931430634714,
+        "ube_35pct_b50_material_usd_yr": 127438.3394599093
       },
       {
         "economy": "Developing",
@@ -1964,8 +2075,19 @@ window.OURFUTURE_DATA = {
         "share_capital_and_rents_total": 0.5074210728198819,
         "euler_residual": 1.449122051836071e-16,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "mu_c": 1.1,
-        "mu_p": 1.15
+        "mu_p": 1.15,
+        "capital_absorption_share": 0.0,
+        "land_absorption_share": 0.0,
+        "share_frontier_balance_sheet": 0.015790205349619606,
+        "share_external_land": 0.2525285244138743,
+        "share_external_cap_energy": 0.2391023430563879,
+        "laissez_faire_gini": 0.6369658429524285,
+        "laissez_faire_top1_share": 0.2800386413476559,
+        "laissez_faire_b50_material_usd_yr": 2666.8593413079893,
+        "ube_35pct_gini": 0.441192665768549,
+        "ube_35pct_b50_material_usd_yr": 5812.751717554832
       },
       {
         "economy": "Developing",
@@ -1992,8 +2114,58 @@ window.OURFUTURE_DATA = {
         "share_capital_and_rents_total": 0.4588684176730029,
         "euler_residual": 1.6363542196999078e-16,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "mu_c": 2.5,
-        "mu_p": 1.5
+        "mu_p": 1.5,
+        "capital_absorption_share": 0.0,
+        "land_absorption_share": 0.0,
+        "share_frontier_balance_sheet": 0.04993391705705748,
+        "share_external_land": 0.23287821885034604,
+        "share_external_cap_energy": 0.17605628176559945,
+        "laissez_faire_gini": 0.6244857763151024,
+        "laissez_faire_top1_share": 0.28096151783496265,
+        "laissez_faire_b50_material_usd_yr": 2461.066063405269,
+        "ube_35pct_gini": 0.43846768485834353,
+        "ube_35pct_b50_material_usd_yr": 5013.146859697522
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "real_output_y_m": 1.4802617448446564,
+        "gdp_per_capita_real_usd": 12582.22483117958,
+        "material_price_index_vs_gdp": 0.6755562004373378,
+        "w_c_real_index": 0.4983468563895977,
+        "w_p_real_index": 1.4077080371981527,
+        "w_c_real_usd_hr": 4.983468563895977,
+        "w_p_real_usd_hr": 5.630832148792611,
+        "r_t_real_index": 1.9226380190670747,
+        "k_c_quantity": 1.6390143702305868,
+        "k_p_quantity": 0.6371595421583125,
+        "e_quantity": 0.3238739287903134,
+        "share_human_cognitive": 0.05878106451690745,
+        "share_human_physical": 0.4473437640364765,
+        "share_human_labor_total": 0.5061248285533839,
+        "share_ai_compute_capex": 0.04154957632175056,
+        "share_robot_capex": 0.05950093274873832,
+        "share_monopoly_rent": 0.029417584899797282,
+        "share_energy_materials": 0.1166255708306387,
+        "share_land_resources": 0.24678150664569132,
+        "share_capital_and_rents_total": 0.4938751714466161,
+        "euler_residual": 1.5000360963076393e-16,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "mu_c": 1.35,
+        "mu_p": 1.25,
+        "capital_absorption_share": 0.45,
+        "land_absorption_share": 0.2,
+        "share_frontier_balance_sheet": 0.17672812218444295,
+        "share_external_land": 0.19742520531655305,
+        "share_external_cap_energy": 0.11972184394562017,
+        "laissez_faire_gini": 0.6602452079853192,
+        "laissez_faire_top1_share": 0.3508855423467825,
+        "laissez_faire_b50_material_usd_yr": 2507.5340497342704,
+        "ube_35pct_gini": 0.4554034484476104,
+        "ube_35pct_b50_material_usd_yr": 5533.385090269427
       },
       {
         "economy": "Developing",
@@ -2020,8 +2192,58 @@ window.OURFUTURE_DATA = {
         "share_capital_and_rents_total": 0.3717858045664635,
         "euler_residual": 1.9488512603270354e-16,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "mu_c": 10.0,
-        "mu_p": 3.0
+        "mu_p": 3.0,
+        "capital_absorption_share": 0.0,
+        "land_absorption_share": 0.0,
+        "share_frontier_balance_sheet": 0.03687544755636155,
+        "share_external_land": 0.20726594702036144,
+        "share_external_cap_energy": 0.12764440998974025,
+        "laissez_faire_gini": 0.584917790991015,
+        "laissez_faire_top1_share": 0.24244378918748785,
+        "laissez_faire_b50_material_usd_yr": 2357.896200146867,
+        "ube_35pct_gini": 0.4314668310608233,
+        "ube_35pct_b50_material_usd_yr": 4125.176421448598
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "real_output_y_m": 1.513443249509075,
+        "gdp_per_capita_real_usd": 12864.267620827139,
+        "material_price_index_vs_gdp": 0.6607449604234424,
+        "w_c_real_index": 0.458098613587911,
+        "w_p_real_index": 1.432087833629331,
+        "w_c_real_usd_hr": 4.58098613587911,
+        "w_p_real_usd_hr": 5.728351334517324,
+        "r_t_real_index": 1.9950030669048098,
+        "k_c_quantity": 1.9826256365844823,
+        "k_p_quantity": 0.7155168332705747,
+        "e_quantity": 0.33113387745565376,
+        "share_human_cognitive": 0.05284903676328409,
+        "share_human_physical": 0.4451135628361054,
+        "share_human_labor_total": 0.4979625995993895,
+        "share_ai_compute_capex": 0.049158308523102205,
+        "share_robot_capex": 0.0653533437466149,
+        "share_monopoly_rent": 0.020444415027788303,
+        "share_energy_materials": 0.1166255708306387,
+        "share_land_resources": 0.25045576227246635,
+        "share_capital_and_rents_total": 0.5020374004006105,
+        "euler_residual": 0.0,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "mu_c": 1.15,
+        "mu_p": 1.2,
+        "capital_absorption_share": 0.75,
+        "land_absorption_share": 0.45,
+        "share_frontier_balance_sheet": 0.30650242537566497,
+        "share_external_land": 0.13775066924985652,
+        "share_external_cap_energy": 0.057784305775088946,
+        "laissez_faire_gini": 0.6891194037062578,
+        "laissez_faire_top1_share": 0.4210019909590347,
+        "laissez_faire_b50_material_usd_yr": 2442.095883141088,
+        "ube_35pct_gini": 0.47199508494333275,
+        "ube_35pct_b50_material_usd_yr": 5618.802428698579
       }
     ],
     "chess_economy_sweep": [
@@ -2694,6 +2916,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 6.846979485681946,
         "bottom_50_local_subsistence_covered": 2.0326531324957555,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0000000000000009
       },
       {
@@ -2713,6 +2936,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 6.8823177744765145,
         "bottom_50_local_subsistence_covered": 2.1875032194770796,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0000000000000009
       },
       {
@@ -2732,6 +2956,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 7.059009218449351,
         "bottom_50_local_subsistence_covered": 2.9617536543837013,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0000000000000009
       },
       {
@@ -2751,6 +2976,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 7.140287282676853,
         "bottom_50_local_subsistence_covered": 3.3179088544407467,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0000000000000009
       },
       {
@@ -2770,6 +2996,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 19.785991774068666,
         "bottom_50_local_subsistence_covered": 3.7871634759105484,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 4.092547863685693
       },
       {
@@ -2789,6 +3016,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 20.19055449686971,
         "bottom_50_local_subsistence_covered": 4.84708478787807,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 4.092547863685693
       },
       {
@@ -2808,6 +3036,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 22.133951660653796,
         "bottom_50_local_subsistence_covered": 10.058102856764782,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 4.092547863685693
       },
       {
@@ -2827,6 +3056,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 22.65677481196107,
         "bottom_50_local_subsistence_covered": 12.041167620742167,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 4.092547863685693
       },
       {
@@ -2846,6 +3076,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 35.97294078232303,
         "bottom_50_local_subsistence_covered": 5.99919098379799,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 7.403909567778617
       },
       {
@@ -2865,6 +3096,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 36.60141516369394,
         "bottom_50_local_subsistence_covered": 7.947666960368005,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 7.403909567778617
       },
       {
@@ -2884,6 +3116,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 39.634748580557364,
         "bottom_50_local_subsistence_covered": 17.568415175509625,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 7.403909567778617
       },
       {
@@ -2903,6 +3136,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 40.52050874242251,
         "bottom_50_local_subsistence_covered": 21.425534027383932,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 7.403909567778617
       },
       {
@@ -2922,6 +3156,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 27.5765366515702,
         "bottom_50_local_subsistence_covered": 4.825100515944335,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "positional_price_index": 5.493265610107969
       },
       {
@@ -2941,6 +3176,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 29.845736622368857,
         "bottom_50_local_subsistence_covered": 12.891771934671592,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "positional_price_index": 5.493265610107969
       },
       {
@@ -2960,7 +3196,68 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 30.61747961282058,
         "bottom_50_local_subsistence_covered": 15.874547157817457,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "positional_price_index": 5.493265610107969
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Laissez_Faire",
+        "total_gdp_per_capita_material_usd": 272910.97503639566,
+        "gini": 0.707191972568251,
+        "bottom_50_income_share": 0.0640621249925673,
+        "top_1_income_share": 0.355273557766842,
+        "public_dividend_per_capita_usd_yr": 0.0,
+        "bottom_50_real_material_usd_yr": 34966.51398924999,
+        "middle_40_real_material_usd_yr": 181907.35279533698,
+        "bottom_50_real_composite_usd_yr": 23798.901662370685,
+        "middle_40_real_composite_usd_yr": 108780.75795339642,
+        "bottom_50_oecd_baskets_covered": 4.1226318134844835,
+        "middle_40_oecd_baskets_covered": 21.44729211414556,
+        "bottom_50_local_subsistence_covered": 4.1226318134844835,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 5.132717146425273
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Tax_Funded_UBI",
+        "total_gdp_per_capita_material_usd": 272910.97503639566,
+        "gini": 0.5066918624257896,
+        "bottom_50_income_share": 0.18488033197796117,
+        "top_1_income_share": 0.2508708043995652,
+        "public_dividend_per_capita_usd_yr": 70293.82110511539,
+        "bottom_50_real_material_usd_yr": 100911.74333031579,
+        "middle_40_real_material_usd_yr": 212121.38091811095,
+        "bottom_50_real_composite_usd_yr": 61937.70669761891,
+        "middle_40_real_composite_usd_yr": 126254.75780779377,
+        "bottom_50_oecd_baskets_covered": 11.897724878597883,
+        "middle_40_oecd_baskets_covered": 25.00959499600441,
+        "bottom_50_local_subsistence_covered": 11.897724878597883,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 5.132717146425273
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Universal_Basic_Equity_UBE",
+        "total_gdp_per_capita_material_usd": 272910.97503639566,
+        "gini": 0.4365430094364847,
+        "bottom_50_income_share": 0.22765983202486165,
+        "top_1_income_share": 0.21613311866631862,
+        "public_dividend_per_capita_usd_yr": 95291.28642570901,
+        "bottom_50_real_material_usd_yr": 124261.73346905409,
+        "middle_40_real_material_usd_yr": 221974.131782065,
+        "bottom_50_real_composite_usd_yr": 75441.9545465493,
+        "middle_40_real_composite_usd_yr": 131953.00388284706,
+        "bottom_50_oecd_baskets_covered": 14.650742014366879,
+        "middle_40_oecd_baskets_covered": 26.17125681263736,
+        "bottom_50_local_subsistence_covered": 14.650742014366879,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 5.132717146425273
       },
       {
         "economy": "OECD",
@@ -2979,6 +3276,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 10.493735813243049,
         "bottom_50_local_subsistence_covered": 2.650943204010437,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.947730576661288
       },
       {
@@ -2998,6 +3296,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 11.589910950422604,
         "bottom_50_local_subsistence_covered": 5.2794143223806875,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.947730576661288
       },
       {
@@ -3017,7 +3316,68 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 11.78023904659488,
         "bottom_50_local_subsistence_covered": 6.03057390440487,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.947730576661288
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Laissez_Faire",
+        "total_gdp_per_capita_material_usd": 286023.31763587805,
+        "gini": 0.7545777006148926,
+        "bottom_50_income_share": 0.05614721300298468,
+        "top_1_income_share": 0.45418035195011497,
+        "public_dividend_per_capita_usd_yr": 0.0,
+        "bottom_50_real_material_usd_yr": 32118.82427824398,
+        "middle_40_real_material_usd_yr": 152900.27846709487,
+        "bottom_50_real_composite_usd_yr": 21915.283350108497,
+        "middle_40_real_composite_usd_yr": 90558.6989660472,
+        "bottom_50_oecd_baskets_covered": 3.7868826964539695,
+        "middle_40_oecd_baskets_covered": 18.027291839640505,
+        "bottom_50_local_subsistence_covered": 3.7868826964539695,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 5.387234806125156
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Tax_Funded_UBI",
+        "total_gdp_per_capita_material_usd": 286023.31763587805,
+        "gini": 0.5422540183807845,
+        "bottom_50_income_share": 0.17816532571566016,
+        "top_1_income_share": 0.3222038159423015,
+        "public_dividend_per_capita_usd_yr": 73134.07387992462,
+        "bottom_50_real_material_usd_yr": 101918.87509773989,
+        "middle_40_real_material_usd_yr": 195103.80291599184,
+        "bottom_50_real_composite_usd_yr": 61584.56809745655,
+        "middle_40_real_composite_usd_yr": 114544.12030957066,
+        "bottom_50_oecd_baskets_covered": 12.016468012844264,
+        "middle_40_oecd_baskets_covered": 23.00318370543198,
+        "bottom_50_local_subsistence_covered": 12.016468012844264,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 5.387234806125156
+      },
+      {
+        "economy": "OECD",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Universal_Basic_Equity_UBE",
+        "total_gdp_per_capita_material_usd": 286023.31763587805,
+        "gini": 0.46496931430634714,
+        "bottom_50_income_share": 0.22277613677312955,
+        "top_1_income_share": 0.274846085469882,
+        "public_dividend_per_capita_usd_yr": 99919.08322550783,
+        "bottom_50_real_material_usd_yr": 127438.3394599093,
+        "middle_40_real_material_usd_yr": 210172.69503104145,
+        "bottom_50_real_composite_usd_yr": 76087.98015084639,
+        "middle_40_real_composite_usd_yr": 123108.18530838878,
+        "bottom_50_oecd_baskets_covered": 15.02527111157203,
+        "middle_40_oecd_baskets_covered": 24.77984048187152,
+        "bottom_50_local_subsistence_covered": 15.02527111157203,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 5.387234806125156
       },
       {
         "economy": "Developing",
@@ -3036,6 +3396,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 0.839457177890964,
         "bottom_50_local_subsistence_covered": 1.1537451851851852,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0
       },
       {
@@ -3055,6 +3416,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 0.8499632644784002,
         "bottom_50_local_subsistence_covered": 1.2509465185185185,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0
       },
       {
@@ -3074,6 +3436,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 0.902493697415582,
         "bottom_50_local_subsistence_covered": 1.7369531851851847,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0
       },
       {
@@ -3093,6 +3456,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 0.9266576965666855,
         "bottom_50_local_subsistence_covered": 1.9605162518518517,
         "market_structure": "Baseline_2026",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.0
       },
       {
@@ -3112,6 +3476,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.0343840253720185,
         "bottom_50_local_subsistence_covered": 1.3404499256019982,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.4721115298655465
       },
       {
@@ -3131,6 +3496,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.0558413744884314,
         "bottom_50_local_subsistence_covered": 1.5151325347175093,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.4721115298655465
       },
       {
@@ -3150,6 +3516,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.161102962255994,
         "bottom_50_local_subsistence_covered": 2.3787884984272414,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.4721115298655465
       },
       {
@@ -3169,6 +3536,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.2000590551092973,
         "bottom_50_local_subsistence_covered": 2.7304721458047503,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.4721115298655465
       },
       {
@@ -3188,6 +3556,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.4837099767797766,
         "bottom_50_local_subsistence_covered": 1.7326640814827179,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 2.529989416634132
       },
       {
@@ -3207,6 +3576,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.527224927208532,
         "bottom_50_local_subsistence_covered": 2.077590174351681,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 2.529989416634132
       },
       {
@@ -3226,6 +3596,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.7399599324562112,
         "bottom_50_local_subsistence_covered": 3.7789030452000167,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 2.529989416634132
       },
       {
@@ -3245,6 +3616,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.8152002843757098,
         "bottom_50_local_subsistence_covered": 4.452536078850045,
         "market_structure": "Oligopoly_Frontier_Labs",
+        "integration_mode": "api_markup",
         "positional_price_index": 2.529989416634132
       },
       {
@@ -3264,6 +3636,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.1765505755723744,
         "bottom_50_local_subsistence_covered": 1.452537767596944,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.752384358636869
       },
       {
@@ -3283,6 +3656,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.3199523193741798,
         "bottom_50_local_subsistence_covered": 2.7013584279031098,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.752384358636869
       },
       {
@@ -3302,7 +3676,68 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.3719992797419158,
         "bottom_50_local_subsistence_covered": 3.1659867742673375,
         "market_structure": "Commoditized_Multipolar",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.752384358636869
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Laissez_Faire",
+        "total_gdp_per_capita_material_usd": 12976.346139331066,
+        "gini": 0.6602452079853192,
+        "bottom_50_income_share": 0.09661941901094874,
+        "top_1_income_share": 0.3508855423467825,
+        "public_dividend_per_capita_usd_yr": 0.0,
+        "bottom_50_real_material_usd_yr": 2507.5340497342704,
+        "middle_40_real_material_usd_yr": 8734.863468058289,
+        "bottom_50_real_composite_usd_yr": 2414.67172143033,
+        "middle_40_real_composite_usd_yr": 7780.861918102041,
+        "bottom_50_oecd_baskets_covered": 0.29564398813128073,
+        "middle_40_oecd_baskets_covered": 1.0298603409802738,
+        "bottom_50_local_subsistence_covered": 1.3657592863476418,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 1.6717206091433174
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Tax_Funded_UBI",
+        "total_gdp_per_capita_material_usd": 12976.346139331066,
+        "gini": 0.509304853475991,
+        "bottom_50_income_share": 0.18237439217336887,
+        "top_1_income_share": 0.25725483486255596,
+        "public_dividend_per_capita_usd_yr": 2330.9156581012016,
+        "bottom_50_real_material_usd_yr": 4733.10647958349,
+        "middle_40_real_material_usd_yr": 10189.021421650652,
+        "bottom_50_real_composite_usd_yr": 4332.483379168831,
+        "middle_40_real_composite_usd_yr": 9033.933279963552,
+        "bottom_50_oecd_baskets_covered": 0.5580440576758502,
+        "middle_40_oecd_baskets_covered": 1.201308882952586,
+        "bottom_50_local_subsistence_covered": 2.577944705655496,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 1.6717206091433174
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Universal_Basic_Equity_UBE",
+        "total_gdp_per_capita_material_usd": 12976.346139331066,
+        "gini": 0.4554034484476104,
+        "bottom_50_income_share": 0.21321044579328222,
+        "top_1_income_share": 0.22479843779193992,
+        "public_dividend_per_capita_usd_yr": 3171.363560551109,
+        "bottom_50_real_material_usd_yr": 5533.385090269427,
+        "middle_40_real_material_usd_yr": 10695.767010197504,
+        "bottom_50_real_composite_usd_yr": 5022.096365215859,
+        "middle_40_real_composite_usd_yr": 9470.604126613352,
+        "bottom_50_oecd_baskets_covered": 0.6523987325822284,
+        "middle_40_oecd_baskets_covered": 1.261055344533756,
+        "bottom_50_local_subsistence_covered": 3.013826301889666,
+        "market_structure": "Oligopoly_Vertical_Conglomerates",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 1.6717206091433174
       },
       {
         "economy": "Developing",
@@ -3321,6 +3756,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 0.9365004597611214,
         "bottom_50_local_subsistence_covered": 1.2842571896224766,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.1773970521949093
       },
       {
@@ -3340,6 +3776,7 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.0182834280614235,
         "bottom_50_local_subsistence_covered": 1.9956871878305416,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.1773970521949093
       },
       {
@@ -3359,7 +3796,68 @@ window.OURFUTURE_DATA = {
         "middle_40_oecd_baskets_covered": 1.0451557352109582,
         "bottom_50_local_subsistence_covered": 2.2468281162574066,
         "market_structure": "Singleton_Monopoly",
+        "integration_mode": "api_markup",
         "positional_price_index": 1.1773970521949093
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Laissez_Faire",
+        "total_gdp_per_capita_material_usd": 13339.163087241,
+        "gini": 0.6891194037062578,
+        "bottom_50_income_share": 0.0915385720666752,
+        "top_1_income_share": 0.4210019909590347,
+        "public_dividend_per_capita_usd_yr": 0.0,
+        "bottom_50_real_material_usd_yr": 2442.095883141088,
+        "middle_40_real_material_usd_yr": 8006.843122322555,
+        "bottom_50_real_composite_usd_yr": 2353.276670540329,
+        "middle_40_real_composite_usd_yr": 7102.5482038898,
+        "bottom_50_oecd_baskets_covered": 0.28792867892155827,
+        "middle_40_oecd_baskets_covered": 0.9440250804473869,
+        "bottom_50_local_subsistence_covered": 1.3301175834101786,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 1.7261649290577734
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Tax_Funded_UBI",
+        "total_gdp_per_capita_material_usd": 13339.163087241,
+        "gini": 0.5303697958471909,
+        "bottom_50_income_share": 0.1785384830965053,
+        "top_1_income_share": 0.3075359717167092,
+        "public_dividend_per_capita_usd_yr": 2397.8341049947594,
+        "bottom_50_real_material_usd_yr": 4763.10788674581,
+        "middle_40_real_material_usd_yr": 9770.360436751953,
+        "bottom_50_real_composite_usd_yr": 4334.160215379239,
+        "middle_40_real_composite_usd_yr": 8607.634099079607,
+        "bottom_50_oecd_baskets_covered": 0.5615812920611454,
+        "middle_40_oecd_baskets_covered": 1.1519477972024093,
+        "bottom_50_local_subsistence_covered": 2.59428534136482,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 1.7261649290577734
+      },
+      {
+        "economy": "Developing",
+        "shock": "Abundant_Solar_No_Fusion",
+        "redistribution": "Universal_Basic_Equity_UBE",
+        "total_gdp_per_capita_material_usd": 13339.163087241,
+        "gini": 0.47199508494333275,
+        "bottom_50_income_share": 0.21061300442727932,
+        "top_1_income_share": 0.2661920166171013,
+        "public_dividend_per_capita_usd_yr": 3282.840465628586,
+        "bottom_50_real_material_usd_yr": 5618.802428698579,
+        "middle_40_real_material_usd_yr": 10413.749379751698,
+        "bottom_50_real_composite_usd_yr": 5064.4585658100805,
+        "middle_40_real_composite_usd_yr": 9156.738786233369,
+        "bottom_50_oecd_baskets_covered": 0.6624696317556333,
+        "middle_40_oecd_baskets_covered": 1.2278048221740827,
+        "bottom_50_local_subsistence_covered": 3.0603499066985727,
+        "market_structure": "Singleton_Vertical_Buyout",
+        "integration_mode": "vertical_buyout",
+        "positional_price_index": 1.7261649290577734
       }
     ],
     "wealth_profiles": {
@@ -3497,6 +3995,11 @@ window.OURFUTURE_DATA = {
         "term": "AI",
         "expansion": "Artificial Intelligence",
         "meaning": "Machine intelligence systems ranging from narrow models to general agents."
+      },
+      {
+        "term": "API",
+        "expansion": "Application Programming Interface",
+        "meaning": "Metered software endpoint through which an AI lab sells inference or agentic intelligence to external customers."
       },
       {
         "term": "ASI",

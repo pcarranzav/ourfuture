@@ -124,8 +124,9 @@ def run_all_module2_scenarios() -> dict:
     redists = default_redistribution_regimes()
 
     # 1. Core factor-share & wage progression across Module 1 regimes (under Oligopoly baseline vs Commoditized)
-    oligopoly = markets[1]  # Oligopoly_Frontier_Labs (mu_c=2.5, mu_p=1.5)
-    commoditized = markets[0]  # Commoditized_Multipolar (mu_c=1.1, mu_p=1.15)
+    markets_by_name = {m.name: m for m in markets}
+    oligopoly = markets_by_name["Oligopoly_Frontier_Labs"]  # (mu_c=2.5, mu_p=1.5)
+    commoditized = markets_by_name["Commoditized_Multipolar"]  # (mu_c=1.1, mu_p=1.15)
     regime_progression: list[dict] = []
     for econ_name, econ in econs.items():
         for scen_name, base_shock in shocks[econ_name].items():
@@ -160,16 +161,67 @@ def run_all_module2_scenarios() -> dict:
             res["sigma_p"] = sig_p
             sigma_sweep.append(res)
 
-    # 3. Market Structure comparison (Commoditized vs Oligopoly vs Singleton) on Abundant_Solar_No_Fusion
+    # 3. Market Structure comparison (3 API-markup + 2 vertical-buyout regimes) on Abundant_Solar_No_Fusion
     market_comparison: list[dict] = []
+    lf_redist = redists[0]
+    ube_redist = redists[3]
     for econ_name, econ in econs.items():
         base_shock = shocks[econ_name]["Abundant_Solar_No_Fusion"]
+        base_bif = bifs[econ_name]
+        profile = profiles[econ_name]
+        ts_2026_ref = solve_three_sector_equilibrium(econ, shocks[econ_name]["Baseline_2026"], base_bif)
+        base_gdp_m_ref = float(ts_2026_ref["total_gdp_in_material_units"])
+
         for mkt in markets:
             s = replace(base_shock, mu_c=mkt.mu_c, mu_p=mkt.mu_p)
             res = solve_nested_ces_equilibrium(econ, s)
+            ts_mkt = solve_three_sector_equilibrium(econ, s, base_bif)
+            d_lf = compute_distribution_outcomes(
+                ts_mkt,
+                profile,
+                lf_redist,
+                base_gdp_m_ref,
+                capital_absorption_share=mkt.capital_absorption_share,
+                land_absorption_share=mkt.land_absorption_share,
+            )
+            d_ube = compute_distribution_outcomes(
+                ts_mkt,
+                profile,
+                ube_redist,
+                base_gdp_m_ref,
+                capital_absorption_share=mkt.capital_absorption_share,
+                land_absorption_share=mkt.land_absorption_share,
+            )
+
+            cap_e_share = (
+                float(res["share_ai_compute_capex"])
+                + float(res["share_robot_capex"])
+                + float(res["share_energy_materials"])
+            )
+            land_share = float(res["share_land_resources"])
+            mon_share = float(res["share_monopoly_rent"])
+
+            # Total Material income captured on frontier lab / conglomerate balance sheets
+            frontier_total_share = (
+                mon_share
+                + mkt.capital_absorption_share * cap_e_share
+                + mkt.land_absorption_share * land_share
+            )
+
             res["market_structure"] = mkt.name
+            res["integration_mode"] = mkt.integration_mode
             res["mu_c"] = mkt.mu_c
             res["mu_p"] = mkt.mu_p
+            res["capital_absorption_share"] = mkt.capital_absorption_share
+            res["land_absorption_share"] = mkt.land_absorption_share
+            res["share_frontier_balance_sheet"] = frontier_total_share
+            res["share_external_land"] = (1.0 - mkt.land_absorption_share) * land_share
+            res["share_external_cap_energy"] = (1.0 - mkt.capital_absorption_share) * cap_e_share
+            res["laissez_faire_gini"] = float(d_lf["gini"])
+            res["laissez_faire_top1_share"] = float(d_lf["top_1_income_share"])
+            res["laissez_faire_b50_material_usd_yr"] = float(d_lf["bottom_50_real_material_usd_yr"])
+            res["ube_35pct_gini"] = float(d_ube["gini"])
+            res["ube_35pct_b50_material_usd_yr"] = float(d_ube["bottom_50_real_material_usd_yr"])
             market_comparison.append(res)
 
     # 4. Three-sector Price Bifurcation & Chess Economy sweep (Abundant_Solar_No_Fusion, Commoditized)
@@ -235,16 +287,31 @@ def run_all_module2_scenarios() -> dict:
                 for r_spec in redists:
                     dist_row = compute_distribution_outcomes(ts, profile, r_spec, baseline_total_gdp_m)
                     dist_row["market_structure"] = ts["market_structure"]
+                    dist_row["integration_mode"] = "api_markup"
                     dist_row["positional_price_index"] = ts["positional_price_index_vs_material"]
                     distribution_matrix.append(dist_row)
 
-        # Also compare Singleton vs Commoditized under Laissez_Faire & UBE on Abundant_Solar_No_Fusion
-        for mkt in (markets[0], markets[2]):  # Commoditized & Singleton
+        # Also compare all other market structures (Commoditized, Vertical Oligopoly, API Singleton, Buyout Singleton)
+        for mkt_name in (
+            "Commoditized_Multipolar",
+            "Oligopoly_Vertical_Conglomerates",
+            "Singleton_Monopoly",
+            "Singleton_Vertical_Buyout",
+        ):
+            mkt = markets_by_name[mkt_name]
             s_mkt = replace(shocks[econ_name]["Abundant_Solar_No_Fusion"], mu_c=mkt.mu_c, mu_p=mkt.mu_p)
             ts_mkt = solve_three_sector_equilibrium(econ, s_mkt, base_bif)
             for r_spec in (redists[0], redists[2], redists[3]):  # Laissez-Faire, UBI, UBE
-                dist_row = compute_distribution_outcomes(ts_mkt, profile, r_spec, baseline_total_gdp_m)
+                dist_row = compute_distribution_outcomes(
+                    ts_mkt,
+                    profile,
+                    r_spec,
+                    baseline_total_gdp_m,
+                    capital_absorption_share=mkt.capital_absorption_share,
+                    land_absorption_share=mkt.land_absorption_share,
+                )
                 dist_row["market_structure"] = mkt.name
+                dist_row["integration_mode"] = mkt.integration_mode
                 dist_row["positional_price_index"] = ts_mkt["positional_price_index_vs_material"]
                 distribution_matrix.append(dist_row)
 

@@ -131,11 +131,76 @@ def test_gini_bounds_and_redistribution_monotonicity() -> None:
     assert d_ube["gini"] < d_lf["gini"]
     assert d_ube["bottom_50_real_material_usd_yr"] > d_lf["bottom_50_real_material_usd_yr"]
 
+    # Vertical buyout transfers after-tax capital/land residuals to frontier equity with zero GDP leakage
+    d_buyout = compute_distribution_outcomes(
+        ts_solar, prof, redists["Laissez_Faire"], base_gdp_m, capital_absorption_share=0.75, land_absorption_share=0.45
+    )
+    assert d_buyout["total_gdp_per_capita_material_usd"] == pytest.approx(
+        d_lf["total_gdp_per_capita_material_usd"], rel=1e-12
+    )
+    assert d_buyout["gini"] > d_lf["gini"]
+    assert d_buyout["top_1_income_share"] > d_lf["top_1_income_share"]
+
+    # Buyout under Tax_Funded_UBI / UBE keeps factor-level tax base invariant (no spurious tax windfall)
+    d_buyout_ubi = compute_distribution_outcomes(
+        ts_solar, prof, redists["Tax_Funded_UBI"], base_gdp_m, capital_absorption_share=0.75, land_absorption_share=0.45
+    )
+    assert d_buyout_ubi["public_dividend_per_capita_usd_yr"] == pytest.approx(
+        d_ubi["public_dividend_per_capita_usd_yr"], rel=1e-12
+    )
+    assert d_buyout_ubi["gini"] > d_ubi["gini"]
+
+    with pytest.raises(ValueError):
+        compute_distribution_outcomes(ts_solar, prof, redists["Laissez_Faire"], base_gdp_m, capital_absorption_share=1.2)
+
 
 def test_full_module2_scenarios_and_plots_smoke(tmp_path: Path) -> None:
     data = run_all_module2_scenarios()
     assert len(data["regime_progression_material_ces"]) == 8
-    assert len(data["market_structure_comparison"]) == 6
-    assert len(data["distribution_matrix"]) > 20
+    assert len(data["market_structure_comparison"]) == 10
+    assert len(data["distribution_matrix"]) > 30
+
+    # Material share decomposition sums identically to 1.0 across all 10 market-structure rows
+    for row in data["market_structure_comparison"]:
+        total_share = (
+            row["share_frontier_balance_sheet"]
+            + row["share_external_land"]
+            + row["share_external_cap_energy"]
+            + row["share_human_labor_total"]
+        )
+        assert total_share == pytest.approx(1.0, rel=1e-12)
+
+    oecd_mc = {r["market_structure"]: r for r in data["market_structure_comparison"] if r["economy"] == "OECD"}
+    assert oecd_mc["Singleton_Vertical_Buyout"]["real_output_y_m"] > oecd_mc["Singleton_Monopoly"]["real_output_y_m"] * 2.0
+    assert (
+        oecd_mc["Singleton_Vertical_Buyout"]["share_frontier_balance_sheet"]
+        > oecd_mc["Oligopoly_Vertical_Conglomerates"]["share_frontier_balance_sheet"]
+        > oecd_mc["Commoditized_Multipolar"]["share_frontier_balance_sheet"]
+    )
+    assert (
+        oecd_mc["Singleton_Vertical_Buyout"]["laissez_faire_gini"]
+        > oecd_mc["Oligopoly_Vertical_Conglomerates"]["laissez_faire_gini"]
+        > oecd_mc["Commoditized_Multipolar"]["laissez_faire_gini"]
+    )
+    # Under UBE, Commoditized beats Buyout Singleton on both Gini and Bottom 50% material welfare
+    assert oecd_mc["Commoditized_Multipolar"]["ube_35pct_gini"] < oecd_mc["Singleton_Vertical_Buyout"]["ube_35pct_gini"]
+    assert (
+        oecd_mc["Commoditized_Multipolar"]["ube_35pct_b50_material_usd_yr"]
+        > oecd_mc["Singleton_Vertical_Buyout"]["ube_35pct_b50_material_usd_yr"]
+    )
+
+    # Exact parity between market_structure_comparison and distribution_matrix
+    dist_oecd_buyout_lf = next(
+        r
+        for r in data["distribution_matrix"]
+        if r["economy"] == "OECD"
+        and r["shock"] == "Abundant_Solar_No_Fusion"
+        and r["market_structure"] == "Singleton_Vertical_Buyout"
+        and r["redistribution"] == "Laissez_Faire"
+    )
+    assert oecd_mc["Singleton_Vertical_Buyout"]["laissez_faire_gini"] == pytest.approx(
+        dist_oecd_buyout_lf["gini"], rel=1e-12
+    )
+
     outputs = generate_module2_plots(data, figures_dir=tmp_path / "figs", results_dir=tmp_path / "res")
     assert all(p.exists() and p.stat().st_size > 1000 for p in outputs)

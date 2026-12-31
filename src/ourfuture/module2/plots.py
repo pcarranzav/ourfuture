@@ -120,9 +120,11 @@ def plot_market_structure_rents(results: dict, out_path: Path) -> None:
     dev = [r for r in mc if r["economy"] == "Developing"]
 
     short_mkt = {
-        "Commoditized_Multipolar": "Commoditized\n(μ_c=1.1×)",
-        "Oligopoly_Frontier_Labs": "Oligopoly\n(μ_c=2.5×)",
-        "Singleton_Monopoly": "Singleton\n(μ_c=10×)",
+        "Commoditized_Multipolar": "Commoditized\n(1.1×)",
+        "Oligopoly_Frontier_Labs": "API Oligopoly\n(2.5×)",
+        "Oligopoly_Vertical_Conglomerates": "Vertical\nOligopoly",
+        "Singleton_Monopoly": "API Singleton\n(10×)",
+        "Singleton_Vertical_Buyout": "Buyout\nSingleton",
     }
     x = np.arange(len(oecd))
     w = 0.36
@@ -134,40 +136,43 @@ def plot_market_structure_rents(results: dict, out_path: Path) -> None:
     ax1.bar(x - w / 2, y_oecd, width=w, label="OECD Output Multiple (× 2026)", color=PALETTE["navy"])
     ax1.bar(x + w / 2, y_dev, width=w, label="Developing Output Multiple (× 2026)", color=PALETTE["teal"])
     for i in range(len(x)):
-        ax1.text(x[i] - w / 2, y_oecd[i] + 0.08, f"{y_oecd[i]:.2f}×", ha="center", fontsize=8.6, fontweight="bold")
-        ax1.text(x[i] + w / 2, y_dev[i] + 0.08, f"{y_dev[i]:.2f}×", ha="center", fontsize=8.6, fontweight="bold")
+        ax1.text(x[i] - w / 2, y_oecd[i] + 0.08, f"{y_oecd[i]:.2f}×", ha="center", fontsize=8.0, fontweight="bold")
+        ax1.text(x[i] + w / 2, y_dev[i] + 0.08, f"{y_dev[i]:.2f}×", ha="center", fontsize=8.0, fontweight="bold")
 
     ax1.set_xticks(x)
-    ax1.set_xticklabels([short_mkt[r["market_structure"]] for r in oecd])
-    ax1.set_ylim(0, max(max(y_oecd), max(y_dev)) * 1.22)
+    ax1.set_xticklabels([short_mkt[r["market_structure"]] for r in oecd], fontsize=8.4)
+    ax1.set_ylim(0, max(max(y_oecd), max(y_dev)) * 1.24)
     ax1.set_ylabel("Real Material Output Multiple vs. 2026 (Y_M / Y_M,0)")
-    ax1.set_title("A. Monopoly Markups Suppress Real Abundance")
-    ax1.legend(loc="upper right", fontsize=8.5)
+    ax1.set_title("A. API Markups Suppress Output; Vertical Integration Restores It")
+    ax1.legend(loc="upper right", fontsize=8.2)
 
-    # Panel B: Where Rents Accrue in OECD (Rent-Shifting Theorem)
+    # Panel B: Where Material Income Accrues in OECD (API Markup vs. Vertical Buyout)
     y_pos = np.arange(len(oecd))
-    monopoly = np.array([r["share_monopoly_rent"] * 100 for r in oecd])
-    land = np.array([r["share_land_resources"] * 100 for r in oecd])
-    cap_e = np.array([(r["share_ai_compute_capex"] + r["share_robot_capex"] + r["share_energy_materials"]) * 100 for r in oecd])
+    frontier = np.array([r["share_frontier_balance_sheet"] * 100 for r in oecd])
+    ext_land = np.array([r["share_external_land"] * 100 for r in oecd])
+    ext_cap = np.array([r["share_external_cap_energy"] * 100 for r in oecd])
     labor = np.array([r["share_human_labor_total"] * 100 for r in oecd])
 
-    ax2.barh(y_pos, monopoly, label="AI/Robot Monopoly Rent", color=PALETTE["purple"])
-    ax2.barh(y_pos, land, left=monopoly, label="Fixed Land & Scarce Complements", color=PALETTE["coral"])
-    ax2.barh(y_pos, cap_e, left=monopoly + land, label="Compute, Robot & Energy CapEx", color=PALETTE["amber"])
-    ax2.barh(y_pos, labor, left=monopoly + land + cap_e, label="Human Labor", color=PALETTE["teal"])
+    ax2.barh(y_pos, frontier, label="Frontier AI / Conglomerate Balance Sheet", color=PALETTE["purple"])
+    ax2.barh(y_pos, ext_land, left=frontier, label="External Fixed Land & Complements", color=PALETTE["coral"])
+    ax2.barh(y_pos, ext_cap, left=frontier + ext_land, label="External Capital & Energy CapEx", color=PALETTE["amber"])
+    ax2.barh(y_pos, labor, left=frontier + ext_land + ext_cap, label="Human Labor", color=PALETTE["teal"])
 
     for i in range(len(oecd)):
-        if monopoly[i] >= 5:
-            ax2.text(monopoly[i] / 2, i, f"{monopoly[i]:.0f}%", ha="center", va="center", color="white", fontsize=8.5, fontweight="bold")
-        ax2.text(monopoly[i] + land[i] / 2, i, f"{land[i]:.0f}%", ha="center", va="center", color="white", fontsize=8.5, fontweight="bold")
+        if frontier[i] >= 6:
+            ax2.text(frontier[i] / 2, i, f"{frontier[i]:.0f}%", ha="center", va="center", color="white", fontsize=8.2, fontweight="bold")
+        if ext_land[i] >= 8:
+            ax2.text(frontier[i] + ext_land[i] / 2, i, f"{ext_land[i]:.0f}%", ha="center", va="center", color="white", fontsize=8.2, fontweight="bold")
+        gini_lf = oecd[i]["laissez_faire_gini"]
+        ax2.text(101.2, i, f"Gini {gini_lf:.2f}", ha="left", va="center", fontsize=7.8, color=PALETTE["navy"], fontweight="bold")
 
     ax2.set_yticks(y_pos)
-    ax2.set_yticklabels([short_mkt[r["market_structure"]] for r in oecd])
+    ax2.set_yticklabels([short_mkt[r["market_structure"]] for r in oecd], fontsize=8.4)
     ax2.invert_yaxis()
-    ax2.set_xlim(0, 100)
-    ax2.set_xlabel("Share of OECD Material-Sector Income (%)")
-    ax2.set_title("B. Rent-Shifting: Commoditized AI Shifts Rents to Scarce Land")
-    ax2.legend(loc="lower center", ncol=2, fontsize=7.8, bbox_to_anchor=(0.5, -0.26))
+    ax2.set_xlim(0, 117)
+    ax2.set_xlabel("Share of OECD Material-Sector Income (%) + Laissez-Faire Gini")
+    ax2.set_title("B. Rent-Shifting vs. Balance-Sheet Capture ('Eating the Economy')")
+    ax2.legend(loc="lower center", ncol=2, fontsize=7.6, bbox_to_anchor=(0.46, -0.28))
 
     fig.tight_layout()
     fig.savefig(out_path, dpi=200, bbox_inches="tight")

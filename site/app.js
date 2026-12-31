@@ -976,21 +976,28 @@
         (x) => x.market_structure === mkt && x.economy === econ
       );
       if (!r) return;
-      const sMon = r.share_monopoly_rent * 100;
-      const sLand = r.share_land_resources * 100;
-      const sCap = (r.share_ai_compute_capex + r.share_robot_capex + r.share_energy_materials) * 100;
+      const sFront = (r.share_frontier_balance_sheet ?? r.share_monopoly_rent) * 100;
+      const sLand = (r.share_external_land ?? r.share_land_resources) * 100;
+      const sCap =
+        (r.share_external_cap_energy ??
+          r.share_ai_compute_capex + r.share_robot_capex + r.share_energy_materials) * 100;
       const sLab = r.share_human_labor_total * 100;
+      const capAbs = Math.round((r.capital_absorption_share ?? 0) * 100);
+      const landAbs = Math.round((r.land_absorption_share ?? 0) * 100);
+      const giniLf = r.laissez_faire_gini;
+      const top1Lf = (r.laissez_faire_top1_share ?? 0) * 100;
+      const giniUbe = r.ube_35pct_gini;
 
       $("#mkt-output-badge").textContent = `${r.real_output_y_m.toFixed(2)}× 2026 Output`;
       $("#mkt-kpis").innerHTML = `
         <div class="kpi-tile"><div class="kpi-label">Real Output Y_M</div><div class="kpi-num">${r.real_output_y_m.toFixed(2)}×</div><div class="kpi-sub">vs. 2026 (${econ})</div></div>
-        <div class="kpi-tile"><div class="kpi-label">AI/Robot Monopoly Rent</div><div class="kpi-num indigo">${sMon.toFixed(1)}%</div><div class="kpi-sub">μ_c = ${r.mu_c}×, μ_p = ${r.mu_p}×</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Fixed Land Rent</div><div class="kpi-num coral">${sLand.toFixed(1)}%</div><div class="kpi-sub">Scarce complements</div></div>
-        <div class="kpi-tile"><div class="kpi-label">Cognitive Wage (M)</div><div class="kpi-num teal">${fmtUSD(r.w_c_real_usd_hr, 2)}/hr</div><div class="kpi-sub">Human labor: ${sLab.toFixed(1)}%</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Frontier Balance Sheet</div><div class="kpi-num indigo">${sFront.toFixed(1)}%</div><div class="kpi-sub">${capAbs > 0 ? `μ_c ${r.mu_c}× / μ_p ${r.mu_p}× + buys ${capAbs}% cap / ${landAbs}% land` : `API markup μ_c = ${r.mu_c}×, μ_p = ${r.mu_p}×`}</div></div>
+        <div class="kpi-tile"><div class="kpi-label">External Land Rent</div><div class="kpi-num coral">${sLand.toFixed(1)}%</div><div class="kpi-sub">Human labor: ${sLab.toFixed(1)}%</div></div>
+        <div class="kpi-tile"><div class="kpi-label">Laissez-Faire Gini</div><div class="kpi-num ${giniLf >= 0.7 ? "coral" : "teal"}">${giniLf.toFixed(2)}</div><div class="kpi-sub">Top 1%: ${top1Lf.toFixed(1)}% • UBE: ${giniUbe.toFixed(2)}</div></div>
       `;
 
       const segs = [
-        { pct: sMon, col: "var(--indigo)" },
+        { pct: sFront, col: "var(--indigo)" },
         { pct: sLand, col: "var(--coral)" },
         { pct: sCap, col: "var(--amber)" },
         { pct: sLab, col: "var(--teal)" },
@@ -1009,25 +1016,25 @@
         ? Math.round((1 - r.real_output_y_m / commRow.real_output_y_m) * 100)
         : 60;
       const notes = {
-        Commoditized_Multipolar: `<strong>Rent-Shifting in Action:</strong> Intense competition compresses AI monopoly rent to just ${sMon.toFixed(1)}% and unleashes <strong>${r.real_output_y_m.toFixed(2)}×</strong> real material output—sending <strong>${sLand.toFixed(1)}%</strong> of Material income straight to fixed land &amp; scarce-complement owners.`,
-        Oligopoly_Frontier_Labs: `<strong>Frontier Oligopoly:</strong> 3–5 labs capture <strong>${sMon.toFixed(1)}%</strong> of Material income as markup rents, modestly slowing output (${r.real_output_y_m.toFixed(2)}×) while landowners still take ${sLand.toFixed(1)}%.`,
-        Singleton_Monopoly: `<strong>The Singleton Paradox:</strong> A 10× monopoly markup extracts ${sMon.toFixed(1)}% of income and slashes potential output to <strong>${r.real_output_y_m.toFixed(2)}×</strong>. Slower cognitive automation keeps Material cognitive wages slightly elevated (${fmtUSD(r.w_c_real_usd_hr, 2)}/hr), yet choking off <strong>${chokePct}%</strong> of ${econ} abundance makes aggregate households dramatically poorer.`,
+        Commoditized_Multipolar: `<strong>Rent-Shifting (No Lab Buyout):</strong> Open-weight competition keeps AI lab capture to just ${sFront.toFixed(1)}% and prevents any single lab from buying out the economy. Instead, <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance sends <strong>${sLand.toFixed(1)}%</strong> of Material income to broad fixed-land owners (Top 1% share: ${top1Lf.toFixed(1)}%).`,
+        Oligopoly_Frontier_Labs: `<strong>API-Only Oligopoly:</strong> 3–5 labs extract <strong>${sFront.toFixed(1)}%</strong> via 2.5× API markups, slowing output to ${r.real_output_y_m.toFixed(2)}× while external landowners still capture ${sLand.toFixed(1)}%.`,
+        Oligopoly_Vertical_Conglomerates: `<strong>Vertical Oligopoly (3–5 Hyperscale Conglomerates):</strong> Deploying ASI internally near marginal cost restores output to <strong>${r.real_output_y_m.toFixed(2)}×</strong> while conglomerates absorb ${capAbs}% of productive capital and ${landAbs}% of land (<strong>${sFront.toFixed(1)}%</strong> capture, Top 1% rises to <strong>${top1Lf.toFixed(1)}%</strong>)—yet rival competition caps full takeover.`,
+        Singleton_Monopoly: `<strong>API-Only Singleton (Deadweight Loss):</strong> Charging a flat 10× API markup extracts ${sFront.toFixed(1)}% of income while choking off <strong>${chokePct}%</strong> of ${econ} abundance (${r.real_output_y_m.toFixed(2)}×). Slower automation keeps Gini lower (${giniLf.toFixed(2)}), but leaves aggregate households dramatically poorer.`,
+        Singleton_Vertical_Buyout: `<strong>"Eats the Economy" Buyout Singleton:</strong> Deploying ASI internally at ${r.mu_c}× eliminates flat-markup deadweight loss (restoring <strong>${r.real_output_y_m.toFixed(2)}×</strong> abundance!) while outcompeting incumbents to absorb ${capAbs}% of capital and ${landAbs}% of land—capturing <strong>${sFront.toFixed(1)}% of Material GDP</strong>, pushing Top 1% share to <strong>${top1Lf.toFixed(1)}%</strong> and Laissez-Faire Gini to <strong>${giniLf.toFixed(2)}</strong> (dynamic buyout &amp; state-capture games continue in Modules 3–4).`,
       };
       $("#mkt-callout").innerHTML = notes[mkt];
     }
 
     $("#mkt-pills").querySelectorAll("button").forEach((b) =>
       b.addEventListener("click", () => {
-        $("#mkt-pills").querySelectorAll("button").forEach((x) => x.classList.remove("active"));
-        b.classList.add("active");
+        setSegmentedActive($("#mkt-pills"), b);
         mkt = b.dataset.mkt;
         render();
       })
     );
     $("#mkt-econ-pills").querySelectorAll("button").forEach((b) =>
       b.addEventListener("click", () => {
-        $("#mkt-econ-pills").querySelectorAll("button").forEach((x) => x.classList.remove("active"));
-        b.classList.add("active");
+        setSegmentedActive($("#mkt-econ-pills"), b);
         econ = b.dataset.mecon;
         render();
       })

@@ -132,6 +132,8 @@ def compute_distribution_outcomes(
     profile: EconomyWealthProfile,
     redist: RedistributionSpec,
     baseline_total_gdp_m: float,
+    capital_absorption_share: float = 0.0,
+    land_absorption_share: float = 0.0,
 ) -> dict[str, float | str]:
     """Compute cohort real incomes, Gini, Top 1% share, and subsistence coverage ratios.
 
@@ -139,18 +141,30 @@ def compute_distribution_outcomes(
     (P_M = 1.0), so expanding Y_M already incorporates material-cost deflation with zero
     double-counting. Scaling by `baseline_gdp_per_capita_usd / baseline_total_gdp_m` guarantees
     that 2026 baseline per-capita GDP sums identically to `profile.baseline_gdp_per_capita_usd`.
+
+    When `capital_absorption_share` or `land_absorption_share` > 0 (vertical integration &
+    balance-sheet buyout), those fractions of productive capital and land/positional pools
+    transfer from broad WID wealth vectors (`capital_shares`, `land_pos_shares`) onto the
+    concentrated frontier-owner balance sheet (`monopoly_shares`), preserving Euler adding-up
+    identically.
     """
     if baseline_total_gdp_m <= 0:
         raise ValueError("baseline_total_gdp_m must be positive")
+    if not (0.0 <= capital_absorption_share <= 1.0 and 0.0 <= land_absorption_share <= 1.0):
+        raise ValueError("absorption shares must lie in [0, 1]")
     pool_lm = float(three_sector_res["pool_labor_m"])
     pool_lh = float(three_sector_res["pool_labor_h"])
-    pool_cap = float(three_sector_res["pool_ai_robot_energy_cap"])
-    pool_mon = float(three_sector_res["pool_monopoly_rent"])
-    pool_land = float(three_sector_res["pool_land_positional"])
+    pool_cap_raw = float(three_sector_res["pool_ai_robot_energy_cap"])
+    pool_mon_raw = float(three_sector_res["pool_monopoly_rent"])
+    pool_land_raw = float(three_sector_res["pool_land_positional"])
     total_gdp_m = float(three_sector_res["total_gdp_in_material_units"])
     disc_price = float(three_sector_res["discretionary_price_index_vs_material"])
 
-    # Effective combined redistribution share from non-labor pools (capped at 0.85)
+    # Effective combined redistribution share from non-labor factor pools (capped at 0.85).
+    # Factor-level taxation applies cleanly to underlying factor pools (capital/land vs. explicit
+    # monopoly markup rents) BEFORE routing the after-tax private residual of absorbed capital
+    # and land onto frontier-owner balance sheets (`monopoly_shares`), preventing artificial
+    # tax-bracket windfalls from asset transfers.
     eff_cap_land_share = min(
         0.85, redist.citizen_equity_stake_ube + (1.0 - redist.citizen_equity_stake_ube) * redist.tax_rate_capital_and_land
     )
@@ -159,11 +173,20 @@ def compute_distribution_outcomes(
     )
 
     public_dividend_pool = (
-        eff_cap_land_share * (pool_cap + pool_land) + eff_mon_share * pool_mon
+        eff_cap_land_share * (pool_cap_raw + pool_land_raw) + eff_mon_share * pool_mon_raw
     )
-    private_cap_pool = (1.0 - eff_cap_land_share) * pool_cap
-    private_land_pool = (1.0 - eff_cap_land_share) * pool_land
-    private_mon_pool = (1.0 - eff_mon_share) * pool_mon
+    after_tax_cap = (1.0 - eff_cap_land_share) * pool_cap_raw
+    after_tax_land = (1.0 - eff_cap_land_share) * pool_land_raw
+    after_tax_mon = (1.0 - eff_mon_share) * pool_mon_raw
+
+    # Balance-sheet absorption: transfer captured after-tax capital & land residuals to frontier equity
+    private_cap_pool = (1.0 - capital_absorption_share) * after_tax_cap
+    private_land_pool = (1.0 - land_absorption_share) * after_tax_land
+    private_mon_pool = (
+        after_tax_mon
+        + capital_absorption_share * after_tax_cap
+        + land_absorption_share * after_tax_land
+    )
 
     # Cohort total incomes in Material-good units
     cohort_incomes_m: list[float] = []
